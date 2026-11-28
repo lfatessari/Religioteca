@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1223,
-  "ultima_versao": 937,
+  "proxima_linha_marcas": 1225,
+  "ultima_versao": 938,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17066,6 +17066,30 @@
       "correcoes": [],
       "site_bloqueado": "não (site direto PROVENANCE_REQUIRED, páginas por busca abriram)",
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Lorige, Lornet."
+    },
+    {
+      "versao": 938,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lorige",
+        "Lornet"
+      ],
+      "linha_marcas": 1225,
+      "relogios": 16,
+      "linhas_relogios": "137834-137849",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Lorige": 27,
+        "Lornet": 16
+      },
+      "dados_marcas": [
+        "Lorige: K"
+      ],
+      "correcoes": [],
+      "site_bloqueado": "sim (L: lorige.com; lornet-watches.com)",
+      "obs": "Lorus (1226) é grande: fica para a próxima execução. Pendências 42–46 dos posts já estavam aplicadas na v913. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17173,23 +17197,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-28T20:43:25Z",
-  "ultimo_sinal": "2026-11-28T20:53:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Lorige",
-      "Lornet"
-    ],
-    "linha_marcas": 1224,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "Lorus (1226) é grande: fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
