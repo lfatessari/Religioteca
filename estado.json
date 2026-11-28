@@ -17233,5 +17233,16 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-28T22:43:24Z",
-  "ultimo_sinal": "2026-11-28T22:49:59Z"
+  "ultimo_sinal": "2026-11-28T22:51:50Z",
+  "em_andamento": {
+    "marcas": [
+      "Aeroluft Watch Company"
+    ],
+    "linha_marcas": 40,
+    "grande": false,
+    "tipo": "busca_profunda_item49",
+    "fontes": "historico/parcial_Aeroluft2_fontes.txt",
+    "notas": "historico/notas_Aeroluft2.md",
+    "passada": 1
+  }
 }
