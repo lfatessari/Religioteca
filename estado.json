@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1226,
-  "ultima_versao": 940,
+  "ultima_versao": 941,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17124,6 +17124,19 @@
         "Aeroluft Watch Company"
       ],
       "obs": "Itens 47 (D) e 48 (I) do documento de pendências dos posts, escritos no prompt da tarefa"
+    },
+    {
+      "versao": 941,
+      "data": "2026-11-28",
+      "tipo": "busca_profunda",
+      "marcas": [
+        "Aeroluft Watch Company"
+      ],
+      "linha_marcas": 40,
+      "relogios_novos": 5,
+      "fontes": 22,
+      "vermelho": false,
+      "obs": "Item 49 das pendências dos posts: 5 Type 1 de corrida antigos, 3 referências e 25 fotos na aba Relógios; J, F (R$ 515), E e M na aba Marcas; C Zaragoza confirmada"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17231,18 +17244,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-28T22:43:24Z",
-  "ultimo_sinal": "2026-11-28T23:05:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Aeroluft Watch Company"
-    ],
-    "linha_marcas": 40,
-    "grande": false,
-    "tipo": "busca_profunda_item49",
-    "fontes": "historico/parcial_Aeroluft2_fontes.txt",
-    "notas": "historico/notas_Aeroluft2.md",
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
