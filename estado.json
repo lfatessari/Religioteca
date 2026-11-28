@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1226,
-  "ultima_versao": 939,
+  "ultima_versao": 940,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17115,6 +17115,15 @@
       ],
       "site_bloqueado": "não (fichas com limite de leitura: 73 sem ficha)",
       "obs": "327 do site oficial (fotos /storage/product/<REF>.PNG) + 229 de lojas/vintage. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 42–46 dos posts já estavam aplicadas. Próximas: LOTH Watches, Louis Chevrolet."
+    },
+    {
+      "versao": 940,
+      "data": "2026-11-28",
+      "tipo": "posts",
+      "marcas": [
+        "Aeroluft Watch Company"
+      ],
+      "obs": "Itens 47 (D) e 48 (I) do documento de pendências dos posts, escritos no prompt da tarefa"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17224,5 +17233,5 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-28T22:43:24Z",
-  "ultimo_sinal": "2026-11-28T22:43:24Z"
+  "ultimo_sinal": "2026-11-28T22:49:59Z"
 }
