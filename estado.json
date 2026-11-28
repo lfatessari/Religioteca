@@ -17199,7 +17199,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-28T21:43:23Z",
-  "ultimo_sinal": "2026-11-28T21:46:50Z",
+  "ultimo_sinal": "2026-11-28T21:57:01Z",
   "em_andamento": {
     "marcas": [
       "Lorus"
@@ -17211,8 +17211,11 @@
     "notas": "historico/notas_Lorus.md",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "2c",
+      "7"
     ],
-    "passada": 1
+    "passada": 1,
+    "obs": "fichas oficiais em historico/fichas.py; lojas em historico/externos.txt"
   }
 }
