@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1225,
-  "ultima_versao": 938,
+  "proxima_linha_marcas": 1226,
+  "ultima_versao": 939,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17090,6 +17090,31 @@
       "correcoes": [],
       "site_bloqueado": "sim (L: lorige.com; lornet-watches.com)",
       "obs": "Lorus (1226) é grande: fica para a próxima execução. Pendências 42–46 dos posts já estavam aplicadas na v913. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 939,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lorus"
+      ],
+      "linha_marcas": 1226,
+      "relogios": 556,
+      "linhas_relogios": "137850-138405",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 334,
+      "passadas": {
+        "1": 309,
+        "2": 12,
+        "3": 13
+      },
+      "dados_marcas": [],
+      "correcoes": [
+        "Lorus G: lorus-watches.com → loruswatches.com"
+      ],
+      "site_bloqueado": "não (fichas com limite de leitura: 73 sem ficha)",
+      "obs": "327 do site oficial (fotos /storage/product/<REF>.PNG) + 229 de lojas/vintage. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 42–46 dos posts já estavam aplicadas. Próximas: LOTH Watches, Louis Chevrolet."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17197,32 +17222,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-28T21:43:23Z",
-  "ultimo_sinal": "2026-11-28T22:03:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Lorus"
-    ],
-    "linha_marcas": 1226,
-    "grande": true,
-    "relogios": "historico/oficial.txt",
-    "fontes": "historico/parcial_Lorus_fontes.txt",
-    "notas": "historico/notas_Lorus.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 1,
-    "obs": "pesquisa terminada; gravando (historico/dados_Lorus.txt e marca_Lorus.json prontos)"
-  }
+  "adiadas_obs": {}
 }
