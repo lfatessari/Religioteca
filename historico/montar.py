@@ -1,36 +1,53 @@
-import re,unicodedata
-def norm(s):
-    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
-    s=re.sub(r"\(.*?\)|–.*$","",s)
-    s=s.replace('artya','').replace("'",'').replace('saphir','sapphire').replace('crystal','sapphire').replace('&','and')
-    s=re.sub(r'\bthe\b|\bwatch\b|\bedition\b','',s)
-    return re.sub(r'[^a-z0-9]','',s)
-rows=[]
-for l in open('parcial_artya_relogios.txt'):
-    n,c,i,e=l.rstrip('\n').split('|'); rows.append([n,c,i,e,'p'])
-for l in open('extra_relogios.txt'):
-    n,c,i,e=l.rstrip('\n').split('|')
-    if e=='DUP': continue
-    rows.append([n,c,i,e,'x'])
-site_map={'chorus-minute-repeater-tourbillon':'Chorus Minute Repeater Tourbillon','minute-repeater-platinum':'Minute Repeater Platinum',
- 'delicacy-tourbillon':'Butterfly Delicacy Tourbillon','race-250gto-choco':'250 GTO Choco','shining-star-tourbillon':'Shining Star Tourbillon Set',
- 'wolf-tourbillon':'Wolf Tourbillon','sculpted-gold-tourbillon':'Sculpted Gold Tourbillon','raging-skull':'Son of a Gun "Raging Skull"',
- 'race-red-oz':'Race Red OZ','race-mahogany':'Race Mahogany – edição limitada','race-blue-bbs':'Race Blue BBS'}
-byname={r[0]:r for r in rows}
-for l in open('oficial_p1_2.txt'):
-    n,s=l.rstrip('\n').split('|'); u='https://www.artya.com/product-page/'+s
-    if '(site)' in n:
-        if s in site_map:
-            r=byname[site_map[s]]; r[2]=u; r[3]=re.sub(r' ?Sem foto direta: link do artigo do Master Horologer\.| ?Visto só na página do produto \(link da página\)\.','',r[3]).strip()
-            r[3]=(r[3]+' ' if r[3] else '')+'Foto na página oficial do produto (link da página).'
-        continue
-    for k,v in (('(2)','– 2ª versão'),('(3)','– 3ª versão')): n=n.replace(k,v)
-    rows.append([n,'',u,'Foto na página oficial do produto (link da página).','o'])
-# collisions
-from collections import defaultdict
-g=defaultdict(list)
-for r in rows: g[norm(r[0])].append(r)
-for k,v in g.items():
-    if len(v)>1: print(k,'::',' || '.join(f"{x[4]}:{x[0]}" for x in v))
-import pickle;pickle.dump(rows,open('rows.pkl','wb'))
-print(len(rows))
+import json,re,sys
+sys.path.insert(0,'.')
+from fichas import FICHA
+CATN={'Sports':'Sports','Dress':'Dress','Women':'Women','Classic':'Classic','Kids':'Kids'}
+GEN={'M':'masculino','W':'feminino','G':'infantil (menina)','B':'infantil (menino)'}
+def tipo(t):
+    t=t.lower()
+    if 'cronógrafo' in t and 'digital' not in t and 'solar' in t: return 'Cronógrafo solar'
+    if 'cronógrafo' in t and 'digital' not in t and 'analógico-digital' not in t: return 'Cronógrafo'
+    if 'analógico-digital' in t or 'duo display' in t: return 'Analógico-digital'
+    if 'digital' in t: return 'Digital'
+    if 'automático' in t: return 'Automático'
+    if 'solar' in t: return 'Solar'
+    if 'fob' in t or 'lapela' in t: return 'Relógio de lapela'
+    return 'Quartzo'
+rows=[];seen=set()
+def add(nome,cod,img,e):
+    k=re.sub(r'[^A-Z0-9]','',cod.upper()) if cod else nome
+    if k in seen: return False
+    seen.add(k); rows.append(f'{nome}|{cod}|{img}|{e}'); return True
+OFI='https://www.loruswatches.com/storage/product/%s.PNG'
+for l in open('oficial.txt'):
+    cat,items=l.strip().split('|')
+    for it in items.split(','):
+        ref,g=it.split()
+        if ref in FICHA:
+            e=FICHA[ref]+'. Coleção '+cat+' do site oficial.'
+        else:
+            e=f'Coleção {cat} do site oficial, {GEN[g]}; ficha não lida (o site limitou as leituras); foto pelo padrão das fotos oficiais.'
+        t=tipo(FICHA.get(ref,'')) if ref in FICHA else ('Digital' if ref.startswith('R23') else 'Quartzo')
+        if cat=='Kids' and not t.startswith('Digital'): t='Infantil'
+        add(f'{cat} {t.lower() if t!="Infantil" else "infantil"}'.replace(f'{cat} infantil','Kids infantil'),ref,OFI%ref,e[0].upper()+e[1:])
+for ref,cat in [('R2333QX9','Sports'),('R2331QX9','Sports'),('R2329QX9','Sports'),('R2327QX9','Sports'),('RL413CX9','Sports'),('RT399KX9','Classic'),('RX397AX9','Classic')]:
+    if ref in FICHA: e=FICHA[ref]+'. Destaque da página inicial do site oficial (fora das listas de coleção).'
+    else: e='Destaque/relacionado no site oficial (fora das listas de coleção); ficha não lida (limite do site); foto pelo padrão das fotos oficiais.'
+    add(f'{cat} {tipo(FICHA.get(ref,"digital" if ref.startswith("R23") else "")).lower()}',ref,OFI%ref,e)
+for ref in 'RL409CX9 RL411CX9 RL415CX9 RL416CX9 RL417CX9 RT301LX9 RT302LX9 RT304LX9 RT305LX9 RT395KX9 RT397KX9'.split():
+    t='automático' if ref.startswith('RL') else 'cronógrafo'
+    add(f'Sports {t}' if ref.startswith('RL') else f'Classic {t}',ref,OFI%ref,f'Modelo relacionado mostrado nas fichas oficiais da RL413CX9/RT399KX9 (fora das listas de coleção); ficha não aberta; foto pelo padrão das fotos oficiais. Tipo deduzido da família ({t}), a confirmar.')
+nofi=len(rows)
+for f in ['externos.txt','externos2.txt','passada2.txt','passada3.txt']:
+    for l in open(f):
+        if not l.strip(): continue
+        ref,d,img=l.rstrip('\n').split('|')
+        e=d
+        if not re.search(r'\.(jpe?g|png|webp|avif)',img,re.I):
+            e+='. Visto só na página da loja (link da página na coluna C)'
+        add(tipo(d),ref,img,e[0].upper()+e[1:]+('' if e.endswith('.') else '.'))
+for l in open('vintage.txt'):
+    n,c,img,e=l.rstrip('\n').split('|'); add(n.split(' - ')[0],c,img,e)
+add('Quartzo','RXN063L9','https://watch.co.uk/historical-rxn063l9.htm','Modelo descontinuado visto só no título da página histórica da watch.co.uk (link da página).')
+open('dados_Lorus.txt','w').write('\n'.join(rows)+'\n')
+print('oficiais',nofi,'total',len(rows))

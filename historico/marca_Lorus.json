@@ -1,0 +1,1691 @@
+{
+ "marca": "Lorus",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 28/11/2026 (v939): 556 relógios — 327 do site oficial loruswatches.com (as 5 coleções Sports, Dress, Women, Classic e Kids, destaques e modelos relacionados; fotos oficiais /storage/product/<REF>.PNG; 73 fichas não puderam ser lidas porque o site limitou as leituras, essas ficaram só com coleção e gênero) e 229 descontinuados ou fora do site, de lojas (WatchNation, Ocarat, Timeshop24, watch.co.uk, Masters in Time, F. Hinds, H. Samuel, Galaxus, Watchard, Linda & Co, First Class Watches etc.) e anúncios vintage (Mickey Mouse/Disney V515, digitais dos anos 80). Pintada de vermelho: a Lorus existe desde 1982 com milhares de referências (cada cor tem código próprio) e a maioria das antigas não está em nenhuma lista aberta; lojas grandes (Argos, H. Samuel, Houseof Fraser) não mostram os códigos. G corrigido: lorus-watches.com → loruswatches.com (o site oficial aberto, com rodapé '© 2026 SEIKO WATCH CORPORATION' e a página AboutUs). Para conferir (não alterado): a página AboutUs diz que a Lorus foi lançada na Europa em 1982 'para complementar as marcas Seiko' e é feita pela Seiko Watch Corporation, com preços de € 16 a € 160; a Encyclopedia.com cita relógios de mesa Lorus para exportação em 1977 e os primeiros relógios de quartzo Lorus nos EUA em 1983 — a História (I) ainda tem '[⚠️ verificar dados atuais]'.",
+ "correcoes": {
+  "G": "loruswatches.com"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://www.loruswatches.com/",
+   "https://www.loruswatches.com/AboutUs"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.loruswatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Products/Sports",
+   "passada": 1,
+   "novos": 58
+  },
+  {
+   "url": "https://www.loruswatches.com/Products/Dress",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://www.loruswatches.com/Products/Women",
+   "passada": 1,
+   "novos": 63
+  },
+  {
+   "url": "https://www.loruswatches.com/Products/Classic",
+   "passada": 1,
+   "novos": 67
+  },
+  {
+   "url": "https://www.loruswatches.com/Products/Kids",
+   "passada": 1,
+   "novos": 61
+  },
+  {
+   "url": "https://www.loruswatches.com/find-your-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/AboutUs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2333QX9",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2349QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2347QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2345QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH977SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH976SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH975SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH973SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH971SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG290YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG288YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG287YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG283YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH970SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH968SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH967SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH965SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH963SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH961SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH959SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH957SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH955SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH954SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH953SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH951SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH949SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH947SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH946SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH945SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH943SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH941SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH936SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH933SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH931SX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT359LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT351LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT349LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM313KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM311KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM307KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM305KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RX301BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH959RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH958RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH955RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH953RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH923RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM367JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM363JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM361JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ272BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ270BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ269BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ267BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ265BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS950DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS949DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS947DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS945DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT350KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT347KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM338JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM337JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM340JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM335JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RM341JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RN467AX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT319KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT315KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT317KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT321KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT313KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG259VX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG257VX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG298UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG297UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG202VX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG203VX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG294UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG291UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG295UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG292UX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG212ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG211ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG209ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG208ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG206ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG205ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG203ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG202ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG200ZX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG299YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH838CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH837CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH836CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH835CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH833CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX89JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX86JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX84JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX83JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH846CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH844CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH842CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH841CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH839CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG270YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG265YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG263YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG261YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG280YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG276YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG275YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX75JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX74JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX73JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX71JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG260YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG258YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG256YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG255YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG253YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG252YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG251YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG250YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG249YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG247YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG245YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG236YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG238YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG235YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG242YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG241YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG239YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG233YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG231YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG230YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG228YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG227YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG225YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG298YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG297YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG296YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG294YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG293YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RG291YX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH328BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH327BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH326BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH324BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH323BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS902EX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS901EX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS999DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS997DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS995DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS993DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL445CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL443CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL439CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL437CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS990DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS985DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH756BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS982DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS980DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS979DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS975DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RS973DX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT343LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT341LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT339LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT337LX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL436CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL435CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL434CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL432CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL430CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL429CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL427CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R5B10AX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R5B09AX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R5B07AX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R5B05AX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ204CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ202CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ201CX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ299BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ297BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RJ295BX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH995RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH994RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH992RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH991RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RH989RX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX81JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX79JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX77JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2343QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2341QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2339QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2337QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2335QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX67JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX65JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX63JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX61JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX59JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2325QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2323QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2321QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2319QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX53JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX51JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2399PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2397PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2393PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX47JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX45JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX43JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX41JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX37JX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2369PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2363PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2361PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2359PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2347PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2345PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2343PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2341PX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX91HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX89HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX87HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX85HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX47HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX51HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX43HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX61HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX59HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RRX55HX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/R2327QX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RL413CX9",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.loruswatches.com/Watch/RT399KX9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/en-fr/collections/lorus-watches.oembed",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/lorus-automatic.oembed",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/lorus-chronograph.oembed",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/lorus-digital.oembed",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watchnation.com/de/collections/lorus-classic.oembed",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.watchnation.com/collections/lorus-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/lorus/",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/lorus-watches-c-1119",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/lorus-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/lorus-watches/lorus-automatic-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/lorus-watches/lorus-watches-sale",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/lorus-watches/",
+   "passada": 1,
+   "novos": 37
+  },
+  {
+   "url": "https://ocarat.com/en/lorus-mens-watches/?p=2",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchdirect.com.au/collections/lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://argos.co.uk/brands/lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hsamuel.co.uk/watches/brands/lorus/c/5439940000",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.fhinds.co.uk/brand-index/lorus",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://fields.ie/lorus.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.galaxus.at/en/s8/producttype/toplist/brand/wristwatches-163/lorus-68535",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://timeshop24.com/watches/lorus.html",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.thbaker.co.uk/lorus-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rist.gr/en/brands/lorus.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://stewartdawsons.co.nz/watches/mens/lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseoffraser.co.uk/brand/lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchplaza.com/us/brands/lorus/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lindajewellers.com/product-tag/lorus-watches",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/vintage-lorus-mickey-v515-6128-hr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vintageradar.com/products/gold-tone-mickey-mouse-lorus-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156738863373",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1701596270",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/2329718340",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/226769102439",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1738906739",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://collectibles.com/collectible-items/33002019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/style-blog/a-comprehensive-guide-to-lorus-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aurifo.com/hu/a/top-interesting-facts-and-history-about-the-loruswatch-brand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://benswatchclub.squarespace.com/blog/lorus-automatic-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seiko.co.jp/en/group/history/chronology.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wiki.riteme.site/wiki/User:Uamaol/Lorus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bevilles.com.au/watches/lorus?mode=list",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/seiko-corporation",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rh987rx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rxn019l9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rh993fx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rxn08dx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rxn73cx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rf387ax9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rxh99ex9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rg280px9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rh371ax9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rh935px9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-rxn69dx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rh983lx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rh951lx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-rh896bx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/lorus-small-quartz-watch-with-sapphire-crystal-and-octagonal-bezel-rh754bx9.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/lorus-rectangular-stainless-steel-quartz-watch-with-roman-indices-rh741bx9.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofwatches.co.uk/lorus-mens-sport-chronograph-blue-dial-watch-rm383jx9",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thbaker.co.uk/lorus-mens-chronograph-watch-rm393fx9",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/lorus-mens-chronograph-42mm-luminous-dial-green-nylon-strap-rm345jx9-p-170607/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thbaker.co.uk/lorus-mens-chronograph-stainless-steel-bracelet-watch-rt359ax9",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofwatches.co.uk/lorus-mens-chronograph-light-blue-dial-stainless-steel-bracelet-watch-rt385kx9",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/lorus-ladies-nurse-fob-watch-rg251dx9-p-23982",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/lorus-womens-classic-29mm-blue-dial-blue-leather-strap-rh942rx9-p-147568",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/lorus-mens-42mm-turquoise-dial-stainless-steel-bracelet-rh931rx9-p-147577/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl499bx9-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl461bx9-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/lorus-lor-automatic-rl479ax9f-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl429ax9g-men-s-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/lorus-mens-chronograph-luminous-dial-watch-rt393kx9",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.johnlewis.com/lorus-rm305hx9-mens-sports-chronograph-date-bracelet-strap-watch-silver-black/p5810133",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamesmoorejewellers.co.uk/shop/lorus-rrx57dx9/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.galaxus.nl/en/s8/product/lorus-rz519ax9-analogue-wristwatch-chronograph-42-mm-wristwatches-54385937",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/lorus-classic-chronograph-43-mm-wristwatches-37061242",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/lorus-classic-chronograph-39-mm-wristwatches-67021417",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.galaxus.de/en/s8/product/lorus-sport-analogue-wristwatch-chronograph-44-mm-wristwatches-37061403",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.galaxus.de/en/s8/product/lorus-sport-chronograph-45-mm-wristwatches-37061363",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl431ax9g-men-s-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl423ax9g-men-s-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/lorus-classic-automatic-rl494bx9-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/sport-chic-automatic-rl441bx9-lorus-watch-124634.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.ca/itm/376406153223",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
