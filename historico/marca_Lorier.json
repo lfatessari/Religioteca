@@ -1,0 +1,392 @@
+{
+ "marca": "Lorier",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 28/11/2026 (42), sem códigos de referência (a marca identifica por nome e série). O site oficial direto (lorierwatches.com/collections/all) deu PROVENANCE_REQUIRED, mas as páginas do site vindas de busca abriram (coleções atuais, produtos antigos ainda no ar, páginas de design, imprensa, about-us); Firecrawl sem créditos. Fontes principais: loja oficial, Worn & Wound (resenhas e lista da marca), Dappered, Fratello, Gear Patrol, Windup Watch Shop, Hypebeast, Two Broke Watch Snobs, WatchPatrol, Dialicious, anúncios de usados. Fatos para conferir/acrescentar em I (sem mudar nada): fundadores Lorenzo e Lauren Ortega, casal, Nova York (about-us oficial: 2017; WatchPatrol e Dialicious dão 2018 como lançamento); primeiros modelos Neptune, Hydra e Falcon (2018); em 20/07/2026 a Worn & Wound comprou a Lorier (Wrist Enthusiast; podcast da Worn & Wound de 30/07/2026), os Ortega continuam sócios e Lorenzo é diretor de criação; empresa hoje 'Studio Lorier, LLC'; relançamento de 2026 com Neptune, Falcon, Astra e Hyperion. J (Neptune, Falcon, Hyperion, Gemini, Zephyr) confere; Gemini e Zephyr estão fora de produção. Ficaram de fora por falta de nome/foto: as outras duas cores da Falcon Series I (a resenha de 2019 diz que eram três), as três versões do 1º lote da Gemini (só panda e azul identificadas), Gemini 'Gold' vista só em título de anúncio, Neptune Series IV com data como linha separada (anotada na E), Hydra Series I por cor. Fotos: as páginas da loja oficial não devolveram imagens na leitura automática; vários modelos antigos ficaram com o link da página na coluna C.",
+ "fontes": [
+  {
+   "url": "https://www.lorierwatches.com/collections/watches",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.lorierwatches.com/collections/shop",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/pages/faq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/lorier",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://sse.watchpatrol.net/discover/brands/lorier/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://sse.watchpatrol.net/discover/brands/lorier/neptune/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://sse.watchpatrol.net/discover/brands/lorier/falcon/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.wristenthusiast.com/latest/lorier-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=162003",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/lorier-re-launch-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2022/9/lorier-urban-gentry-copper-safari-release",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-with-a-trio-of-lorier-watches-precisely-as-it-says-on-the-tin/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://wornandwound.com/tag/neptune/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lorierwatches.com/products/hydra-siii-zulu",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lorierwatches.com/products/hydra-siii",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lorierwatches.com/products/merlin",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/products/rambler",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/products/roosevelt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lorierwatches.com/products/olympia-sii",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.app/products/6777913344086/falcon-siii",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-lorier-gemini",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/?p=79392",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fratellowatches.com/hands-on-with-the-lorier-hydra-siii-and-hydra-zulu-two-do-it-all-dive-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-lorier-hydra-series-ii/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/lorier-and-grand-central-watch-debut-the-roosevelt-a-limited-edition-in-bronze/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/lorier-merlin-limited-edition-pilots-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/loriers-latest-release-embraces-motorcycle-culture",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearpatrol.com/watches/lorier-olympia-series-ii-contrasto",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-the-lorier-olympia-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/lorier/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/brand/lorier/page/2",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/tag/lorier/page/3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dappered.com/tag/lorier/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/lorier/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/pages/press",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.lorierwatches.com/en-my/products/safari-copper",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchcrunch.com/ofQuartz/reviews/lorier-safari-review-2-35055",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/discover/brands/lorier/gemini/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/127643208201",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/297963447446",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3052098/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36171681",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Catskinner/reviews/lorier-safari-review-18155",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/blogs/news",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lorierwatches.com/blogs/news/the-hydra",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lorierwatches.com/pages/neptune-iii-design-blog",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/review-lorier-neptune-collection/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://wristwatchreview.com/the-lorier-neptune-is-about-to-land",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/lorier-hydra-ii-review-new-movement-new-design-same-hydra/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-lorier-falcon/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://dappered.com/2021/01/in-review-lorier-hyperion-gmt-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/products/lorier-x-worn-wound-astra-stargazer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lorierwatches.com/products/astra-cosmic-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/products/lorier-x-worn-wound-hydra-ii-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/lorier-x-worn-wound-unveil-hydra-ii-limited-edition-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lorierwatches.com/products/zephyr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-get-a-little-fancy-with-the-lorier-zephyr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mvswatches.com/product/lorier-zephyr-white-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=123304",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/lorier-zephyr",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://lorierwatches.com/products/gemini-sii",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lorierwatches.com/products/gemini-sii-racer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lorierwatches.com/products/gemini-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lorierwatches.com/products/zephyr-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/products/hyperion-sii-skyward",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lorierwatches.com/pages/designing-the-hyperion",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fivefortyfive.nz/collections/archive/products/lorier-2020s-hyperion-gmt",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36185052",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegaforums.net/threads/lorier-gmt-models.162019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dappered.com/2020/05/in-review-the-lorier-neptune-ii-dive-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://dappered.com/2023/05/in-review-the-lorier-neptune-siv-39mm-automatic-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dappered.com/2020/09/in-review-the-lorier-falcon-series-ii-automatic-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dappered.com/2024/04/in-review-the-lorier-hydra-gmt-automatic-41mm-dive-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/lorier-gemini/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/automatikuhren/micro-monday-lorier-hydra-series-iii",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
