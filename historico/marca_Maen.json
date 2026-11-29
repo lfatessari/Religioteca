@@ -1,0 +1,367 @@
+{
+ "marca": "Maen",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 29/11/2026 (v962): 116 linhas, de 3 passadas (marca vermelha). Fundação 2017 e fundadores Sebastiaan Cortjaens e Jules van Helvoort confirmados na página About us do site oficial; o primeiro relógio (Classic Moonphase a quartzo) já aparece numa matéria de outubro de 2016 (WristWatchReview), antes do ano de fundação dado pelo site — a confirmar. Vermelha porque faltam na sequência da loja códigos não achados (Brooklyn M5.1.3/M5.1.4, Manhattan 40 M3.1.3/M3.1.4, Hudson GMT M1.3.4, Hudson MK4 M1.1.3/M1.1.4) e gerações pouco documentadas (Hudson MKI/MKII, Skymaster MKII citado só de passagem). A masterhorologer cita um 'Brooklyn 39' sem nenhuma outra fonte (não gravado).",
+ "fontes": [
+  {
+   "url": "https://www.maenwatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 79
+  },
+  {
+   "url": "https://www.maenwatches.com/llms-full.txt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/maen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.com.au/collections/maen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesofscandinavia.com/collections/maen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/maen-hudson-automatic-38-watch-review",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-maen-greenwich-automatic-38-gmt",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://benswatchclub.squarespace.com/blog/maen-hudson-mkiii-38-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/the-return-of-maen-the-hudson-38",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-hudson-38-gmt-mkii-a-compact-travel-dive-watch-accessible-vintage-inspired-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/maen-manhattan-39-introducing/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2017/06/03/maen-classic-moonphase-collection/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://drop.com/buy/maen-manhattan-moonphase-quartz-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/introducing-the-maen-manhattan",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wristwatchreview.com/hands-on-review-with-maen-and-the-phases-of-the-moon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/manhattan-40-new-elegant-premium-watch-maen-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-maen-skymaster-38/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://storiesoftime.com/products/skymaster-automatic-first-edition-2020",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-skymaster-38-mkiii-review-accessible-automatic-racing-chronograph-hand-wound-vintage-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/maen-hudson-mark-iv-review/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2022/04/19/off-the-cuff-maen-hudson-mkiii/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-with-the-maen-hudson-38-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/revisiting-integrated-sports-watch-maen-manhattan-37-ultra-thin-with-blue-tuscan-dial-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-manhattan-37-ultra-thin-blue-fume-edition-boutique-exclusive-introducing-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-x-horoverse-brooklyn-36-mahjong-limited-edition-introducing-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/en-au/blogs/chronicle/a-tale-of-two-maen-manhattans",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/featured/maen-manhattan-40/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/maen-goes-back-to-their-roots-with-the-lunar-classic-36/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/products/hudson-38-gmt-m1-3-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/maen-hudson",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/maen-brooklyn",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micro-mondays-the-maen-hudson-38-gmt-shows-the-value-of-gradual-evolution/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-the-maen-brooklyn-36-triple-calendar/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-maen-hudson-38-mk5/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/maen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3582886/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2877423/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3061263/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/maen-grand-tonneau-jump-hour-mnl02-210009n39967",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/ernsteer/posts/maen-hudson-38-gmt-automatic-first-impressions-196162",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://benswatchclub.squarespace.com/blog/maen-greenwich-38-gmt-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maenwatches.com/products/hudson-38-mk4-m1-1-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.maenwatches.com/products/hudson-38-mk4-m1-1-2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.maenwatches.com/products/hudson-38-mk4-m1-2-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://maenwatches.com/products/hudson-38-gmt-m1-3-2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.maenwatches.com/en-us/collections/hudson-38-mk4-heritage-edition",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maenwatches.com/collections/hudson-38-gmt",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maenwatches.com/en-kr/collections/hudson-38-sanghwal-edition",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maenwatches.com/pages/about-us",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://maenwatches.com/collections/brooklyn-36-triple-calendar",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://iflwatches.com/collections/maen-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.iflwatches.com/products/maen-manhattan-paradox",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/ifl-watches-introduces-the-maen-manhattan-paradox/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/maen-upgrades-their-hudson-38-diver/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/maen/page/2/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/maen-watches/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/maen-greenwich",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/maen-launches-the-third-version-of-their-spymaster-38-with-a-new-movement-and-a-surprising-collaborator/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/head-into-the-holiday-weekend-with-a-cocktail-themed-limited-edition-from-maen-and-seconde-seconde/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/maen-rounds-out-the-manhattan-collection-with-a-new-larger-case-option/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/?p=53019",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://fratellowatches.com/hands-on-maen-manhattan-37",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/the-maen-hudson-38-automatic-a-nice-affordable-vintage-inspired-sub-like-diver/",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-x-nico-leonard-jumping-hour-limited-edition-specs-price/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-grand-tonneau-jump-hour-permanent-collection-accessible-automatic-jumping-hour-watch-review-price/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/maen-x-nico-leonard-grand-tonneau-ultra-thin-review-price/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/maen-and-seconde-seconde-stir-up-a-special-manhattan-37/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/maen-kick-starts-its-boutique-exclusive-series-with-a-new-manhattan-37-ultra-thin/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.shop/blogs/news/best-maen-watches-australia-2026-buy-maen-mechanical-watches-online",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/maen-greenwich-38-gmt-watch-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/maen-manhattan-37-ultra-thin-natural-stone-dials/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
