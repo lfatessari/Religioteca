@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1233,
-  "ultima_versao": 948,
+  "proxima_linha_marcas": 1235,
+  "ultima_versao": 949,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17321,6 +17321,34 @@
       "correcoes": [],
       "site_bloqueado": "Parcial (fichas antigas pedem permissão; 378 sem foto, link da página)",
       "obs": "Lista oficial llms-txt do site; coleções oficiais; Luxoia, Timeshop24, Galaxus/Digitec. Firecrawl sem créditos. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lucien Piccard (1235, parece grande) e Lucien Rochat (1236)."
+    },
+    {
+      "versao": 949,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lucien Piccard"
+      ],
+      "linha_marcas": 1235,
+      "relogios": 137,
+      "linhas_relogios": "139805-139941",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 83,
+      "passadas": {
+        "1": [
+          70,
+          118
+        ],
+        "2": [
+          13,
+          17
+        ]
+      },
+      "dados_marcas": [],
+      "correcoes": [],
+      "site_bloqueado": "Sim (lucienpiccard.com PROVENANCE_REQUIRED)",
+      "obs": "Base World of Watches/Timepiece.com (LP-…), vintage 1stdibs/Heritage/EBTH/Analog Shift/WOS, listas do eBay; ~45 linhas com link da página; C e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947 (adiada, sem relógios). Próximas: Lucien Rochat (1236) e Lucky Harvey (1237)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17428,32 +17456,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T06:43:33Z",
-  "ultimo_sinal": "2026-11-29T07:08:51Z",
-  "em_andamento": {
-    "marcas": [
-      "Lucien Piccard"
-    ],
-    "linha_marcas": 1235,
-    "grande": true,
-    "relogios": "historico/parcial_Lucien Piccard_relogios.txt",
-    "fontes": "historico/parcial_Lucien Piccard_fontes.txt",
-    "notas": "historico/notas_Lucien Piccard.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "p2"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }
