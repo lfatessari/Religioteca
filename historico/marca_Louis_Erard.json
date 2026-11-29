@@ -1,0 +1,731 @@
+{
+ "marca": "Louis Erard",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 29/11/2026: 149 modelos (coleções atuais Noirmont/Excellence, Le Régulateur e colaborações com Alain Silberstein, Vianney Halter, Konstantin Chaykin, Kudoke, Massena LAB, seconde/seconde/, atelier oï, Cédric Johner, Olivier Mosset, The Horophile, Label Noir, Eric Giroud, GoS, Monica Bonvicini, Wire Art, Astro Boy e Worn & Wound; métiers d'art; 2300 Sport Chronograph; 2340; Hall of Fame) e linhas antigas (1931, Heritage, Romance, Emotion, Les Asymétriques, La Carrée, La Sportive). Vermelha: as linhas antigas (Heritage, 1931, Romance, Emotion, La Carrée, La Sportive, Excellence até 2019) têm centenas de referências; muitas ficaram de fora ou entraram sem foto (só o link da ficha). Site oficial louiserard.com: a loja (products.json, collections/watches) deu PROVENANCE pela leitura automática; as fichas de produto vindas de busca abriram. Firecrawl sem créditos. Corrigido: H '@louiserardwatches' → '@louiserardofficial' (link do Instagram no rodapé do site oficial). Ainda a verificar: C 'Le Noirmont' não foi conferido nesta pesquisa; o site chama a coleção principal de 'Noirmont'.",
+ "correcoes": {
+  "H": "@louiserardofficial"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://louiserard.com/products/le-regulateur-louis-erard-x-massena-lab-gold",
+   "https://www.louiserard.com/products/le-regulateur-louis-erard-x-vianney-halter-ii-retail-exclusive"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://watchbase.com/louis-erard",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/louis-erard?page=1",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/louis-erard-watches/case-width-39mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/creators/louis-erard/jewelry/watches",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://windupwatchshop.com/en-au/collections/all/louis-erard",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/louis-erard/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/louis-erard/?p_number=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/louis-erard/?p_number=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.secondmovement.com/watches/louis-erard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/louis-erard-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/louis-erard-watches?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/user/757",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/louis-erard?page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095032-louis-erard-1931-chrono.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095366-louis-erard-1931-classic.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004095169-louis-erard-1931-gmt-jubile.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004095464-louis-erard-1931-tonneau-classic.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.my-watchsite.com/1931/3592-1931-chronographe-44-mm.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69219aa11-bdc80.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/category/louis-erard/page/3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/louis-erard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/louis-erard/page/2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/louis-erard/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thehourglass.com/catalog/louis-erard/excellence/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/louis-erard/excellence/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ethoswatches.com/brands/louis-erard.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/louis-erard",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://louiserard.com/?p=41122",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/34238aa54-bva95",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/34238aa39-bva136",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/34238aa32-bva134",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/85237aa61-bva31",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/85237nn57-bat02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/85237aa51-bva35",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/86236nn22-bdcn51",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/86236aa25-bdc555",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/85237aa21-bva31",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/louis-erard/romance.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/louis-erard/emotion.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/louis-erard-watch-releases",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/louis-erard-watch-releases/case-width-44mm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/louis-erard?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/louis-erard/heritage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/louis-erard/le-chronographe/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-louis-erard-x-olivier-mosset",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095604-louis-erard-emotion-asymetrique.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095022-louis-erard-les-asymetriques.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-78102aa02-bma22.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/54230ns62-bva09",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/louis-erard-excellence-regulator-alain-silberstein-limited-edition-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/watches/louis-erard-le-regulateur-louis-erard-x-alain-silberstein/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://teddybaldassarre.com/products/le-regulateur-louis-erard-x-alain-silberstein-us-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2019/10/louis-erard-alain-silberstein-regulator.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/louis-erard-la-petite-seconde-metropolis-louis-erard-x-the-horophile-slate/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchonista.com/watches/louis-erard-la-petite-seconde-metropolis-louis-erard-x-the-horophile-salmon/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/excellence-petite-seconde-terracotta-39mm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/excellence-petite-seconde-terracotta-42mm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/petite-seconde-violette",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/petite-seconde-bleu-nuit",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/petite-seconde-guilloche-anthracite-blue_42717",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/2300-sport-chronograph-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://louiserard.com/products/2300-sport-chronograph-khaki",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://louiserard.com/products/2300-sport-chronograph-rainbow",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/2340-blue",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://louiserard.com/products/2340-mint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-louis-erard-x-massena-lab-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/en-ta/products/le-regulateur-louis-erard-x-atelier-oi",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-regulateur-louis-erard-x-vianney-halter-ii-retail-exclusive",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-regulateur-louis-erard-x-alain-silberstein-3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-louis-erard-x-cedric-johner-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://louiserard.com/products/excellence-regulator-limited-edition-by-alain-silberstein-54230ns62",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-louis-erard-x-alain-silberstein-85358tt02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/excellence-regulateur-85237aa21",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/blogs/press/louis-erard-2300-the-code-of-our-origins-a-chrono-right-on-time",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-louis-erard-x-konstantin-chaykin-42mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-regulateur-louis-erard-x-konstantin-chaykin-dusk-to-dawn-39mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/louis-erard-x-konstantin-chaykin-unfrogettable-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/2026-louis-erard-x-konstantin-chaykin-unfrogettable-turquoise-brown-editions-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/04/konstantin-chaykin-louis-erard-time-eater.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/06/louis-erard-regulateur-konstantin-chaykin-time-eater-iii.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/06/louis-erard-time-eater-tourbillon-konstantin-chaykin.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://horologybythesea.com/en-ca/products/louis-erard-x-konstantin-chaykin-le-regulateur-dusk-to-dawn-42mm-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/collections/hall-of-fame",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/blogs/news/louis-erard-x-alain-silberstein",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/ja/products/louis-erard-x-alain-silberstein-smile-day-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/le-regulateur-louis-erard-x-kudoke-limited-editions-hands-on-review-specs-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://teddybaldassarre.com/products/le-regulateur-louis-erard-x-kudoke-mop-42mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://teddybaldassarre.com/products/le-regulateur-louis-erard-x-kudoke-purple-42mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/watches-and-wonders-2025/brand-louis-erard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/louis-erard/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-regulateur-esprit-flinque-blue",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-esprit-flinque-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-regulateur-louis-erard-x-vianney-halter-ii-worldwide",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://louiserard.com/products/le-regulateur-grand-feu-enamel",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/products/85248aa54-bva153",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thelimitededition.co.uk/product/le-regulateur-louis-erard-x-vianney-halter-ii-world-tour",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/louis-erard-x-vianney-halter-futur-anterieur-antiqua-inspired-collab-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/new-louis-erard-marqueterie-de-paille-straw-marquetry-dial-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69105aa11bma19.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69287aa62-baac82.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69287pr76-barc80.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-72268aa02-bma05-men-s-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69101ab23-bma21.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69101aa04-bma19.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69101aa05-bma19.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product/louis-erard-heritage-69266aa21-bdc80.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-heritage-69257aa22-bdc02.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/louis_erard_72288aa31.bma88_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/louis-erard/excellence/34238aa61-bva130",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/products/louis-erard-collaborations-34238aa61-bva130-18810077",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thehourglass.com/product/louis-erard/limited-editions/74239aa71-bva103",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.louiserard.com/products/le-chronographe-monopoussoir-louis-erard-x-massena-lab-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thehourglass.com/au/product/louis-erard/limited-editions/74239aa70-bva103",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/watches/louis-erard-la-semaine-louis-erard-x-alain-silberstein/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://professionalwatches.com/le-triptyque-louis-erard-x-alain-silberstein/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/louis-erard-and-alain-silberstein-collaborate-again-on-a-pair-of-colorful-limited-editions/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://thehourglass.com/story/louis-erard-alain-silberstein-diptyque",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/louis-erard/watch-12216796",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/louis-erard-watch-romance-11810aa01-bdcb7",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/louis-erard-watch-romance-11810ab01-bma27",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-romance-10800aa11-bma23.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-louis-erard-romance-12820aa01-bdcc2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seddiqi.com/brands/louis-erard/products/heritage-sport-lady-2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/louis-erard-carree-chronograph-ss-blue-dial-17913",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/louis-erard-la-carree-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch-deals.com/shop/watches/fashion-watches/louis-erard-la-carree-automatic-chronograph-swiss-made-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seddiqi.com/brands/louis-erard/products/sportive-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.betteridge.com/Louis-Erard-Le-R%C3%A9gulateur-x-Konstantin-Chaykin-Time-Eater-III-Limited-Edition-42mm-Mens-Watch-Grey-85237AA90.BGA087/p/18810034",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/?p=65895",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095507-louis-erard-1931-regulator-power-reserve.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004097046-louis-erard-excellence-regulator-power-reserve.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096257-louis-erard-excellence-regulateur-reserve-de.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096539-louis-erard-excellence-regulator-power-reserve.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095827-louis-erard-excellence-regulateur-reserve-de.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096137-louis-erard-excellence-moon-phase-24-hour.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/1931-regulateur-reserve-de-marche-by-louis-erard/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://louiserard.com/product-category/excellence/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/10/louis-erard-excellence-triptych.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seddiqi.com/brands/louis-erard/products/excellence-chronograph-moon-phase",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/magazine/watch-galleries/1004086219-excellence-regulateur-reserve-de-marche-by-louis.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/magazine/watch-galleries/1003958252-1931-regulateur-reserve-de-marche-by-louis-erard.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/?p=9649",
+   "passada": 2,
+   "novos": 1
+  }
+ ]
+}
