@@ -17406,7 +17406,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T05:43:01Z",
-  "ultimo_sinal": "2026-11-29T05:43:31Z",
+  "ultimo_sinal": "2026-11-29T06:00:21Z",
   "em_andamento": {
     "marcas": [
       "Louis XVI"
@@ -17416,8 +17416,17 @@
     "relogios": "historico/parcial_Louis_XVI_relogios.txt",
     "fontes": "historico/parcial_Louis_XVI_fontes.txt",
     "notas": "historico/notas_Louis_XVI.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "10b"
+    ],
     "passada": 1,
-    "obs": "Lucien Piccard (2ª da lista) parece grande (muito vintage): fica para a próxima execução"
+    "obs": "Lucien Piccard (2ª da lista) parece grande (muito vintage): fica para a próxima execução; pesquisa concluída, gravando v948"
   }
 }
