@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1260,
-  "ultima_versao": 967,
+  "proxima_linha_marcas": 1263,
+  "ultima_versao": 968,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17841,6 +17841,44 @@
         "Makoto Watch Company": []
       },
       "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 54–56 (Aeronom) já estavam aplicadas. K não achado nas 3; H da Makoto não achado; C da Makoto (London, Ontário) só de uma loja, a confirmar."
+    },
+    {
+      "versao": 968,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "MALM Watches",
+        "Mancheront"
+      ],
+      "linha_marcas": [
+        1262,
+        1263
+      ],
+      "relogios": {
+        "MALM Watches": 110,
+        "Mancheront": 3
+      },
+      "fontes": {
+        "MALM Watches": 67,
+        "Mancheront": 15
+      },
+      "vermelho": {
+        "MALM Watches": true
+      },
+      "grande": {
+        "MALM Watches": true
+      },
+      "adiadas": [
+        "Makydo"
+      ],
+      "lacunas": {
+        "MALM Watches": [
+          "K"
+        ],
+        "Mancheront": [],
+        "Makydo": []
+      },
+      "obs": "MALM revelou-se grande no meio da pesquisa (arquivo com 43 modelos, >50 colaborações): 3 passadas (40/17/10 fontes; 74/33/3 novos). Makydo adiada (só 6 fontes). Mancheront: só o Pacer (3 refs). Sites oficiais diretos com PROVENANCE_REQUIRED (páginas do MALM vindas de busca abriram); Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17949,30 +17987,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T22:43:16Z",
-  "ultimo_sinal": "2026-11-29T23:10:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Makydo",
-      "MALM Watches",
-      "Mancheront"
-    ],
-    "linha_marcas": 1261,
-    "grande": {
-      "MALM Watches": true
-    },
-    "relogios": "historico/parcial_MALM_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria.md",
-    "secoes_feitas": [
-      "todas",
-      "gravando"
-    ],
-    "passada": 2,
-    "obs": "MALM revelou-se grande (provável vermelha); Makydo sem fontes (adiar); Mancheront só Pacer (3 refs)",
-    "vermelho": {
-      "MALM Watches": true
-    }
-  }
+  "adiadas_obs": {}
 }

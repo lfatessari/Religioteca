@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1260,
-  "ultima_versao": 967,
+  "proxima_linha_marcas": 1263,
+  "ultima_versao": 968,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17841,6 +17841,44 @@
         "Makoto Watch Company": []
       },
       "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 54–56 (Aeronom) já estavam aplicadas. K não achado nas 3; H da Makoto não achado; C da Makoto (London, Ontário) só de uma loja, a confirmar."
+    },
+    {
+      "versao": 968,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "MALM Watches",
+        "Mancheront"
+      ],
+      "linha_marcas": [
+        1262,
+        1263
+      ],
+      "relogios": {
+        "MALM Watches": 110,
+        "Mancheront": 3
+      },
+      "fontes": {
+        "MALM Watches": 67,
+        "Mancheront": 15
+      },
+      "vermelho": {
+        "MALM Watches": true
+      },
+      "grande": {
+        "MALM Watches": true
+      },
+      "adiadas": [
+        "Makydo"
+      ],
+      "lacunas": {
+        "MALM Watches": [
+          "K"
+        ],
+        "Mancheront": [],
+        "Makydo": []
+      },
+      "obs": "MALM revelou-se grande no meio da pesquisa (arquivo com 43 modelos, >50 colaborações): 3 passadas (40/17/10 fontes; 74/33/3 novos). Makydo adiada (só 6 fontes). Mancheront: só o Pacer (3 refs). Sites oficiais diretos com PROVENANCE_REQUIRED (páginas do MALM vindas de busca abriram); Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
