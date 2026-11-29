@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1236,
-  "ultima_versao": 950,
+  "proxima_linha_marcas": 1237,
+  "ultima_versao": 951,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17379,6 +17379,33 @@
       ],
       "site_bloqueado": "Sim (lucienrochat.com PROVENANCE_REQUIRED; catálogo lucienrochat.it abriu)",
       "obs": "Catálogo oficial lucienrochat.it (216 refs), Gagliano, Chiara, Gioiapura, eBay, Catawiki, Antiquorum, 1stdibs, Heritage oficial. ~225 linhas com link da página em C. H e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lucky Harvey (1237) e Luckyshroom (1238)."
+    },
+    {
+      "versao": 951,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lucky Harvey"
+      ],
+      "linha_marcas": 1237,
+      "relogios": 61,
+      "linhas_relogios": "140255-140315",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 64,
+      "passadas": {
+        "1": [
+          64,
+          61
+        ]
+      },
+      "dados_marcas": [],
+      "correcoes": [
+        "B",
+        "I"
+      ],
+      "site_bloqueado": "Parcial (luckyharvey.com home/products.json PROVENANCE_REQUIRED; fichas abriram pelos links da busca)",
+      "obs": "Tratada como grande (dezenas de variações por cor): sozinha. Fontes: site oficial (oembed, fichas, timeline, blog), Red Army Watches, China Watch Shop, The Watch Gallery, GPHG 2022–2025, Bear Hugs, Lucky Harvey Índia, Serious Watches, eBay. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Luckyshroom (1238) e Ludovic Ballouard (1239)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17486,32 +17513,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T08:43:08Z",
-  "ultimo_sinal": "2026-11-29T08:59:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Lucky Harvey"
-    ],
-    "linha_marcas": 1237,
-    "grande": true,
-    "relogios": "historico/parcial_Lucky_Harvey_relogios.txt",
-    "fontes": "historico/parcial_Lucky_Harvey_fontes.txt",
-    "notas": "historico/notas_Lucky_Harvey.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Lucky Harvey tratada como grande (dezenas de variações por cor, site oficial bloqueado para leitura direta); sozinha nesta execução. Pesquisa encerrada (64 fontes, 61 relógios); gravando v951."
-  }
+  "adiadas_obs": {}
 }
