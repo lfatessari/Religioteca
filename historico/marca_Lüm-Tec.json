@@ -1,0 +1,837 @@
+{
+ "marca": "Lüm-Tec",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – lum-tec.com pediu permissão (PROVENANCE_REQUIRED) e o Firecrawl estava sem créditos; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 29/11/2026: 177, sem o site oficial (lum-tec.com não abriu). Fontes: distribuidor europeu lum-tec.fr (loja, galerias das coleções B e M, notícias), lojas Windy City Watch Collector, Long Island Watch, Sportique, Arizona Custom Knives, Right Time, eBay, WatchPatrol, fóruns e imprensa (aBlogtoWatch, Worn & Wound, WatchReport, Silodrome, Gear Patrol, Professional Watches). Marca vermelha: a numeração vai de M1 a M94, B1 a B74, V1 a V14, A1 a A26 e várias séries de mergulho (300M/400M/500M/600M), com muitos números sem fonte encontrada; ~45 linhas têm o link da página na coluna C em vez da foto. Ano de fundação diverge entre as fontes (WatchPatrol 2006, Teddy Baldassarre 2007, WatchReport nov/2008); fundador Chris Wiegand (grafado 'Weingand' no WatchReport).",
+ "fontes": [
+  {
+   "url": "https://lum-tec.fr/llms.txt",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://windycitywatchcollector.com/product-category/wristwatch/lum-tec-watches",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://lum-tec.fr/fr/eshop-fr/page/3/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://lum-tec.fr/es/eshop-es/page/2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collection-b/b-combats/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-rpm-1-chronograph-watch-2-year-warranty-usa-made-2-pc-strap-43mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-rpm-1-chronograph-watch-2-year-warranty-usa-made-2-pc-strap-43mm-copy",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/b65-chronograph-43mm-lum-tec-lt-b64",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m92-automatic-dive-watch-26j-adjusted-w-2-year-war-2-straps-new-600-meter-rated",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m91-automatic-dive-watch-26j-adjusted-w-2-year-war-2-straps-new-600-meter-rated",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m89-automatic-watch-26j-adjusted-w-2-year-warranty-more-new-last-one",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m90-automatic-dive-watch-26j-adjusted-w-2-year-war-2-straps-new-600-meter-rated",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m93-automatic-dive-watch-26j-adjusted-w-2-year-war-2-straps-new-300-meter-rated",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-m88",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/collections/wristwatches?page=6",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://teddybaldassarre.com/pages/brand-reviews/lum-tec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/brands/lum-tec/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/lum-tec/page/2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-m82-automatic-watch-m82",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-g1-vintage-military-watch-g1-vintage",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-m87-automatic-pvd-dive-watch-m87",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-phantom-m86-watch-m86",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-v5-automatic-watch-v-5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-44mm-phantom-watch-with-blue-dial-big-date-and-anti-reflective-sapphire-crystal-v-12",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-44mm-goldtone-watch-with-blue-dial-big-date-and-anti-reflective-sapphire-crystal-v-13",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-44mm-watch-with-white-dial-big-date-and-anti-reflective-sapphire-crystal-v-10",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-44mm-watch-with-blue-sunburst-dial-big-date-and-anti-reflective-sapphire-crystal-v-8",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-vortex-d4-watch-khaki",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/collections/all/products/lum-tec-eclipse-watch-42mm",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-bull42-watch-a24",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-b63-chrono-watch-surgical-grade-stainless-steel-39mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-m87-quartz-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-m-series-watch-m85",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/lum-tec-bull42-a42-210000027647",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://keepthetime.com/product/lum-tec-b24-carbon-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladehq.com/item--Lum-Tec-M55-Quartz-Luminous-Men-s--17769",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.ca/b/LUM-TEC-Mechanical-Automatic-Wristwatches/31387/bn_80611111",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.ebay.com/itm/235370078932",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/326553522054",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/363964358878",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/264856943514",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/264753132811",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/127073678019",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1498960/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.arizonacustomknives.com/products/1121691",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/1080443",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/1080441",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b71.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b73.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b60-24hr-automatic-43mm-200-meters",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-combat-b53-max-darkness",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/super-combat-b2-45mm-300-meters",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b70-automatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b72",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b59-gmt-automatic-43mm-200-meters",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-combat-b44-camo",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-combat-b57",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b43-phantom",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collection-m/m-automatics/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://lum-tec.fr/collection-m/",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/1956852/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/1968454/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/3137076/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/collection-b-combat/",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://wornandwound.com/brand/lum-tec/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-reviews/the-real-orange-glow-lum-tec-m3-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a448282/lum-tec-combat-field-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/lum-tec-m82-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sofrep.com/amp/news/lum-tec-m59-gmt-traverse-world-style",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thegearbunker.com/lum-tec-eclipse-e3-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/most-wanted-lum-tec-combat-b43/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://bluetritium.blogspot.com/2010/11/lum-tec-watches-new-arrival-to-blue.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collection-a-g/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collection-rpm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collection-v/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/collections-d-marine/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/special-collections/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/shop-categories/outlet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/category/lum-tec-news/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-abyss-600m-1-diving-watch-matte-black-600m-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-600m-2-abyss-watch-leather-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/watch-review-lum-tec-m68/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/?p=26771",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/lum-tec-m26-tungsten-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/lum-tec-300m-1-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/lum-tec-combat-b70-automatic-red-white-blue-american-sports-flight-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/lum-tec-m88/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/collections/lum-tec/products/lum-tec-m67-automatic-watch-leather-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sofrep.com/gear/lum-tec-combat-b37-24-hour-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-c5-automatic-dress-watch-c5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-g3-military-watch-g3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-g4-watch-leather-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-g9-military-watch-g9-phantom",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/lum-tec-g5-military-watch-g5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-combat-field-x3-watch-combat-b43",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/combat-b43-phantom-destro",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-combat-b42-chronograph-combat-b42",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/collections/lum-tec/products/lum-tec-combat-b42-chronograph-watch-nylon-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/lum-tec-bull42-a26",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/bull42-a25",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://righttime.com/rt/pre-owned/lum-tec_m48_4535.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://topperjewelers.com/products/pre-owned-lum-tec-21893",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://greenghostsupply.bigcartel.com/product/lum-tec-b54-combat-24-hour",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/1084958",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/1028740",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1753739",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1752822",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1699233",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1757671",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1754819",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1805963",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1765094",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/fs-lum-tec-combat-b4.1334646",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/lum-tec-combat-b20.1445736",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/lum-tec-bull-45-a-10-watch.883997",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/lum-tec-bull-45-a3-with-extras.1604493/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://professionalwatches.com/lum-tec-bull-45-pvd-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/watches/lum-tec-bull-45-chronograph-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/g-series/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/m-chromium-cobalt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/lum-tec-m33/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/lum-tec/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/?p=928",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lum-tec.fr/?p=8938",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-reviews/lum-tec-lumzilla-watch-review/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/1090942",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/lnib-lum-tec-bull45-a1.694057",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-400m-2-automatic-watch-400m-2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-44mm-watch-with-green-dial-big-date-and-anti-reflective-sapphire-crystal-v-9",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2010/8/lumtec-combat-b43-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/lum-tec-combat-b7-watch-review",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/lum-tec-v-series-v3-phantom-watch-review",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/collections/automatic-watches/products/lum-tec-v7-watch-black-steel-v-series",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/watch-review-lum-tec-rr5/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreviewblog.com/?p=2027",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://arizonacustomknives.com/products/185154",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1502848/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1660030",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/m42.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://righttime.com/rt/pre-owned/m42_a.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/super-combat-b2/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/mdv-technology/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/v6/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreviewblog.com/tag/automatic-watches/page/31",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://loadoutroom.com/?p=41298",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://breitlingsource.com/phpBB2/viewtopic.php?p=88902",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/lum-tec_m27.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-solar-powered-military-watch-with-39mm-bead-blasted-case-sm-1",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-48mm-high-beat-automatic-watch-with-ar-sapphire-crystal-600m-2",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-m71-s-watch-leather-strap",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/products/lum-tec-m74-s-phantom-watch-leather-strap",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://windycitywatchcollector.com/products/m83-bronze-last-one",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.manualslib.com/brand/lum-tec/watch.html",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.pvd-coatings.co.uk/product/lum-tec-m73-s-40mm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pvd-coatings.co.uk/product/lum-tec-m73-44mm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-m56-watch-leather-strap",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://sportique.com/products/lum-tec-m69-automatic-watch-leather-strap",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/lum-tec_m69.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://loadoutroom.com/lum-tec-m59-gmt-travel-world-style/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/lum-tec-m81-automatic-watch-m81",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=41650",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/?p=3684",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/usr/windycitywatchcollector",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/?p=5693",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://windycitywatchcollector.com/?p=5649",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
