@@ -17667,5 +17667,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T13:43:37Z",
-  "ultimo_sinal": "2026-11-29T13:50:41Z"
+  "ultimo_sinal": "2026-11-29T13:53:55Z",
+  "em_andamento": {
+    "marcas": [
+      "Lundis Bleus"
+    ],
+    "linha_marcas": 1242,
+    "grande": true,
+    "relogios": "historico/twp_lb.txt + galeria_lb.txt + extra_lb.txt",
+    "fontes": "historico/notas_lundis.md",
+    "notas": "historico/notas_lundis.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
+    "passada": 1
+  }
 }
