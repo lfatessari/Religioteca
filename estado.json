@@ -17264,7 +17264,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T00:43:47Z",
-  "ultimo_sinal": "2026-11-29T00:55:59Z",
+  "ultimo_sinal": "2026-11-29T01:00:40Z",
   "em_andamento": {
     "marcas": [
       "Louis Chevrolet"
@@ -17277,8 +17277,15 @@
     "secoes_feitas": [
       "1",
       "2",
-      "3"
+      "2c",
+      "3",
+      "4",
+      "5",
+      "9",
+      "10",
+      "10b",
+      "2a_passada"
     ],
-    "passada": 1
+    "passada": 2
   }
 }
