@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1227,
-  "ultima_versao": 942,
+  "proxima_linha_marcas": 1228,
+  "ultima_versao": 943,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17155,6 +17155,40 @@
         "LOTH Watches K"
       ],
       "obs": "Marca de um só modelo (Watch 1, 12 peças). Site loth.sg recusou leitura direta; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Louis Chevrolet (1228) parece grande: sozinha na próxima."
+    },
+    {
+      "versao": 943,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Louis Chevrolet"
+      ],
+      "linha_marcas": 1228,
+      "relogios": 98,
+      "linhas_relogios": "138412-138509",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 90,
+      "passadas": {
+        "1": [
+          77,
+          95
+        ],
+        "2": [
+          13,
+          5
+        ]
+      },
+      "dados_marcas": [
+        "Louis Chevrolet H",
+        "Louis Chevrolet K"
+      ],
+      "correcoes": [
+        "C",
+        "J",
+        "I"
+      ],
+      "obs": "Site oficial direto recusado (PROVENANCE); páginas pelo ajudante web-fetch via links de busca. Firecrawl sem créditos. Vermelha: linhas antigas 2007–2019 e cores sem página própria."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17262,30 +17296,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T00:43:47Z",
-  "ultimo_sinal": "2026-11-29T01:00:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Louis Chevrolet"
-    ],
-    "linha_marcas": 1228,
-    "grande": true,
-    "relogios": "historico/parcial_Louis_Chevrolet_relogios.txt",
-    "fontes": "historico/parcial_Louis_Chevrolet_fontes.txt",
-    "notas": "historico/notas_Louis_Chevrolet.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10",
-      "10b",
-      "2a_passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }
