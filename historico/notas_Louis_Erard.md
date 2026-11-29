@@ -1,5 +1,7 @@
-# Louis Erard (linha 1229) — grande
-- louiserard.com: PROVENANCE_REQUIRED (products.json e collections/all) via web-fetch. Firecrawl sem créditos.
-- Watches of Switzerland US: 29 produtos, 24 lidos (página 2 não lida).
-- WatchBase: 49 relógios, só 3 visíveis.
-- Pendente: páginas de produto do site oficial vindas de busca; Watchonista, GPHG, imprensa (Monochrome, aBlogtoWatch, Fratello, W&W), lojas, vintage Heritage/1931/Romance.
+# Louis Erard (linha 1229) — grande, vermelha — v944 (29/11/2026)
+- louiserard.com: products.json, collections/all e collections/watches deram PROVENANCE (web-fetch). Fichas /products/... e páginas ?p= vindas de busca abriram (inclusive Hall of Fame e Noirmont).
+- Firecrawl sem créditos. Masterhorologer (client_error), Watchfinder (robots), The Watch Pages fichas (client_error), EveryWatch fichas (login), Ethos 85237aa89/85248aa89 (client_error), Catawiki (redirecionamento) não abriram.
+- Passada 1: 129 fontes; parada com watch-deals, Betteridge e WatchTime sem novidade. Passada 2: 13 fontes (linhas antigas Excellence/1931 réserve de marche, Excellence Triptych, Moon Phase), 5 relógios novos.
+- Auto-auditoria: blog/imprensa oficial: lido 1 post de imprensa (2300) e 1 notícia (Hall of Fame); faltou a lista de blogs/news. Produtos escondidos: buscas site: no domínio não funcionaram no buscador; usadas fichas de produto vindas de buscas por nome. Primeiro modelo: não procurado (marca desde 1929; linhas antigas 1931/Heritage em parte).
+- Faltam (motivo do vermelho): referências antigas Heritage (dezenas), 1931 (Chrono, Classic, Moon, GMT, Tonneau, Retrograde, Evolution), Romance, Emotion, La Carrée, La Sportive (GMT, chrono), Excellence 2011–2019 (guilloché, rose gold), Smoked dials, Label Noir outras, Massena chrono; Worn & Wound e Grand Feu têm foto mas a ref. do W&W não apareceu; Monochrome páginas 2, 4, 5 e SJX página 3 não lidas.
+- Ref. 89356TT06.BTT89 (Tourbillon Khaki) tirada da lista truncada do WatchBase ('9356TT06').
