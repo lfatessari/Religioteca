@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1250,
-  "ultima_versao": 961,
+  "proxima_linha_marcas": 1251,
+  "ultima_versao": 962,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17670,6 +17670,35 @@
         "MadeWorn"
       ],
       "obs": "Maen (linha 1251) ficou para a próxima execução, sozinha (tratada como grande: ~79 relógios na loja + descontinuados). Firecrawl sem créditos."
+    },
+    {
+      "versao": 962,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maen"
+      ],
+      "linha_marcas": 1251,
+      "relogios": 116,
+      "fontes": 71,
+      "passadas": {
+        "1": [
+          41,
+          108
+        ],
+        "2": [
+          17,
+          6
+        ],
+        "3": [
+          13,
+          2
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "lacunas": 0,
+      "obs": "Maen grande, sozinha; Magellan e Maghnam ficam para a próxima. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17777,36 +17806,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T17:43:32Z",
-  "ultimo_sinal": "2026-11-29T18:07:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Maen"
-    ],
-    "linha_marcas": 1251,
-    "grande": true,
-    "relogios": "historico/parcial_Maen_relogios.txt",
-    "fontes": "historico/parcial_Maen_fontes.txt",
-    "notas": "historico/notas_Maen.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11",
-      "11b-2",
-      "11b-3"
-    ],
-    "passada": 3,
-    "obs": "Maen grande (79 relógios na loja oficial); Magellan e Maghnam ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }
