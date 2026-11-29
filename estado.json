@@ -17327,7 +17327,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T02:43:34Z",
-  "ultimo_sinal": "2026-11-29T02:44:22Z",
+  "ultimo_sinal": "2026-11-29T02:53:34Z",
   "em_andamento": {
     "marcas": [
       "Louis Moinet"
@@ -17337,7 +17337,10 @@
     "relogios": "historico/parcial_Louis_Moinet_relogios.txt",
     "fontes": "historico/parcial_Louis_Moinet_fontes.txt",
     "notas": "historico/notas_Louis_Moinet.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
     "passada": 1
   }
 }
