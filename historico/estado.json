@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1231,
- "ultima_versao": 946,
+ "proxima_linha_marcas": 1234,
+ "ultima_versao": 947,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17287,6 +17287,16 @@
    "correcoes": [],
    "site_bloqueado": "Parcial (listas abrem; fichas sem foto)",
    "obs": "Site oficial pelas listas de coleção vindas de busca (ajudante web-fetch); GPHG, SJX, Rasin (Japão), 1stDibs, Collector Square. Firecrawl sem créditos; EveryWatch exige login. Pendências 47–49 (Aeroluft) já aplicadas na v940/v941; ferramenta Projects indisponível. Próximas: Louis XVI (1232) e Lowinger (1233)."
+  },
+  {
+   "versao": 947,
+   "data": "2026-11-29",
+   "tipo": "passada_unica",
+   "marcas": [
+    "AEON Brasil",
+    "Lowinger"
+   ],
+   "obs": "AEON Brasil incluída na linha 38 (item 50 dos posts), sem relógios (site não abriu; ADIADAS). Lowinger: 5 relógios, 16 fontes, não vermelha; C,E,F,G,H preenchidos. Louis XVI não feita (site pediu permissão)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
