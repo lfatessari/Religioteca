@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1254,
-  "ultima_versao": 965,
+  "proxima_linha_marcas": 1257,
+  "ultima_versao": 966,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17764,6 +17764,48 @@
         "Magrette": []
       },
       "obs": "Retomada da v963. H e K não achados (só M). Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Maison Boanton e Maitres du Temps."
+    },
+    {
+      "versao": 966,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maison Boanton",
+        "Maitres du Temps",
+        "Majestic Craftsmen"
+      ],
+      "linha_marcas": [
+        1255,
+        1256,
+        1257
+      ],
+      "relogios": {
+        "Maison Boanton": 9,
+        "Maitres du Temps": 33,
+        "Majestic Craftsmen": 7
+      },
+      "fontes": {
+        "Maison Boanton": 23,
+        "Maitres du Temps": 63,
+        "Majestic Craftsmen": 21
+      },
+      "vermelho": {
+        "Maitres du Temps": true
+      },
+      "grande": {
+        "Maitres du Temps": true
+      },
+      "lacunas": {
+        "Maison Boanton": [
+          "K"
+        ],
+        "Majestic Craftsmen": [
+          "I",
+          "K"
+        ],
+        "Maitres du Temps": []
+      },
+      "obs": "Sites oficiais diretos com PROVENANCE_REQUIRED; páginas internas vindas de busca abriram (Boanton, Majestic). MdT: 3 passadas (39/13/11 fontes; 13/9/8 novos), a 3ª ainda rendeu 8; H e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17872,29 +17914,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T20:43:20Z",
-  "ultimo_sinal": "2026-11-29T21:03:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Maison Boanton",
-      "Maitres du Temps",
-      "Majestic Craftsmen"
-    ],
-    "linha_marcas": [
-      1255,
-      1256,
-      1257
-    ],
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt (ver notas_bateria_v966.md)",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v966.md",
-    "secoes_feitas": [
-      "todas",
-      "gravação pendente"
-    ],
-    "passada": 1,
-    "obs": "sites oficiais dos 3 com PROVENANCE_REQUIRED via web-fetch"
-  }
+  "adiadas_obs": {}
 }
