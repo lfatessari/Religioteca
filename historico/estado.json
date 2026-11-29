@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1254,
-  "ultima_versao": 965,
+  "proxima_linha_marcas": 1260,
+  "ultima_versao": 967,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17764,6 +17764,83 @@
         "Magrette": []
       },
       "obs": "Retomada da v963. H e K não achados (só M). Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Maison Boanton e Maitres du Temps."
+    },
+    {
+      "versao": 966,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maison Boanton",
+        "Maitres du Temps",
+        "Majestic Craftsmen"
+      ],
+      "linha_marcas": [
+        1255,
+        1256,
+        1257
+      ],
+      "relogios": {
+        "Maison Boanton": 9,
+        "Maitres du Temps": 33,
+        "Majestic Craftsmen": 7
+      },
+      "fontes": {
+        "Maison Boanton": 23,
+        "Maitres du Temps": 63,
+        "Majestic Craftsmen": 21
+      },
+      "vermelho": {
+        "Maitres du Temps": true
+      },
+      "grande": {
+        "Maitres du Temps": true
+      },
+      "lacunas": {
+        "Maison Boanton": [
+          "K"
+        ],
+        "Majestic Craftsmen": [
+          "I",
+          "K"
+        ],
+        "Maitres du Temps": []
+      },
+      "obs": "Sites oficiais diretos com PROVENANCE_REQUIRED; páginas internas vindas de busca abriram (Boanton, Majestic). MdT: 3 passadas (39/13/11 fontes; 13/9/8 novos), a 3ª ainda rendeu 8; H e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 967,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Makara Watches",
+        "Makina",
+        "Makoto Watch Company"
+      ],
+      "linha_marcas": [
+        1258,
+        1259,
+        1260
+      ],
+      "relogios": {
+        "Makara Watches": 6,
+        "Makina": 26,
+        "Makoto Watch Company": 12
+      },
+      "fontes": {
+        "Makara Watches": 18,
+        "Makina": 42,
+        "Makoto Watch Company": 16
+      },
+      "vermelho": false,
+      "grande": false,
+      "lacunas": {
+        "Makara Watches": [],
+        "Makina": [
+          "C"
+        ],
+        "Makoto Watch Company": []
+      },
+      "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 54–56 (Aeronom) já estavam aplicadas. K não achado nas 3; H da Makoto não achado; C da Makoto (London, Ontário) só de uma loja, a confirmar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
