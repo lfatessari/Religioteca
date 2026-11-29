@@ -17515,7 +17515,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-11-29T09:43:16Z",
- "ultimo_sinal": "2026-11-29T09:43:16Z",
+ "ultimo_sinal": "2026-11-29T09:52:31Z",
  "em_andamento": {
   "marcas": [
    "Luckyshroom",
@@ -17526,8 +17526,15 @@
   "relogios": "historico/parcial_<marca>_relogios.txt",
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "7",
+   "9"
+  ],
   "passada": 1,
-  "obs": "Luminox (1240) é grande: fica para a próxima execução."
+  "obs": "Luminox (1240) é grande: fica para a próxima execução. Luckyshroom: 1ª passada quase pronta (19 fontes, 9 modelos). Ballouard: 1ª passada com 24 fontes, ~27 modelos; 2ª passada (vermelha) em curso."
  }
 }
