@@ -17430,7 +17430,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T06:43:33Z",
-  "ultimo_sinal": "2026-11-29T06:53:07Z",
+  "ultimo_sinal": "2026-11-29T07:08:51Z",
   "em_andamento": {
     "marcas": [
       "Lucien Piccard"
@@ -17443,11 +17443,17 @@
     "secoes_feitas": [
       "1",
       "2",
+      "2c",
       "3",
       "5",
+      "6",
       "7",
-      "8"
+      "8",
+      "9",
+      "10",
+      "10b",
+      "p2"
     ],
-    "passada": 1
+    "passada": 2
   }
 }
