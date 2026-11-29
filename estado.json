@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1248,
- "ultima_versao": 960,
+ "proxima_linha_marcas": 1250,
+ "ultima_versao": 961,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17650,6 +17650,26 @@
    "fotos_trocadas": 2,
    "fontes": 13,
    "obs": "+Aero One Carolina Blue (23 peças) e Aero One BLK Special (só título); E preenchida nas 3 linhas antigas; M com CEO Carlos Hartmann e fontes. Gravado com historico/posts/complemento_aeronom_960.py (o gravar_marca.py falharia na contiguidade por causa do bloco antigo de Angular Momentum). Marcas depois da Aeronom desceram 2 linhas na aba Relógios."
+  },
+  {
+   "data": "2026-11-29",
+   "versao": 961,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Mad Hudson Watches"
+   ],
+   "relogios": 11,
+   "fontes": 16,
+   "vermelho": false,
+   "lacunas": {
+    "Mad Hudson Watches": [
+     "K"
+    ]
+   },
+   "adiadas": [
+    "MadeWorn"
+   ],
+   "obs": "Maen (linha 1251) ficou para a próxima execução, sozinha (tratada como grande: ~79 relógios na loja + descontinuados). Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -17757,21 +17777,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-29T16:44:16Z",
- "ultimo_sinal": "2026-11-29T16:44:16Z",
- "em_andamento": {
-  "marcas": [
-   "MadeWorn",
-   "Mad Hudson Watches",
-   "Maen"
-  ],
-  "linha_marcas": 1249,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
