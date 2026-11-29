@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1241,
-  "ultima_versao": 954,
+  "proxima_linha_marcas": 1245,
+  "ultima_versao": 958,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17527,6 +17527,96 @@
       "correcoes": [],
       "site_bloqueado": "lum-tec.com PROVENANCE_REQUIRED; Firecrawl sem créditos",
       "obs": "Fontes: distribuidor europeu lum-tec.fr (galerias B e M), Windy City, Long Island Watch, Sportique, eBay, WatchPatrol, fóruns, imprensa. ~45 linhas com link da página em C. Páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lundis Bleus (1242) e LYH Lin YongHua (1243)."
+    },
+    {
+      "versao": 955,
+      "data": "2026-11-29",
+      "tipo": "correcao",
+      "marcas": [
+        "Aeromat"
+      ],
+      "linha_marcas": 42,
+      "correcoes": [
+        "B",
+        "C",
+        "I",
+        "M"
+      ],
+      "obs": "Pedido do usuário: cidade de origem. B Suíça→França, C -→Paris (LinkedIn oficial da marca; telas do usuário). Post da Aeromat: história e gancho novos só entram quando o usuário confirmar a publicação."
+    },
+    {
+      "versao": 956,
+      "data": "2026-11-29",
+      "tipo": "posts",
+      "marcas": [
+        "Aeromat"
+      ],
+      "linha_marcas": 42,
+      "celulas": [
+        "D",
+        "I",
+        "M"
+      ],
+      "obs": "Pendências 52 e 53 do post (D e I). Item 51 (B França, C Paris) já estava aplicado na v955; pulado."
+    },
+    {
+      "versao": 957,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lundis Bleus"
+      ],
+      "linha_marcas": 1242,
+      "relogios": 103,
+      "linhas_relogios": "141048-141150",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 48,
+      "passadas": {
+        "1": [
+          27,
+          91
+        ],
+        "2": [
+          11,
+          12
+        ],
+        "3": [
+          10,
+          0
+        ]
+      },
+      "dados_marcas": [
+        "Lundis Bleus: H @lundisbleus, K logo oficial"
+      ],
+      "correcoes": [],
+      "obs": "Site oficial pelo Firecrawl (WebFetch PROVENANCE_REQUIRED); Firecrawl esgotou os créditos diários no meio da 2ª passada; resto pelo ajudante web-fetch. C (Neuchâtel × La Chaux-de-Fonds) só anotado em M. Próximas: LYH Lin YongHua (1243) e Lyrique (1244); as buscas iniciais já mostram poucas peças."
+    },
+    {
+      "versao": 958,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "LYH Lin YongHua",
+        "Lyrique",
+        "Lytt Labs"
+      ],
+      "linha_marcas": 1245,
+      "relogios": 21,
+      "linhas_relogios": "141151-141171",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "LYH Lin YongHua": 16,
+        "Lyrique": 19,
+        "Lytt Labs": 21
+      },
+      "dados_marcas": [
+        "LYH: K logo (AHCI); C corrigida para Shenzhen",
+        "Lyrique: H @lyriquewatches, K logo (imprensa); L site bloqueado",
+        "Lytt Labs: B corrigido para Singapura; L site bloqueado"
+      ],
+      "obs": "Firecrawl sem créditos; sites oficiais lyrique.ch e lyttlabs.com deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch. Pendentes depois desta: ~1.291 (902 sem modelos)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

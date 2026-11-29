@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1242,
-  "ultima_versao": 957,
+  "proxima_linha_marcas": 1245,
+  "ultima_versao": 958,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17591,6 +17591,32 @@
       ],
       "correcoes": [],
       "obs": "Site oficial pelo Firecrawl (WebFetch PROVENANCE_REQUIRED); Firecrawl esgotou os créditos diários no meio da 2ª passada; resto pelo ajudante web-fetch. C (Neuchâtel × La Chaux-de-Fonds) só anotado em M. Próximas: LYH Lin YongHua (1243) e Lyrique (1244); as buscas iniciais já mostram poucas peças."
+    },
+    {
+      "versao": 958,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "LYH Lin YongHua",
+        "Lyrique",
+        "Lytt Labs"
+      ],
+      "linha_marcas": 1245,
+      "relogios": 21,
+      "linhas_relogios": "141151-141171",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "LYH Lin YongHua": 16,
+        "Lyrique": 19,
+        "Lytt Labs": 21
+      },
+      "dados_marcas": [
+        "LYH: K logo (AHCI); C corrigida para Shenzhen",
+        "Lyrique: H @lyriquewatches, K logo (imprensa); L site bloqueado",
+        "Lytt Labs: B corrigido para Singapura; L site bloqueado"
+      ],
+      "obs": "Firecrawl sem créditos; sites oficiais lyrique.ch e lyttlabs.com deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch. Pendentes depois desta: ~1.291 (902 sem modelos)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17698,23 +17724,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T14:43:52Z",
-  "ultimo_sinal": "2026-11-29T14:55:02Z",
-  "em_andamento": {
-    "marcas": [
-      "LYH Lin YongHua",
-      "Lyrique",
-      "Lytt Labs"
-    ],
-    "linha_marcas": 1243,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
