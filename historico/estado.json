@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1240,
-  "ultima_versao": 953,
+  "proxima_linha_marcas": 1241,
+  "ultima_versao": 954,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17493,6 +17493,40 @@
       "correcoes": [],
       "site_bloqueado": "Parcial (eu.luminox.com products.json e ca.luminox.com fichas PROVENANCE_REQUIRED; luminox.com/products.json abriu)",
       "obs": "Loja oficial luminox.com (products.json páginas 1–13, ~103 relógios atuais) + Right Time (lista de modelos antigos com fotos, +301), NY Watch Store, 1stDibs, Abt, imprensa. ~80 linhas com link da página em C. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947; ferramenta Projects indisponível. Próximas: Lüm-Tec (1241) e Lundis Bleus (1242)."
+    },
+    {
+      "versao": 954,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lüm-Tec"
+      ],
+      "linha_marcas": 1241,
+      "relogios": 177,
+      "linhas_relogios": "140871-141047",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 165,
+      "passadas": {
+        "1": [
+          124,
+          167
+        ],
+        "2": [
+          22,
+          19
+        ],
+        "3": [
+          19,
+          11
+        ]
+      },
+      "dados_marcas": [
+        "Lüm-Tec: K (logo via Teddy Baldassarre); H não achado"
+      ],
+      "correcoes": [],
+      "site_bloqueado": "lum-tec.com PROVENANCE_REQUIRED; Firecrawl sem créditos",
+      "obs": "Fontes: distribuidor europeu lum-tec.fr (galerias B e M), Windy City, Long Island Watch, Sportique, eBay, WatchPatrol, fóruns, imprensa. ~45 linhas com link da página em C. Páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lundis Bleus (1242) e LYH Lin YongHua (1243)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
