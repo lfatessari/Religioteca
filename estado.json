@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1234,
-  "ultima_versao": 947,
+  "proxima_linha_marcas": 1233,
+  "ultima_versao": 948,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17297,6 +17297,30 @@
         "Lowinger"
       ],
       "obs": "AEON Brasil incluída na linha 38 (item 50 dos posts), sem relógios (site não abriu; ADIADAS). Lowinger: 5 relógios, 16 fontes, não vermelha; C,E,F,G,H preenchidos. Louis XVI não feita (site pediu permissão)."
+    },
+    {
+      "versao": 948,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Louis XVI"
+      ],
+      "linha_marcas": 1233,
+      "relogios": 549,
+      "linhas_relogios": "139256-139804",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 55,
+      "passadas": {
+        "1": [
+          55,
+          549
+        ]
+      },
+      "dados_marcas": [],
+      "correcoes": [],
+      "site_bloqueado": "Parcial (fichas antigas pedem permissão; 378 sem foto, link da página)",
+      "obs": "Lista oficial llms-txt do site; coleções oficiais; Luxoia, Timeshop24, Galaxus/Digitec. Firecrawl sem créditos. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lucien Piccard (1235, parece grande) e Lucien Rochat (1236)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17404,29 +17428,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T05:43:01Z",
-  "ultimo_sinal": "2026-11-29T06:00:21Z",
-  "em_andamento": {
-    "marcas": [
-      "Louis XVI"
-    ],
-    "linha_marcas": 1233,
-    "grande": true,
-    "relogios": "historico/parcial_Louis_XVI_relogios.txt",
-    "fontes": "historico/parcial_Louis_XVI_fontes.txt",
-    "notas": "historico/notas_Louis_XVI.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Lucien Piccard (2ª da lista) parece grande (muito vintage): fica para a próxima execução; pesquisa concluída, gravando v948"
-  }
+  "adiadas_obs": {}
 }
