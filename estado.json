@@ -17726,7 +17726,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T15:43:38Z",
-  "ultimo_sinal": "2026-11-29T15:44:22Z",
+  "ultimo_sinal": "2026-11-29T15:47:40Z",
   "em_andamento": {
     "marcas": [
       "M2Z Watch",
@@ -17738,7 +17738,11 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
     "passada": 1
   }
 }
