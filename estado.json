@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1241,
-  "ultima_versao": 956,
+  "proxima_linha_marcas": 1242,
+  "ultima_versao": 957,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17558,6 +17558,39 @@
         "M"
       ],
       "obs": "Pendências 52 e 53 do post (D e I). Item 51 (B França, C Paris) já estava aplicado na v955; pulado."
+    },
+    {
+      "versao": 957,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lundis Bleus"
+      ],
+      "linha_marcas": 1242,
+      "relogios": 103,
+      "linhas_relogios": "141048-141150",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 48,
+      "passadas": {
+        "1": [
+          27,
+          91
+        ],
+        "2": [
+          11,
+          12
+        ],
+        "3": [
+          10,
+          0
+        ]
+      },
+      "dados_marcas": [
+        "Lundis Bleus: H @lundisbleus, K logo oficial"
+      ],
+      "correcoes": [],
+      "obs": "Site oficial pelo Firecrawl (WebFetch PROVENANCE_REQUIRED); Firecrawl esgotou os créditos diários no meio da 2ª passada; resto pelo ajudante web-fetch. C (Neuchâtel × La Chaux-de-Fonds) só anotado em M. Próximas: LYH Lin YongHua (1243) e Lyrique (1244); as buscas iniciais já mostram poucas peças."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17665,32 +17698,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T13:43:37Z",
-  "ultimo_sinal": "2026-11-29T14:00:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Lundis Bleus"
-    ],
-    "linha_marcas": 1242,
-    "grande": true,
-    "relogios": "historico/parcial_lundis_relogios.txt",
-    "fontes": "historico/notas_lundis.md",
-    "notas": "historico/notas_lundis.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "passada2",
-      "gravacao"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
