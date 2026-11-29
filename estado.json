@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1248,
-  "ultima_versao": 959,
+  "ultima_versao": 960,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17636,6 +17636,20 @@
         "M.A.D. Editions": "H"
       },
       "obs": "pendências Aeromat (itens 51-53) já estavam aplicadas na v956"
+    },
+    {
+      "versao": 960,
+      "data": "2026-11-29",
+      "marca": "Aeronom",
+      "linha_marcas": 43,
+      "complemento": true,
+      "pedido_usuario": "buscar mais a fundo antes do post",
+      "linhas_relogios": "1296-1300",
+      "relogios_novos": 2,
+      "relogios_total": 5,
+      "fotos_trocadas": 2,
+      "fontes": 13,
+      "obs": "+Aero One Carolina Blue (23 peças) e Aero One BLK Special (só título); E preenchida nas 3 linhas antigas; M com CEO Carlos Hartmann e fontes. Gravado com historico/posts/complemento_aeronom_960.py (o gravar_marca.py falharia na contiguidade por causa do bloco antigo de Angular Momentum). Marcas depois da Aeronom desceram 2 linhas na aba Relógios."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17743,7 +17757,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T16:09:51Z",
-  "ultimo_sinal": "2026-11-29T16:09:51Z"
+  "adiadas_obs": {}
 }
