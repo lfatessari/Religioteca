@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1253,
-  "ultima_versao": 963,
+  "ultima_versao": 964,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17732,6 +17732,15 @@
         ]
       },
       "obs": "Magrette (1254) começada (11 fontes, 14 relógios em historico/parcial_magrette_*) e deixada para a próxima, sozinha (provável grande). Sites oficiais dos 3 com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 964,
+      "data": "2026-11-29",
+      "tipo": "posts",
+      "marcas": [
+        "Aeronom"
+      ],
+      "obs": "Itens 54–56 do documento de pendências (post instagram.com/p/DgVldfJlgDI): Marcas D, I e M; Relógios: foto e características do Carolina Blue, características do Big Panda. Documento do Projeto não atualizado (ferramenta Projects indisponível)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17842,5 +17851,5 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T19:42:58Z",
-  "ultimo_sinal": "2026-11-29T19:42:58Z"
+  "ultimo_sinal": "2026-11-29T19:49:08Z"
 }
