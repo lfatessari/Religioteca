@@ -1,0 +1,11 @@
+# Bateria v966: Maison Boanton, Maitres du Temps, Majestic Craftsmen
+Sites oficiais diretos: PROVENANCE_REQUIRED (web-fetch). Depois, links vindos de busca extended abriram (maisonboanton.com/en..., majesticcraftsmen.com/...). Firecrawl sem créditos.
+## Maison Boanton (11 itens oficiais, 'Emblème Collection' é kit genérico -> fora)
+Ellipse B2201-AR Mare Blue (img BLEU_ARABES_CROCO_BLEU), B2201-AR Terra Nera (TWG img NOIR_ARABES), B2201-RM Lunar Silver (TWG img), B2201-RM Mare Blue (TWG img), Emblème Deep Blue, Vintage Ivory, Emerald Green (img EMBLEMEVERT), Pink Storm Grey, Pink Bottle Green (Pink = LE 24 peças, IMAGYN), Héritage (LE 252, Alpine A110). Logo og: LOGO_MAISON_BOANTON_ecriture_noire... Fundador Hassan Sefrioui 2022, Station F, Kickstarter.
+Fontes: prelaunch, dialicious x2, watchprosite, MB all/embleme/ellipse/home/b2201-ar/vert-emeraude, thewatchgallery, thetimeproduction (12). masterhorologer x2 falharam.
+## Majestic Craftsmen (7 oficiais): Monarch Bronze, Monarch Bronze Devanagari, Monarch Emerald, Monarch Emerald Devanagari, Kanteerava KGF Gold verde, Kanteerava branco, Eye of the Tiger. Logo Header-logo.png. Fundadores Abhinand e Rakesh (Tribune). MBA: Bangalore 2020.
+Fontes: home, faqs, 6 produtos, tribune, microbrandatlas (11 com kanteerava_g).
+## Maitres du Temps: watchonista lista, webchronos, delray (Ch2, Ch3 unworn). Fundado 2005 por Steven Holtzman, La Chaux-de-Fonds; encerrada ~2019.
+## Progresso (~21:20 UTC)
+Boanton: 23 fontes, 10 relógios (todos com foto oficial exceto Pink Bottle Green). Imagens: TN NOIR_ARABES_perfore_1024x.jpg?v=1730139150; RM LS 708B0957..._1024x.jpg?v=1728570233; RM MB LOOKBOOK_FACE_ROMAIN_BLEU_1024x.jpg?v=1728076276; Deep Blue EMBLEMEBLEU_SAFIANOBLEU_c0eed032..._1024x.jpg?v=1746117159; Ivory EMBLEMECREME_COGNAC_1024x.jpg?v=1757074307; Pink d3a34e72..._7f361143..._1024x.jpg?v=1765379063; Heritage IMG_1581_1024x.jpg?v=1757067775.
+MdT variantes: Ch1 Tonneau C1T.T0.2E.12-0 (OB+Ti, 11 pç, 2008), Ch1 OR (tons azuis), Ch1 Round (OR 11 pç), Ch1 Round Transparence (OR 8 pç, SHC02.1), Ch2 OR preto/cobre, OB preto/cobre, Ch2 TCR Ti PVD (50 pç), Ch2 titânio (Phillips), Ch2 TRC?, Ch2 Diamonds, Ch2 Classique OB/OR, Ch3 Reveal OR azul, Ch3 Reveal OB C3R.00.00.110 (Phillips; 50 pç OB), Ch3 OR mostrador preto (Sotheby's).
