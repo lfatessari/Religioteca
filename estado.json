@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1241,
-  "ultima_versao": 955,
+  "ultima_versao": 956,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17543,6 +17543,21 @@
         "M"
       ],
       "obs": "Pedido do usuário: cidade de origem. B Suíça→França, C -→Paris (LinkedIn oficial da marca; telas do usuário). Post da Aeromat: história e gancho novos só entram quando o usuário confirmar a publicação."
+    },
+    {
+      "versao": 956,
+      "data": "2026-11-29",
+      "tipo": "posts",
+      "marcas": [
+        "Aeromat"
+      ],
+      "linha_marcas": 42,
+      "celulas": [
+        "D",
+        "I",
+        "M"
+      ],
+      "obs": "Pendências 52 e 53 do post (D e I). Item 51 (B França, C Paris) já estava aplicado na v955; pulado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17652,5 +17667,5 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T13:43:37Z",
-  "ultimo_sinal": "2026-11-29T13:43:37Z"
+  "ultimo_sinal": "2026-11-29T13:50:41Z"
 }
