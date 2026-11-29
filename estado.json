@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1237,
- "ultima_versao": 951,
+ "proxima_linha_marcas": 1239,
+ "ultima_versao": 952,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17406,6 +17406,61 @@
    ],
    "site_bloqueado": "Parcial (luckyharvey.com home/products.json PROVENANCE_REQUIRED; fichas abriram pelos links da busca)",
    "obs": "Tratada como grande (dezenas de variações por cor): sozinha. Fontes: site oficial (oembed, fichas, timeline, blog), Red Army Watches, China Watch Shop, The Watch Gallery, GPHG 2022–2025, Bear Hugs, Lucky Harvey Índia, Serious Watches, eBay. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Luckyshroom (1238) e Ludovic Ballouard (1239)."
+  },
+  {
+   "versao": 952,
+   "data": "2026-11-29",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Luckyshroom",
+    "Ludovic Ballouard"
+   ],
+   "linha_marcas": [
+    1238,
+    1239
+   ],
+   "relogios": 48,
+   "linhas_relogios": "140316-140363",
+   "vermelho": {
+    "Luckyshroom": false,
+    "Ludovic Ballouard": true
+   },
+   "grande": false,
+   "fontes": {
+    "Luckyshroom": 20,
+    "Ludovic Ballouard": 57
+   },
+   "passadas": {
+    "Ludovic Ballouard": {
+     "1": [
+      24,
+      26
+     ],
+     "2": [
+      19,
+      9
+     ],
+     "3": [
+      14,
+      2
+     ]
+    },
+    "Luckyshroom": {
+     "1": [
+      20,
+      11
+     ]
+    }
+   },
+   "dados_marcas": [
+    "Luckyshroom: M (K não existe)"
+   ],
+   "correcoes": [
+    "Luckyshroom I",
+    "Ludovic Ballouard G"
+   ],
+   "site_bloqueado": "Ballouard parcial (ludovicballouard.com PROVENANCE_REQUIRED; ballouard.com abriu)",
+   "obs": "Luminox (1240) é grande: fica sozinha na próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -17513,28 +17568,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-29T09:43:16Z",
- "ultimo_sinal": "2026-11-29T09:52:31Z",
- "em_andamento": {
-  "marcas": [
-   "Luckyshroom",
-   "Ludovic Ballouard"
-  ],
-  "linha_marcas": 1238,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "5",
-   "7",
-   "9"
-  ],
-  "passada": 1,
-  "obs": "Luminox (1240) é grande: fica para a próxima execução. Luckyshroom: 1ª passada quase pronta (19 fontes, 9 modelos). Ballouard: 1ª passada com 24 fontes, ~27 modelos; 2ª passada (vermelha) em curso."
- }
+ "adiadas_obs": {}
 }

@@ -1,0 +1,122 @@
+{
+ "marca": "Luckyshroom",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 29/11/2026: 11 modelos, do site oficial theluckyshroom.com (página /watches lista 8 produtos, fichas abertas) e da loja AndoAndoAndo. Fotos: só o FLATHEAD base e as colaborações Ando têm foto direta; os demais ficam com o link da página do produto (Wix não devolveu as imagens; Firecrawl sem créditos). FLATHEAD Beyond visto só no título da busca (página fora do ar). Corrigido em I: trecho '[⚠️ a confirmar: todos os fatos vêm de uma só fonte…; fundador, ano de fundação e cidade não achados]' trocado por fundador Jordan Spence, 2025 e origem suíço-australiana (site oficial, páginas /about e home) e lista de modelos. Ainda a verificar: cidade Zug (C) — o site só diz 'baseada na Suíça' e os termos citam o foro de Zurique. K: o site não tem logo em imagem (cabeçalho é texto 'LUCKYSHROOM'); continua vazio.",
+ "correcoes": {
+  "I": "Luckyshroom é uma marca independente suíça de relógios digitais, fundada em 2025 pelo designer industrial suíço-australiano Jordan Spence, que conta no site ter criado a marca sozinho, com recursos próprios; cinco meses depois do início nasceu o primeiro FLATHEAD, de titânio grau 5 e vidro de safira. Os relógios usam caixas próprias de titânio montadas sobre módulos digitais Casio (3551 e 3572), com versões anodizadas, gravadas e personalizáveis, como FLATHEAD BR, TOPO, Exotic e FLIGHT_UNIT 22.\n\nA marca fez colaborações com Yu Ando (AndoAndoAndo): a FLATHEAD ANDO EDITION, de 5 peças, e a série V2 \"Balance in Contrast\", de 6 peças em três versões (NAMI NAMI, KAIMON e IN'EI), com módulo Casio 3572. [⚠️ a confirmar: cidade de Zug não aparece no site oficial, que diz só \"baseada na Suíça\"]"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.theluckyshroom.com/about",
+   "https://www.theluckyshroom.com/",
+   "https://www.theluckyshroom.com/watches"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.theluckyshroom.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theluckyshroom.com/flathead",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flathead",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theluckyshroom.com/watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flathead-custom",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flathead-exotic",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flathead-br",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flathead-topo",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/flight-unit-22",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/andoandoando",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theluckyshroom.com/product-page/andoandoando-balance-in-contrast",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://andoandoando.com/en-us/collections/watch-collection/products/luckyshroom-x-ando-flathead-ando-edition-limited-to-5pcs",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://andoandoando.com/products/luckyshroom-x-ando-series-v2-balance-in-contrast.oembed",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.theluckyshroom.com/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theluckyshroom.com/terms-and-conditions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theluckyshroom.com/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://andoandoando.com/collections/limited-editions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://andoandoando.com/en-us/pages/collaborations-custom-works",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://andoandoando.com/en-us/pages/history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/205698791949",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
