@@ -1,0 +1,392 @@
+{
+ "marca": "Luminox",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – eu.luminox.com/products.json e ca.luminox.com (algumas fichas) pediram permissão (PROVENANCE_REQUIRED); luminox.com abriu; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 29/11/2026: 507 (loja oficial luminox.com via products.json; Right Time, listas atual e de modelos antigos; NY Watch Store; 1stDibs; Abt; imprensa e páginas oficiais). Marca vermelha: existem mais referências (variações de cor/pulseira, conjuntos .SET e linhas antigas desde 1989) do que foi possível listar; ~80 linhas têm o link da página na coluna C em vez da foto. Ainda a verificar (não corrigido): o ano do primeiro Navy SEAL aparece como 1992 em luminox.com (páginas 'navy-seal-the-evolution-of-an-icon' e 'heritage') e como 1994 em ch.luminox.com e no artigo da Webchronos; a parte americana de B tem agora 2ª fonte: Webchronos (en.webchronos.net/features/142359) diz que a marca foi fundada em 1989 em San Rafael, Califórnia. Fundadores (Barry Cohen e Richard Timbo) não aparecem nas páginas oficiais abertas.",
+ "fontes": [
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=1",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=2",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=3",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=4",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=6",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=7",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=8",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=9",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=10",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=11",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=12",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=15&page=13",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://luminox.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/luminox/luminoxwatches.htm",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.righttime.com/rt/luminox/wwoldmodels.htm",
+   "passada": 1,
+   "novos": 301
+  },
+  {
+   "url": "https://www.abt.com/Luminox-All-Watches/bc/1182-2822.html?start_index=0",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.abt.com/Luminox-All-Watches/bc/1182-2822.html?start_index=20",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.abt.com/Luminox-All-Watches/bc/1182-2822.html?start_index=40",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/luwaall.html",
+   "passada": 1,
+   "novos": 38
+  },
+  {
+   "url": "https://luminox.com/pages/navy-seal-the-evolution-of-an-icon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luminox.com/pages/heritage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.luminox.com/en/collections/original-navy-seal-serie",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://eu.luminox.com/collections/alle-modelle/3050-serie",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.luminox.com/collections/alle-modelle/1000-2000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/brands/luminox/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/luminox-watches",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://hypebeast.com/2023/9/luminox-thunder-grey-sea-turtle-giant-guardian-p-38-lightning-volition-america-partnership-release-info",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://hypebeast.com/2023/9/luminox-pacific-diver-3120-thank-you-for-your-service-limited-edition-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/luminox-partners-with-ball-and-buck-for-a-limited-edition-field-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://deployant.com/new-luminox-x-red-bull-ampol/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://deployant.com/new-luminox-x-bear-grylls-survival-master/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.maxim.com/style/this-blacked-out-luminox-watch-honors-250-years-of-american-military-heroism/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=101440",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/articles/novelties/navy-seal-approval-luminox-partners-navy-seal-foundation-new-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/luminox-3600-series-navy-seal-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/2015/04/12/not-quite-smart-the-luminox-anu-chronograph-is-at-least-quite-bright/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.galaxus.ch/en/brand/luminox-16888",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/luminox-watches-c-858/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/luminox/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchcompany.com/luminox/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/luminox-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tradeinn.com/diveinn/en/luminox/2049/m",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luminox.com/pages/lockheed-martin",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://luminox.com/products/f-22-raptor™-titanium-9270-series-44-mm-pilot-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://luminox.com/pages/thank-you-for-your-service",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.luminox.com/products/original-navy-seal",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uk.luminox.com/blogs/news/luminox-honors-navy-seals-with-limited-edition-watch-launch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://eu.luminox.com/collections/f-117-nighthawk/rot",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://uk.luminox.com/collections/f-117-nighthawk",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/watches/luminox-navy-seal-never-forget-limited-edition/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maxim.com/gear/luminox-launches-never-forget-watch-series-honoring-9-11-heroes",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/luminox-never-forget-9-11-anniversary-limited-edition-3501-series-watch-xs-3501-bo-nf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/luminox/3501.bo.nf_a.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://blog.govx.com/behold-the-limited-edition-no-one-left-behind-luminox-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/node/489070",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=978287",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maxim.com/gear/luminox-launches-official-navy-seal-foundation-partnership",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-a-3401.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://manualmachine.com/luminox/3402/22692022-specification-sheet",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/luminox-usaf-stealth-series-3400-f-117-nighthawk-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://keepthetime.com/product/luminox-f-117-nighthawk",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://azfinetime.com/products/luminox-f-117-nighthawk-a-6402-bo",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-luminox-original-navy-seal-evo-3001",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://en.webchronos.net/features/142359/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/luminox-steel-colormark-3150-watch-hands-on",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/luminox-limited-master-carbon-seal-3802-watch-review",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/luminox-recon-watches-hands-on/2",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a62156/luminox-recon-point-man-watch/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://luminox.com/pages/navy-seal-colormark",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://luminox.com/products/navy-seal-colormark-3051",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://uk.luminox.com/products/master-carbon-seal-46-mm-military-dive-watch-3800-ls05",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-a-3813.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-a-8822-mi.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/luminox/8415_a.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/2423/1151/files/GGM.L053.GO.pdf",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

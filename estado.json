@@ -17570,7 +17570,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T10:43:29Z",
-  "ultimo_sinal": "2026-11-29T11:13:38Z",
+  "ultimo_sinal": "2026-11-29T11:15:52Z",
   "em_andamento": {
     "marcas": [
       "Luminox"
@@ -17592,6 +17592,7 @@
       "9",
       "10"
     ],
-    "passada": 2
+    "passada": 3,
+    "obs": "Pesquisa terminada (76 fontes, 507 relógios); gravando v953"
   }
 }
