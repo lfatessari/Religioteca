@@ -1,0 +1,350 @@
+{
+ "marca": "Lucky Harvey",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – luckyharvey.com: leitura direta da home/products.json pediu permissão (PROVENANCE_REQUIRED); páginas de produto abriram pelos links da busca",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "B": "Hong Kong",
+  "I": "A Lucky Harvey é uma marca de relógios mecânicos com autômatos, operada pela Lucky Harvey Limited, em Tsim Sha Tsui, Hong Kong. Segundo a loja Red Army Watches, foi fundada em 2021 e é a primeira marca chinesa de relógios mecânicos com autômatos. Sua primeira criação, o \"Tiger's Eyes\", foi apresentada em dezembro de 2021 e posta à venda em janeiro de 2022, em 300 peças, que esgotaram no primeiro dia. Vieram depois a série Fun (Tigre Branco de 2.022 peças, Abelha, Coruja, Dança do Leão), a Master of Craftsmanship (dragão Loong, coelho, caveira e cobra, em prata 925 e esmalte), a Player/Casino (roleta, pôquer, sic bo e caça-níqueis, desde 2024) e a Chiming (Sounds of Nature, com toque das horas, desde 2024), com calibres próprios da série LH. Teve relógios inscritos no GPHG em 2022 (World Peace), 2023 (Dragon), 2024 (Sounds of Nature) e 2025 (Chiming Watch 2).\n\n[⚠️ a confirmar: nome do fundador; o ano de 2021 e o título de primeira marca chinesa de autômatos vêm só da loja Red Army Watches]"
+ },
+ "correcoes_fontes": {
+  "B": [
+   "https://luckyharvey.com/products/red-enamel-snake-automata-chiming-watch",
+   "https://luckyharvey.com/blogs/the-timepiece-journal/how-lucky-harveys-automaton-mechanism-works-inside-the-movement"
+  ],
+  "I": [
+   "https://luckyharvey.com/pages/timeline",
+   "https://redarmywatches.com/blogs/news/raw-brand-spotlight-introducing-lucky-harvey",
+   "https://gphg.org/en/watches/world-peace",
+   "https://gphg.org/en/watches/dragon",
+   "https://gphg.org/en/watches/sounds-of-nature",
+   "https://gphg.org/en/watches/chiming-watch-2"
+  ]
+ },
+ "observacoes": "Bateria 29/11/2026 (61 relógios). Corrigido: B '[⚠️ verificar país]' → 'Hong Kong' (rodapé do site oficial: Lucky Harvey Limited, Tsim Sha Tsui, Hong Kong); I reescrita (o texto antigo dizia 'marca de moda com pouca informação', o que as fontes desmentem) com base na linha do tempo oficial, na Red Army Watches e no GPHG 2022–2025. Ainda a verificar: fundador (nenhuma fonte cita); ano de 2021 só pela Red Army Watches. Códigos 'LH.xxx' na coluna B dos relógios são SKUs da loja Red Army Watches (a marca não publica referências). Variações do Chiming Horse: a Red Army cita Black/Brown/Blue e a loja indiana Blue/Gold/Rose Gold; só Black e Blue entraram. A Red Army vende também 'Chiming Watch 2.0 Blue' (edição de 100), provavelmente o mesmo Ice Blue titânio.",
+ "fontes": [
+  {
+   "url": "https://luckyharvey.com/en-in/collections/shop.oembed?page=2",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://luckyharvey.com/collections/rose-gold-luxury-watches.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/collections/lucky-harvey",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://redarmywatches.com/collections/lucky-harvey?page=2",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://redarmywatches.com/collections/lucky-harvey?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/pages/timeline",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/products/hammer-dial-big-date-automatic-winding-blue-chiming-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://luckyharvey.com/products/hammer-dial-big-date-automatic-winding-purple-chiming-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/products/sound-of-nature-ice-blue-chiming-limited-edition-automatic-watch",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://luckyharvey.com/products/sound-of-nature-black-chiming-limited-edition-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/products/guilloche-chiming-watch-in-grade-5-titanium-yellow",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://luckyharvey.com/en-in/products/wheat-ear-pattern-grade-5-titanium-guilloche-chiming-watch-2-0-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/products/green-enamel-snake-automata-chiming-watch",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://luckyharvey.com/products/red-enamel-snake-automata-chiming-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/en-in/products/snake-series-green-watch-snake-archives",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/en-in/products/snake-series-silver-watch-snake-archives",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/products/fun-series-white-tiger-limited-edition-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/blogs/the-timepiece-journal/how-lucky-harveys-automaton-mechanism-works-inside-the-movement",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://chinawatchshop.com/collections/lucky-harvey-featured.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/3848",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/1955",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://chinawatchshop.com/products/1954",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/lucky-harvey-chiming-big-date-sound-of-nature",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchgallery.fr/en/products/tiger-white-limited",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/dragon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/chiming-watch-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/sounds-of-nature",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/blogs/news/raw-brand-spotlight-introducing-lucky-harvey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-sounds-of-nature-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-sounds-of-nature-hammered-dial-purple",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-sounds-of-nature-titanium-light-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-sounds-of-nature-titanium-purple",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-2025-snake-red",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-2025-snake-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-tiger",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-genghis-khan-automata-chiming-watch-rose-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-chiming-automaton-horse-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.redarmywatches.com/shop/lucky-harvey-dragon-2024-ruby",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/blogs/news/nwa-unwind-and-reconnect-with-lucky-harveys-sounds-of-nature-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/blogs/news/slithering-style-raw-brings-you-snake-inspired-watches-to-ring-in-the-year-of-the-snake",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/products/casino-series-blue-sic-bo-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/en-in/products/casino-series-red-rose-gold-sic-bo-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://luckyharvey.com/en-in/products/casino-series-rose-gold-european-roulette-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-jackpot-machine-rg",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-player-poker-roulette-rg",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-player-sic-bo-red",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-player-sic-bo-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/lucky-harvey-slot-machine-roulette",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/blogs/news/level-up-your-style-with-the-lucky-harvey-player-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharvey.com/blogs/the-timepiece-journal/casino-themed-watches-why-poker-and-roulette-dials-are-trending-in-2026",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bearhugs.in/products/lucky-harvey-real-time-player-slot-machine-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://bearhugs.in/products/lucky-harvey-master-series-kinetic-bee-mechanical-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bearhugs.in/ta/products/lucky-harvey-imperial-white-tiger-dial-mechanical-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luckyharveywatch.in/products/craftmanship-series-blue-titanium-chiming-horse-limited-edition-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxury.tatacliq.com/lucky-harvey-craftmanship-series-men-43-mm/p-mp000000026136948",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/lucky-harvey-sound-of-nature-big-date-rose-gold-hammer-chiming-limited-edition-pre-owned-pre2652",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/1692",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/3243",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/world-peace",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/lucky-harvey-hammer-chiming",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/205754553658",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-skull-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/lucky-harvey-rabbit-red",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
