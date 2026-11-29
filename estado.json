@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1251,
-  "ultima_versao": 962,
+  "proxima_linha_marcas": 1253,
+  "ultima_versao": 963,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17699,6 +17699,39 @@
       "grande": true,
       "lacunas": 0,
       "obs": "Maen grande, sozinha; Magellan e Maghnam ficam para a próxima. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 963,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Magellan",
+        "Maghnam"
+      ],
+      "linha_marcas": [
+        1252,
+        1253
+      ],
+      "relogios": {
+        "Magellan": 15,
+        "Maghnam": 8
+      },
+      "fontes": {
+        "Magellan": 30,
+        "Maghnam": 17
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Magellan": [
+          "B"
+        ]
+      },
+      "correcoes": {
+        "Magellan": [
+          "I"
+        ]
+      },
+      "obs": "Magrette (1254) começada (11 fontes, 14 relógios em historico/parcial_magrette_*) e deixada para a próxima, sozinha (provável grande). Sites oficiais dos 3 com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17794,7 +17827,8 @@
     "Harry Winston (linha 946)": "Gravada em 19/11/2026 (v727), 431 relógios (109929-110359), vermelha. Complemento futuro com Firecrawl: harrywinston.com/sitemap.xml (formato query, uma coleção por vez: premier, avenue, emerald, midnight, high-jewelry-timepieces, histoire-de-tourbillon-and-opus) para listar todas as referências; fotos pelo og:image das fichas (têm ?rev=hash).",
     "Henry Archer (linha 969)": "Gravada em 20/11/2026 (v739), 138 relógios, vermelha. Complemento futuro com Firecrawl: henryarcher.com/products.json, collections/womens-watches?page=2..6 (149 produtos), mens-watches e sekvens (JavaScript); fotos das ~25 linhas só com link de página.",
     "HMNWatch (linha 988)": "Marca grande (41+ produtos vistos só em listas cruzadas, várias cores cada). Dimensionamento e endereços em historico/notas_HMNWatch.md (20/11/2026, v748).",
-    "Jacob Jensen (linha 1059)": "Gravada em 22/11/2026 (v789), 205 relógios (120692-120896), vermelha. Só 50 com foto direta: as páginas da watch.co.uk/mastersintime vêm sem a imagem na leitura automática. Complemento futuro com Firecrawl (formats images/og:image) nessas páginas e em jacobjensen.com/products.json; referências históricas que faltam (Icon 211-245, Clear Line 42x, Eclipse 44x-48x, série 800 de cronógrafos, Square/Rectangular dos anos 2000)."
+    "Jacob Jensen (linha 1059)": "Gravada em 22/11/2026 (v789), 205 relógios (120692-120896), vermelha. Só 50 com foto direta: as páginas da watch.co.uk/mastersintime vêm sem a imagem na leitura automática. Complemento futuro com Firecrawl (formats images/og:image) nessas páginas e em jacobjensen.com/products.json; referências históricas que faltam (Icon 211-245, Clear Line 42x, Eclipse 44x-48x, série 800 de cronógrafos, Square/Rectangular dos anos 2000).",
+    "Magrette (linha 1254)": "Começada na v963 e deixada para a execução seguinte, sozinha (provável grande). 11 fontes já abertas e 14 relógios em historico/parcial_magrette_*.txt; roteiro em historico/notas_magrette.md. Não reabrir essas fontes; somar as novas."
   },
   "marcas_pendentes": [],
   "marcas_novas_sem_relogios": [],
@@ -17806,23 +17840,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T18:42:59Z",
-  "ultimo_sinal": "2026-11-29T18:54:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Magellan",
-      "Maghnam",
-      "Magrette"
-    ],
-    "linha_marcas": 1252,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa Magellan e Maghnam concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

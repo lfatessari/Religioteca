@@ -1,0 +1,11 @@
+# Magrette (linha 1254) — começada na v963 (29/11/2026), deixada para a execução seguinte, SOZINHA
+Motivo: dimensionada como provável GRANDE (desde 2006, muitas séries limitadas; fivefortyfive.nz tem coleção archive). 
+Já abertas 11 fontes (parcial_magrette_fontes.txt) com 14 relógios (parcial_magrette_relogios.txt); NÃO reabrir.
+Falharam (não repetir): watchcharts.com/watches/brand/magrette, masterhorologer.com/magrette-timepieces/, milled.com (RedBar), ablogtowatch Kupe's Voyage (SERVER_ERROR), magrette.com (PROVENANCE_REQUIRED).
+Próximas fontes vindas de busca (abrir): silodrome.com/magrette-moana-pacific-professional-titanium, silodrome .../the-magrette-moana-pacific-professional-titanium, .../magrette-moana-pacific-professional-kara-watch, .../magrette-moana-pacific-waterman-gmt-x-redbar-nz-watch,
+fivefortyfive.nz/products/magrette-moana-pacific-professional-titanium (e -1), fivefortyfive.nz/products/magrette-moana-pacific-waterman-gmt-black-limited-edition, -white-limited-edition-coke, -bronze-limited-edition, fivefortyfive.nz/collections/archive/products/magrette-2020s-moana-pacific-waterman-gmt-bronze-limited-edition,
+ablogtowatch.com/watch-giveaway-magrette-moana-pacific-professional-titanium, ablogtowatch.com/magrette-moana-pacific-professional-kara-watch, ablogtowatch.com/review-magrette-moana-pacific-professional/2, ablogtowatch.com/magrette-moana-pacific-waterman-gmt-watches-in-bronze-and-steel, ablogtowatch.com/magrette/magrette-regattare-kupes-voyage-watch-engraved-bezel-from-new-zealand/,
+oceanictime.blogspot.com (2019/06 pro titanium; 2024/08 pro; 2017/09 kara; 2019/09 waterman gmt), wristwatchreview.com/magrette-moana-pacific-pro-vintage-review, .../magrette-moana-pacific-waterman-gmt-titanium, .../recently-released-magrette-waterman-gmt, .../back-with-a-beautiful-watch-its-the-magrette-moana-pacific-waterman-gmt,
+watchmobile7.com/data/News/2012/11/news-20121103-Magrette_new_Moana_Pacific_range.html, oracleoftime.com/in-focus-magrette/, marketplace.watchcharts.com/listing_description/36453742, milled.com Matariki, thecoolector ?p=153210 e ?p=142439, wornandwound 4 artigos.
+Lacunas da aba Marcas: H (provável @magrettewatches, a confirmar), K.
+Coleções citadas: Tamanuitera (laterais gravadas à mão, diamantes negros), Kara, Kupe's Voyage, Matariki.
