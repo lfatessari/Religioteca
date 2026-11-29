@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1239,
-  "ultima_versao": 952,
+  "proxima_linha_marcas": 1240,
+  "ultima_versao": 953,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17461,6 +17461,38 @@
       ],
       "site_bloqueado": "Ballouard parcial (ludovicballouard.com PROVENANCE_REQUIRED; ballouard.com abriu)",
       "obs": "Luminox (1240) é grande: fica sozinha na próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 953,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Luminox"
+      ],
+      "linha_marcas": 1240,
+      "relogios": 507,
+      "linhas_relogios": "140364-140870",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 76,
+      "passadas": {
+        "1": [
+          43,
+          495
+        ],
+        "2": [
+          22,
+          5
+        ],
+        "3": [
+          11,
+          6
+        ]
+      },
+      "dados_marcas": [],
+      "correcoes": [],
+      "site_bloqueado": "Parcial (eu.luminox.com products.json e ca.luminox.com fichas PROVENANCE_REQUIRED; luminox.com/products.json abriu)",
+      "obs": "Loja oficial luminox.com (products.json páginas 1–13, ~103 relógios atuais) + Right Time (lista de modelos antigos com fotos, +301), NY Watch Store, 1stDibs, Abt, imprensa. ~80 linhas com link da página em C. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947; ferramenta Projects indisponível. Próximas: Lüm-Tec (1241) e Lundis Bleus (1242)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17568,31 +17600,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T10:43:29Z",
-  "ultimo_sinal": "2026-11-29T11:15:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Luminox"
-    ],
-    "linha_marcas": 1240,
-    "grande": true,
-    "relogios": "historico/parcial_Luminox_relogios.txt",
-    "fontes": "historico/parcial_Luminox_fontes.txt",
-    "notas": "historico/notas_Luminox.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "obs": "Pesquisa terminada (76 fontes, 507 relógios); gravando v953"
-  }
+  "adiadas_obs": {}
 }
