@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1241,
- "ultima_versao": 954,
+ "ultima_versao": 955,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17527,6 +17527,22 @@
    "correcoes": [],
    "site_bloqueado": "lum-tec.com PROVENANCE_REQUIRED; Firecrawl sem créditos",
    "obs": "Fontes: distribuidor europeu lum-tec.fr (galerias B e M), Windy City, Long Island Watch, Sportique, eBay, WatchPatrol, fóruns, imprensa. ~45 linhas com link da página em C. Páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lundis Bleus (1242) e LYH Lin YongHua (1243)."
+  },
+  {
+   "versao": 955,
+   "data": "2026-11-29",
+   "tipo": "correcao",
+   "marcas": [
+    "Aeromat"
+   ],
+   "linha_marcas": 42,
+   "correcoes": [
+    "B",
+    "C",
+    "I",
+    "M"
+   ],
+   "obs": "Pedido do usuário: cidade de origem. B Suíça→França, C -→Paris (LinkedIn oficial da marca; telas do usuário). Post da Aeromat: história e gancho novos só entram quando o usuário confirmar a publicação."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -17634,7 +17650,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-29T12:29:42Z",
- "ultimo_sinal": "2026-11-29T12:29:42Z"
+ "adiadas_obs": {}
 }
