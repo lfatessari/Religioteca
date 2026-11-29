@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1230,
- "ultima_versao": 945,
+ "proxima_linha_marcas": 1231,
+ "ultima_versao": 946,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17253,6 +17253,40 @@
    ],
    "site_bloqueado": "Parcial (home PROVENANCE; fichas só texto)",
    "obs": "Site oficial pelas páginas vindas de busca e pelas listas das coleções (ajudante web-fetch); ~115 linhas com o link da ficha oficial em C (sem foto). Firecrawl sem créditos. Pendências 47–49 (Aeroluft) já aplicadas na v940/v941. Próxima: Louis Vuitton (1231, grande, sozinha)."
+  },
+  {
+   "versao": 946,
+   "data": "2026-11-29",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Louis Vuitton"
+   ],
+   "linha_marcas": 1231,
+   "relogios": 240,
+   "linhas_relogios": "139011-139250",
+   "vermelho": true,
+   "grande": true,
+   "fontes": 185,
+   "passadas": {
+    "1": [
+     159,
+     207
+    ],
+    "2": [
+     13,
+     18
+    ],
+    "3": [
+     13,
+     15
+    ]
+   },
+   "dados_marcas": [
+    "Louis Vuitton K"
+   ],
+   "correcoes": [],
+   "site_bloqueado": "Parcial (listas abrem; fichas sem foto)",
+   "obs": "Site oficial pelas listas de coleção vindas de busca (ajudante web-fetch); GPHG, SJX, Rasin (Japão), 1stDibs, Collector Square. Firecrawl sem créditos; EveryWatch exige login. Pendências 47–49 (Aeroluft) já aplicadas na v940/v941; ferramenta Projects indisponível. Próximas: Louis XVI (1232) e Lowinger (1233)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -17360,34 +17394,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-29T03:43:15Z",
- "ultimo_sinal": "2026-11-29T04:18:48Z",
- "em_andamento": {
-  "marcas": [
-   "Louis Vuitton"
-  ],
-  "linha_marcas": 1231,
-  "grande": true,
-  "relogios": "historico/parcial_Louis_Vuitton_relogios.txt",
-  "fontes": "historico/parcial_Louis_Vuitton_fontes.txt",
-  "notas": "historico/notas_Louis_Vuitton.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "p2",
-   "p3"
-  ],
-  "passada": 3
- }
+ "adiadas_obs": {}
 }
