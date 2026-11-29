@@ -17264,5 +17264,17 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-29T00:43:47Z",
-  "ultimo_sinal": "2026-11-29T00:43:47Z"
+  "ultimo_sinal": "2026-11-29T00:44:15Z",
+  "em_andamento": {
+    "marcas": [
+      "Louis Chevrolet"
+    ],
+    "linha_marcas": 1228,
+    "grande": true,
+    "relogios": "historico/parcial_Louis_Chevrolet_relogios.txt",
+    "fontes": "historico/parcial_Louis_Chevrolet_fontes.txt",
+    "notas": "historico/notas_Louis_Chevrolet.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
