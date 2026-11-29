@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1253,
-  "ultima_versao": 964,
+  "proxima_linha_marcas": 1254,
+  "ultima_versao": 965,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17741,6 +17741,29 @@
         "Aeronom"
       ],
       "obs": "Itens 54–56 do documento de pendências (post instagram.com/p/DgVldfJlgDI): Marcas D, I e M; Relógios: foto e características do Carolina Blue, características do Big Panda. Documento do Projeto não atualizado (ferramenta Projects indisponível)."
+    },
+    {
+      "versao": 965,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Magrette"
+      ],
+      "linha_marcas": [
+        1254
+      ],
+      "relogios": {
+        "Magrette": 55
+      },
+      "fontes": {
+        "Magrette": 82
+      },
+      "vermelho": false,
+      "grande": true,
+      "lacunas": {
+        "Magrette": []
+      },
+      "obs": "Retomada da v963. H e K não achados (só M). Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Maison Boanton e Maitres du Temps."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17849,24 +17872,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-29T19:42:58Z",
-  "ultimo_sinal": "2026-11-29T19:58:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Magrette"
-    ],
-    "linha_marcas": 1254,
-    "grande": true,
-    "relogios": "historico/parcial_magrette_relogios.txt",
-    "fontes": "historico/parcial_magrette_fontes.txt",
-    "notas": "historico/notas_magrette.md",
-    "secoes_feitas": [
-      "1",
-      "3",
-      "7 FiveFortyFive/Montredo",
-      "9 aBlogtoWatch/Silodrome/WWR/OceanicTime"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

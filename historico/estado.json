@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1253,
-  "ultima_versao": 963,
+  "proxima_linha_marcas": 1254,
+  "ultima_versao": 965,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17732,6 +17732,38 @@
         ]
       },
       "obs": "Magrette (1254) começada (11 fontes, 14 relógios em historico/parcial_magrette_*) e deixada para a próxima, sozinha (provável grande). Sites oficiais dos 3 com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 964,
+      "data": "2026-11-29",
+      "tipo": "posts",
+      "marcas": [
+        "Aeronom"
+      ],
+      "obs": "Itens 54–56 do documento de pendências (post instagram.com/p/DgVldfJlgDI): Marcas D, I e M; Relógios: foto e características do Carolina Blue, características do Big Panda. Documento do Projeto não atualizado (ferramenta Projects indisponível)."
+    },
+    {
+      "versao": 965,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Magrette"
+      ],
+      "linha_marcas": [
+        1254
+      ],
+      "relogios": {
+        "Magrette": 55
+      },
+      "fontes": {
+        "Magrette": 82
+      },
+      "vermelho": false,
+      "grande": true,
+      "lacunas": {
+        "Magrette": []
+      },
+      "obs": "Retomada da v963. H e K não achados (só M). Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Maison Boanton e Maitres du Temps."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
