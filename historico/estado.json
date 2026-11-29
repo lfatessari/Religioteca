@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1245,
-  "ultima_versao": 958,
+  "proxima_linha_marcas": 1248,
+  "ultima_versao": 959,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17617,6 +17617,25 @@
         "Lytt Labs: B corrigido para Singapura; L site bloqueado"
       ],
       "obs": "Firecrawl sem créditos; sites oficiais lyrique.ch e lyttlabs.com deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch. Pendentes depois desta: ~1.291 (902 sem modelos)."
+    },
+    {
+      "versao": 959,
+      "data": "2026-11-29",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "M.A.D. Editions"
+      ],
+      "relogios": 17,
+      "fontes": 38,
+      "vermelho": false,
+      "adiadas": [
+        "M2Z Watch",
+        "M&M Swiss Watch"
+      ],
+      "lacunas": {
+        "M.A.D. Editions": "H"
+      },
+      "obs": "pendências Aeromat (itens 51-53) já estavam aplicadas na v956"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
