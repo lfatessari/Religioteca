@@ -17458,7 +17458,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-11-29T07:43:19Z",
- "ultimo_sinal": "2026-11-29T08:08:54Z",
+ "ultimo_sinal": "2026-11-29T08:11:50Z",
  "em_andamento": {
   "marcas": [
    "Lucien Rochat"
@@ -17479,9 +17479,12 @@
    "7",
    "8",
    "9",
-   "10"
+   "10",
+   "10b",
+   "11",
+   "11b"
   ],
-  "passada": 1,
+  "passada": 2,
   "obs": "Lucien Rochat dimensionada como grande (Morellato, centenas de referências R04…); feita sozinha. Site oficial PROVENANCE_REQUIRED. Catálogo oficial em lucienrochat.it (Morellato) com 216 refs; merge.py junta oficial+Gagliano+Chiara+gioiapura; falta foto de ~200 (buscar og:image das fichas oficiais)."
  }
 }
