@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1235,
- "ultima_versao": 949,
+ "proxima_linha_marcas": 1236,
+ "ultima_versao": 950,
  "historico": [
   {
    "data": "2026-10-16",
@@ -17349,6 +17349,36 @@
    "correcoes": [],
    "site_bloqueado": "Sim (lucienpiccard.com PROVENANCE_REQUIRED)",
    "obs": "Base World of Watches/Timepiece.com (LP-…), vintage 1stdibs/Heritage/EBTH/Analog Shift/WOS, listas do eBay; ~45 linhas com link da página; C e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947 (adiada, sem relógios). Próximas: Lucien Rochat (1236) e Lucky Harvey (1237)."
+  },
+  {
+   "versao": 950,
+   "data": "2026-11-29",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Lucien Rochat"
+   ],
+   "linha_marcas": 1236,
+   "relogios": 313,
+   "linhas_relogios": "139942-140254",
+   "vermelho": true,
+   "grande": true,
+   "fontes": 120,
+   "passadas": {
+    "1": [
+     110,
+     284
+    ],
+    "2": [
+     10,
+     5
+    ]
+   },
+   "dados_marcas": [],
+   "correcoes": [
+    "J"
+   ],
+   "site_bloqueado": "Sim (lucienrochat.com PROVENANCE_REQUIRED; catálogo lucienrochat.it abriu)",
+   "obs": "Catálogo oficial lucienrochat.it (216 refs), Gagliano, Chiara, Gioiapura, eBay, Catawiki, Antiquorum, 1stdibs, Heritage oficial. ~225 linhas com link da página em C. H e K não achados. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Item 50 (AEON Brasil) já aplicado na v947. Próximas: Lucky Harvey (1237) e Luckyshroom (1238)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -17456,35 +17486,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-29T07:43:19Z",
- "ultimo_sinal": "2026-11-29T08:11:50Z",
- "em_andamento": {
-  "marcas": [
-   "Lucien Rochat"
-  ],
-  "linha_marcas": 1236,
-  "grande": true,
-  "relogios": "historico/parcial_Lucien Rochat_relogios.txt",
-  "fontes": "historico/parcial_Lucien Rochat_fontes.txt",
-  "notas": "historico/notas_Lucien Rochat.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "11",
-   "11b"
-  ],
-  "passada": 2,
-  "obs": "Lucien Rochat dimensionada como grande (Morellato, centenas de referências R04…); feita sozinha. Site oficial PROVENANCE_REQUIRED. Catálogo oficial em lucienrochat.it (Morellato) com 216 refs; merge.py junta oficial+Gagliano+Chiara+gioiapura; falta foto de ~200 (buscar og:image das fichas oficiais)."
- }
+ "adiadas_obs": {}
 }
