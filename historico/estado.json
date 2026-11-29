@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1222,
-  "ultima_versao": 936,
+  "proxima_linha_marcas": 1227,
+  "ultima_versao": 942,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17045,6 +17045,116 @@
       ],
       "site_bloqueado": "sim (L: loresum.watch)",
       "obs": "Lorier (linha 1223) é grande (muitas linhas descontinuadas) e fica sozinha na próxima; depois Lorige. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 937,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lorier"
+      ],
+      "linha_marcas": 1223,
+      "relogios": 42,
+      "linhas_relogios": "137792-137833",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 76,
+      "passadas": {
+        "1": 76
+      },
+      "dados_marcas": [],
+      "correcoes": [],
+      "site_bloqueado": "não (site direto PROVENANCE_REQUIRED, páginas por busca abriram)",
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Lorige, Lornet."
+    },
+    {
+      "versao": 938,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lorige",
+        "Lornet"
+      ],
+      "linha_marcas": 1225,
+      "relogios": 16,
+      "linhas_relogios": "137834-137849",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Lorige": 27,
+        "Lornet": 16
+      },
+      "dados_marcas": [
+        "Lorige: K"
+      ],
+      "correcoes": [],
+      "site_bloqueado": "sim (L: lorige.com; lornet-watches.com)",
+      "obs": "Lorus (1226) é grande: fica para a próxima execução. Pendências 42–46 dos posts já estavam aplicadas na v913. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 939,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lorus"
+      ],
+      "linha_marcas": 1226,
+      "relogios": 556,
+      "linhas_relogios": "137850-138405",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 334,
+      "passadas": {
+        "1": 309,
+        "2": 12,
+        "3": 13
+      },
+      "dados_marcas": [],
+      "correcoes": [
+        "Lorus G: lorus-watches.com → loruswatches.com"
+      ],
+      "site_bloqueado": "não (fichas com limite de leitura: 73 sem ficha)",
+      "obs": "327 do site oficial (fotos /storage/product/<REF>.PNG) + 229 de lojas/vintage. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 42–46 dos posts já estavam aplicadas. Próximas: LOTH Watches, Louis Chevrolet."
+    },
+    {
+      "versao": 940,
+      "data": "2026-11-28",
+      "tipo": "posts",
+      "marcas": [
+        "Aeroluft Watch Company"
+      ],
+      "obs": "Itens 47 (D) e 48 (I) do documento de pendências dos posts, escritos no prompt da tarefa"
+    },
+    {
+      "versao": 941,
+      "data": "2026-11-28",
+      "tipo": "busca_profunda",
+      "marcas": [
+        "Aeroluft Watch Company"
+      ],
+      "linha_marcas": 40,
+      "relogios_novos": 5,
+      "fontes": 22,
+      "vermelho": false,
+      "obs": "Item 49 das pendências dos posts: 5 Type 1 de corrida antigos, 3 referências e 25 fotos na aba Relógios; J, F (R$ 515), E e M na aba Marcas; C Zaragoza confirmada"
+    },
+    {
+      "versao": 942,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "LOTH Watches"
+      ],
+      "linha_marcas": 1227,
+      "relogios": 1,
+      "linhas_relogios": "138411",
+      "vermelho": false,
+      "grande": false,
+      "fontes": 17,
+      "dados_marcas": [
+        "LOTH Watches K"
+      ],
+      "obs": "Marca de um só modelo (Watch 1, 12 peças). Site loth.sg recusou leitura direta; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Louis Chevrolet (1228) parece grande: sozinha na próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

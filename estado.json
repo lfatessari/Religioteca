@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1226,
-  "ultima_versao": 941,
+  "proxima_linha_marcas": 1227,
+  "ultima_versao": 942,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17137,6 +17137,24 @@
       "fontes": 22,
       "vermelho": false,
       "obs": "Item 49 das pendências dos posts: 5 Type 1 de corrida antigos, 3 referências e 25 fotos na aba Relógios; J, F (R$ 515), E e M na aba Marcas; C Zaragoza confirmada"
+    },
+    {
+      "versao": 942,
+      "data": "2026-11-28",
+      "tipo": "passada_unica",
+      "marcas": [
+        "LOTH Watches"
+      ],
+      "linha_marcas": 1227,
+      "relogios": 1,
+      "linhas_relogios": "138411",
+      "vermelho": false,
+      "grande": false,
+      "fontes": 17,
+      "dados_marcas": [
+        "LOTH Watches K"
+      ],
+      "obs": "Marca de um só modelo (Watch 1, 12 peças). Site loth.sg recusou leitura direta; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Louis Chevrolet (1228) parece grande: sozinha na próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -17244,24 +17262,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-28T23:43:26Z",
-  "ultimo_sinal": "2026-11-28T23:52:05Z",
-  "em_andamento": {
-    "marcas": [
-      "LOTH Watches"
-    ],
-    "linha_marcas": 1227,
-    "grande": false,
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Louis Chevrolet (1228) parece grande (14 coleções no site novo; Frontenac sozinha tem 21 versões): fica sozinha na próxima execução."
-  }
+  "adiadas_obs": {}
 }
