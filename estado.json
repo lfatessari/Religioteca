@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1281,
-  "ultima_versao": 983,
+  "proxima_linha_marcas": 1282,
+  "ultima_versao": 984,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18336,6 +18336,42 @@
         "MARC & SONS": []
       },
       "obs": "Home oficial PROVENANCE_REQUIRED; fichas e coleções oficiais abertas pelo ajudante web-fetch com links de busca. Firecrawl sem créditos. Sem pendências de posts (Aerowatch já aplicada na v980)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 984,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marcu Genève"
+      ],
+      "linha_marcas": [
+        1282
+      ],
+      "linhas": "142405-142407",
+      "relogios": {
+        "Marcu Genève": 3
+      },
+      "fontes": {
+        "Marcu Genève": 10
+      },
+      "vermelho": false,
+      "grande": false,
+      "catalogo_fechado": {
+        "Marcu Genève": [
+          "europastar.com",
+          "independentwatchmaking.com"
+        ]
+      },
+      "site_bloqueado": "parcial",
+      "correcoes": {
+        "Marcu Genève": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "Marcu Genève": []
+      },
+      "obs": "Home oficial PROVENANCE_REQUIRED; páginas internas oficiais abertas pelo ajudante web-fetch. Firecrawl sem créditos. Margi (1283) dimensionada grande: fica sozinha na próxima (Marin Instruments depois). Sem pendências de posts novas (Aerowatch já aplicada na v980)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18444,22 +18480,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T11:42:59Z",
-  "ultimo_sinal": "2026-11-30T11:48:51Z",
-  "em_andamento": {
-    "marcas": [
-      "Marcu Genève"
-    ],
-    "linha_marcas": 1282,
-    "grande": false,
-    "relogios": "historico/parcial_Marcu_Geneve_relogios.txt",
-    "fontes": "historico/parcial_Marcu_Geneve_fontes.txt",
-    "notas": "historico/notas_Marcu_Geneve.md",
-    "secoes_feitas": [
-      "1"
-    ],
-    "passada": 1,
-    "obs": "Margi (1283) dimensionada grande (desde 1964, referências numéricas em dezenas de joalherias): fica sozinha na próxima. Sites oficiais PROVENANCE_REQUIRED; Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
