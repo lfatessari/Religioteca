@@ -1,0 +1,2 @@
+Markwell - fontes: collections/all (FC, 15 produtos), watchclicker, primerpeak hard candy, watchprosite digest, thetimebum 13510 (wf). Instagram oficial: instagram.com/markwellwatches (rodape do site) -> H atual @markwellwatch errado.
+Modelos: Datematic SS Gold PVD Bankers Black / Kelli Green / Cobalt Blue(fora do site); Stainless Bankers Black / Kelli Green / Cobalt Blue(fora); Hard Candy Black Cherry, Black Licorice, Grape Jelly, Green Apple, Lemon Drop, Blue Razz(fora); Memento Mori SS, Gold PVD.

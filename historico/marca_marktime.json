@@ -1,0 +1,92 @@
+{
+ "marca": "Mark Time Watches",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 30/11/2026: 29 (M 1, M 1.2, M 3, M 4, M 5, M 6, M 7 com as cores). Home oficial deu PROVENANCE_REQUIRED no WebFetch; loja aberta pelo Firecrawl (collections/all e products.json) e fichas pelo ajudante web-fetch. Não há M 2 em nenhuma fonte. M 7 é colaboração com Richard Harvey (2026). Divergência: as fichas oficiais hoje dão design e envio na Virgínia e montagem/regulagem do M 1.2 pela Maryland Watch Works; a coluna C (Filadélfia) e a história citam Filadélfia e Baltimore Watch Company — não alterado, a conferir. J: o M 1.2 custa US$ 345 (aço) e o M 6 US$ 495.",
+ "fontes": [
+  {
+   "url": "https://marktimewatches.com/collections/all",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://marktimewatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://thetimebum.com/?p=12875",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/mark-time-watches/mark-time-watches-m-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://microbrandatlas.com/brand/mark-time-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/dress",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-6-gmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/collections/m-1-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/collections/m-4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-5-prototype",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/collections/m-5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marktimewatches.com/products/m-1-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Mr.Santana/posts/mark-time-m-1-2-watch-review-542670",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

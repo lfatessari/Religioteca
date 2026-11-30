@@ -1,0 +1,96 @@
+{
+ "marca": "Markwell",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "H": "@markwellwatches"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.markwellwatches.com/collections/all",
+   "https://watchpolice.com/brands/markwell-watches"
+  ]
+ },
+ "observacoes": "Relógios gravados em 30/11/2026: 14 (Datematic 6, Memento Mori 2, Hard Candy Enamel 6). H corrigido de @markwellwatch para @markwellwatches (link do rodapé do site oficial e WatchPolice). Home oficial deu PROVENANCE_REQUIRED no WebFetch; loja aberta pelo Firecrawl. Ainda a verificar na I: Primer Peak (dez/2024) diz que a marca foi fundada em 2023 por John e Allen, em Salt Lake City, e que o Memento Mori foi o primeiro relógio; WatchProSite cita John Liley como fundador; Hard Candy trocou o Sellita pelo Miyota 9039.",
+ "fontes": [
+  {
+   "url": "https://www.markwellwatches.com/collections/all",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/markwell-watches-design-release/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.primerpeak.com/markwell-hard-candy-enamel-review-eye-candy-2025/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchclicker.com/markwell-datematic-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=13510",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/markwell-watches/markwell-watches-memento-mori---stainless-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=13723",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.primerpeak.com/markwell-watches-datematic-review-2024/amp",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/horological-meandering/all-right-/17.1640006.16718676/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.markwellwatches.com/products/datematic-stainless-w-cobalt-blue-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.markwellwatches.com/products/datematic-ss-gold-pvd-w-cobalt-blue-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.markwellwatches.com/collections/datematic-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpolice.com/brands/markwell-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/PaulWhaley/reviews/other-hard-candy-enamel-review-878147",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.buzzsprout.com/1902690/episodes/18239716-episode-104-markwell-watches-w-john-liley",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
