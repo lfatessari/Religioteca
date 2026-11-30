@@ -7,3 +7,11 @@
 - 1000M Professional: MSD-043 azul (testado), MSD-022 gunmetal só citado (sem foto) — 3 cores.
 - MSD-027 (Miyota 9015) e MSM004 (esmalte) só citados.
 - eBay: 9 itm client error. Links extra: 960171370185 (MSG-007), 315988759484, 389612178790, 920097687845, 317817179606, 317878922420, 389040631211, 800313154358 (só de dentro da página: NÃO abrir).
+- Fim da 1ª passada: 34 fontes, 3 últimas sem novidade. VERMELHA: MSD-022, MSD-027, MSM004, Professional Diver IV, cronógrafo/quartzo do eBay sem ref. 2ª passada abaixo.
+- Chrononautix 2017: fundada em 2007; private label (desenho próprio, produção terceirizada); sul de Munique; desde abr/2017 'Made in Germany' (voo, mergulho, marinha, 275–495 €). Antes ETA 2824.
+- Falharam: ebay.de 311645106331, uhrforum, chronopolis (robots), touchofmodern, ebay.de 236220459646.
+- 2ª passada achou o site oficial pelos links da busca (marcandsons.de/products/...). Coleções all e unsere-uhren têm página 2 não lida. Séries: professional-iv, sport-professional, classic-diver, gmt-ii, gmt-ii-d, eleganz, navy-pilot, racing, diver-chronographen.
+- Mapeamento: MSD-048 = Elegance (1S Black; timeshop chamava de Professional Diver); MSD-050 = '... Ceramic 42,5' (04 DLC, 08 Silver); MSD-051 = Military/Classic Diver; MSD-049 = 42,0 mm (Black/Blue/Green/Vintage + DLC); MSC-DC/RC/NP = cronógrafos.
+- Ceramic 42,5 oficiais (Black, Black Orange, Black Silver, Blue, Blue Silver, Yellow Black) não gravados à parte: provavelmente = MSD-050-01/02/03/05/06/09 do timeshop (evitar duplicata). GMT II oficiais (9) e GMT II-D (5) ~ MSG-008-01..12 + 13.
+- Dono: Marco Heimrich (Trading Agency Marco Heimrich, Ganslberg 13, 84032 Altdorf, perto de Landshut). Primeiros relógios 2007; montagem na Alemanha desde 2016; design por "Ron"/T-Freak.
+- 2ª passada trouxe ≥5 novos → 3ª passada obrigatória (10 fontes novas).
