@@ -1,0 +1,607 @@
+{
+ "marca": "MARCH LA.B",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – marchlab.com (domínio da coluna G) PROVENANCE_REQUIRED; o site oficial é march-lab.com, cujas páginas internas abriram",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "G": "march-lab.com",
+  "H": "@march_lab",
+  "I": "A MARCH LA.B foi fundada em 2009 por Alain Marhic (ex-diretor da divisão de óculos da Quiksilver), Jérôme Mage (diretor criativo) e Joseph Chatel, com uma identidade geográfica e cultural muito particular. Os primeiros relógios, AM1, JC1 e JM1, chegaram ao mercado em 2011; a partir de 2013 a montagem e as pulseiras passaram para o Franche-Comté, e hoje os relógios são montados em Besançon: as iniciais \"LA.B\" representam Los Angeles e Biarritz — a metrópole californiana do surf e do entretenimento e a elegante estância balnear do sudoeste da França. Essa fusão entre o cool californiano e o chique da Riviera francesa define toda a estética da marca.\n\nOs relógios MARCH LA.B caracterizam-se por um design retrô-futurista distintivo, inspirado nas décadas de 1960 e 1970 mas com uma execução contemporânea: caixas em formato \"coussin\" (almofada), mostradores com tipografia vintage marcante e forte personalidade. Modelos como o AM1, o AM69 (com data grande e estética dos anos 70) e o Seventies tornaram-se reconhecíveis, usando movimentos suíços e japoneses, com produção em séries e forte apelo entre quem busca um relógio de caráter e estilo de vida.\n\nHoje a MARCH LA.B ocupa o nicho dos relógios de design lifestyle com forte identidade, dirigindo-se a quem valoriza estética retrô, atitude e a fusão cultural franco-californiana. Mais que specs, entrega charme e personalidade. [⚠️ verificar: formato \"coussin\" das caixas e a descrição do AM69]",
+  "J": "AM1, AM69, Seventy, Belza, AM3"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://march-lab.com/en-at",
+   "https://march-lab.com/en/pages/histoire-de-march-la-b"
+  ],
+  "H": [
+   "https://march-lab.com/en/collections/montres-classiques",
+   "https://thingtesting.com/brands/march-lab"
+  ],
+  "I": [
+   "https://march-lab.com/en/pages/histoire-de-march-la-b",
+   "https://jurawatches.co.uk/pages/march-la-b-watches-history",
+   "https://verygoodlord.com/meilleures-marques-montre-homme/march-lab/"
+  ],
+  "J": [
+   "https://dialicious.com/en/march_la.b/seventy/review/644e5338d3537a66f018ebb9",
+   "https://www.parismatch.be/lifestyle/montres/2020/02/18/march-lab-la-french-touch-du-retro-PJTQQUO5VZD6RFW75KQFYBFD6A/"
+  ]
+ },
+ "observacoes": "Relógios gravados em 30/11/2026 (v979; 175 modelos, 3 passadas, 114 fontes). Corrigido: G marchlab.com → march-lab.com (marchlab.com não abre e o site oficial é march-lab.com); H @marchlab → @march_lab (site oficial e Thingtesting); I 'fundada em 2006' → 2009 com os três fundadores e os primeiros modelos (página 'The story of MARCH LA.B' do site oficial, Jura Watches, VeryGoodLord); J 'Seventies' → 'Seventy' (nome da coleção feminina: Dialicious, Paris Match). Ainda a verificar: a CW Sellors diz fundação em 1999 e a Jura em 2008 (o site oficial diz 2009); I fala em caixas 'coussin' e em AM69 de data grande, o que não apareceu nas fontes. Vermelho: há modelos antigos com calibre japonês (AM1, AM2, AM3, JM1, Agenda, coleções femininas Fifty/Sixty/Seventy) e versões por pulseira que não foram todas listadas; JM1 não teve nenhuma página aberta (Master Horologer deu erro).",
+ "fontes": [
+  {
+   "url": "https://marchlab.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/march-la-b-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/march-la-b-watch-releases",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/pages/march-la-b-watches-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/march-la-b-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/march-la-b-am69",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/march-lab/watches/am69/montre-march-la-b-am69_am69awtle01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/pages/about-march-la-b-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/collections/montres-classiques",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.lepage.fr/en/1245-march-lab-watches",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://lepage.fr/en/1245-march-lab-watches?page=3",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://lepage.fr/en/256-march-la-b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/collections/montres-de-formes",
+   "passada": 1,
+   "novos": 36
+  },
+  {
+   "url": "https://march-lab.com/en/collections/editions-limitees",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://march-lab.com/en/collections/montre-de-surf",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://march-lab.com/en-tr/collections/editions-limitees",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/collection-am2-gmt-automatic-shades",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lepage.fr/en/1245-march-lab-watches?page=2",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://lepage.fr/en/1246-march-lab-agenda-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lepage.fr/en/1966-march-lab-mansart-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/2939-march-lab-dandy-mansart-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/2207-march-lab-bonzer-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/montre-march-lab/?p=3",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/march-lab",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://verygoodlord.com/meilleures-marques-montre-homme/march-lab/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.commeuncamion.com/2012/02/28/gousset-march-lab-x-colette/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/collections/ladies-watches",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://march-lab.com/en/products/montre-am2-millesime-mars-2022-edition-bronze",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en/products/montre-am2-slim-millesime-mars-2023",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en-de/products/montre-am2-millesime-mars-2021",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en/products/montre-agenda-automatique-double",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/products/montres-am1-electriques-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en/products/am2-slim-automatic-gmt-titanium-millesime-march-2025",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/march-la-b-am1-40mm-collection/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/23/march-la-b-am-series/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/23/march-la-b-am3-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.redarmywatches.com/shop/automatic/march-la-b-am3-gris-ss",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/brand/march-l-a-b/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.dialicious.com/en/march_la.b/am3/review/644ce6bed3537a66f018ea42",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/march-lab/watches/am2/am2-march-2021-vintage_am2amrap01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/21444-march-lab-belza-x-gitana-bronze-automatic-blue-dial-leather-strap-40-mm-belzaagtbsi01bp01.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/march-la-b-watch-am2-slim-millesime-limited-edition-am2samrop01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=126693",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=52738",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/march-lab/watches/lady-volante",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/march-la-b/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/march-la-b/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/am3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=41563",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.farfetch.com/shopping/men/march-lab-bonzer-electric-41mm-item-19733814.aspx",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/march-la-b-am69-automatics-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/march-la-b-watch-am2-automatic-shades-limited-edition-am2cashbp01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/388634050306",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/montre-march-lab/?p=2",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://march-lab.com/en-at",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.parismatch.be/lifestyle/montres/2020/02/18/march-lab-la-french-touch-du-retro-PJTQQUO5VZD6RFW75KQFYBFD6A/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://topperjewelers.com/products/pre-owned-march-la-b-22581",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/pages/histoire-de-march-la-b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en/products/bonzer-ocarat",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en/products/montre-agenda-automatique-ocean",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://march-lab.com/en-us/collections/all/products/montre-agenda-supra-automatique-navy",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/en/products/montre-am2-calendar-automatique-forest",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://march-lab.com/blogs/le-meilleur-de-la-presse/tempus-fugit-am2-slim",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/8981-montre-march-la-b-agenda-double-automatique-bracelet-harrisson-perfore-noir-38-mm-agendaadbhp01.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.danielgerard.lu/en/product/montre-march-la-b-agenda-automatique-cadran-double-bracelet-buffle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/15827-montre-march-lab-agenda-automatic-private-emerald-cadran-vert-bracelet-cuir-noir-38-mm-agendaapveml16.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lepage.fr/en/5361-montre-march-la-b-agenda-supra-grall-automatique-bracelet-cuir-harrisson-perfore-noir-41-mm-agendasagll21.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/8987-montre-march-la-b-agenda-supra-mars-automatique-bracelet-harrisson-perfore-noir-41-mm-agendasaglhp06.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/march-lab/watches/agenda/agenda-supra-automatic-watch_agendaaftss6",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://en.maier.fr/watchmaking-jewelry-brands/march-lab/watches/agenda/agenda-ocean_agendaaocl16",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/march-la-b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/march-lab-mens-watches/?p=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thingtesting.com/brands/march-lab",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/bonzer-march-lab-x-ocarat-watch-march-lab-105528",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/march-la-b/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/brand-highlight-march-la-b-watches/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/23/march-la-b-jc-series/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/26/march-la-b-jm-series-quartz-watch-25-mm-rectangle-stainless-steel-case/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/march-lab-jc-1-banker/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2011/6/march-la-b-am1-leopard-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/23/march-la-b-jc1-4th-hussard-limited-edition/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2010/12/march-la-b-shelby-limited-edition-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/shadow-march",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lyst.co.uk/accessories/march-lab-seventy-s-4-36mm/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://dialicious.com/en/march_la.b/seventy/review/644e5338d3537a66f018ebb9",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lyst.co.uk/accessories/march-lab-agenda-automatic-evergreen-38mm/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/march-la-b-special-editions",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/march-la-b-watch-releases-2020/gender-ladies",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004091559.html",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchpro.com/?p=51510",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://professionalwatches.com/march-lab/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/march-la-b-am2-watch-review",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://wristwatchreview.com/review-march-la-b-am2-boss-part-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/blogs/watch-news/march-la-b-am2-automatic-forest-watch-review",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/march-la-b-am2-shades-gmt-watch-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/am-2-gmt-automatic-grall",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-march-lab-am2-ultimate-slim-automatic-corporate-black-green-pvd-la-joux-perret-g101-specs-price-pics/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/march-lab-belza-twin-bronze-dive-watch-2026-update-introducing-price/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2012/02/colette-x-march-la-b-1805-imperial-phantom-pocket-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2011/9/union-x-march-la-b-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2016/3/colette-and-march-la-b-unveil-vintage-lighter-inspired-timepieces",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2014/9/colette-x-march-la-b-am1-automatic-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2012/5/march-la-b-am3-legionnaire-edition-for-colette",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.clae.com/pages/clae-x-march-la-b",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/fr/node/339962",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/march-la-b-limited-editions",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/montre-march-lab-seventy/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004088024.html",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://www.lepage.fr/en/21441-march-lab-lady-mansart-electrique-amiral-quartz-steel-bracelet-9-links-ladymears911.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/7434-montre-march-la-b-lady-mansart-white-quartz-bracelet-cuir-noir-ladymewtl12l11.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.commeuncamion.com/guide/marques/march-la-b/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://fr.vestiairecollective.com/march-lab/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parismatch.be/lifestyle/montres/2025/07/13/briston-et-march-lab-les-montres-qui-misent-sur-lelegance-sport-chic-a-un-prix-accessible-GHNKSRVAYRC4HGDIL27TTEY34Y/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.commeuncamion.com/produits/montre-march-la-b-dandy-mansart/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

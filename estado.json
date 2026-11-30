@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1277,
-  "ultima_versao": 978,
+  "proxima_linha_marcas": 1278,
+  "ultima_versao": 979,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18171,6 +18171,49 @@
         "March Hare": []
       },
       "obs": "Homes oficiais PROVENANCE_REQUIRED, mas páginas internas vindas de busca abriram (web-fetch). Firecrawl sem créditos. MARCH LA.B (1278) dimensionada grande: fica sozinha na próxima. Pendências 57–59 (Aerotec) já aplicadas (v971)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 979,
+      "tipo": "passada_unica",
+      "marcas": [
+        "MARCH LA.B"
+      ],
+      "linha_marcas": [
+        1278
+      ],
+      "linhas": "142148-142322",
+      "relogios": 175,
+      "fontes": 114,
+      "passadas": {
+        "1": [
+          75,
+          183
+        ],
+        "2": [
+          23,
+          12
+        ],
+        "3": [
+          16,
+          7
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "correcoes": {
+        "MARCH LA.B": [
+          "G",
+          "H",
+          "I",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "MARCH LA.B": []
+      },
+      "obs": "marchlab.com (coluna G) PROVENANCE_REQUIRED; site oficial real march-lab.com abriu (páginas vindas de busca) pelo ajudante web-fetch. Firecrawl não testado (não foi preciso). Pendências 57–59 (Aerotec) já aplicadas (v971); ferramenta Projects indisponível."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18279,32 +18322,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T08:43:25Z",
-  "ultimo_sinal": "2026-11-30T09:08:22Z",
-  "em_andamento": {
-    "marcas": [
-      "MARCH LA.B"
-    ],
-    "linha_marcas": 1278,
-    "grande": true,
-    "relogios": "historico/parcial_MARCH_LAB_relogios.txt",
-    "fontes": "historico/parcial_MARCH_LAB_fontes.txt",
-    "notas": "historico/notas_MARCH_LAB.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "obs": "gravando v979"
-  }
+  "adiadas_obs": {}
 }
