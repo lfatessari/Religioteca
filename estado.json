@@ -18174,7 +18174,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-30T05:43:29Z",
-  "ultimo_sinal": "2026-11-30T05:44:02Z",
+  "ultimo_sinal": "2026-11-30T05:53:27Z",
   "em_andamento": {
     "marcas": [
       "Marc Ecko"
@@ -18184,7 +18184,11 @@
     "relogios": "historico/parcial_Marc Ecko_relogios.txt",
     "fontes": "historico/parcial_Marc Ecko_fontes.txt",
     "notas": "historico/notas_Marc Ecko.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
     "passada": 1
   }
 }
