@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1270,
-  "ultima_versao": 973,
+  "proxima_linha_marcas": 1271,
+  "ultima_versao": 974,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18002,6 +18002,30 @@
       "site_bloqueado": true,
       "fontes": 44,
       "obs": "Só Maranez: a 2ª da lista (Marathon) foi tratada como grande e fica sozinha na próxima execução. Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; H e K não achados. Pendências 57–59 (Aerotec) já estavam aplicadas (v971)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 974,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marathon"
+      ],
+      "linhas": "141804-141913",
+      "relogios": 110,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 47,
+      "passadas": {
+        "1": [
+          31,
+          106
+        ],
+        "2": [
+          16,
+          4
+        ]
+      },
+      "obs": "site oficial direto pediu permissão; Firecrawl sem créditos; Marburger e Marc & Darnò ficam para a próxima (marca grande sozinha)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18110,34 +18134,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T03:43:58Z",
-  "ultimo_sinal": "2026-11-30T04:09:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Marathon"
-    ],
-    "linha_marcas": 1271,
-    "grande": true,
-    "relogios": "historico/parcial_Marathon_relogios.txt",
-    "fontes": "historico/parcial_Marathon_fontes.txt",
-    "notas": "historico/notas_Marathon.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "site oficial direto: PROVENANCE_REQUIRED (web-fetch); Firecrawl sem créditos"
-  }
+  "adiadas_obs": {}
 }
