@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1268,
-  "ultima_versao": 970,
+  "proxima_linha_marcas": 1270,
+  "ultima_versao": 973,
   "historico": [
     {
       "data": "2026-10-16",
@@ -17951,6 +17951,57 @@
         ]
       },
       "obs": "Manufacture Royale (1269) tratada como grande e deixada para a próxima execução, sozinha. Sites oficiais abertos pelo ajudante web-fetch (home da Manime com PROVENANCE_REQUIRED; páginas internas vindas de busca abriram). Firecrawl não usado. Pendências 54–56 (Aeronom) já estavam aplicadas."
+    },
+    {
+      "versao": 971,
+      "data": "2026-11-30",
+      "tipo": "posts",
+      "marcas": [
+        "Aerotec"
+      ],
+      "obs": "Pendências 57–59 do post da Aerotec (D, I e M; Black Label Wave – Sunset Orange → Orange; Halo Teal/Amber/Violet com data do Kickstarter)."
+    },
+    {
+      "versao": 972,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Manufacture Royale"
+      ],
+      "linha_marcas": [
+        1269
+      ],
+      "relogios": {
+        "Manufacture Royale": 54
+      },
+      "fontes": {
+        "Manufacture Royale": 70
+      },
+      "vermelho": false,
+      "grande": true,
+      "lacunas": {
+        "Manufacture Royale": []
+      },
+      "correcoes": {
+        "Manufacture Royale": [
+          "C"
+        ]
+      },
+      "obs": "Marca grande, sozinha. Páginas pelo ajudante web-fetch (site oficial abriu só como texto). The Watch Pages e Masterhorologer com client_error; Wikipedia PROVENANCE_REQUIRED; Firecrawl sem créditos. H e K não achados. Pendências 57–59 (Aerotec) aplicadas na v971."
+    },
+    {
+      "versao": 973,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maranez"
+      ],
+      "relogios": 64,
+      "linhas": "141740-141803",
+      "vermelho": false,
+      "site_bloqueado": true,
+      "fontes": 44,
+      "obs": "Só Maranez: a 2ª da lista (Marathon) foi tratada como grande e fica sozinha na próxima execução. Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; H e K não achados. Pendências 57–59 (Aerotec) já estavam aplicadas (v971)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
