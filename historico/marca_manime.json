@@ -1,0 +1,115 @@
+{
+ "marca": "Manime",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "I": "A Manime é uma pequena marca francesa de relógios criada em 2020 pelo designer Édouard Paris, um francês que vive fora do país, em torno da ideia de amizade; o logotipo é uma rosa dentro de um hexágono. No começo, a marca teve outro nome, trocado depois de uma notificação por marca registrada; o nome antigo ficou só no fundo das primeiras peças.\n\nO primeiro modelo foi o La F., lançado em pré-venda em setembro de 2022: caixa almofadada de 40 mm, Miyota 9039 e quatro mostradores com nomes de lugares (Normandie, Montreal, Paris e Cap Ferret). Em setembro de 2023 veio no Kickstarter o La Fidèle, esportivo de bracelete integrado com 38 mm, 200 m e Miyota 9015, em quatro cores e uma versão militar, a Dirty Dozen. Em junho de 2026 a marca lançou no Kickstarter o La Méridienne, um GMT verdadeiro com Miyota 9075 sobre a caixa do La Fidèle, em cinco mostradores."
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.manime-watches.com/blogs/infos/the-story-behind-the-storytelling-episode-1-how-it-started",
+   "https://wornandwound.com/review/hands-on-the-manime-la-fidele/",
+   "https://thecalibratedwrist.com/2024/07/30/manime-la-fidele/",
+   "https://timeandtidewatches.com/?p=98856",
+   "https://timeandtidewatches.com/manime-la-meridienne-micro-mondays/",
+   "https://www.manime-watches.com/pages/episode-4"
+  ]
+ },
+ "observacoes": "Relógios (v970): 14 linhas, todas com foto do site oficial (página 'Our models' e fichas de produto, abertas pelo ajudante web-fetch; a home direta deu PROVENANCE_REQUIRED): La F. (4 cores, aposentado), La Fidèle (4 cores + Dirty Dozen militar) e La Méridienne GMT (5 cores). Corrigido I (antes: 'informação pública confiável escassa… [⚠️ verificar]') com fundador, ano e modelos: blog oficial (Episode 1 e 4), Worn & Wound e The Calibrated Wrist 2024 (fundada em 2020 por Édouard Paris), Time+Tide (La F. 2022; La Méridienne 2026). A Mainspring fala em 6 versões do La Méridienne; o site oficial mostra 5. Cores do La Fidèle variam entre as fontes (W&W: cinza, verde, cobre, salmão); usados os nomes do site oficial.",
+ "fontes": [
+  {
+   "url": "https://wornandwound.com/review/hands-on-the-manime-la-fidele/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/pages/manime",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2022/09/28/off-the-cuff-manime-la-f/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/manime-la-meridienne-micro-mondays/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=98856",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.manime-watches.com/pages/our-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/products/la-fidele",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/products/la-f",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/products/la-meridienne",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/blogs/infos/the-story-behind-the-storytelling-episode-1-how-it-started",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mainspring.watch/review/manime-la-meridienne-gmt-miyota-9075-french-brand-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.backerkit.com/projects/manime/manime-an-elegant-true-gmt-watch-for-gentlemen-travelers",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2024/04/manime-la-fidele.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2024/07/30/manime-la-fidele/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/manime-la-fidele-micro-mondays/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/pages/in-the-press",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.manime-watches.com/pages/episode-4",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
