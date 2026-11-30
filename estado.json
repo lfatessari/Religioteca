@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1280,
-  "ultima_versao": 982,
+  "proxima_linha_marcas": 1281,
+  "ultima_versao": 983,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18297,6 +18297,45 @@
       },
       "modelos_novos": 0,
       "obs": "Pedido do usuário: nova busca para conferir metadados e procurar mais modelos. Site oficial marcolangwatches.com abriu por links de busca. Nenhum modelo novo. Peças históricas da Marcks & Co. não gravadas (pergunta ao usuário). Script em historico/revisoes/revisao_982.py."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 983,
+      "tipo": "passada_unica",
+      "marcas": [
+        "MARC & SONS"
+      ],
+      "linha_marcas": [
+        1281
+      ],
+      "linhas": "142330-142404",
+      "relogios": {
+        "MARC & SONS": 75
+      },
+      "fontes": {
+        "MARC & SONS": 81
+      },
+      "passadas": {
+        "1": [
+          34,
+          46
+        ],
+        "2": [
+          36,
+          31
+        ],
+        "3": [
+          11,
+          0
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "lacunas": {
+        "MARC & SONS": []
+      },
+      "obs": "Home oficial PROVENANCE_REQUIRED; fichas e coleções oficiais abertas pelo ajudante web-fetch com links de busca. Firecrawl sem créditos. Sem pendências de posts (Aerowatch já aplicada na v980)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18405,33 +18444,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T10:43:48Z",
-  "ultimo_sinal": "2026-11-30T11:01:16Z",
-  "em_andamento": {
-    "marcas": [
-      "MARC & SONS"
-    ],
-    "linha_marcas": 1281,
-    "grande": true,
-    "relogios": "historico/parcial_marcandsons_relogios.txt",
-    "fontes": "historico/parcial_marcandsons_fontes.txt",
-    "notas": "historico/notas_marcandsons.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "vermelho": true,
-    "obs": "pesquisa terminada (81 fontes, 75 relógios); gravando v983 com historico/dados_marcandsons.txt e marca_marcandsons.json"
-  }
+  "adiadas_obs": {}
 }
