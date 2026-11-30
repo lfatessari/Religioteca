@@ -1,0 +1,798 @@
+{
+ "marca": "Mathey-Tissot",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Pesquisa dos relógios em 30/11/2026 (v996): 693 relógios. Marca pintada de vermelho: o site oficial matheytissot.com diz ter 847 produtos (573 masculinos e 384 femininos), mas a paginação só abriu nas páginas que o buscador indexou; ficaram de fora parte das coleções City Leather/Metal, Mathy II/III, Mathy Sunray, Urban Auto/Chrono/Leather, Mondo, Monsoon Square/Day-Date, Zeus Open Heart, Mathy Vintage Jumbo e as linhas vintage (centenas de referências antigas sem nome). C corrigido de 'Vale de Joux' para 'Les Ponts-de-Martel' (cidade de fundação, cantão de Neuchâtel, em 1886, por Edmond Mathey-Tissot): Wikipedia, Time+Tide, Europa Star e Worn & Wound. Ainda a verificar: a Wikipedia diz que a sede atual fica em Fribourg/Genebra (E. Mathey-Tissot & Co. SA, Boulevard de Pérolles, Fribourg); a Time+Tide (nov/2023) diz que Alberto Frigerio é CEO desde 1994 e dono desde 2013. J cita 'Rolly', que não aparece no catálogo atual do site oficial nem nas fontes abertas.",
+ "correcoes": {
+  "C": "Les Ponts-de-Martel"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://en.wikipedia.org/wiki/Mathey-Tissot",
+   "https://timeandtidewatches.com/mathey-tissot-in-depth/",
+   "https://www.europastar.com/swisstime/1004097125-mathey-tissot-edmond-am-1886-calibre-98.html",
+   "https://wornandwound.com/hemel-taps-into-mathey-tissots-deep-history-in-watchmaking-with-the-type-20-chronograph/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://delraywatch.com/mathey-tissot/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.classicwatch.com/mathey-tissot-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/mathey-tissot-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/mathey-tissot-in-depth/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mathey-Tissot",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/mathey-tissot/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/vintage-mathey-tissot-watches",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://everywatch.com/mathey-tissot/watch-32074290",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/collections/all",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-ii",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iii",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://matheytissot.com/collections/artemis",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://matheytissot.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/collections/1968",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/collections/allure",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/collections/ares-chrono",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://matheytissot.com/collections/bella",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/bolton-ii",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/city-automatic",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/city-leather",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://matheytissot.com/collections/city-metal",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://matheytissot.com/collections/city-no-date",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://matheytissot.com/collections/cyclope",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-auto-3d",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-handcrafted",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-automatic-havana",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-chrono-auto",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-leather",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-metal",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-meteorite",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/collections/edmond-moon",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://matheytissot.com/collections/electra",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/evasion-open-heart",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://matheytissot.com/collections/evasion-automatic",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://matheytissot.com/collections/evasion-chrono",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://matheytissot.com/collections/evasion",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://matheytissot.com/collections/gemina",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/gmt-automatic",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://matheytissot.com/collections/gmt",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/heritage",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://matheytissot.com/collections/infinity",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/lagoon",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://matheytissot.com/collections/lolly",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/martin",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i-jumbo-chrono",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i-jumbo",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i-open-heart",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i-automatic",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-i-day-date",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iii-automatic",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iii-34mm",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iii-mop",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iii-roman",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-iv-1",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-ceramic",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-chess",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/type-21-flyback",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/type-xx-homage",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/monsoon",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=5",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=2",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=3",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=6",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=7",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=9",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=23",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/womens-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://matheytissot.com/collections/womens-watches?page=3",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://matheytissot.com/collections/womens-watches?page=5",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=19",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://matheytissot.com/collections/mergulhador",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://matheytissot.com/collections/mergulhador-gmt",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://matheytissot.com/collections/nicole",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/renaissance",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/odyssey",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://matheytissot.com/collections/milly",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/zeus-chrono-auto",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://matheytissot.com/collections/zeus-chrono",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://matheytissot.com/collections/zeus-skeleton",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://matheytissot.com/collections/urban-metal",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://matheytissot.com/collections/type-22",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://matheytissot.com/collections/mathy-orient",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/collections/home-page-selection-of-the-month?page=3",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://matheytissot.com/collections/mens-watches?page=1&phcursor=eyJhbGciOiJIUzI1NiJ9.eyJzayI6InByb2R1Y3RfbGluZV9pdGVtc19jb3VudCIsInN2IjozLCJkIjoiYiIsInVpZCI6Mzg3MzQxMDIyMzMzOTEsImwiOjIwLCJvIjowLCJyIjoiQ0RQIn0.J2rBwY2fYegaJYR7i1qayp_JzsCgezgmgNZ_XP0b5UU",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-massena-lab-x-mathey-tissot-type-xx-flyback-chronograph-tribute-chronograph-specs-price",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-mathey-tissot-x-massena-lab-mergulhador-skin-diver-specs-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/hemel-taps-into-mathey-tissots-deep-history-in-watchmaking-with-the-type-20-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/mathey-tissot-the-return-of-the-type-xx-30985.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/mathey-tissot-its-time-to-get-colourful-at-mathey-tissot-32027.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096846-mathey-tissot-le-blanc.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004097125-mathey-tissot-edmond-am-1886-calibre-98.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/1886",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/the-mathey-tissot-x-hemel-type-xx-collaboration-chronograph-with-black-dial-hf31mtc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.belmontwatches.com/products/mathey-tissot-x-massena-lab-mergulhador-skin-diver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/mathey-tissot/type-xx/type-xx-mtml-t-xx",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beyondthedial.com/post/hands-on-review-hemel-x-mathy-tissot-typexx-pilots-chronograph/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mergulhador",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/mathey-tissot/CH080216/141",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/matheytissot-x-massena-lab/207914",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/matheytissot/CH080016/20",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/mathey-tissot/115911",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/matheytissot/97673",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/introducing-the-mathey-tissot-x-massena-lab-type-xx-flyback-and-tribute-chronographs/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catawiki.com/en/l/94715346-mathey-tissot-automatic-mergulhador-mrg2-no-reserve-price-men-2025",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tjc.co.uk/mathey-tissot-mathey-vintage-quartz-ronda-505-movt-10atm-wr-blue-and-red-dial-mens-watch-with-a-brown-leather-strap-8365114.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/mathey-tissot-watch-artemis-34-mm-wristwatches-65606330",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-jumbo-ii-h977anr",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-chrono-ii-h938chan",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-chrono-ii-h938char",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-sunray-8",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-sunray-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mondo-auto-h711atas",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mondo-auto-h711atpi",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mondo-auto-h711atan",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://matheytissot.com/products/miss-d538plbu",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/miss-d538pli-copy",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/miss-h538plm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/molly",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/miss-d538pli",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/urban-moon-h411alpev",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/urban-moon-h411lavm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/urban-h411abu",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/urban-d411am",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chatng",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chatno",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chtlg",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/copy-of-type-21-chrono-automatic-h1821chtlg",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chtlgo",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chatlng",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-chrono-automatic-h1821chatlno",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/type-21-titanium-h1821cht1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-quartz-42-mm-h901alr",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-42mm-h901atbn",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-42mm-h901atbu",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-42mm-h901bznb",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-42mm-h901atrn-copy",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-42mm-h901atpn",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-40mm-h900atlv",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-40mm-h900atbu",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-vintage-automatic-40mm-h900atln",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/monsoon-dual-time-h7917dtrlm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/monsoon-dual-time-h7917dtaln",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/monsoon-dual-time-h7917dtalbu",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/monsoon-roman-h7916abr",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/zeus-h118sk",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/zeus-h118bbu",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/zeus-automatic-h118atv",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/city-metal-38-mm-h611251mbr",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/city-metal-42-mm-hb611251mabr",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/city-metal-42-mm-hb611251mbn",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-rainbow-3",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-rainbow-2",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://matheytissot.com/products/mathy-rainbow-5",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
