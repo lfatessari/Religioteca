@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1271,
-  "ultima_versao": 974,
+  "proxima_linha_marcas": 1273,
+  "ultima_versao": 975,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18026,6 +18026,44 @@
         ]
       },
       "obs": "site oficial direto pediu permissão; Firecrawl sem créditos; Marburger e Marc & Darnò ficam para a próxima (marca grande sozinha)"
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 975,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marc & Darnò"
+      ],
+      "linha_marcas": [
+        1273
+      ],
+      "linhas": "141914-141919",
+      "relogios": {
+        "Marc & Darnò": 6
+      },
+      "fontes": {
+        "Marc & Darnò": 17
+      },
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "adiadas": [
+        "Marburger"
+      ],
+      "correcoes": {
+        "Marc & Darnò": [
+          "D",
+          "I",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Marc & Darnò": [
+          "K"
+        ],
+        "Marburger": []
+      },
+      "obs": "Marc Ecko (1274) tratada como grande, fica sozinha na próxima. Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências 57–59 (Aerotec) já aplicadas (v971)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18134,22 +18172,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T04:43:38Z",
-  "ultimo_sinal": "2026-11-30T04:44:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Marc & Darnò"
-    ],
-    "linha_marcas": 1273,
-    "grande": false,
-    "relogios": "historico/parcial_Marc_Darno_relogios.txt",
-    "fontes": "historico/parcial_Marc_Darno_fontes.txt",
-    "notas": "historico/notas_Marc_Darno.md",
-    "secoes_feitas": [
-      "1"
-    ],
-    "passada": 1,
-    "obs": "Marburger: nenhuma fonte (vai para ADIADAS). Marc Ecko: grande, fica para a próxima, sozinha."
-  }
+  "adiadas_obs": {}
 }
