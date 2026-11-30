@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1278,
-  "ultima_versao": 979,
+  "proxima_linha_marcas": 1298,
+  "ultima_versao": 993,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18214,6 +18214,375 @@
         "MARCH LA.B": []
       },
       "obs": "marchlab.com (coluna G) PROVENANCE_REQUIRED; site oficial real march-lab.com abriu (páginas vindas de busca) pelo ajudante web-fetch. Firecrawl não testado (não foi preciso). Pendências 57–59 (Aerotec) já aplicadas (v971); ferramenta Projects indisponível."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 980,
+      "tipo": "posts",
+      "marcas": [
+        "Aerowatch"
+      ],
+      "itens": [
+        60,
+        61,
+        62
+      ],
+      "colunas": [
+        "H",
+        "D",
+        "I",
+        "M"
+      ],
+      "obs": "Pendências do post da Aerowatch (instagram.com/p/DgXDYccFneR) aplicadas pelo prompt da tarefa agendada; ferramenta Projects indisponível."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 981,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marcks & Co.",
+        "Marco Lang"
+      ],
+      "linha_marcas": [
+        1279,
+        1280
+      ],
+      "linhas": "142323-142329",
+      "relogios": {
+        "Marcks & Co.": 3,
+        "Marco Lang": 4
+      },
+      "fontes": {
+        "Marcks & Co.": 11,
+        "Marco Lang": 23
+      },
+      "vermelho": false,
+      "grande": false,
+      "catalogo_fechado": {
+        "Marcks & Co.": [
+          "microbrandatlas.com",
+          "metro-ruddy.vercel.app"
+        ]
+      },
+      "site_bloqueado": true,
+      "correcoes": {
+        "Marco Lang": [
+          "G",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Marcks & Co.": [],
+        "Marco Lang": []
+      },
+      "obs": "Homes oficiais PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch. Firecrawl sem créditos. MARC & SONS (1281) dimensionada grande (dezenas de referências MSD-, loja timeshop4you com várias páginas): fica sozinha na próxima. Pendências 60–62 (Aerowatch) aplicadas na v980."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 982,
+      "tipo": "revisao_pedido_usuario",
+      "marcas": [
+        "Marcks & Co.",
+        "Marco Lang"
+      ],
+      "mudancas": {
+        "Marco Lang": [
+          "I",
+          "M",
+          "Relógios: fotos oficiais dos 3 Zweigesicht-1, E da platina, Seven Spheres renomeado (edição de 18) com foto e E novos"
+        ],
+        "Marcks & Co.": [
+          "M"
+        ]
+      },
+      "modelos_novos": 0,
+      "obs": "Pedido do usuário: nova busca para conferir metadados e procurar mais modelos. Site oficial marcolangwatches.com abriu por links de busca. Nenhum modelo novo. Peças históricas da Marcks & Co. não gravadas (pergunta ao usuário). Script em historico/revisoes/revisao_982.py."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 983,
+      "tipo": "passada_unica",
+      "marcas": [
+        "MARC & SONS"
+      ],
+      "linha_marcas": [
+        1281
+      ],
+      "linhas": "142330-142404",
+      "relogios": {
+        "MARC & SONS": 75
+      },
+      "fontes": {
+        "MARC & SONS": 81
+      },
+      "passadas": {
+        "1": [
+          34,
+          46
+        ],
+        "2": [
+          36,
+          31
+        ],
+        "3": [
+          11,
+          0
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "lacunas": {
+        "MARC & SONS": []
+      },
+      "obs": "Home oficial PROVENANCE_REQUIRED; fichas e coleções oficiais abertas pelo ajudante web-fetch com links de busca. Firecrawl sem créditos. Sem pendências de posts (Aerowatch já aplicada na v980)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 984,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marcu Genève"
+      ],
+      "linha_marcas": [
+        1282
+      ],
+      "linhas": "142405-142407",
+      "relogios": {
+        "Marcu Genève": 3
+      },
+      "fontes": {
+        "Marcu Genève": 10
+      },
+      "vermelho": false,
+      "grande": false,
+      "catalogo_fechado": {
+        "Marcu Genève": [
+          "europastar.com",
+          "independentwatchmaking.com"
+        ]
+      },
+      "site_bloqueado": "parcial",
+      "correcoes": {
+        "Marcu Genève": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "Marcu Genève": []
+      },
+      "obs": "Home oficial PROVENANCE_REQUIRED; páginas internas oficiais abertas pelo ajudante web-fetch. Firecrawl sem créditos. Margi (1283) dimensionada grande: fica sozinha na próxima (Marin Instruments depois). Sem pendências de posts novas (Aerowatch já aplicada na v980)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 985,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marin Instruments",
+        "Mark Carson"
+      ],
+      "linha_marcas": [
+        1284,
+        1285
+      ],
+      "linhas": "142408-142421",
+      "relogios": {
+        "Marin Instruments": 2,
+        "Mark Carson": 12
+      },
+      "fontes": {
+        "Marin Instruments": 16,
+        "Mark Carson": 18
+      },
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": "parcial",
+      "lacunas": {
+        "Marin Instruments": [],
+        "Mark Carson": []
+      },
+      "adiadas": [
+        "Margi"
+      ],
+      "obs": "Margi (1283) adiada: só anúncios de usados, margi.it PROVENANCE_REQUIRED, Firecrawl sem créditos. Sites oficiais de Marin e Mark Carson também PROVENANCE_REQUIRED; tudo por fontes de fora via ajudante web-fetch. Sem pendências de posts novas (Aerowatch já aplicada)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 986,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mark Time Watches",
+        "Markwell",
+        "Marlin Diving Watches"
+      ],
+      "linha_marcas": [
+        1286,
+        1287,
+        1288
+      ],
+      "linhas": "142422-142476",
+      "relogios": {
+        "Mark Time Watches": 29,
+        "Markwell": 14,
+        "Marlin Diving Watches": 12
+      },
+      "fontes": {
+        "Mark Time Watches": 16,
+        "Markwell": 15,
+        "Marlin Diving Watches": 15
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Markwell": [
+          "H"
+        ]
+      },
+      "lacunas": {
+        "Mark Time Watches": []
+      },
+      "obs": "Homes oficiais PROVENANCE_REQUIRED no WebFetch; Firecrawl tinha créditos no início (~80 créditos usados) e acabou no meio; resto pelo ajudante web-fetch. Aerowatch (itens 60-62) já aplicada antes (v980)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 987,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marloe"
+      ],
+      "linha_marcas": [
+        1289
+      ],
+      "linhas": "142477-142579",
+      "relogios": {
+        "Marloe": 103
+      },
+      "fontes": {
+        "Marloe": 94
+      },
+      "grande": true,
+      "vermelho": false,
+      "correcoes": {
+        "Marloe": {
+          "H": "@marloewatchcompany -> @marloewatchco"
+        }
+      },
+      "obs": "Marloe tratada como grande e feita sozinha; Marnaut e Martenero ficam para a próxima (notas em historico/notas_marnaut.md e notas_martenero.md). Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; home oficial com PROVENANCE_REQUIRED."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 988,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marnaut",
+        "Martenero",
+        "Martin Braun"
+      ],
+      "linha_marcas": [
+        1290,
+        1291,
+        1292
+      ],
+      "linhas": "142580-142641",
+      "relogios": {
+        "Marnaut": 10,
+        "Martenero": 22,
+        "Martin Braun": 30
+      },
+      "fontes": {
+        "Marnaut": 23,
+        "Martenero": 32,
+        "Martin Braun": 36
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Marnaut": {
+          "B": "Eslovênia -> Croácia"
+        }
+      },
+      "lacunas": {
+        "Martenero": [],
+        "Martin Braun": []
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; sites oficiais não reabertos (PROVENANCE_REQUIRED na execução anterior). Aerowatch (itens 60-62) já estava aplicada."
+    },
+    {
+      "versao": 989,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marvin"
+      ],
+      "linhas_relogios": "142642-142750",
+      "relogios": 109,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 146,
+      "obs": "MAS e Masahiro Kikuno ficam para a próxima execução (Marvin grande, sozinha)"
+    },
+    {
+      "versao": 990,
+      "data": "2026-11-30",
+      "tipo": "posts",
+      "marcas": [
+        "Aesop"
+      ],
+      "itens": "63-66",
+      "obs": "H '-', D, I (post), foto do Triple Tourbillon - 7103"
+    },
+    {
+      "versao": 991,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MAS": 17,
+        "Masahiro Kikuno": 14
+      },
+      "fontes": {
+        "MAS": 21,
+        "Masahiro Kikuno": 21
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "obs": "Maserati (grande) fica para a próxima; Firecrawl sem créditos; sites oficiais diretos pediram permissão"
+    },
+    {
+      "versao": 992,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maserati"
+      ],
+      "linhas_relogios": "142782-143203",
+      "relogios": 422,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 91,
+      "fontes_passada2": 42,
+      "so_dados": 0,
+      "obs": "Maserati grande, sozinha; 267 relógios com link da página da loja no lugar da foto; Firecrawl sem créditos; pendências da Aesop já estavam na v990"
+    },
+    {
+      "versao": 993,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Massena Lab"
+      ],
+      "relogios": 50,
+      "vermelho": true,
+      "fontes": 100,
+      "site_bloqueado": true,
+      "adiadas": [
+        "Mason Watch Collection"
+      ],
+      "lote_dados": [
+        "Mason Watch Collection"
+      ],
+      "obs": "MAT deixada para a próxima execução (possivelmente grande; site oficial bloqueado e Firecrawl sem créditos)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

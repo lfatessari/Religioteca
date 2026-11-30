@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1296,
-  "ultima_versao": 992,
+  "proxima_linha_marcas": 1298,
+  "ultima_versao": 993,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18564,6 +18564,25 @@
       "fontes_passada2": 42,
       "so_dados": 0,
       "obs": "Maserati grande, sozinha; 267 relógios com link da página da loja no lugar da foto; Firecrawl sem créditos; pendências da Aesop já estavam na v990"
+    },
+    {
+      "versao": 993,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Massena Lab"
+      ],
+      "relogios": 50,
+      "vermelho": true,
+      "fontes": 100,
+      "site_bloqueado": true,
+      "adiadas": [
+        "Mason Watch Collection"
+      ],
+      "lote_dados": [
+        "Mason Watch Collection"
+      ],
+      "obs": "MAT deixada para a próxima execução (possivelmente grande; site oficial bloqueado e Firecrawl sem créditos)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18672,23 +18691,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T19:43:14Z",
-  "ultimo_sinal": "2026-11-30T19:57:55Z",
-  "em_andamento": {
-    "marcas": [
-      "Massena Lab"
-    ],
-    "linha_marcas": 1297,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída, 2ª passada feita",
-      "pronto para gravar"
-    ],
-    "passada": 2,
-    "obs": "Mason Watch Collection → ADIADAS; MAT fica para a próxima (possivelmente grande, site oficial bloqueado). Massena pronto: historico/dados_Massena_Lab.txt e marca_Massena_Lab.json"
-  }
+  "adiadas_obs": {}
 }
