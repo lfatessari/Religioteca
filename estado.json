@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1280,
-  "ultima_versao": 981,
+  "ultima_versao": 982,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18276,6 +18276,27 @@
         "Marco Lang": []
       },
       "obs": "Homes oficiais PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch. Firecrawl sem créditos. MARC & SONS (1281) dimensionada grande (dezenas de referências MSD-, loja timeshop4you com várias páginas): fica sozinha na próxima. Pendências 60–62 (Aerowatch) aplicadas na v980."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 982,
+      "tipo": "revisao_pedido_usuario",
+      "marcas": [
+        "Marcks & Co.",
+        "Marco Lang"
+      ],
+      "mudancas": {
+        "Marco Lang": [
+          "I",
+          "M",
+          "Relógios: fotos oficiais dos 3 Zweigesicht-1, E da platina, Seven Spheres renomeado (edição de 18) com foto e E novos"
+        ],
+        "Marcks & Co.": [
+          "M"
+        ]
+      },
+      "modelos_novos": 0,
+      "obs": "Pedido do usuário: nova busca para conferir metadados e procurar mais modelos. Site oficial marcolangwatches.com abriu por links de busca. Nenhum modelo novo. Peças históricas da Marcks & Co. não gravadas (pergunta ao usuário). Script em historico/revisoes/revisao_982.py."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18384,17 +18405,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T10:15:19Z",
-  "ultimo_sinal": "2026-11-30T10:15:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Marcks & Co.",
-      "Marco Lang"
-    ],
-    "linha_marcas": 1279,
-    "grande": false,
-    "tipo": "revisao_pedido_usuario",
-    "obs": "Pedido do usuário em 30/11/2026: nova busca para conferir metadados (aba Marcas e características) e procurar mais modelos de Marcks & Co. e Marco Lang. Arquivos em historico/ (dados_/marca_/notas_ marcks e marcolang)."
-  }
+  "adiadas_obs": {}
 }
