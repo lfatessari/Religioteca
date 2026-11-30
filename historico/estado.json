@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1298,
-  "ultima_versao": 993,
+  "proxima_linha_marcas": 1299,
+  "ultima_versao": 994,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18583,6 +18583,23 @@
         "Mason Watch Collection"
       ],
       "obs": "MAT deixada para a próxima execução (possivelmente grande; site oficial bloqueado e Firecrawl sem créditos)"
+    },
+    {
+      "versao": 994,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "MAT"
+      ],
+      "linhas_relogios": "143254-143313",
+      "relogios": 60,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 115,
+      "fontes_passada2": 15,
+      "so_dados": 0,
+      "obs": "MAT grande, sozinha; site oficial (matwatches.com/merairterre.com) bloqueado e Firecrawl sem créditos; I corrigida com parágrafo de fatos conferidos; pendências da Aesop já estavam na v990"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
