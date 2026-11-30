@@ -1,0 +1,4 @@
+Rodada 1 (30/11 ~15:50 UTC): ajudantes web-fetch abriram 14 fontes Marnaut, 15 Martenero (2 iguais = 14), 14 Martin Braun. Detalhes no relatório dos ajudantes (copiados abaixo resumidos).
+Marnaut: Dark Surge 300 MDS300S/T/B (2018, Miyota 9015, 42mm); 2023 Edition 41mm SW200-1b; Seascape 200 (40mm, branco/preto aço, preto PVD); Safe Harbour 100C (39mm). Fundador Mario Jutronic 2018, Croácia; montagem Pforzheim; showroom Brač.
+Martenero: Ace, Founder (2014), Ascent, Marquis (2015), Edgemere (2016), Kerrison (2017), Edgemere Reserve (2018), Belgrano (2020, diver).
+Martin Braun: EOS 42/S, 42/Y, 39/011, 39/S, 39S/002; EOS Boreas 42/PB; Notos (MB261WRGC); Selene FC44-M meteorito; Astraios; Heliozentric MB153PB; Kephalos; Hyperion; La Belle CP (25); Grande Blue CP (100); Grand Prix Dakar LE; Classic II; Teutonia B LE.
