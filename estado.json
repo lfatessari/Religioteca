@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1295,
-  "ultima_versao": 991,
+  "proxima_linha_marcas": 1296,
+  "ultima_versao": 992,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18547,6 +18547,23 @@
       "vermelho": false,
       "so_dados": 0,
       "obs": "Maserati (grande) fica para a próxima; Firecrawl sem créditos; sites oficiais diretos pediram permissão"
+    },
+    {
+      "versao": 992,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maserati"
+      ],
+      "linhas_relogios": "142782-143203",
+      "relogios": 422,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 91,
+      "fontes_passada2": 42,
+      "so_dados": 0,
+      "obs": "Maserati grande, sozinha; 267 relógios com link da página da loja no lugar da foto; Firecrawl sem créditos; pendências da Aesop já estavam na v990"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18655,34 +18672,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T18:43:05Z",
-  "ultimo_sinal": "2026-11-30T19:01:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Maserati"
-    ],
-    "linha_marcas": 1296,
-    "grande": true,
-    "relogios": "historico/parcial_Maserati_relogios.txt",
-    "fontes": "historico/parcial_Maserati_fontes.txt",
-    "notas": "historico/notas_Maserati.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; gravando (dados_Maserati.txt e marca_Maserati.json em historico/)"
-  }
+  "adiadas_obs": {}
 }
