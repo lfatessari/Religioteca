@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1285,
- "ultima_versao": 985,
+ "proxima_linha_marcas": 1288,
+ "ultima_versao": 986,
  "historico": [
   {
    "data": "2026-10-16",
@@ -18405,6 +18405,43 @@
     "Margi"
    ],
    "obs": "Margi (1283) adiada: só anúncios de usados, margi.it PROVENANCE_REQUIRED, Firecrawl sem créditos. Sites oficiais de Marin e Mark Carson também PROVENANCE_REQUIRED; tudo por fontes de fora via ajudante web-fetch. Sem pendências de posts novas (Aerowatch já aplicada)."
+  },
+  {
+   "data": "2026-11-30",
+   "versao": 986,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Mark Time Watches",
+    "Markwell",
+    "Marlin Diving Watches"
+   ],
+   "linha_marcas": [
+    1286,
+    1287,
+    1288
+   ],
+   "linhas": "142422-142476",
+   "relogios": {
+    "Mark Time Watches": 29,
+    "Markwell": 14,
+    "Marlin Diving Watches": 12
+   },
+   "fontes": {
+    "Mark Time Watches": 16,
+    "Markwell": 15,
+    "Marlin Diving Watches": 15
+   },
+   "vermelho": false,
+   "grande": false,
+   "correcoes": {
+    "Markwell": [
+     "H"
+    ]
+   },
+   "lacunas": {
+    "Mark Time Watches": []
+   },
+   "obs": "Homes oficiais PROVENANCE_REQUIRED no WebFetch; Firecrawl tinha créditos no início (~80 créditos usados) e acabou no meio; resto pelo ajudante web-fetch. Aerowatch (itens 60-62) já aplicada antes (v980)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -18513,31 +18550,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-11-30T13:44:15Z",
- "ultimo_sinal": "2026-11-30T13:56:24Z",
- "em_andamento": {
-  "marcas": [
-   "Mark Time Watches",
-   "Markwell",
-   "Marlin Diving Watches"
-  ],
-  "linha_marcas": 1286,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9",
-   "10"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
