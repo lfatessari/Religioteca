@@ -18674,20 +18674,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-11-30T19:43:14Z",
-  "ultimo_sinal": "2026-11-30T19:43:39Z",
+  "ultimo_sinal": "2026-11-30T19:57:55Z",
   "em_andamento": {
     "marcas": [
-      "Mason Watch Collection",
-      "Massena Lab",
-      "MAT"
+      "Massena Lab"
     ],
     "linha_marcas": 1297,
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    "secoes_feitas": [
+      "pesquisa concluída, 2ª passada feita",
+      "pronto para gravar"
+    ],
+    "passada": 2,
+    "obs": "Mason Watch Collection → ADIADAS; MAT fica para a próxima (possivelmente grande, site oficial bloqueado). Massena pronto: historico/dados_Massena_Lab.txt e marca_Massena_Lab.json"
   }
 }
