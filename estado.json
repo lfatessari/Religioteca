@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1300,
-  "ultima_versao": 995,
+  "proxima_linha_marcas": 1301,
+  "ultima_versao": 996,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18613,6 +18613,19 @@
       "fontes": 16,
       "vermelho": false,
       "obs": "Pendências da Aesop (itens 63-66) já estavam aplicadas na v994. Mathey-Tissot tratada como grande: fica sozinha na próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 996,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Mathey-Tissot"
+      ],
+      "relogios": 693,
+      "linhas": "143319-144011",
+      "fontes": 155,
+      "vermelho": true,
+      "obs": "Mathey-Tissot grande e vermelha, sozinha; 3 passadas (108+26+21 fontes); site oficial só pelas páginas indexadas; C corrigido para Les Ponts-de-Martel; pendências da Aesop já estavam aplicadas; Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18721,32 +18734,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T22:45:42Z",
-  "ultimo_sinal": "2026-11-30T23:02:54Z",
-  "em_andamento": {
-    "marcas": [
-      "Mathey-Tissot"
-    ],
-    "linha_marcas": 1301,
-    "grande": true,
-    "relogios": "historico/parcial_Mathey-Tissot_relogios.txt",
-    "fontes": "historico/parcial_Mathey-Tissot_fontes.txt",
-    "notas": "historico/notas_Mathey-Tissot.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
