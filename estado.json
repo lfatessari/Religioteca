@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1274,
-  "ultima_versao": 976,
+  "proxima_linha_marcas": 1275,
+  "ultima_versao": 977,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18105,6 +18105,42 @@
         "Marc Ecko": []
       },
       "obs": "Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. H (Instagram) não existe. Marcello C e Marchand ficam para a próxima (marca grande sozinha). Pendências 57–59 (Aerotec) já aplicadas (v971)."
+    },
+    {
+      "data": "2026-11-30",
+      "versao": 977,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Marcello C"
+      ],
+      "linha_marcas": [
+        1275
+      ],
+      "linhas": "142053-142103",
+      "relogios": 51,
+      "fontes": 69,
+      "passadas": {
+        "1": [
+          57,
+          49
+        ],
+        "2": [
+          12,
+          3
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "correcoes": {
+        "Marcello C": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "Marcello C": []
+      },
+      "obs": "Site oficial marcelloc.de PROVENANCE_REQUIRED; Firecrawl sem créditos; EveryWatch com paywall; páginas pelo ajudante web-fetch. Marchand Watch Company e March Hare ficam para a próxima (marca grande sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18213,33 +18249,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-11-30T06:43:37Z",
-  "ultimo_sinal": "2026-11-30T06:58:33Z",
-  "em_andamento": {
-    "marcas": [
-      "Marcello C"
-    ],
-    "linha_marcas": 1275,
-    "grande": true,
-    "relogios": "historico/parcial_Marcello C_relogios.txt",
-    "fontes": "historico/parcial_Marcello C_fontes.txt",
-    "notas": "historico/notas_Marcello C.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Marcello C tratada como grande (11 linhas, refs desde 1993); site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos. Marchand e March Hare ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
