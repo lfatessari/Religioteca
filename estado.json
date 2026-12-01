@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1346,
-  "ultima_versao": 1019,
+  "proxima_linha_marcas": 1347,
+  "ultima_versao": 1020,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19100,6 +19100,20 @@
         "Michael Bittel": "só M"
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Michael Kors: 3 passadas (77+13+12 fontes); ~461 linhas com foto e ~537 só com o link da lista da loja (NY Watch Store etc.). Pendências dos posts (Aethelsohn 67–69) já estavam aplicadas (v999). Pendentes depois: 1191 (802 com modelos)."
+    },
+    {
+      "marca": "Michel Chirivi",
+      "data": "2026-12-01",
+      "linha_marcas": 1347,
+      "linhas_relogios": "147748-147750",
+      "relogios": 3,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 5,
+      "versao": 1020,
+      "tipo": "passada_unica",
+      "so_site_oficial": true,
+      "obs": "Só site oficial (marca nova, sem fontes de fora). Dados B,C,D,G,H,I,J,K preenchidos; E/F sem preço publicado. Michel Jordi (seguinte) julgada grande: fica sozinha na próxima execução; Michel Perchin depois (notas em historico/notas_MichelPerchin.md)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19208,7 +19222,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T21:43:40Z",
-  "ultimo_sinal": "2026-12-01T21:46:13Z"
+  "adiadas_obs": {}
 }

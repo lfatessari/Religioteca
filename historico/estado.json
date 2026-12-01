@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1344,
-  "ultima_versao": 1018,
+  "proxima_linha_marcas": 1347,
+  "ultima_versao": 1020,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19070,6 +19070,50 @@
         "Michael Bastian": "J"
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; os três sites oficiais deram PROVENANCE_REQUIRED; pendências Aethelsohn já aplicadas antes (v1016)"
+    },
+    {
+      "data": "2026-12-01",
+      "versao": 1019,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Michael Bittel",
+        "Michael Kors"
+      ],
+      "relogios": {
+        "Michael Kors": 1002
+      },
+      "linhas_relogios": "146746-147747",
+      "vermelho": [
+        "Michael Kors"
+      ],
+      "grande": [
+        "Michael Kors"
+      ],
+      "adiadas": [
+        "Michael Bittel"
+      ],
+      "fontes": {
+        "Michael Kors": 102
+      },
+      "lacunas": {
+        "Michael Kors": "K (logo)",
+        "Michael Bittel": "só M"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Michael Kors: 3 passadas (77+13+12 fontes); ~461 linhas com foto e ~537 só com o link da lista da loja (NY Watch Store etc.). Pendências dos posts (Aethelsohn 67–69) já estavam aplicadas (v999). Pendentes depois: 1191 (802 com modelos)."
+    },
+    {
+      "marca": "Michel Chirivi",
+      "data": "2026-12-01",
+      "linha_marcas": 1347,
+      "linhas_relogios": "147748-147750",
+      "relogios": 3,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 5,
+      "versao": 1020,
+      "tipo": "passada_unica",
+      "so_site_oficial": true,
+      "obs": "Só site oficial (marca nova, sem fontes de fora). Dados B,C,D,G,H,I,J,K preenchidos; E/F sem preço publicado. Michel Jordi (seguinte) julgada grande: fica sozinha na próxima execução; Michel Perchin depois (notas em historico/notas_MichelPerchin.md)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
