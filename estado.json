@@ -18885,5 +18885,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T06:43:41Z",
-  "ultimo_sinal": "2026-12-01T06:43:41Z"
+  "ultimo_sinal": "2026-12-01T06:44:14Z",
+  "em_andamento": {
+    "marcas": [
+      "Mb&f"
+    ],
+    "linha_marcas": 1314,
+    "grande": true,
+    "relogios": "historico/parcial_Mb&f_relogios.txt",
+    "fontes": "historico/parcial_Mb&f_fontes.txt",
+    "notas": "historico/notas_Mb&f.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "MB&F é grande: bateria só com ela (McDowell Time e McQuaide ficam para a próxima)"
+  }
 }
