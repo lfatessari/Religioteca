@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1304,
-  "ultima_versao": 998,
+  "ultima_versao": 999,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18657,6 +18657,15 @@
       "vermelho": true,
       "so_dados": 0,
       "obs": "Mauboussin grande e vermelha, sozinha; 3 passadas (113+12+11 fontes); mauboussin.com com PROVENANCE_REQUIRED, loja mauboussin.fr só texto (muitas fotos = link da página); EveryWatch fechado; Firecrawl sem créditos; pendências da Aesop já estavam aplicadas; L preenchida (parcial), M com observações."
+    },
+    {
+      "versao": 999,
+      "data": "2026-12-01",
+      "tipo": "posts",
+      "marcas": [
+        "Aethelsohn"
+      ],
+      "obs": "itens 67-69 do documento de pendências: D, I (3 parágrafos), M; fotos de 'Terra – Tessera Aurora' e 'Solaris – Lake Blue' na aba Relógios"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18767,5 +18776,5 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T01:43:09Z",
-  "ultimo_sinal": "2026-12-01T01:43:09Z"
+  "ultimo_sinal": "2026-12-01T01:51:11Z"
 }
