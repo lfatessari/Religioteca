@@ -19054,7 +19054,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T15:43:56Z",
-  "ultimo_sinal": "2026-12-01T15:44:28Z",
+  "ultimo_sinal": "2026-12-01T15:54:31Z",
   "em_andamento": {
     "marcas": [
       "Merci Instruments",
@@ -19066,7 +19066,18 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "4",
+      "5",
+      "9",
+      "10",
+      "10b"
+    ],
+    "passada": 1,
+    "obs": "Merci pronta (27 relógios, gravando v1014); Mercure e Mercury adiadas"
   }
 }
