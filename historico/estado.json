@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1324,
-  "ultima_versao": 1011,
+  "proxima_linha_marcas": 1331,
+  "ultima_versao": 1014,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18907,6 +18907,64 @@
       "grande": false,
       "fontes": 91,
       "obs": "Memorigin (1325) dimensionada como grande: fica sozinha na próxima execução; Memphis Belle depois. Firecrawl sem créditos; páginas pelo ajudante web-fetch; products.json oficial PROVENANCE_REQUIRED. Passadas: 77/14 fontes. I corrigida (Portsea não é mergulhador)."
+    },
+    {
+      "versao": 1012,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Memorigin"
+      ],
+      "linha": 1325,
+      "relogios": 403,
+      "linhas_relogios": "146112-146514",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 48,
+      "obs": "Marca grande sozinha; Memphis Belle e Méraud ficam para a próxima. Catálogo oficial pelo sitemap (370 páginas) + loja memorigin.store (products.json, 265 produtos) pelo Firecrawl, que esgotou os créditos diários no meio; fontes de fora pelo ajudante web-fetch. J corrigida (Star Trek não existe). Pendências dos posts 67–69 (Aethelsohn) já estavam aplicadas."
+    },
+    {
+      "versao": 1013,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Méraud",
+        "Mercer"
+      ],
+      "linha": 1328,
+      "relogios": 40,
+      "linhas_relogios": "146515-146554",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Méraud": 30,
+        "Mercer": 59
+      },
+      "adiadas": [
+        "Memphis Belle"
+      ],
+      "obs": "Memphis Belle (1326) adiada: site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos, Jura/Whamond com coleções em JS. Méraud: G e J corrigidos. Mercer: C, D e J corrigidos, K do blog Oceanic Time. Todas as páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1014,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Merci Instruments"
+      ],
+      "linha": 1329,
+      "relogios": 27,
+      "linhas_relogios": "146555-146581",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Merci Instruments": 53
+      },
+      "adiadas": [
+        "Mercure",
+        "Mercury"
+      ],
+      "obs": "Merci: I corrigida (2017 e LMM-H01 2020). Mercure e Mercury adiadas (sem fonte da marca / homônimas; Catawiki não abre, Firecrawl sem créditos). Páginas pelo ajudante web-fetch. Pendências 67–69 (Aethelsohn) já estavam aplicadas (v999)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

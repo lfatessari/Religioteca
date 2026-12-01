@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1328,
-  "ultima_versao": 1013,
+  "proxima_linha_marcas": 1331,
+  "ultima_versao": 1014,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18944,6 +18944,27 @@
         "Memphis Belle"
       ],
       "obs": "Memphis Belle (1326) adiada: site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos, Jura/Whamond com coleções em JS. Méraud: G e J corrigidos. Mercer: C, D e J corrigidos, K do blog Oceanic Time. Todas as páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1014,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Merci Instruments"
+      ],
+      "linha": 1329,
+      "relogios": 27,
+      "linhas_relogios": "146555-146581",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Merci Instruments": 53
+      },
+      "adiadas": [
+        "Mercure",
+        "Mercury"
+      ],
+      "obs": "Merci: I corrigida (2017 e LMM-H01 2020). Mercure e Mercury adiadas (sem fonte da marca / homônimas; Catawiki não abre, Firecrawl sem créditos). Páginas pelo ajudante web-fetch. Pendências 67–69 (Aethelsohn) já estavam aplicadas (v999)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19052,32 +19073,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T15:43:56Z",
-  "ultimo_sinal": "2026-12-01T15:54:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Merci Instruments",
-      "Mercure",
-      "Mercury"
-    ],
-    "linha_marcas": 1329,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Merci pronta (27 relógios, gravando v1014); Mercure e Mercury adiadas"
-  }
+  "adiadas_obs": {}
 }
