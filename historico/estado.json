@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1309,
-  "ultima_versao": 1002,
+  "proxima_linha_marcas": 1317,
+  "ultima_versao": 1006,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18729,6 +18729,90 @@
       "vermelho": false,
       "catalogo_fechado": false,
       "obs": "Maven (1310) é grande (136 produtos em all-watches): fica sozinha na próxima execução; Max Twelve depois. Site oficial mauronmusy.com deu PROVENANCE_REQUIRED; Firecrawl sem créditos. D corrigido (nOw -> nO-Ring)."
+    },
+    {
+      "versao": 1003,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maven"
+      ],
+      "linhas_marcas": [
+        1310
+      ],
+      "relogios": 167,
+      "linhas_relogios": "144898-145064",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 67,
+      "obs": "J corrigido; Firecrawl sem créditos; site oficial direto deu PROVENANCE_REQUIRED, páginas abertas via resultados de busca/navegação"
+    },
+    {
+      "versao": 1004,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Max Twelve",
+        "Maystone",
+        "Mazzucato"
+      ],
+      "linhas_marcas": [
+        1311,
+        1312,
+        1313
+      ],
+      "relogios": {
+        "Max Twelve": 10,
+        "Maystone": 9,
+        "Mazzucato": 41
+      },
+      "linhas_relogios": "145065-145124",
+      "fontes": {
+        "Max Twelve": 18,
+        "Maystone": 21,
+        "Mazzucato": 23
+      },
+      "vermelho": false,
+      "grande": false,
+      "obs": "Sites oficiais direto deram PROVENANCE_REQUIRED; abertos pelos resultados de busca via ajudante web-fetch. Firecrawl sem créditos. Maystone: C preenchida (Tewkesbury); D e J corrigidos pelo site oficial."
+    },
+    {
+      "versao": 1005,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mb&f"
+      ],
+      "linhas_marcas": [
+        1314
+      ],
+      "relogios": 228,
+      "linhas_relogios": "145125-145352",
+      "fontes": 78,
+      "vermelho": false,
+      "grande": true,
+      "obs": "Marca grande sozinha (McDowell Time e McQuaide Watches ficam para a próxima). Base WatchBase (179 refs) + 49 edições 2023-2026 e M.A.D.Editions. 165 linhas com link da ficha WatchBase na coluna C (sem foto aberta). Site oficial direto deu PROVENANCE_REQUIRED; Firecrawl sem créditos. Pendências 67-69 (Aethelsohn) já estavam aplicadas na v999."
+    },
+    {
+      "versao": 1006,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "McDowell Time",
+        "McQuaide Watches",
+        "MCT"
+      ],
+      "linhas_marcas": [
+        1315,
+        1316,
+        1317
+      ],
+      "relogios": 81,
+      "linhas_relogios": "145353-145433",
+      "fontes": 82,
+      "vermelho": false,
+      "grande": false,
+      "obs": "McDowell 27 (loja oficial completa + Sonoma do Kickstarter), McQuaide 14 (loja oficial completa), MCT 40 (10 coleções oficiais + Exceptional Pieces + peças únicas da imprensa). Nenhuma célula vazia nas três (sem lote de dados). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch. L da MCT: parcial (exceptional-pieces, Main de Maitre e S200 Star não abriram). Pendências 67-69 (Aethelsohn) já aplicadas na v999."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
