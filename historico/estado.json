@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1347,
-  "ultima_versao": 1020,
+  "proxima_linha_marcas": 1348,
+  "ultima_versao": 1021,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19114,6 +19114,25 @@
       "tipo": "passada_unica",
       "so_site_oficial": true,
       "obs": "Só site oficial (marca nova, sem fontes de fora). Dados B,C,D,G,H,I,J,K preenchidos; E/F sem preço publicado. Michel Jordi (seguinte) julgada grande: fica sozinha na próxima execução; Michel Perchin depois (notas em historico/notas_MichelPerchin.md)."
+    },
+    {
+      "versao": 1021,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Michel Jordi"
+      ],
+      "linha_marcas": 1348,
+      "relogios": 55,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 82,
+      "passadas": {
+        "1": 68,
+        "2": 14
+      },
+      "site_bloqueado": false,
+      "lote": "historico/passada_unica/lote_1021.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

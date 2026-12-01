@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1347,
-  "ultima_versao": 1020,
+  "proxima_linha_marcas": 1348,
+  "ultima_versao": 1021,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19114,6 +19114,25 @@
       "tipo": "passada_unica",
       "so_site_oficial": true,
       "obs": "Só site oficial (marca nova, sem fontes de fora). Dados B,C,D,G,H,I,J,K preenchidos; E/F sem preço publicado. Michel Jordi (seguinte) julgada grande: fica sozinha na próxima execução; Michel Perchin depois (notas em historico/notas_MichelPerchin.md)."
+    },
+    {
+      "versao": 1021,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Michel Jordi"
+      ],
+      "linha_marcas": 1348,
+      "relogios": 55,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 82,
+      "passadas": {
+        "1": 68,
+        "2": 14
+      },
+      "site_bloqueado": false,
+      "lote": "historico/passada_unica/lote_1021.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19222,39 +19241,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T22:43:24Z",
-  "ultimo_sinal": "2026-12-01T22:53:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Michel Jordi"
-    ],
-    "linha_marcas": 1348,
-    "grande": true,
-    "relogios": "historico/parcial_MichelJordi_relogios.txt",
-    "fontes": "historico/parcial_MichelJordi_fontes.txt",
-    "notas": "historico/notas_MichelJordi.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "falta": [
-      "G",
-      "H",
-      "K"
-    ],
-    "obs": "pesquisa terminada; gravando v1021"
-  }
+  "adiadas_obs": {}
 }
