@@ -1,0 +1,261 @@
+{
+ "marca": "Memorigin",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – memorigin.com recusa a WebFetch (PROVENANCE_REQUIRED); lido pelo Firecrawl; revisitar com navegador",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na passada única (403 linhas): uma por página do catálogo oficial memorigin.com (o sitemap traz 370 páginas de relógio, cada variante de cor com página e foto de frente próprias), mais 30 produtos que só aparecem na loja oficial memorigin.store (CFA Society Hong Kong, KCOBA, MCS, HKU Business School, Pedder Health, Legacy in the Waves, The Legend of Dinosaur Big 8…) e 3 séries vistas só na GPHG (Stellar Series, Solar Series, Porcelain Enamel Painting – A Pheasant on a Rock). Códigos = 'Model No.' da loja/catálogo oficial (ex.: AT 1003, MO 1223); a Memorigin repete o mesmo Model No. em vários modelos da mesma plataforma. Sem código publicado: Gem of the Sun Galaxy/Stardust, Heritage Loving Bird, HK Tramways 115th, MI Collection, Monster Hunter, CFA Society, MCS, HKU e outros só da loja. Fora da lista: Memorigin Showroom Experience, Bespoke Memorigin (serviço sob encomenda) e serviço de gravação. Visto só em título de busca, sem página aberta: 'Tao of Celestial Tourbillon' (masterhorologer, 2024). Corrigido: J tinha 'Star Trek' (não existe; a série oficial é Star Wars) e 'Tourbillon Series' (genérico) → nomes das séries do site oficial. Wikipedia: fundada em 2011 por William Shum (bate com I). Ainda a verificar em I: '[⚠️ verificar dados atuais]' continua.",
+ "correcoes": {
+  "J": "Zodiac Series, Star Wars Series, Marvel Series, Bruce Lee Club, Orbit Series, Starlit Legend Series, Transformers Series"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://memorigin.com/sitemap.xml",
+   "https://memorigin.store/products.json?limit=250"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://memorigin.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.store/products.json?limit=250",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://memorigin.store/products.json?limit=250&page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/sitemap.xml",
+   "passada": 1,
+   "novos": 370
+  },
+  {
+   "url": "https://memorigin.com/gem-of-the-sun-series-meteorite",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/biker",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/true_light_celebration_shine_series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/true_light_celebration_light_series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/HKBUAS_unity_series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/HKBUAS_success_series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/best_position",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/Here-I-Stand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/the-reflection-of-h2o",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/biker-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/chinese-hummer-club-case-in-rose-gold-color",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/dragonfly-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/dynamic-series-bezel-in-black-color",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/fair-lady-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/fmcs-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://memorigin.com/heritage-series-late-autumn",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Memorigin",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/memorigin/watch-32902951",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristcheck.com/us/buy/memorigin?locale=zh-hk",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/stellar-series-imperial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/stellar-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/solar-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/porcelain-enamel-painting-series-a-pheasant-on-a-rock-tourbillon-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/the-six-steeds-in-the-tang-dynasty-tourbillon-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/the-harmony-of-dragon-and-phoenix",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www2.gphg.org/en/watches/sculpture-series-guanyin",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/memorigin-military-tourbillon-mo-0707-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/memorigin-grand-series-at-1003-tourbillon-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/tw-steel/chinese-watch-manufacturer-memorigin-release-man-steel-tourbillon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/te/en/product/1X21JI5D",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Tourbillon-Watch-1X1NWWWG",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Tourbillon-Watch-1X21JI7B",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/te/en/product/1X1L4UTP",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/te/en/product/1X20LCU6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/te/en/product/1X1L4UJZ",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/hkwatchfair/en/product/1X1L4UKY",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Tourbillon-Watch-1X20RE5P",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Tourbillon-Watch-1X1NWWUI",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/hkwatchfair/en/product/1Z03IPQBD",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Tourbillon-Watch-1X21J8B1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hktdc.com/event/te/en/product/1Z03EG9PO",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Ebullience-Tourbillon-1Z03IUAEK",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxatic.com/feel-the-force-of-the-memorigin-star-wars-captain-phasma-tourbillon",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

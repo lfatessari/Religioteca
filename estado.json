@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1324,
-  "ultima_versao": 1011,
+  "proxima_linha_marcas": 1325,
+  "ultima_versao": 1012,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18907,6 +18907,21 @@
       "grande": false,
       "fontes": 91,
       "obs": "Memorigin (1325) dimensionada como grande: fica sozinha na próxima execução; Memphis Belle depois. Firecrawl sem créditos; páginas pelo ajudante web-fetch; products.json oficial PROVENANCE_REQUIRED. Passadas: 77/14 fontes. I corrigida (Portsea não é mergulhador)."
+    },
+    {
+      "versao": 1012,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Memorigin"
+      ],
+      "linha": 1325,
+      "relogios": 403,
+      "linhas_relogios": "146112-146514",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 48,
+      "obs": "Marca grande sozinha; Memphis Belle e Méraud ficam para a próxima. Catálogo oficial pelo sitemap (370 páginas) + loja memorigin.store (products.json, 265 produtos) pelo Firecrawl, que esgotou os créditos diários no meio; fontes de fora pelo ajudante web-fetch. J corrigida (Star Trek não existe). Pendências dos posts 67–69 (Aethelsohn) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19015,32 +19030,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T13:44:03Z",
-  "ultimo_sinal": "2026-12-01T13:51:28Z",
-  "em_andamento": {
-    "marcas": [
-      "Memorigin"
-    ],
-    "linha_marcas": 1325,
-    "grande": true,
-    "relogios": "historico/parcial_Memorigin_relogios.txt",
-    "fontes": "historico/parcial_Memorigin_fontes.txt",
-    "notas": "historico/notas_Memorigin.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
