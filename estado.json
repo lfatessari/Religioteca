@@ -19075,7 +19075,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T16:43:26Z",
-  "ultimo_sinal": "2026-12-01T16:44:02Z",
+  "ultimo_sinal": "2026-12-01T16:52:25Z",
   "em_andamento": {
     "marcas": [
       "Meridiano Watches",
@@ -19087,7 +19087,9 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída; gravando v1015"
+    ],
     "passada": 1,
     "obs": "Firecrawl sem créditos; meridiano.fr PROVENANCE_REQUIRED"
   }
