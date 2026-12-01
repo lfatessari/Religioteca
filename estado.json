@@ -19032,5 +19032,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T14:43:31Z",
-  "ultimo_sinal": "2026-12-01T14:43:31Z"
+  "ultimo_sinal": "2026-12-01T14:44:44Z",
+  "em_andamento": {
+    "marcas": [
+      "Memphis Belle"
+    ],
+    "linha_marcas": 1326,
+    "grande": true,
+    "relogios": "historico/parcial_Memphis_Belle_relogios.txt",
+    "fontes": "historico/parcial_Memphis_Belle_fontes.txt",
+    "notas": "historico/notas_Memphis_Belle.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Memphis Belle dimensionada como grande (linha Heritage/Super Professional/Decima MAS, 'mais de 1 milhão de relógios'): sozinha. Firecrawl sem créditos; site oficial direto PROVENANCE_REQUIRED."
+  }
 }
