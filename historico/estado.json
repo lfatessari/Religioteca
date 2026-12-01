@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1322,
-  "ultima_versao": 1009,
+  "proxima_linha_marcas": 1324,
+  "ultima_versao": 1011,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18877,6 +18877,36 @@
       "vermelho": false,
       "grande": false,
       "obs": "Pendências dos posts (Aethelsohn, itens 67-69) já estavam aplicadas (v999). Firecrawl sem créditos; páginas pelo ajudante web-fetch; sites oficiais abertos por links de busca. Mecexp: H corrigido para @mecexpwatch; C não achado (Guangzhou só no iF Design). MEDINI: L parcial (configurador antigo dá erro)."
+    },
+    {
+      "versao": 1010,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meistersinger"
+      ],
+      "linha": 1323,
+      "relogios": 310,
+      "linhas_relogios": "145730-146039",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 127,
+      "obs": "Marca grande: Melbourne Watch Company e Memorigin ficam para a próxima. Site oficial PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos; páginas pelo ajudante web-fetch. Passadas: 105/11/11 fontes."
+    },
+    {
+      "versao": 1011,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Melbourne Watch Company"
+      ],
+      "linha": 1324,
+      "relogios": 72,
+      "linhas_relogios": "146040-146111",
+      "vermelho": true,
+      "grande": false,
+      "fontes": 91,
+      "obs": "Memorigin (1325) dimensionada como grande: fica sozinha na próxima execução; Memphis Belle depois. Firecrawl sem créditos; páginas pelo ajudante web-fetch; products.json oficial PROVENANCE_REQUIRED. Passadas: 77/14 fontes. I corrigida (Portsea não é mergulhador)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

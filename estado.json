@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1323,
-  "ultima_versao": 1010,
+  "proxima_linha_marcas": 1324,
+  "ultima_versao": 1011,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18892,6 +18892,21 @@
       "grande": true,
       "fontes": 127,
       "obs": "Marca grande: Melbourne Watch Company e Memorigin ficam para a próxima. Site oficial PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos; páginas pelo ajudante web-fetch. Passadas: 105/11/11 fontes."
+    },
+    {
+      "versao": 1011,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Melbourne Watch Company"
+      ],
+      "linha": 1324,
+      "relogios": 72,
+      "linhas_relogios": "146040-146111",
+      "vermelho": true,
+      "grande": false,
+      "fontes": 91,
+      "obs": "Memorigin (1325) dimensionada como grande: fica sozinha na próxima execução; Memphis Belle depois. Firecrawl sem créditos; páginas pelo ajudante web-fetch; products.json oficial PROVENANCE_REQUIRED. Passadas: 77/14 fontes. I corrigida (Portsea não é mergulhador)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19000,34 +19015,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T12:43:59Z",
-  "ultimo_sinal": "2026-12-01T12:52:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Melbourne Watch Company"
-    ],
-    "linha_marcas": 1324,
-    "grande": false,
-    "relogios": "historico/dados_Melbourne.txt",
-    "fontes": "historico/marca_Melbourne.json",
-    "notas": "historico/notas_Melbourne.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "pesquisa completa; gravando v1011"
-  }
+  "adiadas_obs": {}
 }
