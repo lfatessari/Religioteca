@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1318,
-  "ultima_versao": 1007,
+  "proxima_linha_marcas": 1322,
+  "ultima_versao": 1009,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18834,6 +18834,49 @@
       "vermelho": false,
       "grande": false,
       "obs": "Meccaniche Veloci (2ª do lote) julgada GRANDE: fica sozinha na próxima execução; Mecexp depois. MD Watches = Martin Design / MD Watches Studio; B, C, G preenchidos; K não achado; L: martindesignwatches.com PROVENANCE_REQUIRED. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1008,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meccaniche Veloci"
+      ],
+      "linha": 1319,
+      "relogios": 219,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 106,
+      "obs": "Marca grande: Mecexp Watches e MEDINI ficaram para a próxima execução (levantamento inicial em historico/notas_MV.md)."
+    },
+    {
+      "versao": 1009,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mecexp Watches",
+        "MEDINI",
+        "Meia Lua"
+      ],
+      "linhas_marcas": [
+        1320,
+        1321,
+        1322
+      ],
+      "relogios": {
+        "Mecexp Watches": 18,
+        "MEDINI": 6,
+        "Meia Lua": 25
+      },
+      "linhas_relogios": "145681-145729",
+      "fontes": {
+        "Mecexp Watches": 21,
+        "MEDINI": 15,
+        "Meia Lua": 26
+      },
+      "vermelho": false,
+      "grande": false,
+      "obs": "Pendências dos posts (Aethelsohn, itens 67-69) já estavam aplicadas (v999). Firecrawl sem créditos; páginas pelo ajudante web-fetch; sites oficiais abertos por links de busca. Mecexp: H corrigido para @mecexpwatch; C não achado (Guangzhou só no iF Design). MEDINI: L parcial (configurador antigo dá erro)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

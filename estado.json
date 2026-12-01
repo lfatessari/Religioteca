@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1319,
-  "ultima_versao": 1008,
+  "proxima_linha_marcas": 1322,
+  "ultima_versao": 1009,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18848,6 +18848,35 @@
       "grande": true,
       "fontes": 106,
       "obs": "Marca grande: Mecexp Watches e MEDINI ficaram para a próxima execução (levantamento inicial em historico/notas_MV.md)."
+    },
+    {
+      "versao": 1009,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mecexp Watches",
+        "MEDINI",
+        "Meia Lua"
+      ],
+      "linhas_marcas": [
+        1320,
+        1321,
+        1322
+      ],
+      "relogios": {
+        "Mecexp Watches": 18,
+        "MEDINI": 6,
+        "Meia Lua": 25
+      },
+      "linhas_relogios": "145681-145729",
+      "fontes": {
+        "Mecexp Watches": 21,
+        "MEDINI": 15,
+        "Meia Lua": 26
+      },
+      "vermelho": false,
+      "grande": false,
+      "obs": "Pendências dos posts (Aethelsohn, itens 67-69) já estavam aplicadas (v999). Firecrawl sem créditos; páginas pelo ajudante web-fetch; sites oficiais abertos por links de busca. Mecexp: H corrigido para @mecexpwatch; C não achado (Guangzhou só no iF Design). MEDINI: L parcial (configurador antigo dá erro)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18956,29 +18985,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T10:43:05Z",
-  "ultimo_sinal": "2026-12-01T10:48:39Z",
-  "em_andamento": {
-    "marcas": [
-      "Mecexp Watches",
-      "MEDINI",
-      "Meia Lua"
-    ],
-    "linha_marcas": 1320,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_lote_v1009.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
-  }
+  "adiadas_obs": {}
 }
