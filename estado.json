@@ -18944,19 +18944,23 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T09:43:36Z",
-  "ultimo_sinal": "2026-12-01T09:44:15Z",
+  "ultimo_sinal": "2026-12-01T09:50:19Z",
   "em_andamento": {
     "marcas": [
-      "Meccaniche Veloci",
-      "Mecexp Watches",
-      "MEDINI"
+      "Meccaniche Veloci"
     ],
     "linha_marcas": 1319,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "grande": true,
+    "relogios": "historico/parcial_MV_relogios.txt",
+    "fontes": "historico/parcial_MV_fontes.txt",
+    "notas": "historico/notas_MV.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "5",
+      "7",
+      "9"
+    ],
     "passada": 1
   }
 }
