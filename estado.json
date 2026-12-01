@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1322,
-  "ultima_versao": 1009,
+  "proxima_linha_marcas": 1323,
+  "ultima_versao": 1010,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18877,6 +18877,21 @@
       "vermelho": false,
       "grande": false,
       "obs": "Pendências dos posts (Aethelsohn, itens 67-69) já estavam aplicadas (v999). Firecrawl sem créditos; páginas pelo ajudante web-fetch; sites oficiais abertos por links de busca. Mecexp: H corrigido para @mecexpwatch; C não achado (Guangzhou só no iF Design). MEDINI: L parcial (configurador antigo dá erro)."
+    },
+    {
+      "versao": 1010,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meistersinger"
+      ],
+      "linha": 1323,
+      "relogios": 310,
+      "linhas_relogios": "145730-146039",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 127,
+      "obs": "Marca grande: Melbourne Watch Company e Memorigin ficam para a próxima. Site oficial PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos; páginas pelo ajudante web-fetch. Passadas: 105/11/11 fontes."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18985,36 +19000,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T11:43:27Z",
-  "ultimo_sinal": "2026-12-01T12:14:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Meistersinger"
-    ],
-    "linha_marcas": 1323,
-    "grande": true,
-    "relogios": "historico/parcial_Meistersinger_relogios.txt",
-    "fontes": "historico/parcial_Meistersinger_fontes.txt",
-    "notas": "historico/notas_Meistersinger.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada",
-      "gravando"
-    ],
-    "passada": 3,
-    "obs": "Meistersinger julgada GRANDE (catálogo com centenas de referências): sozinha; Melbourne Watch Company e Memorigin ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
