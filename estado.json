@@ -19180,19 +19180,21 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-01T20:43:45Z",
- "ultimo_sinal": "2026-12-01T20:50:46Z",
+ "ultimo_sinal": "2026-12-01T21:00:04Z",
  "em_andamento": {
   "marcas": [
    "Michael Kors"
   ],
   "linha_marcas": 1346,
   "grande": true,
-  "relogios": "historico/parcial_Michael_Kors_relogios.txt",
+  "relogios": "historico/parcial_Michael_Kors_wn.txt + _p2.txt + _nyws.txt",
   "fontes": "historico/parcial_Michael_Kors_fontes.txt",
   "notas": "historico/notas_Michael_Bittel.md",
   "secoes_feitas": [
    "1",
-   "2"
+   "2",
+   "3",
+   "7"
   ],
   "passada": 1,
   "obs": "Michael Bittel adiada (ADIADAS no proxima_marca.py, ainda não gravado na planilha — vai no lote com M). Imagens do relogios.txt: prefixo https://cdn.shopify.com/s/files/1/0951/3720/2517/files/"
