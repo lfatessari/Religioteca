@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1331,
-  "ultima_versao": 1014,
+  "proxima_linha_marcas": 1334,
+  "ultima_versao": 1015,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18965,6 +18965,28 @@
         "Mercury"
       ],
       "obs": "Merci: I corrigida (2017 e LMM-H01 2020). Mercure e Mercury adiadas (sem fonte da marca / homônimas; Catawiki não abre, Firecrawl sem créditos). Páginas pelo ajudante web-fetch. Pendências 67–69 (Aethelsohn) já estavam aplicadas (v999)."
+    },
+    {
+      "versao": 1015,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meridiano Watches",
+        "Mermod Freres"
+      ],
+      "linha": 1334,
+      "relogios": 24,
+      "linhas_relogios": "146582-146605",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Meridiano Watches": 18,
+        "Mermod Freres": 22
+      },
+      "adiadas": [
+        "Merkur"
+      ],
+      "obs": "Meridiano: meridiano.fr PROVENANCE_REQUIRED (L preenchida), relógios por lojas/agregadores. Mermod: Primo 4 (3 ouros) + 6 relógios de bolso de leilões. Merkur adiada (site bloqueado, Firecrawl sem créditos), dados B D E F G I J gravados. Páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19073,24 +19095,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T16:43:26Z",
-  "ultimo_sinal": "2026-12-01T16:52:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Meridiano Watches",
-      "Merkur",
-      "Mermod Freres"
-    ],
-    "linha_marcas": 1332,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1015"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; meridiano.fr PROVENANCE_REQUIRED"
-  }
+  "adiadas_obs": {}
 }

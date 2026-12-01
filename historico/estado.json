@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1331,
-  "ultima_versao": 1014,
+  "proxima_linha_marcas": 1334,
+  "ultima_versao": 1015,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18965,6 +18965,28 @@
         "Mercury"
       ],
       "obs": "Merci: I corrigida (2017 e LMM-H01 2020). Mercure e Mercury adiadas (sem fonte da marca / homônimas; Catawiki não abre, Firecrawl sem créditos). Páginas pelo ajudante web-fetch. Pendências 67–69 (Aethelsohn) já estavam aplicadas (v999)."
+    },
+    {
+      "versao": 1015,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meridiano Watches",
+        "Mermod Freres"
+      ],
+      "linha": 1334,
+      "relogios": 24,
+      "linhas_relogios": "146582-146605",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Meridiano Watches": 18,
+        "Mermod Freres": 22
+      },
+      "adiadas": [
+        "Merkur"
+      ],
+      "obs": "Meridiano: meridiano.fr PROVENANCE_REQUIRED (L preenchida), relógios por lojas/agregadores. Mermod: Primo 4 (3 ouros) + 6 relógios de bolso de leilões. Merkur adiada (site bloqueado, Firecrawl sem créditos), dados B D E F G I J gravados. Páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
