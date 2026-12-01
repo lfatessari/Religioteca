@@ -1,0 +1,358 @@
+{
+ "marca": "Maven",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 01/12/2026 (v1003): 167 linhas das séries MUS Quartz (antiga Urban Scout), MUS+ Automatic, MUS Solar Chrono, MUS Squarc Auto, Symmetria, The Brut, The Deco, The Artisan, The Minimalist e The Enduring, mais colaborações japonesas (HIROB, Fudge, Beauty & Youth United Arrows, B:MING by BEAMS) e variantes vendidas só na Yodobashi. J corrigido (antes: 'Artisan, Brut., Rekt, Marble Collection'): 'Rekt' não aparece no site oficial nem em nenhuma fonte; a 'Marble Collection' é a série The Enduring. Só anotado: I diz que Nathan Lo é 'filho e neto de relojoeiros' e que montou a marca 'praticamente sem orçamento'; isso não apareceu nas fontes abertas. As fontes confirmam: fundador Nathan Lo Sum-ko (PolyU, Dezeen, Yanko Design), Maven Watches Limited, Hong Kong, fundada em 2017 (Fashion Headline, Yanko Design), campanha no Indiegogo em 2017 (New Labels Only), 1ª coleção Urban Nature (séries Enduring e Artisan), Red Dot Design Concept 2022 com a Brut. I também fala em 'movimentos suíços de quartzo e automáticos', mas os automáticos são japoneses (Miyota 8215) e a Brut, a Deco e a Symmetria usam quartzo japonês. E=2/F=1500: os preços no site em 01/12/2026 vão de US$ 134 a US$ 336 (com desconto); só anotado. Pares (11), kits de presente, pulseiras e braceletes (Cuff) não viraram linhas. Códigos MV1001/MV1003 vêm da lista da Yodobashi lida por resumo; conferir.",
+ "correcoes": {
+  "J": "The Artisan, The Enduring (mostradores de mármore natural), MUS Quartz (antiga Urban Scout), MUS Solar Chrono, The Brut (Red Dot 2022), The Deco"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://mavenwatches.com/collections/artisan-series",
+   "https://ca.mavenwatches.com/collections/the-enduring-series",
+   "https://mavenwatches.com/collections/mus-quartz",
+   "https://mavenwatches.com/collections/the-brut"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://mavenwatches.com/collections/all-watches",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://mavenwatches.com/collections/the-brut",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ca.mavenwatches.com/collections/the-enduring-series",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://mavenwatches.com/pages/graduation-gift-ideas",
+   "passada": 1,
+   "novos": 36
+  },
+  {
+   "url": "https://au.mavenwatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://de.mavenwatches.com/blogs/news?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.mavenwatches.com/blogs/news",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/collections/mus-quartz",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://mavenwatches.com/collections/mus-solar-chrono",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://mavenwatches.com/collections/mus-plus-automatic",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://mavenwatches.com/collections/the-deco",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://mavenwatches.com/collections/the-minimalist",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://mavenwatches.com/collections/cuff",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/pages/mus-squarc-auto",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/pages/symmetria-early-access-sign-up",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/collections/artisan-series",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://mavenwatches.com/collections/new-arrivals",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/collections/womens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/collections/mens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mavenwatches.com/products/friday",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mavenwatches.com/products/nightfall",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/about-maven-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://au.mavenwatches.com/blogs/news/introducing-the-urban-scout",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/maven-urban-nature-watches/specs/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/collaboration-beauty-youth-united-arrows-x-maven-the-deco-petite",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://au.mavenwatches.com/blogs/news/collaboration-beauty-youth-united-arrows-x-maven-2024",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/collaboration-beauty-youth-united-arrows-x-maven",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/new-stockist-beauty-youth-united-arrows",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/brutalist-inspired-the-brut-square-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.mavenwatches.com/blogs/news/new-launch-the-brut-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dezeen.com/2020/07/29/maven-artisan-dusty-olive-watch-design/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://designboom.com/?p=713719",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://themanual.com/fashion/maven-watches-feature",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/?p=273203",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/?p=404170",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2020/9/maven-watches-urban-scout-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/maven-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/brut-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/minimalist-watch-design1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://red-dot.org/project/brut-watch-60154",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=84194",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.polyu.edu.hk/kteo/entrepreneurship/start-ups/polyu-start-ups-list/mf/2017/maven-watches-limited/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.polyu.edu.hk/alumni/featured-alumni/young-achievers/nathan-lo-sum-ko/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://scmp.com/magazines/post-magazine/fashion/article/2101276/three-great-value-money-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://newlabelsonly.com/?p=5476",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://newlabelsonly.com/?p=5160",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.marieclaire.com.tw/fashion/snapshots/77966",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fashion-press.net/news/72299",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fashion-headline.com/article/43071",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.behance.net/gallery/59146203/Maven-Watches-Identity",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.mavenwatches.com/blogs/news/tagged/collaboration",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/hirob",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://ca.mavenwatches.com/blogs/news/collaboration-fudge-magazine-x-maven",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/landed-in-japan",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/mavens-first-drop-at-kapok",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/blogs/news/arrive-at-the-unit-store",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bella.tw/articles/watches/44609",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.leegardens.com.hk/hysanplace/Shopping/Items/MAVEN_Watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.themanual.com/?p=91609",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/maven-urban-nature-watches/alternatives/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/5000023102/",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://uk.mavenwatches.com/blogs/news/b-ming-by-beams-x-maven",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mavenwatches.com/collections/the-urban-scout-series?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sg.mavenwatches.com/collections/the-urban-scout-series?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mavenwatches.com/collections/the-urban-scout-series",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
