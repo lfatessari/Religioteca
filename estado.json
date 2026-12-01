@@ -18825,19 +18825,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T03:43:00Z",
-  "ultimo_sinal": "2026-12-01T03:43:30Z",
+  "ultimo_sinal": "2026-12-01T03:44:28Z",
   "em_andamento": {
     "marcas": [
-      "Mauron Musy",
-      "Maven",
-      "Max Twelve"
+      "Mauron Musy"
     ],
     "linha_marcas": 1309,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
+    "relogios": "historico/parcial_Mauron_Musy_relogios.txt",
+    "fontes": "historico/parcial_Mauron_Musy_fontes.txt",
+    "notas": "historico/notas_Mauron_Musy.md",
     "secoes_feitas": [],
-    "passada": 1
+    "passada": 1,
+    "obs": "Maven é grande (136 produtos em all-watches) -> fica sozinha na próxima; Max Twelve depois dela"
   }
 }
