@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1309,
-  "ultima_versao": 1002,
+  "proxima_linha_marcas": 1310,
+  "ultima_versao": 1003,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18729,6 +18729,23 @@
       "vermelho": false,
       "catalogo_fechado": false,
       "obs": "Maven (1310) é grande (136 produtos em all-watches): fica sozinha na próxima execução; Max Twelve depois. Site oficial mauronmusy.com deu PROVENANCE_REQUIRED; Firecrawl sem créditos. D corrigido (nOw -> nO-Ring)."
+    },
+    {
+      "versao": 1003,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maven"
+      ],
+      "linhas_marcas": [
+        1310
+      ],
+      "relogios": 167,
+      "linhas_relogios": "144898-145064",
+      "vermelho": false,
+      "grande": true,
+      "fontes": 67,
+      "obs": "J corrigido; Firecrawl sem créditos; site oficial direto deu PROVENANCE_REQUIRED, páginas abertas via resultados de busca/navegação"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18837,31 +18854,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T04:41:36Z",
-  "ultimo_sinal": "2026-12-01T05:02:04Z",
-  "em_andamento": {
-    "marcas": [
-      "Maven"
-    ],
-    "linha_marcas": 1310,
-    "grande": true,
-    "relogios": "historico/parcial_Maven_relogios.txt",
-    "fontes": "historico/parcial_Maven_fontes.txt",
-    "notas": "historico/notas_Maven.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída (67 fontes, 167 relógios); gravando v1003"
-  }
+  "adiadas_obs": {}
 }
