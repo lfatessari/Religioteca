@@ -19119,5 +19119,22 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T18:43:12Z",
-  "ultimo_sinal": "2026-12-01T18:43:12Z"
+  "ultimo_sinal": "2026-12-01T18:44:18Z",
+  "em_andamento": {
+    "marcas": [
+      "Meva",
+      "MEXX Time",
+      "Meyers"
+    ],
+    "linha_marcas": 1339,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; meyers-watches.com deu PROVENANCE_REQUIRED"
+  }
 }
