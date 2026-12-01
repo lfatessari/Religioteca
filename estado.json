@@ -18902,7 +18902,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T07:43:10Z",
-  "ultimo_sinal": "2026-12-01T07:48:21Z",
+  "ultimo_sinal": "2026-12-01T07:54:10Z",
   "em_andamento": {
     "marcas": [
       "McDowell Time",
@@ -18917,8 +18917,18 @@
     "secoes_feitas": [
       "1",
       "2",
-      "3"
+      "2c",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b"
     ],
-    "passada": 1
+    "passada": 1,
+    "obs": "pesquisa concluída; gravação em andamento (dados e marca.json em historico/)"
   }
 }
