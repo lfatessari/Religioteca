@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1318,
-  "ultima_versao": 1007,
+  "proxima_linha_marcas": 1319,
+  "ultima_versao": 1008,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18834,6 +18834,20 @@
       "vermelho": false,
       "grande": false,
       "obs": "Meccaniche Veloci (2ª do lote) julgada GRANDE: fica sozinha na próxima execução; Mecexp depois. MD Watches = Martin Design / MD Watches Studio; B, C, G preenchidos; K não achado; L: martindesignwatches.com PROVENANCE_REQUIRED. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1008,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meccaniche Veloci"
+      ],
+      "linha": 1319,
+      "relogios": 219,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 106,
+      "obs": "Marca grande: Mecexp Watches e MEDINI ficaram para a próxima execução (levantamento inicial em historico/notas_MV.md)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18942,30 +18956,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T09:43:36Z",
-  "ultimo_sinal": "2026-12-01T10:00:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Meccaniche Veloci"
-    ],
-    "linha_marcas": 1319,
-    "grande": true,
-    "relogios": "historico/parcial_MV_relogios.txt",
-    "fontes": "historico/parcial_MV_fontes.txt",
-    "notas": "historico/notas_MV.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "obs": "vermelha: 3 passadas feitas; falta gravar"
-  }
+  "adiadas_obs": {}
 }
