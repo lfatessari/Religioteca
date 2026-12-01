@@ -1,0 +1,402 @@
+{
+ "marca": "Mb&f",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 01/12/2026 (v1005): 228 linhas. Base: as listas completas do WatchBase (90 Horological Machines e 87 Legacy Machines, mais 2 SP One; o WatchBase diz ter 182 relógios MB&F), com o código de referência da marca; somadas as edições de 2023–2026 que o WatchBase ainda não tem (HM11 Art Deco, HM12 The Guardian, HM8 Mark 2 Purple, LM1 EVO, LM101 EVO e NYC, LM101 Gabriel Colliard, LM Perpetual Chromatic, edições Longhorn dos 20 anos, LM Sequential Flyback EVO, SP One Pavée, Serpenti com a Bulgari, Streamliner Pandamonium com a H. Moser, LM SE Eddy Jaquet 2024) e as M.A.D.Editions (M.A.D.1, 1S, 2, 3). Fotos: o site oficial não abre direto (PROVENANCE_REQUIRED) e as páginas oficiais vêm sem imagens; o WatchBase também não devolve as fotos. Por isso 165 linhas têm na coluna C o link da ficha do WatchBase (montado pelo padrão do endereço, ex.: 01.PL.W -> watchbase.com/mb-f/legacy-machines/01-pl-w), e não a foto; dá para trocar por fotos com o Firecrawl ou um navegador. Códigos de LM1 EVO, LM101 EVO Salmon e LM Perpetual Chromatic só aparecem no endereço da Watches of Switzerland: ficaram na coluna E como 'código provável'. Ficaram de fora as Co-Creations (relógios de mesa, caixas de música e objetos feitos com L'Épée 1839, Reuge e outros), que não são relógios de pulso. Só anotado: I ainda tem '[⚠️ verificar dados atuais]'; o texto não fala da linha M.A.D.Editions nem dos lançamentos de 2025–2026 (HM12, LM1 EVO). Possível edição HM11 de referência 11.TL.DBL vista só num endereço da Watches of Switzerland (não aberta), fora da planilha.",
+ "fontes": [
+  {
+   "url": "https://mbandf.com/en/machines",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/mbf-horological-machines-collection-guide/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/mbf-legacy-machines-collection-guide/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/legacy-machines/01-pl-w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/mb-f/horological-machines/10-t41wbl-o",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm10",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm1",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm2",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm3-moonmachine",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm4",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm5",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm7",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm8",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm8-moonmachine",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm9",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hmx",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm1",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm1-silberstein",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm101",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-perpetual",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-thunderdome",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-flyingt",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-sequential-flyback",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/hm6",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-sequential-evo",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lmx",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/lm-se",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/caliber/sp-one",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchbase.com/mb-f/horological-machines/36-svl-bu",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mb-f/horological-machines",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://watchbase.com/mb-f/legacy-machines",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://www.mbandf.com/en/press/legacy-machines/lmsequential-evo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/en/machines/legacy-machines/lmsequential-evo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/en/machines/legacy-machines/lm1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mbandf.com/machines/mbf-machines",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/en/pre-owned/moonmachine-black-ti",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/en-int/pages/brands/mbandf",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://monochrome-watches.com/mbandf-the-first-fifteen-years-catalogue-raisonne-book-all-references-news-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxurybazaar.com/grey-market/2025-mbf-watch-releases/",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://en.worldtempus.com/article/new-watches/horological-machine-no11-new-art-deco-editions-mbandf-81520.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2026/10/mbf-lm1-evo-release-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-new-mbf-legacy-machine-lm101-evo-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/new-watches/lm101-evo-nyc-edition-mbandf-82889.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2026/6/mbf-hm12-the-guardian-limited-editions-release-info",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.the1916company.com/blog/mbf-announces-the-hm12-guardian-with-a-watch-thats-the-head-of-a-robot.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2026/9/mbf-m-a-d-editions-m-a-d-3-vincent-calabrese-release-info",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/mbf-mad-editions-new-mad-2-eric-giroud-editions-redemption-black-red-availability-price",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://timeandtidewatches.com/m-a-d-editions-m-a-d-2-introducing/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad1-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad1/mad1-red",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad1/mad1-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mbandf.com/madeditions/mad1s",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad2/mad2-redemption",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mbandf.com/madeditions/mad2/mad2-live",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thehourglass.com/en-TH/brand/mbf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/mb-and-f/horological-machine/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2024/10/mbf-lm-split-escapement-eddy-jaquet.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/mbf-and-eddy-jaquet-collaborate-on-eight-unique-jules-verne-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/02/bulgari-mbf-serpenti.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/08/h-moser-mbf-streamliner-pandamonium-only-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mbandf.com/en/machines/performance-art/lmse-eddy-jaquet-2024",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.topgear.com/car-news/watches/mbf-releasing-eight-new-watches-themed-after-childrens-novels",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/mbf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/mb&f/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/mbf-trilogy-lm101-by-gabriel-colliard-cloisonne-enamel-dials-introducing-price/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://monochrome-watches.com/diamond-set-mbandf-sp-one-pavee-review-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/the-mbf-legacy-machine-1-is-back-and-ready-for-action-as-the-lm1-evo/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/mbf-lm-sequential-flyback-evo-legacy-machine-sequential-flyback-evo-double-chronograph-price-introducing",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/hands-on-mbf-teams-with-jean-charles-de-castelbajac-for-the-m-a-d-1-time-to-love/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/retrospective-all-mbandf-legacy-machine-since-2011-teaser-lmx/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://news.dupontregistry.com/blogs/watches/mbf-unveils-two-new-lm-split-escapement-evos-for-geneva-watch-days",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-new-mbanff-legacy-machine-split-escapement-evo-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2024/12/10/new-release-mbf-lm-perpetual-evo-silicon-valley/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://news.dupontregistry.com/blogs/watches/mbf-launches-new-additions-to-its-hm10-bulldog-collection",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
