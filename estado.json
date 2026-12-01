@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1348,
-  "ultima_versao": 1021,
+  "ultima_versao": 1022,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19133,6 +19133,15 @@
       },
       "site_bloqueado": false,
       "lote": "historico/passada_unica/lote_1021.json"
+    },
+    {
+      "versao": 1022,
+      "data": "2026-12-01",
+      "tipo": "posts",
+      "marcas": [
+        "Aether"
+      ],
+      "obs": "itens 70-73 do documento de pendências: D, I, K e M da Aether; fotos de 6 relógios (coluna C) trocadas pelas oficiais"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19243,5 +19252,25 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T23:43:34Z",
-  "ultimo_sinal": "2026-12-01T23:43:34Z"
+  "ultimo_sinal": "2026-12-01T23:52:12Z",
+  "em_andamento": {
+    "marcas": [
+      "Micromilspec"
+    ],
+    "linha_marcas": 1351,
+    "grande": true,
+    "relogios": "historico/parcial_Micromilspec_relogios.txt",
+    "fontes": "historico/parcial_Micromilspec_fontes.txt",
+    "notas": "historico/notas_Micromilspec.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "Michel Perchin e Michelsen: ADIADAS nesta execução (ver notas)"
+  }
 }
