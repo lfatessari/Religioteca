@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1310,
-  "ultima_versao": 1003,
+  "proxima_linha_marcas": 1313,
+  "ultima_versao": 1004,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18746,6 +18746,35 @@
       "grande": true,
       "fontes": 67,
       "obs": "J corrigido; Firecrawl sem créditos; site oficial direto deu PROVENANCE_REQUIRED, páginas abertas via resultados de busca/navegação"
+    },
+    {
+      "versao": 1004,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Max Twelve",
+        "Maystone",
+        "Mazzucato"
+      ],
+      "linhas_marcas": [
+        1311,
+        1312,
+        1313
+      ],
+      "relogios": {
+        "Max Twelve": 10,
+        "Maystone": 9,
+        "Mazzucato": 41
+      },
+      "linhas_relogios": "145065-145124",
+      "fontes": {
+        "Max Twelve": 18,
+        "Maystone": 21,
+        "Mazzucato": 23
+      },
+      "vermelho": false,
+      "grande": false,
+      "obs": "Sites oficiais direto deram PROVENANCE_REQUIRED; abertos pelos resultados de busca via ajudante web-fetch. Firecrawl sem créditos. Maystone: C preenchida (Tewkesbury); D e J corrigidos pelo site oficial."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -18854,29 +18883,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T05:42:40Z",
-  "ultimo_sinal": "2026-12-01T05:55:05Z",
-  "em_andamento": {
-    "marcas": [
-      "Max Twelve",
-      "Maystone",
-      "Mazzucato"
-    ],
-    "linha_marcas": 1311,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "dados e marca.json prontos em historico/, falta gravar"
-  }
+  "adiadas_obs": {}
 }
