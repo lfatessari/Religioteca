@@ -18776,5 +18776,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-01T01:43:09Z",
-  "ultimo_sinal": "2026-12-01T01:51:11Z"
+  "ultimo_sinal": "2026-12-01T01:51:44Z",
+  "em_andamento": {
+    "marcas": [
+      "Maurice de Mauriac"
+    ],
+    "linha_marcas": 1307,
+    "grande": true,
+    "relogios": "historico/parcial_Maurice_de_Mauriac_relogios.txt",
+    "fontes": "historico/parcial_Maurice_de_Mauriac_fontes.txt",
+    "notas": "historico/notas_Maurice_de_Mauriac.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1,
+    "obs": "Maughan Jones e Maurice Blum adiadas nesta execução"
+  }
 }
