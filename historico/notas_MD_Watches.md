@@ -1,0 +1,5 @@
+# MD Watches (linha 1318) — Martin Design Watches / MD Watches Studio
+Lote: MD Watches, Meccaniche Veloci, Mecexp. Meccaniche Veloci julgada GRANDE (marca de 2006+, muitas edições limitadas, códigos W###) -> parar antes dela; só MD Watches nesta execução.
+Firecrawl sem créditos. Sem WebFetch direta: ajudante web-fetch. martindesignwatches.com deu PROVENANCE_REQUIRED.
+Fatos: Irlanda, Cork (watchbandit: Midleton, Co. Cork); fundador Martin Iglódy (Košice, Eslováquia); fundada 2017 (dialicious, adesignaward, watchadvice). Site martindesignwatches.com (watchcrunch, eddie-sng, watchadvice, oracleoftime, cinci). Instagram não achado ainda.
+Modelos: Supernatural (40 mm, Miyota 82S7): Caturix, Triskel, Tonaros, Trinity, Ogmios, Alaunus, Conand, Nodens, Taranis, Camulus, Belenos, Caletos, Thetra, Tridamo, Roloi; 37 mm Camulus/Belenos. Connemara (PTS S05B duplo balanço, 2025: prata, preto, azul). Emerald Isle: Tangerine Dawn, Shallow Sky, Seafoam Zest, Raincloud; Connemara Midnight Blue; Connemara Night Stone.
