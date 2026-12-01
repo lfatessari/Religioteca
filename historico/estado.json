@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1299,
-  "ultima_versao": 994,
+  "proxima_linha_marcas": 1303,
+  "ultima_versao": 997,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18600,6 +18600,49 @@
       "fontes_passada2": 15,
       "so_dados": 0,
       "obs": "MAT grande, sozinha; site oficial (matwatches.com/merairterre.com) bloqueado e Firecrawl sem créditos; I corrigida com parágrafo de fatos conferidos; pendências da Aesop já estavam na v990"
+    },
+    {
+      "versao": 995,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Mater Made"
+      ],
+      "relogios": 5,
+      "linhas": "143314-143318",
+      "fontes": 16,
+      "vermelho": false,
+      "obs": "Pendências da Aesop (itens 63-66) já estavam aplicadas na v994. Mathey-Tissot tratada como grande: fica sozinha na próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 996,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Mathey-Tissot"
+      ],
+      "relogios": 693,
+      "linhas": "143319-144011",
+      "fontes": 155,
+      "vermelho": true,
+      "obs": "Mathey-Tissot grande e vermelha, sozinha; 3 passadas (108+26+21 fontes); site oficial só pelas páginas indexadas; C corrigido para Les Ponts-de-Martel; pendências da Aesop já estavam aplicadas; Firecrawl sem créditos."
+    },
+    {
+      "versao": 997,
+      "data": "2026-11-30",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Matthew Mercury Watches"
+      ],
+      "relogios": 22,
+      "linhas": "144012-144033",
+      "fontes": 22,
+      "vermelho": false,
+      "adiadas": [
+        "Matterhorn Watch Co."
+      ],
+      "so_dados": 0,
+      "obs": "Site oficial (matthew-mercury.com) e matterhornwatchco.com com PROVENANCE_REQUIRED; Firecrawl sem créditos; só 7 fotos na Matthew Mercury; Matterhorn para ADIADAS; Mauboussin (grande) fica sozinha na próxima; pendências da Aesop já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
