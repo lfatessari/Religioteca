@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1334,
-  "ultima_versao": 1015,
+  "proxima_linha_marcas": 1338,
+  "ultima_versao": 1016,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18987,6 +18987,28 @@
         "Merkur"
       ],
       "obs": "Meridiano: meridiano.fr PROVENANCE_REQUIRED (L preenchida), relógios por lojas/agregadores. Mermod: Primo 4 (3 ouros) + 6 relógios de bolso de leilões. Merkur adiada (site bloqueado, Firecrawl sem créditos), dados B D E F G I J gravados. Páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1016,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Mermont": 5,
+        "MetaWatch": 18,
+        "Metrical Watch": 2
+      },
+      "fontes": {
+        "Mermont": 15,
+        "MetaWatch": 30,
+        "Metrical Watch": 15
+      },
+      "lacunas": {
+        "Mermont": "H",
+        "MetaWatch": "G",
+        "Metrical Watch": "BCH"
+      },
+      "vermelho": false,
+      "obs": "Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; pendências Aethelsohn (itens 67-69) já estavam aplicadas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19095,21 +19117,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T17:43:35Z",
-  "ultimo_sinal": "2026-12-01T18:06:47Z",
-  "em_andamento": {
-    "marcas": [
-      "Mermont",
-      "MetaWatch",
-      "Metrical Watch"
-    ],
-    "linha_marcas": 1335,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1016.md",
-    "secoes_feitas": [],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
