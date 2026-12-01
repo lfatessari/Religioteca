@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1307,
-  "ultima_versao": 1000,
+  "proxima_linha_marcas": 1308,
+  "ultima_versao": 1001,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18684,6 +18684,37 @@
       ],
       "so_dados": 0,
       "obs": "Maurice de Mauriac grande e vermelha (3 passadas: 61+25+13 fontes); ~140 relógios com link da ficha oficial em vez de foto (fichas só abrem vindo de busca; Firecrawl sem créditos). Maughan Jones e Maurice Blum adiadas, só M no lote."
+    },
+    {
+      "versao": 1001,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maurice Lacroix"
+      ],
+      "linha_marcas": 1308,
+      "relogios": 490,
+      "linhas": "144361-144850",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 127,
+      "passadas": {
+        "1": [
+          80,
+          399
+        ],
+        "2": [
+          28,
+          16
+        ],
+        "3": [
+          19,
+          60
+        ]
+      },
+      "sem_foto": 179,
+      "obs": "mauricelacroix.com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências Aethelsohn (itens 67–69) já estavam aplicadas na v999"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
