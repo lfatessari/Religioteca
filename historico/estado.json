@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1308,
-  "ultima_versao": 1001,
+  "proxima_linha_marcas": 1309,
+  "ultima_versao": 1002,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18715,6 +18715,20 @@
       },
       "sem_foto": 179,
       "obs": "mauricelacroix.com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências Aethelsohn (itens 67–69) já estavam aplicadas na v999"
+    },
+    {
+      "versao": 1002,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mauron Musy"
+      ],
+      "linha_marcas": 1309,
+      "relogios": 47,
+      "fontes": 66,
+      "vermelho": false,
+      "catalogo_fechado": false,
+      "obs": "Maven (1310) é grande (136 produtos em all-watches): fica sozinha na próxima execução; Max Twelve depois. Site oficial mauronmusy.com deu PROVENANCE_REQUIRED; Firecrawl sem créditos. D corrigido (nOw -> nO-Ring)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
