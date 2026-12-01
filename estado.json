@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1344,
- "ultima_versao": 1018,
+ "proxima_linha_marcas": 1346,
+ "ultima_versao": 1019,
  "historico": [
   {
    "data": "2026-10-16",
@@ -19070,6 +19070,36 @@
     "Michael Bastian": "J"
    },
    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; os três sites oficiais deram PROVENANCE_REQUIRED; pendências Aethelsohn já aplicadas antes (v1016)"
+  },
+  {
+   "data": "2026-12-01",
+   "versao": 1019,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Michael Bittel",
+    "Michael Kors"
+   ],
+   "relogios": {
+    "Michael Kors": 1002
+   },
+   "linhas_relogios": "146746-147747",
+   "vermelho": [
+    "Michael Kors"
+   ],
+   "grande": [
+    "Michael Kors"
+   ],
+   "adiadas": [
+    "Michael Bittel"
+   ],
+   "fontes": {
+    "Michael Kors": 102
+   },
+   "lacunas": {
+    "Michael Kors": "K (logo)",
+    "Michael Bittel": "só M"
+   },
+   "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Michael Kors: 3 passadas (77+13+12 fontes); ~461 linhas com foto e ~537 só com o link da lista da loja (NY Watch Store etc.). Pendências dos posts (Aethelsohn 67–69) já estavam aplicadas (v999). Pendentes depois: 1191 (802 com modelos)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -19178,26 +19208,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-01T20:43:45Z",
- "ultimo_sinal": "2026-12-01T21:27:09Z",
- "em_andamento": {
-  "marcas": [
-   "Michael Kors"
-  ],
-  "linha_marcas": 1346,
-  "grande": true,
-  "relogios": "historico/parcial_Michael_Kors_*.txt",
-  "fontes": "historico/parcial_Michael_Kors_fontes.txt",
-  "notas": "historico/notas_Michael_Bittel.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "7"
-  ],
-  "passada": 3,
-  "obs": "Pesquisa da Michael Kors terminada (3 passadas, 102 fontes, 1002 linhas em historico/dados_Michael_Kors.txt + marca_Michael_Kors.json); gravando v1019. Michael Bittel adiada (lote só com M).",
-  "vermelho": true
- }
+ "adiadas_obs": {}
 }
