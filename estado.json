@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1325,
-  "ultima_versao": 1012,
+  "proxima_linha_marcas": 1328,
+  "ultima_versao": 1013,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18922,6 +18922,28 @@
       "grande": true,
       "fontes": 48,
       "obs": "Marca grande sozinha; Memphis Belle e Méraud ficam para a próxima. Catálogo oficial pelo sitemap (370 páginas) + loja memorigin.store (products.json, 265 produtos) pelo Firecrawl, que esgotou os créditos diários no meio; fontes de fora pelo ajudante web-fetch. J corrigida (Star Trek não existe). Pendências dos posts 67–69 (Aethelsohn) já estavam aplicadas."
+    },
+    {
+      "versao": 1013,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Méraud",
+        "Mercer"
+      ],
+      "linha": 1328,
+      "relogios": 40,
+      "linhas_relogios": "146515-146554",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Méraud": 30,
+        "Mercer": 59
+      },
+      "adiadas": [
+        "Memphis Belle"
+      ],
+      "obs": "Memphis Belle (1326) adiada: site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos, Jura/Whamond com coleções em JS. Méraud: G e J corrigidos. Mercer: C, D e J corrigidos, K do blog Oceanic Time. Todas as páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19030,32 +19052,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T14:43:31Z",
-  "ultimo_sinal": "2026-12-01T14:57:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Méraud",
-      "Mercer"
-    ],
-    "linha_marcas": 1327,
-    "grande": false,
-    "relogios": "historico/parcial_Memphis_Belle_relogios.txt",
-    "fontes": "historico/parcial_Memphis_Belle_fontes.txt",
-    "notas": "historico/notas_Meraud.md, historico/notas_Mercer.md, historico/notas_Memphis_Belle.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Memphis Belle (1326) adiada: site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos, lojas com JS (notas em historico/notas_Memphis_Belle.md). Bateria segue com Méraud e Mercer. Pesquisa encerrada; gravando v1013."
-  }
+  "adiadas_obs": {}
 }
