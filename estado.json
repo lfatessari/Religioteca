@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1303,
- "ultima_versao": 997,
+ "proxima_linha_marcas": 1304,
+ "ultima_versao": 998,
  "historico": [
   {
    "data": "2026-10-16",
@@ -18643,6 +18643,20 @@
    ],
    "so_dados": 0,
    "obs": "Site oficial (matthew-mercury.com) e matterhornwatchco.com com PROVENANCE_REQUIRED; Firecrawl sem créditos; só 7 fotos na Matthew Mercury; Matterhorn para ADIADAS; Mauboussin (grande) fica sozinha na próxima; pendências da Aesop já estavam aplicadas."
+  },
+  {
+   "versao": 998,
+   "data": "2026-12-01",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Mauboussin"
+   ],
+   "relogios": 121,
+   "linhas": "144034-144154",
+   "fontes": 136,
+   "vermelho": true,
+   "so_dados": 0,
+   "obs": "Mauboussin grande e vermelha, sozinha; 3 passadas (113+12+11 fontes); mauboussin.com com PROVENANCE_REQUIRED, loja mauboussin.fr só texto (muitas fotos = link da página); EveryWatch fechado; Firecrawl sem créditos; pendências da Aesop já estavam aplicadas; L preenchida (parcial), M com observações."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -18751,34 +18765,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-01T00:42:57Z",
- "ultimo_sinal": "2026-12-01T00:57:38Z",
- "em_andamento": {
-  "marcas": [
-   "Mauboussin"
-  ],
-  "linha_marcas": 1304,
-  "grande": true,
-  "relogios": "historico/parcial_Mauboussin_relogios.txt",
-  "fontes": "historico/parcial_Mauboussin_fontes.txt",
-  "notas": "historico/notas_Mauboussin.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "passada2",
-   "passada3"
-  ],
-  "passada": 3
- }
+ "adiadas_obs": {}
 }
