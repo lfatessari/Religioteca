@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1341,
-  "ultima_versao": 1017,
+  "proxima_linha_marcas": 1344,
+  "ultima_versao": 1018,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19041,6 +19041,35 @@
         "Meyers": "B, D"
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "data": "2026-12-01",
+      "versao": 1018,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mezei Watch Company",
+        "MHD Watches",
+        "Michael Bastian"
+      ],
+      "relogios": {
+        "MHD Watches": 20,
+        "Michael Bastian": 4
+      },
+      "vermelho": [],
+      "adiadas": [
+        "Mezei Watch Company"
+      ],
+      "fontes": {
+        "MHD Watches": 51,
+        "Michael Bastian": 16
+      },
+      "lacunas": {
+        "Mezei Watch Company": "K não achado"
+      },
+      "correcoes": {
+        "Michael Bastian": "J"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; os três sites oficiais deram PROVENANCE_REQUIRED; pendências Aethelsohn já aplicadas antes (v1016)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19149,28 +19178,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T19:43:47Z",
-  "ultimo_sinal": "2026-12-01T20:07:08Z",
-  "em_andamento": {
-    "marcas": [
-      "Mezei Watch Company",
-      "MHD Watches",
-      "Michael Bastian"
-    ],
-    "linha_marcas": 1342,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "MHD e Michael Bastian prontos (dados/marca em historico/), Mezei adiada; gravando v1018"
-  }
+  "adiadas_obs": {}
 }

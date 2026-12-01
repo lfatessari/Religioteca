@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1341,
-  "ultima_versao": 1017,
+  "proxima_linha_marcas": 1344,
+  "ultima_versao": 1018,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19041,6 +19041,35 @@
         "Meyers": "B, D"
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "data": "2026-12-01",
+      "versao": 1018,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mezei Watch Company",
+        "MHD Watches",
+        "Michael Bastian"
+      ],
+      "relogios": {
+        "MHD Watches": 20,
+        "Michael Bastian": 4
+      },
+      "vermelho": [],
+      "adiadas": [
+        "Mezei Watch Company"
+      ],
+      "fontes": {
+        "MHD Watches": 51,
+        "Michael Bastian": 16
+      },
+      "lacunas": {
+        "Mezei Watch Company": "K não achado"
+      },
+      "correcoes": {
+        "Michael Bastian": "J"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; os três sites oficiais deram PROVENANCE_REQUIRED; pendências Aethelsohn já aplicadas antes (v1016)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
