@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1338,
-  "ultima_versao": 1016,
+  "proxima_linha_marcas": 1341,
+  "ultima_versao": 1017,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19009,6 +19009,38 @@
       },
       "vermelho": false,
       "obs": "Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; pendências Aethelsohn (itens 67-69) já estavam aplicadas"
+    },
+    {
+      "data": "2026-12-01",
+      "versao": 1017,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meva",
+        "MEXX Time",
+        "Meyers"
+      ],
+      "relogios": {
+        "MEXX Time": 45,
+        "Meyers": 46
+      },
+      "vermelho": [
+        "MEXX Time"
+      ],
+      "adiadas": [
+        "Meva"
+      ],
+      "fontes": {
+        "MEXX Time": 34,
+        "Meyers": 41
+      },
+      "lacunas": {
+        "MEXX Time": "C",
+        "Meyers": "C"
+      },
+      "correcoes": {
+        "Meyers": "B, D"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19117,36 +19149,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-01T18:43:12Z",
-  "ultimo_sinal": "2026-12-01T18:56:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Meva",
-      "MEXX Time",
-      "Meyers"
-    ],
-    "linha_marcas": 1339,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada MEXX"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; meyers-watches.com deu PROVENANCE_REQUIRED; dados e marca.json de MEXX Time e Meyers prontos em historico/; Meva adiada; gravando v1017"
-  }
+  "adiadas_obs": {}
 }

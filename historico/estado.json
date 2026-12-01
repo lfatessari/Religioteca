@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1334,
-  "ultima_versao": 1015,
+  "proxima_linha_marcas": 1341,
+  "ultima_versao": 1017,
   "historico": [
     {
       "data": "2026-10-16",
@@ -18987,6 +18987,60 @@
         "Merkur"
       ],
       "obs": "Meridiano: meridiano.fr PROVENANCE_REQUIRED (L preenchida), relógios por lojas/agregadores. Mermod: Primo 4 (3 ouros) + 6 relógios de bolso de leilões. Merkur adiada (site bloqueado, Firecrawl sem créditos), dados B D E F G I J gravados. Páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1016,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Mermont": 5,
+        "MetaWatch": 18,
+        "Metrical Watch": 2
+      },
+      "fontes": {
+        "Mermont": 15,
+        "MetaWatch": 30,
+        "Metrical Watch": 15
+      },
+      "lacunas": {
+        "Mermont": "H",
+        "MetaWatch": "G",
+        "Metrical Watch": "BCH"
+      },
+      "vermelho": false,
+      "obs": "Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; pendências Aethelsohn (itens 67-69) já estavam aplicadas"
+    },
+    {
+      "data": "2026-12-01",
+      "versao": 1017,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Meva",
+        "MEXX Time",
+        "Meyers"
+      ],
+      "relogios": {
+        "MEXX Time": 45,
+        "Meyers": 46
+      },
+      "vermelho": [
+        "MEXX Time"
+      ],
+      "adiadas": [
+        "Meva"
+      ],
+      "fontes": {
+        "MEXX Time": 34,
+        "Meyers": 41
+      },
+      "lacunas": {
+        "MEXX Time": "C",
+        "Meyers": "C"
+      },
+      "correcoes": {
+        "Meyers": "B, D"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
