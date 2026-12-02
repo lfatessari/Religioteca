@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1353,
-  "ultima_versao": 1026,
+  "proxima_linha_marcas": 1356,
+  "ultima_versao": 1027,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19213,6 +19213,32 @@
         ]
       },
       "obs": "Pendências dos posts (Aether/Aethia, itens 70–76) já estavam aplicadas; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1027,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "MIH",
+        "Miki Eleta"
+      ],
+      "so_dados": [],
+      "relogios": 8,
+      "linhas": "148306-148313",
+      "fontes": {
+        "MIH": 17,
+        "Miki Eleta": 19
+      },
+      "grande": false,
+      "vermelho": false,
+      "adiadas": [
+        "Mikael Bourgeois"
+      ],
+      "site_bloqueado": [
+        "montremih.ch",
+        "mikieleta.ch"
+      ],
+      "obs": "Pendências dos posts 70–76 já estavam aplicadas (v1024/v1026); H da Miki Eleta não achado; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
