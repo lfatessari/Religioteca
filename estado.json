@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1386,
-  "ultima_versao": 1043,
+  "proxima_linha_marcas": 1387,
+  "ultima_versao": 1044,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19675,6 +19675,36 @@
       },
       "site_bloqueado": "parcial nos dois (home PROVENANCE_REQUIRED)",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Mondaine (grande) fica sozinha para a próxima execução."
+    },
+    {
+      "versao": 1044,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mondaine"
+      ],
+      "linha_marcas": 1387,
+      "relogios": 274,
+      "linhas": "149642-149915",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 118,
+      "passadas": {
+        "1": [
+          82,
+          187
+        ],
+        "2": [
+          24,
+          16
+        ],
+        "3": [
+          12,
+          14
+        ]
+      },
+      "site_bloqueado": "parcial (mondaine.com home: PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (Instagram @mondaine_watch a conferir). Próximas: Mondia, MONOGRIIS."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19783,34 +19813,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T19:43:20Z",
-  "ultimo_sinal": "2026-12-02T20:12:00Z",
-  "em_andamento": {
-    "marcas": [
-      "Mondaine"
-    ],
-    "linha_marcas": 1387,
-    "grande": true,
-    "relogios": "historico/parcial_Mondaine_relogios.txt",
-    "fontes": "historico/parcial_Mondaine_fontes.txt",
-    "notas": "historico/notas_Mondaine.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 3,
-    "registro": "historico/parcial_Mondaine_registro.json",
-    "obs": "pesquisa concluída (118 fontes, 274 relógios); gravando v1044 com historico/dados_Mondaine.txt e marca_Mondaine.json"
-  }
+  "adiadas_obs": {}
 }
