@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1391,
-  "ultima_versao": 1046,
+  "proxima_linha_marcas": 1396,
+  "ultima_versao": 1048,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19766,6 +19766,60 @@
       "grande": false,
       "dados_marcas": "Monovant H preenchido; Monro Adventure G e J corrigidos, K preenchido; MONOGRIIS K e Monro C não achados",
       "obs": "Pendências dos posts 70-76 (Aether/Aethia) já estavam aplicadas (v1022/v1024). Sites oficiais abertos pela busca/ajudante web-fetch; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1047,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Monta": {
+          "linha_marcas": 1393,
+          "linhas_relogios": "150105-150153",
+          "relogios": 49,
+          "fontes": 63,
+          "vermelho": false,
+          "grande": true
+        }
+      },
+      "adiadas": [
+        "Monserrate Atelier"
+      ],
+      "so_dados": [],
+      "obs": "Montana (1394) fica para a próxima execução (Monta grande, sozinha). Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1048,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Montandon"
+      ],
+      "adiadas": [
+        "Montana",
+        "Montano"
+      ],
+      "linha_marcas": 1396,
+      "relogios": 8,
+      "linhas": "150154-150161",
+      "fontes": {
+        "Montandon": 16
+      },
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": "montandonandco.ch",
+      "correcoes": {
+        "Montandon": [
+          "D",
+          "I",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Montandon": [
+          "C"
+        ]
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

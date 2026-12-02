@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1393,
-  "ultima_versao": 1047,
+  "proxima_linha_marcas": 1396,
+  "ultima_versao": 1048,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19786,6 +19786,40 @@
       ],
       "so_dados": [],
       "obs": "Montana (1394) fica para a próxima execução (Monta grande, sozinha). Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1048,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Montandon"
+      ],
+      "adiadas": [
+        "Montana",
+        "Montano"
+      ],
+      "linha_marcas": 1396,
+      "relogios": 8,
+      "linhas": "150154-150161",
+      "fontes": {
+        "Montandon": 16
+      },
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": "montandonandco.ch",
+      "correcoes": {
+        "Montandon": [
+          "D",
+          "I",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Montandon": [
+          "C"
+        ]
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19894,20 +19928,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T23:43:24Z",
-  "ultimo_sinal": "2026-12-02T23:44:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Montandon"
-    ],
-    "linha_marcas": 1395,
-    "grande": false,
-    "relogios": "historico/parcial_Montandon_relogios.txt",
-    "fontes": "historico/parcial_Montandon_fontes.txt",
-    "notas": "historico/notas_Montandon.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Montana e Montano: sem marca identificável -> ADIADAS"
-  }
+  "adiadas_obs": {}
 }
