@@ -12,3 +12,7 @@ Novas: 27.02 Concept (peça única, 2020), 20.01 S2 (50 pç, 2022), 20.01 S3 our
 Novas (Special Projects Cave): 20.01 S1 Concept (pç única 2020), 20.01 Mosaic (8, 2020), 18.01 6.39 Concept (pç única 2020), 37.04 Tantalum (25), 19.03 Burgundy (pç única 2019), Project 21 Series (10 omakase) + 21.01 Project 21 (15 pç ouro 5N).
 Novas: 19.03 Ghost (pç única 2020), 19.01 Monolith (pç única 2020), 19.02 DLC Worldtimer (pç única 2020).
 Novas: 17.03 BB Edition (25, titânio anodizado dourado-avermelhado). 29.01 Dubai (25). Coveted cita '37.05 Series 2 Once In a Blue Moon' (1 fonte só, não confiável — fora).
+37.08 Sand 500 pç. 57.09 Secret Honey 125 pç CHF 7.250. 17.09 Honey 50 + Black 150 (Massena LAB). 27.01: 125 pç em 2020, CHF 3.950.
+Passada 1 encerrada: últimas 9 fontes sem novidade. Marca VERMELHA: edições sob encomenda não listadas (19.02 Singapore 10 / Arab Watch Club 3 / custom 3; 17.09 WCS Edition só nome; Project 21 omakase 10 peças; Special Projects Cave). 2ª passada a seguir.
+P2 novas: 17.09 Watch Club Society (NY) LE 50 2022 (=WCS Edition); 19.02 Singapore Edition (10).
+P2: Project 21 = 2 linhas: Omakase/Souscription (10, azul, não à venda) e Series 21.01 (15, ouro 5N, CHF 32.500). Watchgecko cita conjunto 'holy trinity' p/ leilão 2020 (sem nome).
