@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1377,
-  "ultima_versao": 1037,
+  "proxima_linha_marcas": 1378,
+  "ultima_versao": 1038,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19494,6 +19494,27 @@
       "grande": false,
       "dados_marcas": "MMI e Möel: I e J reescritos com fontes (correções); L preenchida nas duas (sites oficiais com PROVENANCE_REQUIRED). M. Laurent adiada (site não abre e nenhuma fonte de fora).",
       "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas."
+    },
+    {
+      "versao": 1038,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Molnar Fabry"
+      ],
+      "linha_marcas": 1378,
+      "relogios": 24,
+      "linhas": "149071-149094",
+      "por_marca": {
+        "Molnar Fabry": {
+          "relogios": 24,
+          "fontes": 35
+        }
+      },
+      "vermelho": false,
+      "grande": true,
+      "dados_marcas": "Molnar Fabry: J corrigido (tinha 'Time to Race', da Louis Moinet); I corrigido (fundadores Michal Molnár e Igor Fábry, datas, temas).",
+      "obs": "Marca de peças únicas = grande, sozinha. Firecrawl teve créditos (~95) e acabou no fim; PDFs de imprensa 2010–2014 do site não lidos. Pendências dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Molnija, Momentum."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

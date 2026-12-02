@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1377,
-  "ultima_versao": 1037,
+  "proxima_linha_marcas": 1378,
+  "ultima_versao": 1038,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19494,6 +19494,27 @@
       "grande": false,
       "dados_marcas": "MMI e Möel: I e J reescritos com fontes (correções); L preenchida nas duas (sites oficiais com PROVENANCE_REQUIRED). M. Laurent adiada (site não abre e nenhuma fonte de fora).",
       "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas."
+    },
+    {
+      "versao": 1038,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Molnar Fabry"
+      ],
+      "linha_marcas": 1378,
+      "relogios": 24,
+      "linhas": "149071-149094",
+      "por_marca": {
+        "Molnar Fabry": {
+          "relogios": 24,
+          "fontes": 35
+        }
+      },
+      "vermelho": false,
+      "grande": true,
+      "dados_marcas": "Molnar Fabry: J corrigido (tinha 'Time to Race', da Louis Moinet); I corrigido (fundadores Michal Molnár e Igor Fábry, datas, temas).",
+      "obs": "Marca de peças únicas = grande, sozinha. Firecrawl teve créditos (~95) e acabou no fim; PDFs de imprensa 2010–2014 do site não lidos. Pendências dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Molnija, Momentum."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19602,26 +19623,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T13:44:06Z",
-  "ultimo_sinal": "2026-12-02T13:46:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Molnar Fabry"
-    ],
-    "linha_marcas": 1378,
-    "grande": true,
-    "relogios": "historico/parcial_Molnar_Fabry_relogios.txt",
-    "fontes": "historico/parcial_Molnar_Fabry_fontes.txt",
-    "notas": "historico/notas_Molnar_Fabry.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Marca de peças únicas/sob encomenda = grande, sozinha. Molnija e Momentum ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
