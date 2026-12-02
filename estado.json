@@ -19785,7 +19785,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T19:43:20Z",
-  "ultimo_sinal": "2026-12-02T20:09:29Z",
+  "ultimo_sinal": "2026-12-02T20:12:00Z",
   "em_andamento": {
     "marcas": [
       "Mondaine"
@@ -19809,7 +19809,8 @@
       "10",
       "10b"
     ],
-    "passada": 2,
-    "registro": "historico/parcial_Mondaine_registro.json"
+    "passada": 3,
+    "registro": "historico/parcial_Mondaine_registro.json",
+    "obs": "pesquisa concluída (118 fontes, 274 relógios); gravando v1044 com historico/dados_Mondaine.txt e marca_Mondaine.json"
   }
 }

@@ -1,0 +1,602 @@
+{
+ "marca": "Mondaine",
+ "usa_codigos": true,
+ "logo": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "site_bloqueado": "Parcial – mondaine.com (home) deu PROVENANCE_REQUIRED na leitura automática; subdomínios ch./eu./uk.mondaine.com abriram; revisitar com navegador",
+ "observacoes": "Relógios Mondaine em 02/12/2026 (3 passadas, 118 fontes, 274 relógios). Marca vermelha: a Mondaine faz relógios SBB desde 1986 e tem centenas de referências antigas (evo, evo Petite, Sport, Night Vision, Helvetica, Giant, M-Watch dos anos 1980) que hoje só aparecem em títulos de anúncios sem foto, então a lista não está completa. A home mondaine.com deu PROVENANCE_REQUIRED na leitura automática; as páginas dos subdomínios ch./eu./uk./de.mondaine.com abriram. Ainda a verificar: Instagram — a página de história do site oficial (ch.mondaine.com/en/pages/mondaines-brand-history) aponta para instagram.com/mondaine_watch/, e H tem @mondaine. Para a história (I, não alterada): o catálogo oficial 2024/2025 diz que a marca foi fundada em 1951 por Erwin Bernheim em Solothurn e hoje pertence a André e Ronnie Bernheim (2ª geração); a linha do tempo do site oficial dá 1986 como início da licença SBB (The Classic), 2001 evo, 2013 stop2go, 2014 Helvetica No1, 2015 smartwatch Helvetica 1, 2017 essence e 2021 automáticos. Pocket watches, relógios de parede e de mesa ficaram de fora (não são de pulso).",
+ "fontes": [
+  {
+   "url": "https://ch.mondaine.com/en/collections/herren-uhren",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/herren-uhren?page=2",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/herren-uhren?page=3",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/herren-uhren?page=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/damen-uhren?page=8",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/sbb-kollektion?page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/sbb-kollektion?page=3",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/sbb-kollektion.oembed?page=6",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/offizielle-schweizer-bahnhofsuhr-1.oembed?page=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mondaine.com/collections/sbb-watch-collection",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://eu.mondaine.com/collections/evo?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.mondaine.com/collections/evo?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mondaine.com/collections/mens-watches/new.oembed",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://mondaine.com/collections/new-classics.oembed",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://mondaine.com/collections/statement-pieces.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mondaine.com/collections/fall-essentials.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://eu.mondaine.com/collections/summer-sale-2026.oembed?page=2",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://uk.mondaine.com/collections/giant",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mondaine.com/collections/backlight-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.mondaine.com/products/giant-35mm-schwarze-lederarmband-msx-3511b-lb",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/collections/mondaine-watches.oembed?page=6",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchnation.com/collections/back-in-stock-mondaine.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/de/collections/mondaine-doppio.oembed",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchnation.com/it-it/collections/mondaine-watches-and-clocks.oembed",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://watchcharts.com/watches/brand/mondaine",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/mondaine/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeshop24.com/watches/mondaine.html",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.timeshop4you.co.uk/collections/mondaine-wristwatches.oembed",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.selfridges.com/DE/en/cat/mondaine-mh1-r2223-lb-helvetica-spiekermann-edition-regular-leather-and-black-ip-stainless-steel-watch_759-10001-MH1R2223LB/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/mondaine-watches/brand-mondaine?page=3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/mondaine-watches/case-material-steel?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/mondaine-watches/gender-mens.oembed?page=6",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/mondaine-watches/gender-mens.oembed?page=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/mondaine-watches-2025.oembed?page=3",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://whamond.com/collections/new-mondaine-release-2024.oembed",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/mondaine-baselworld.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/mondaine/mondaine-helvetica",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/mondaine-helvetica-new-york-edition-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://design-milk.com/timely-intelligent-mondaine-helvetica-1-smart-1957-special-edition-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2015/7/mondaine-helvetica-smart-1957",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=59229",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fontsinuse.com/uses/9364/mondaine-helvetica-watch-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.essentialhommemag.com/type-timepiece-mondaine-uses-helvetica-font-muse/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchnation.com/products/mondaine-helvetica-no1-regular-white-dial-mens-watch-mh1-r2210-lb",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://design-milk.com/subtle-modernity-the-mondaine-helvetica-no1-light/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0117340/Mondaine-Giant-BackLight-Watch/p",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0117344/Mondaine-Giant-BackLight-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0117334/Mondaine-Mini-Giant-BackLight-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0117338/Mondaine-Mini-Giant-BackLight-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0117335/Mondaine-Mini-Giant-BackLight-Red-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchdirect.com.au/products/mondaine-giant-backlight-white-dial-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/mondaine-essence-quartz-limited-edition-1-of-300-41mm-transformative-teal-dial-white-silicone-strap-ms141140ra-p-217298/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://commerce.sbb.ch/en/limited-edition-mondaine-sbb-wristwatch-essence-mocha-mousse-ms1-41170-ltv.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/mondaine-watch-sbb-giant-black-white-a660-30328-64sbb-md-167",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/railways_watch.htm",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a690.30338.11sbb_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a669.30308.16sbm_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a667.30338.46sbb_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/mondaine/mondaine-railway-sport-chrono-ii-ref-a6903033811sbm-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0047/4637/9375/files/Prd_MON_Catalogue_2024_V4_CMYK_low_reso.pdf",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://ch.mondaine.com/en/pages/mondaines-brand-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mondaine.com/blogs/blog-history-page",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/stop2go",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.mondaine.com/collections/klassisch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/products/helvetica-bold-43mm-schwarze-uhr-nylonband-mh1-b1221-nb",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/products/helvetica-bold-34-mm-schwarze-lederarmbanduhr-mh1-b1222-lb",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ch.mondaine.com/en/products/helvetica-light-38-mm-schwarze-lederarmbanduhr-mh1-l2222-lb",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ch.mondaine.com/en/products/helvetica-bold-43mm-schwarze-lederarmbanduhr-mh1-b1221-lb",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uk.mondaine.com/products/helvetica-light-26mm-minimalist-leather-watch-mh1-l1140-ld",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/backlight",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/collections/backlight?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mondaine.com/collections/giant",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uk.mondaine.com/collections/super-luminova",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/p/mondaine-releases-a-new-diver-in",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=892828",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/tag/mondaine/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fratellowatches.com/watchbrands/mondaine",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://uk.mondaine.com/blogs/news/mondaine-introduces-the-classic-day-date-in-a-bold-new-40-mm-size",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rollingstone.co.uk/culture/geometric-chromatic-swiss-mondaines-new-doppio-watches-reintroduce-bauhaus-to-a-new-generation-62371/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://whamond.com/collections/mondaine-release-2025.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/watches-and-wonders-2025-latest-watch-releases/brand-mondaine",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/products/mondaine-classic-watch-a660-30360-16sbq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/cloldmodels.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://righttime.com/rt/mondaine/mondainewatches.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/mondainewatches_a.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a132.30359.16sbb_a.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a135.30345.1sbb_a.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a512.30358.16sbb.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://righttime.com/rt/mondaine/a660.30008.02bot.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/94107_a.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/mh1.l2280.lh_a.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://mondaine.com/products/retro-40mm-black-leather-watch-a667-30340-16sbm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/gr/mondaine-retro-lady-swiss-ladies-quartz-watch-with-sapphire-crystal-a629-30341-16sbm.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/review/A685.30336.11SBB",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/132.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a666.30326.11sbb_a.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a658.30306.11sba.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a512.30358.64spb.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/94166.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/94101.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a667.3034.11sbb.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a135.30348.11sb.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/mh1.b2s80.lg.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mondaine/a658.30306.16sba.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://store.moma.org/en-ba/products/mondaine-big-case-swiss-railway-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/?p=881535",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.galaxus.ch/en/brand/mondaine-14738",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/brand/mondaine-14738",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/107610673",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://catawiki.com/en/l/90795175-mondaine-classic-blue-no-reserve-price-a660-30360-40sbq-men-2011-present",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/de/l/102791285-mondaine-vintage-ohne-mindestpreis-cal-eta-2789-herren-1960-1969",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://coolhunting.com/tag/official-swiss-railways-watch/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-mh1-r2s40-ld.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ch.mondaine.com/en/products/helvetica-no1-regular-bleu-marine-mh1-r2240-ld",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/mondaine-watch-helvetica-no1-regular-40-mh1-r3610-lg",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/2255340862",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/mondaine-watch/",
+   "passada": 3,
+   "novos": 12
+  },
+  {
+   "url": "https://www.ebay.com/p/6052044404",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
