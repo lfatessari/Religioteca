@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1380,
-  "ultima_versao": 1040,
+  "proxima_linha_marcas": 1386,
+  "ultima_versao": 1043,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19569,6 +19569,112 @@
         "I"
       ],
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Momo Design e Mona ficam para a próxima execução. Pendências 70–76 dos posts (Aether/Aethia) já estavam aplicadas."
+    },
+    {
+      "versao": 1041,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Momo Design"
+      ],
+      "linha_marcas": 1381,
+      "relogios": 136,
+      "linhas": "149396-149531",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 119,
+      "passadas": {
+        "1": [
+          91,
+          98
+        ],
+        "2": [
+          18,
+          14
+        ],
+        "3": [
+          10,
+          21
+        ]
+      },
+      "site_bloqueado": "parcial (www.momodesign.com: PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Relógios feitos sob licença pela Sordi S.p.A. Pendências 70–76 dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Mona, Monarte Watches."
+    },
+    {
+      "versao": 1042,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mona",
+        "Monarte Watches",
+        "Monbrey"
+      ],
+      "linha_marcas": 1384,
+      "relogios": 71,
+      "linhas": "149532-149602",
+      "por_marca": {
+        "Mona": {
+          "relogios": 35,
+          "fontes": 43
+        },
+        "Monarte Watches": {
+          "relogios": 7,
+          "fontes": 15
+        },
+        "Monbrey": {
+          "relogios": 29,
+          "fontes": 47
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Mona": [
+          "H",
+          "J"
+        ],
+        "Monbrey": [
+          "H",
+          "J"
+        ]
+      },
+      "dados_marcas": "Monbrey: K (logo da Crown Hour). Monarte: H não achado.",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; home dos três sites oficiais deu PROVENANCE_REQUIRED, subpáginas abriram via busca."
+    },
+    {
+      "versao": 1043,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Monceau",
+        "Monchard Watches"
+      ],
+      "linha_marcas": 1386,
+      "relogios": 39,
+      "linhas": "149603-149641",
+      "por_marca": {
+        "Monceau": {
+          "relogios": 9,
+          "fontes": 16
+        },
+        "Monchard Watches": {
+          "relogios": 30,
+          "fontes": 30
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Monceau": [
+          "D",
+          "J"
+        ],
+        "Monchard Watches": [
+          "C"
+        ]
+      },
+      "site_bloqueado": "parcial nos dois (home PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Mondaine (grande) fica sozinha para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

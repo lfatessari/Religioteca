@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1384,
-  "ultima_versao": 1042,
+  "proxima_linha_marcas": 1386,
+  "ultima_versao": 1043,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19640,6 +19640,41 @@
       },
       "dados_marcas": "Monbrey: K (logo da Crown Hour). Monarte: H não achado.",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; home dos três sites oficiais deu PROVENANCE_REQUIRED, subpáginas abriram via busca."
+    },
+    {
+      "versao": 1043,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Monceau",
+        "Monchard Watches"
+      ],
+      "linha_marcas": 1386,
+      "relogios": 39,
+      "linhas": "149603-149641",
+      "por_marca": {
+        "Monceau": {
+          "relogios": 9,
+          "fontes": 16
+        },
+        "Monchard Watches": {
+          "relogios": 30,
+          "fontes": 30
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Monceau": [
+          "D",
+          "J"
+        ],
+        "Monchard Watches": [
+          "C"
+        ]
+      },
+      "site_bloqueado": "parcial nos dois (home PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Mondaine (grande) fica sozinha para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19748,34 +19783,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T18:42:56Z",
-  "ultimo_sinal": "2026-12-02T18:52:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Monceau",
-      "Monchard Watches"
-    ],
-    "linha_marcas": 1385,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Mondaine (3ª do plano) é grande: fica para a próxima execução, sozinha. Pesquisa concluída; gravando v1043."
-  }
+  "adiadas_obs": {}
 }
