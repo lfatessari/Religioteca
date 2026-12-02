@@ -1,0 +1,7 @@
+# Ming (linha 1365) — grande, sozinha
+Instagram oficial no site: @mingwatches (planilha H = @ming.watch → conferir). Logo K igual ao do site.
+Fontes que falharam: masterhorologer (client error), watchcharts (client error), watchonista (home genérica).
+Refs vistas até agora: 17.01,17.02?,17.03 GMT,17.06 Copper/Monolith,17.09 Blue/Burgundy/Massena Honey,18.01 Diver H41 Ti/DLC,19.01,19.02 Worldtimer,19.05?,20.01 S5,20.11 Mosaic,21.01 Project 21,22.01 GMT Gilt/Kyoto,27.01 Black Abyss/Ultra Thin,27.02 Sapphire Guilloché,29.01 Midnight/Dubai,37.02 Ghost/Minimalist,37.04 Monopusher RG,37.05 Moonphase S1/S2,37.06 Lightning (JN Shapiro),37.07 Mosaic,37.08 Starlight,37.09 Bluefin/Uni,51.01 Halo,57.04 Iris/Phoenix,57.05 Comet,57.09 Secret Honey (Massena),LW.01 Manual/Auto
+Novas: 18.01 Abyss concept (2019, conceito), 19.05 (LE fecha série 19), 20.01 Series 2 AgenGraphe, 20.01 Series 3 (ouro, borossilicato), 29.01 Worldtimer (100 peças, ASE 222), 29.06 Peep Show LE50, 37.05 Lunatic, 37.06 Royal Selangor, 37.11 Odyssey, 56.00 Starfield, 17.03 BB Edition, 17.03 GMT Black/Burgundy, 17.06 Slate, 17.06 Special Edition (15), 17.03 Ultra Blue (25), 17.01 Blue/Anthracite (150 cada), LW.01 (200, CHF 19.500), 19.02 (Singapore 10, Arab Watch Club 3)
+Excluir: Donut Watch Company (outra marca). Novo modelo dress W&W 09/11/2026 = 51.01 Halo provavelmente.
+Firecrawl sem créditos (testado 08:55 UTC). /collections, /about-us, /press-room do site oficial: PROVENANCE_REQUIRED.
