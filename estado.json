@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1378,
-  "ultima_versao": 1038,
+  "proxima_linha_marcas": 1379,
+  "ultima_versao": 1039,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19515,6 +19515,28 @@
       "grande": true,
       "dados_marcas": "Molnar Fabry: J corrigido (tinha 'Time to Race', da Louis Moinet); I corrigido (fundadores Michal Molnár e Igor Fábry, datas, temas).",
       "obs": "Marca de peças únicas = grande, sozinha. Firecrawl teve créditos (~95) e acabou no fim; PDFs de imprensa 2010–2014 do site não lidos. Pendências dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Molnija, Momentum."
+    },
+    {
+      "versao": 1039,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Molnija"
+      ],
+      "linha_marcas": 1379,
+      "relogios": 184,
+      "linhas": "149095-149278",
+      "por_marca": {
+        "Molnija": {
+          "relogios": 184,
+          "fontes": 91,
+          "vermelho": true
+        }
+      },
+      "vermelho": true,
+      "grande": true,
+      "dados_marcas": "Molnija: B, C, D, E, F, G, H, I, J, K preenchidos (linha estava só com o nome); I com aviso 'a confirmar' (1960 e 2007–2010).",
+      "obs": "144 relógios do catálogo atual + 40 fora de linha e de bolso. 3 passadas (69+10+12 fontes). Firecrawl não usado. Fontes pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19623,31 +19645,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T14:44:05Z",
-  "ultimo_sinal": "2026-12-02T14:57:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Molnija"
-    ],
-    "linha_marcas": 1379,
-    "grande": true,
-    "relogios": "historico/parcial_Molnija_relogios.txt",
-    "fontes": "historico/parcial_Molnija_fontes.txt",
-    "notas": "historico/notas_Molnija.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "8",
-      "9",
-      "2a passada",
-      "3a passada; gravando v1039"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
