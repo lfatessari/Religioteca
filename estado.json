@@ -19548,7 +19548,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-02T11:43:42Z",
- "ultimo_sinal": "2026-12-02T11:48:32Z",
+ "ultimo_sinal": "2026-12-02T11:54:33Z",
  "em_andamento": {
   "marcas": [
    "Mitch Mason",
@@ -19562,11 +19562,18 @@
   "secoes_feitas": [
    "1",
    "2",
+   "2c",
    "3",
+   "4",
    "5",
-   "9"
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "10b"
   ],
   "passada": 1,
-  "obs": "Miyota (1373) vai para ADIADAS: fabricante de movimentos"
+  "obs": "Miyota (1373) vai para ADIADAS: fabricante de movimentos; pesquisa concluída, gravando v1036"
  }
 }
