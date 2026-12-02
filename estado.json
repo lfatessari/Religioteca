@@ -19876,7 +19876,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T22:43:22Z",
-  "ultimo_sinal": "2026-12-02T22:47:12Z",
+  "ultimo_sinal": "2026-12-02T22:52:03Z",
   "em_andamento": {
     "marcas": [
       "Monta"
@@ -19888,7 +19888,15 @@
     "notas": "historico/notas_monta.md",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
     "obs": "Monserrate Atelier adiada; Montana para a próxima"
