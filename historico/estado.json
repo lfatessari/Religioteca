@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1351,
-  "ultima_versao": 1023,
+  "proxima_linha_marcas": 1353,
+  "ultima_versao": 1026,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19160,6 +19160,59 @@
         "Michelsen"
       ],
       "obs": "C e D da Micromilspec corrigidos; lacunas K (3 marcas) e G/H da Michelsen não achadas, explicado em M"
+    },
+    {
+      "versao": 1024,
+      "data": "2026-12-02",
+      "tipo": "posts",
+      "marcas": [
+        "Aethia"
+      ],
+      "obs": "itens 74-76 do documento de pendências (D, I, M; Relógios: PULSIQ Agate AAJA202 -> AAJA203)"
+    },
+    {
+      "versao": 1025,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Micserah"
+      ],
+      "so_dados": [],
+      "relogios": 67,
+      "linhas": "147843-147909",
+      "fontes": 35,
+      "grande": true,
+      "vermelho": false,
+      "obs": "Mido (grande) e MIH ficam para as próximas execuções; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1026,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mido"
+      ],
+      "linha_marcas": 1353,
+      "relogios": 396,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "fontes": 96,
+      "passadas": {
+        "1": [
+          56,
+          371
+        ],
+        "2": [
+          24,
+          8
+        ],
+        "3": [
+          16,
+          15
+        ]
+      },
+      "obs": "Pendências dos posts (Aether/Aethia, itens 70–76) já estavam aplicadas; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

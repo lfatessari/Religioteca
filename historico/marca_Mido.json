@@ -1,0 +1,492 @@
+{
+ "marca": "Mido",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – midowatches.com: lista de produtos paginada (?p=2 em diante) não abre para leitura automática; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Pesquisa dos relógios em 02/12/2026 (v1026): 396 relógios em 3 passadas (96 fontes). Marca pintada de vermelho: a Mido tem centenas de referências desde 1918 (o WatchBase sozinho lista 348) e muitas linhas antigas sem lista pública (Multifort/Powerwind/Ocean Star dos anos 1930–1970 só por número de caixa, Commander II, Baroncelli II/III, Belluna II, Great Wall, All Dial, Ocean Star Captain, Dorada, Romantique). O site oficial (214 produtos em midowatches.com) só pôde ser lido em parte: as páginas 2 a 11 da lista deram bloqueio de leitura automática; os modelos atuais vieram também dos catálogos oficiais em PDF de 2021 e 2023 (nomes de alguns modelos do PDF ficaram só com o nome da coleção, por não dar para ligar com certeza referência e nome). Fotos do site oficial seguem o endereço padrão do catálogo (/media/catalog/product/M/0/<referência>_0_front_1.png), conferido em fichas oficiais. Só anotado: G diz mido.ch; o site oficial usado foi midowatches.com. Wikipedia: fundada em 1918 por Georges Schaeren em Biel/Bienne; sede atual em Le Locle.",
+ "fontes": [
+  {
+   "url": "https://www.midowatches.com/us/watches.html",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.midowatches.com/us/multifort-tv-big-date-m0495261108102.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.midowatches.com/us/ocean-star-200-m0269301104100.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midowatches.com/us/watches/collections/multifort.html?p=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midowatches.com/id/watches/collections/baroncelli.html?p=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midowatches.com/us/Collections.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midowatches.com/us/watches/selections/men-watches.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.midowatches.com/us/watches/selections/classic-watches.html",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.midowatches.com/media/content/brand/catalogue/MIDO_Magazine_2023_EUR_EN.pdf",
+   "passada": 1,
+   "novos": 93
+  },
+  {
+   "url": "https://watchbase.com/mido",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.midowatches.com/media/content/brand/catalogue/MIDO_Magazine_EUROPE_EN_2021_Digital.pdf",
+   "passada": 1,
+   "novos": 61
+  },
+  {
+   "url": "https://righttime.com/rt/mido/midowatches.htm",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/midowatches_a.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lepage.fr/en/3059-mido-watches",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.lepage.fr/en/3059-mido-watches?page=3",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://kingjewelers.com/collections/mido-ocean-star?page=1",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.carollinum.cz/en/watches/mido/multifort",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.bucherer.com/fr/en/watches/mido/ocean-star",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/mido-multifort",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/mido-ocean-star",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/wwoldmodels.htm",
+   "passada": 1,
+   "novos": 70
+  },
+  {
+   "url": "https://wristler.eu/watches/mido?page=2",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/vintage-mido-multifort",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/vintage-mido-multifort-powerwind",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/mido-multifort-steel-bumper-automatic-original-patinated-dial/id-j_25346942",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/mido-commander-ocean-star-commander-datoday-8419-automatic-watch-original-box/id-j_27022102",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/mido-oceanstar",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/rare-finds/products/mido-multi-centerchrono-medical-as08811",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/vintage-mido-all-dial-m8340a",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/mido/multifort-powerwind/watch-32544194",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mido/all-dial/m8340-4-b3-11",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/mido/commander/m021-431-11-031-00",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.midowatches.com/ca-en/watches/selections/special-editions-watches.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://midowatches.com/sg/news-multifort-powerwind-limited-edition.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.midowatches.com/au/news-commander-big-date-homenaje.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2024/12/introducing-mido-multifort-mechanical.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2023/11/mido-unveils-limited-edition-ocean-star.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timeandwatches.com/2022/05/mido-ocean-star-20th-anniversary.html?m=0",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timeandwatches.com/2024/11/mido-ocean-star-gmt-italy-limited.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2024/05/mido-launches-ocean-star-200c-carbon.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2024/08/mido-ocean-star-decompression-timer.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/mido-commander-circulo-de-luz-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/?p=33699",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/mido-ocean-star-200-red-bull-cliff-diving-limited-edition-introducing-price",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004114289-mido-multifort-tv-big-date-limited-edition-s01e01.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004115474-mido-commander-gradient-catrines-special-edition.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/anniversary-watches/introducing-the-mido-ocean-star-gmt-special-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midowatches.com/us/baroncelli-m86004261.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.midowatches.com/en/baroncelli-m86009n61.html",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.midowatches.com/uk/baroncelli-m86003134.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://midowatches.com/en/commander-1959-m842942113.html",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://watchbase.com/mido/commander/m8429-4-c1-11",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/mido/commander/m8429-3-21-13",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/watches/mido-baroncelli-tradition-rose-gold-silver-m8600-2-21-8/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.midowatches.com/uk/mido-universe-history",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mido_(watch)",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-ref-220-multi-centerchrono-lot-316-195",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-multi-centerchrono-lot-343-218",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-multi-centerchrono-lot-377-83",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-multi-centerchrono-lot-373-266",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-multi-centerchrono-lot-338-62",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/mido-multi-centerchrono-lot-386-21",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://jewelry.ha.com/itm/timepieces/mido-rare-multi-centerchrono-steel-wristwatch-with-box-circa-1945/a/5526-54065.s",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/zh/detail/mido/128975",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://uhren-muser.de/en/archives/109/58329",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://uhren-muser.de/en/archives/99/48449",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gazette-drouot.com/en/lots/20815133-mido-circa-1950-men-s-wrist---",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.classicdriver.com/en/node/465216",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/gentlemens-1960s-mido-ocean-star-powerwind-vintage-swiss-automatic-watch/id-j_21702682",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/mido-stainless-steel-ocean-star-powerwind-wristwatch-date-circa-1960s/id-j_209626",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://analogshift.com/products/mido-powerwind-oceanstar-rainbow-diver-as10016",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/mido-powerwind-oceanstar-rainbow-diver-as04412",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/products/as04929-mido-ocean-star-decompression-timer-1961",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/Pre+Owned-Mido-Powerwind-Oceanstar--quote.Rainbow-Diver-quote.-5907/p/40990213",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/204059117139",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/157090809596",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.co.uk/itm/198535406398",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/335967688242",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mido/ocean-star",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/mido/ocean-star/m026-627-44-041-00",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/multifort-watch-m0054313603100-109750.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/ocean-star-captain-v-m0264303604100-mido-watch-128552.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tourneau.com/watches/mido/ocean-star-captain-chronograph-m0234173705109-MID0100119.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/m026.430.44.061.00.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/m023.417.11.041.00.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://righttime.com/rt/mido/m023.417.37.051.09.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/m83404b811.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/mido/m026.627.44.041.00_a.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchcharts.com/watch_model/52358-mido-baroncelli-m8690-3-13-8/overview",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.zales.com/mens-mido-baroncelli-ii-strap-automatic-watch-black-dial-model-m86903138/p/V-17685959",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/itm/334638773685",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/mido-watch-m0246301605100.html",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://teddybaldassarre.com/products/belluna-ii-sunray-two-tone",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://italist.com/products/mido-watch-black-8422015115",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/326408343243",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/334040402500",
+   "passada": 3,
+   "novos": 4
+  }
+ ]
+}

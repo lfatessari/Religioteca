@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1352,
-  "ultima_versao": 1025,
+  "proxima_linha_marcas": 1353,
+  "ultima_versao": 1026,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19184,6 +19184,35 @@
       "grande": true,
       "vermelho": false,
       "obs": "Mido (grande) e MIH ficam para as próximas execuções; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1026,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mido"
+      ],
+      "linha_marcas": 1353,
+      "relogios": 396,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "fontes": 96,
+      "passadas": {
+        "1": [
+          56,
+          371
+        ],
+        "2": [
+          24,
+          8
+        ],
+        "3": [
+          16,
+          15
+        ]
+      },
+      "obs": "Pendências dos posts (Aether/Aethia, itens 70–76) já estavam aplicadas; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19292,19 +19321,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T01:43:47Z",
-  "ultimo_sinal": "2026-12-02T02:00:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Mido"
-    ],
-    "linha_marcas": 1353,
-    "grande": true,
-    "relogios": "historico/parcial_Mido_relogios.txt",
-    "fontes": "historico/parcial_Mido_fontes.txt",
-    "notas": "historico/notas_Mido.md",
-    "secoes_feitas": [],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
