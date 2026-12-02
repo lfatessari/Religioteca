@@ -19349,7 +19349,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T03:43:42Z",
-  "ultimo_sinal": "2026-12-02T03:44:36Z",
+  "ultimo_sinal": "2026-12-02T04:01:32Z",
   "em_andamento": {
     "marcas": [
       "Milifortic",
@@ -19361,8 +19361,10 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída"
+    ],
     "passada": 1,
-    "obs": "dimensionando; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    "obs": "dados e marca.json prontos em historico/; falta gravar"
   }
 }

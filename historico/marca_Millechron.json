@@ -1,0 +1,110 @@
+{
+ "marca": "Milléchron",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – millechron.ch PROVENANCE_REQUIRED na leitura automática (Firecrawl sem créditos); revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados na passada única de 02/12/2026: 11 modelos, das fases Millésime (2018), Atelier Millésime (2019) e Milléchron (2021 em diante). O site oficial millechron.ch não abriu na leitura automática (PROVENANCE_REQUIRED; Firecrawl sem créditos). Corrigido: D ('Microbrand de relógios de inspiração vintage' → frase com Vaucher e montagem no Jura; WatchesBySJX, GPHG e Monochrome) e J ('Coleções de inspiração vintage' → Monarque M, Monarque, Marquis Constellation e Merveilleux; WatchesBySJX, Fratello e GPHG). Só anotado: B e C (Singapura) são a base do fundador Benjamin Chee; os relógios são feitos no ateliê de Philippe Cattin em Saignelégier (Jura, Suíça), segundo WatchTime e GPHG (uma fonte antiga fala em La Chaux-de-Fonds), e a GPHG e a Fratello dizem que Chee adotou Milão como casa. A marca se chamou Millésime (2018) e Atelier Millésime (2019) antes de virar Milléchron. K não achado: o logo não aparece nas fontes abertas.",
+ "correcoes": {
+  "D": "Relógios de alta relojoaria de inspiração vintage, com movimentos Vaucher e montagem artesanal no Jura suíço",
+  "J": "Monarque M — mergulhador de 42 mm em aço 904L com microrrotor Vaucher 5401, 200 m, em Stealth, Saffron, Racing Green, Azure e Grey; CHF 9.900 a 9.950\n\nMonarque — mergulhador de 40,5 mm com Vaucher 3002 e certificação de cronometria CLA (2019); CHF 6.000\n\nMarquis Constellation — titânio de 40 mm com planisfério celeste, feito com Alessandro Rigotto (2025); CHF 24.800\n\nMerveilleux — social de 39 mm com ETA 2824 e mostrador setorizado, primeiro modelo (2018, ainda como Millésime); cerca de US$ 1.290"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://watchesbysjx.com/2021/02/24",
+   "https://gphg.org/en/watches/monarque-m-stealth-adlc",
+   "https://monochrome-watches.com/hands-on-millechron-monarque-m-stealth-vaucher-sports-watch-price/"
+  ],
+  "J": [
+   "https://watchesbysjx.com/2021/02/24",
+   "https://gphg.org/en/watches/monarque",
+   "https://gphg.org/en/watches/marquis-constellation",
+   "https://www.fratellowatches.com/hands-on-with-the-high-end-dressy-monarque-m-diver-from-millechron/",
+   "https://watchesbysjx.com/2018/10/millesime-watches-maison-celadon.html"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://monochrome-watches.com/hands-on-millechron-monarque-m-stealth-vaucher-sports-watch-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/category/millechron/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/millechron/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-with-the-high-end-dressy-monarque-m-diver-from-millechron/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchtime.com/?p=127013",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/?p=113607",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/02/24",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/monarque-m-stealth-adlc",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/monarque",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/millechron",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/benjamin-chee-haute-horlogerie/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/marquis-constellation",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2018/10/millesime-watches-maison-celadon.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://ablogtowatch.com/atelier-millesime-launches-the-monarque-diver-with-vaucher-movement",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thetimebum.com/?p=298",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/introducing-the-millesime-merveilleux-collection",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
