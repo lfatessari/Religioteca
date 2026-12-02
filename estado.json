@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1365,
-  "ultima_versao": 1033,
+  "proxima_linha_marcas": 1368,
+  "ultima_versao": 1034,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19376,6 +19376,37 @@
       },
       "dados_marcas": "nada vazio; H corrigido para @mingwatches (site oficial)",
       "obs": "Minim Watches e Minor Watches ficam para a próxima (Ming grande, sozinha). Firecrawl sem créditos. Fontes pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1034,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minim Watches",
+        "Minor Watches",
+        "Minus-8"
+      ],
+      "linha_marcas": 1368,
+      "relogios": 49,
+      "linhas": "148831-148879",
+      "por_marca": {
+        "Minim Watches": {
+          "relogios": 7,
+          "fontes": 16
+        },
+        "Minor Watches": {
+          "relogios": 5,
+          "fontes": 17
+        },
+        "Minus-8": {
+          "relogios": 37,
+          "fontes": 35
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "dados_marcas": "Minim: K não achado (cabeçalho em texto); Minus-8: K logo oficial; G, H, C corrigidos",
+      "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas (v1022/v1024)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19484,32 +19515,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T09:43:37Z",
-  "ultimo_sinal": "2026-12-02T09:55:38Z",
-  "em_andamento": {
-    "marcas": [
-      "Minim Watches",
-      "Minor Watches",
-      "Minus-8"
-    ],
-    "linha_marcas": 1366,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; gravação v1034 em andamento"
-  }
+  "adiadas_obs": {}
 }
