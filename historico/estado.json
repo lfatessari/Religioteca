@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1348,
-  "ultima_versao": 1021,
+  "proxima_linha_marcas": 1351,
+  "ultima_versao": 1023,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19133,6 +19133,33 @@
       },
       "site_bloqueado": false,
       "lote": "historico/passada_unica/lote_1021.json"
+    },
+    {
+      "versao": 1022,
+      "data": "2026-12-01",
+      "tipo": "posts",
+      "marcas": [
+        "Aether"
+      ],
+      "obs": "itens 70-73 do documento de pendências: D, I, K e M da Aether; fotos de 6 relógios (coluna C) trocadas pelas oficiais"
+    },
+    {
+      "versao": 1023,
+      "data": "2026-12-01",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Micromilspec"
+      ],
+      "linhas": "147806-147842",
+      "relogios": 37,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 67,
+      "adiadas": [
+        "Michel Perchin",
+        "Michelsen"
+      ],
+      "obs": "C e D da Micromilspec corrigidos; lacunas K (3 marcas) e G/H da Michelsen não achadas, explicado em M"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

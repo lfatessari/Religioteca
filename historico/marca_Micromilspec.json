@@ -1,0 +1,362 @@
+{
+ "marca": "Micromilspec",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios: 37 linhas (33 na 1ª passada, 4 na 2ª). Marca pintada de vermelho: além das coleções civis, a Micromilspec já fez mais de 30 projetos sob encomenda para unidades militares e de resgate (lista no diário do site oficial, quase todos anônimos e sem fotos); só os que têm nome público entraram. Site: micromilspec.com não abriu na leitura automática (PROVENANCE_REQUIRED); o site novo da marca está em micromilspec-com-v2-production-yc4xfb.laravel.cloud (mesmo endereço de Oslo) e só devolve texto, sem fotos. As referências MIC_xxx são da loja Mr Porter (o site oficial não usa referências) e ficaram na coluna E. Corrigido: C 'Suíça' → 'Oslo' (estúdio na Stortingsgata 8, 0161 Oslo, no site oficial; Monochrome 30/05/2022 também diz Oslo; os movimentos são suíços, mas a marca é de Oslo). D 'Relógios sob medida vendidos APENAS a membros de unidades militares' → texto novo, porque desde 2023 a marca vende edições civis ao público (site oficial: coleções Pilot, Milgraph, Field Testing e Declassified; lojas Mr Porter, The Watch Gallery, IFL Watches). Ainda a verificar: J cita 'Beredskap' e 'Civilian Editions', nomes não vistos nas fontes; fundação em maio de 2019 (diário do site oficial: contrato com o Esquadrão 330 assinado em 29/05/2019, quatro dias depois da fundação; Time+Tide e Gear Patrol dizem 2019); fundador Henrik Rye (site oficial e Monochrome; a Monochrome cita também Anders Drage como designer). O diário oficial diz '330 Squadron' e a lista de clientes diz '335 Squadron' (o Hercules é do 335).",
+ "correcoes": {
+  "C": "Oslo",
+  "D": "Relógios militares feitos sob encomenda para unidades das Forças Armadas, com edições civis anuais como o cronógrafo Milgraph, o Dualtimer e o Pilot Worldtimer"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/about-us",
+   "https://monochrome-watches.com/declassifying-micromilspec-a-norwegian-company-of-true-military-issued-watches/"
+  ],
+  "D": [
+   "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/collections",
+   "https://www.mrporter.com/de-at/mens/marken/micromilspec",
+   "https://www.thewatchgallery.fr/en/pages/micromilspec"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/journal/custom-military-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://iflwatches.com/collections/micromilspec-watches",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/pages/micromilspec",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/collections",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/fr/collections-fr2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hourstriker.com/learn/micromilspec-where-military-precision-meets-bespoke-luxury",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hourstriker.com/news/micromilspec-monogram",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/declassifying-micromilspec-a-norwegian-company-of-true-military-issued-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micromilspec-milgraph-hands-on/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/tag/micromilspec/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/micromilspec-dualtimer/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/micromilspec-is-back-with-a-watch-made-in-collaboration-with-the-norwegian-air-force/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/de-at/mens/marken/micromilspec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-us/mens/product/micromilspec/luxury-watches/sports-watches/smokejumper-automatic-42mm-stainless-steel-watch-ref-no-mic440/46376663163017988",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/worldtimer-white",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/smokejumper-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/micromilspec-fieldmaster/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/micromilspec-milgraph-t5/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/micromilspec-worldtimer-single-date/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.fratellowatches.com/going-hands-on-with-the-incredibly-versatile-micromilspec-worldtimer/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fratellowatches.com/micromilspec-launches-the-official-watch-of-the-us-space-force",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/micromilspec-and-black-badger-team-up-for-the-adventurous-broken-hour/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/micromilspec-x-smoke-diver-emergency-preparedness-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://poc-remix.ssense.com/men/product/micromilspec/silver-ussf-edition-space-force-watch/17822031",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://poc-remix.ssense.com/men/product/micromilspec/silver-and-black-field-testing-unit-watch/17821991",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-kr/mens/product/micromilspec/luxury-watches/sports-watches/space-force-automatic-42mm-stainless-steel-watch-ref-no-mic380sss/1647597332914994",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-jp/mens/product/micromilspec/luxury-watches/sports-watches/field-testing-unit-automatic-42mm-stainless-steel-watch-ref-no-mic020sss/1647597332914999",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2023/6/micromilspec-official-u-s-space-force-watch-release-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/monogram-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/combat-diver-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/the-process",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/press/micromilspec-opens-pre-orders-for-the-white-dial-dualtimer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/press/micromilspec-debuts-the-pilot-worldtimer-at-geneva-watch-days",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/journal/milgraph-white-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec-space-force",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec-offshore",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec-nageur-de-combat",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec-dualtimer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec-milgraph-white-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/full-spectrum-milgraph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/micromilspec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/offshore-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/custom-offshore-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/the-new-micromilspec-milgraph-sabotage-edition-gets-the-black-badger-treatment/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/micromilspec-milgraph-white-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/watches/micromilspec-milgraph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/micromilspec-dualtimer-pilot-gmt-military-watch-introducing-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micromilspec-pilot-worldtimer-introducing/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/micromilspec-monogram/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-micromilspec-united-states-space-force-ussf-military-civilian-watch-sellita-sw200-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/introducing-the-micromilspec-milgraph-t5/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2025/06/30/micromilspec-field-testing-unit-ftu-a-rugged-classic-reimagined-in-small-batches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2026/09/02/micromilspec-fieldmaster-hands-on-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2025/08/14/micromilspec-expands-its-horizons-with-new-dualtimer-pilots-watch-and-white-milgraph-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fratellowatches.com/micromilspec-goldenboy-custom-watch-for-erling-haaland",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/hands-on-getting-to-code-with-the-micromilspec-x-telemark-bataljon-watch-specs-price",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/bodyguard-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/products/field-testing-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://micromilspec-com-v2-production-yc4xfb.laravel.cloud/journal/military-watch-company",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.finn.no/457573950",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/430558889",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/347016981",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/435413198",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.finn.no/435618971",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/recommerce/forsale/item/385751198",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/?p=78188",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
