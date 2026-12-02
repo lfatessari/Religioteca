@@ -19398,19 +19398,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T05:44:10Z",
-  "ultimo_sinal": "2026-12-02T05:44:35Z",
+  "ultimo_sinal": "2026-12-02T05:52:52Z",
   "em_andamento": {
     "marcas": [
-      "Minase",
-      "MineRoci"
+      "Minase"
     ],
     "linha_marcas": 1362,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "grande": true,
+    "relogios": "historico/minase_build.py",
+    "fontes": "historico/parcial_Minase_fontes.txt",
+    "notas": "historico/notas_Minase.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
     "passada": 1,
-    "obs": "Minerva (1364) é grande: fica sozinha para a próxima execução"
+    "obs": "Minase é grande: sozinha. MineRoci (notas em historico/notas_Minase.md) e Minerva ficam para a próxima."
   }
 }
