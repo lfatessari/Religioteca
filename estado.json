@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1363,
-  "ultima_versao": 1031,
+  "proxima_linha_marcas": 1364,
+  "ultima_versao": 1032,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19321,6 +19321,35 @@
       "grande": false,
       "vermelho": false,
       "obs": "H corrigido para @mineroci_official; G e K não existem (sem site oficial); Minerva (grande) fica para a próxima; pendências dos posts 70-76 já aplicadas"
+    },
+    {
+      "versao": 1032,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minerva"
+      ],
+      "linha_marcas": 1364,
+      "relogios": 56,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 99,
+      "passadas": {
+        "1": [
+          62,
+          46
+        ],
+        "2": [
+          25,
+          12
+        ],
+        "3": [
+          12,
+          4
+        ]
+      },
+      "dados_marcas": "G, H, K não achados (M explica)",
+      "obs": "Ming e Minim Watches ficam para a próxima (Minerva grande, sozinha). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19429,34 +19458,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T07:43:12Z",
-  "ultimo_sinal": "2026-12-02T08:06:58Z",
-  "em_andamento": {
-    "marcas": [
-      "Minerva"
-    ],
-    "linha_marcas": 1364,
-    "grande": true,
-    "relogios": "historico/parcial_Minerva_relogios.txt",
-    "fontes": "historico/parcial_Minerva_fontes.txt",
-    "notas": "historico/notas_Minerva.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 3,
-    "obs": "Passada única: Minerva grande, sozinha; Ming e Minim Watches ficam para a próxima. Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
