@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1356,
-  "ultima_versao": 1027,
+  "proxima_linha_marcas": 1361,
+  "ultima_versao": 1029,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19239,6 +19239,55 @@
         "mikieleta.ch"
       ],
       "obs": "Pendências dos posts 70–76 já estavam aplicadas (v1024/v1026); H da Miki Eleta não achado; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1028,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Milifortic",
+        "Militado",
+        "Milléchron"
+      ],
+      "so_dados": [],
+      "relogios": 99,
+      "linhas": "148314-148412",
+      "fontes": {
+        "Milifortic": 27,
+        "Militado": 26,
+        "Milléchron": 16
+      },
+      "grande": false,
+      "vermelho": false,
+      "obs": "Pendências dos posts 70-76 já aplicadas (v1022/v1024); Milifortic com B-J preenchidos; Milléchron D e J corrigidos; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1029,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Milus"
+      ],
+      "so_dados": [],
+      "relogios": 97,
+      "linhas": "148413-148509",
+      "fontes": {
+        "Milus": 119
+      },
+      "grande": true,
+      "vermelho": true,
+      "passadas": {
+        "1": 83,
+        "2": 22,
+        "3": 14
+      },
+      "adiadas": [
+        "Milleret"
+      ],
+      "site_bloqueado": [
+        "milus.com"
+      ],
+      "obs": "Pendências dos posts 70–76 já aplicadas antes (v1022–v1026); Minase fica para a próxima (Milus grande sozinha); Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

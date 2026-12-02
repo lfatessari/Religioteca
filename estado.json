@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1359,
-  "ultima_versao": 1028,
+  "proxima_linha_marcas": 1361,
+  "ultima_versao": 1029,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19260,6 +19260,34 @@
       "grande": false,
       "vermelho": false,
       "obs": "Pendências dos posts 70-76 já aplicadas (v1022/v1024); Milifortic com B-J preenchidos; Milléchron D e J corrigidos; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1029,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Milus"
+      ],
+      "so_dados": [],
+      "relogios": 97,
+      "linhas": "148413-148509",
+      "fontes": {
+        "Milus": 119
+      },
+      "grande": true,
+      "vermelho": true,
+      "passadas": {
+        "1": 83,
+        "2": 22,
+        "3": 14
+      },
+      "adiadas": [
+        "Milleret"
+      ],
+      "site_bloqueado": [
+        "milus.com"
+      ],
+      "obs": "Pendências dos posts 70–76 já aplicadas antes (v1022–v1026); Minase fica para a próxima (Milus grande sozinha); Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19368,35 +19396,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T04:43:22Z",
-  "ultimo_sinal": "2026-12-02T04:56:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Milus"
-    ],
-    "linha_marcas": 1361,
-    "grande": true,
-    "relogios": "historico/parcial_Milus_relogios.txt",
-    "fontes": "historico/parcial_Milus_fontes.txt",
-    "notas": "historico/notas_Milus.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 3,
-    "obs": "Milleret (1360) sem fontes suficientes -> ADIADA; Minase fica para a próxima (Milus grande sozinha)"
-  }
+  "adiadas_obs": {}
 }
