@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1368,
-  "ultima_versao": 1034,
+  "proxima_linha_marcas": 1371,
+  "ultima_versao": 1035,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19407,6 +19407,37 @@
       "grande": false,
       "dados_marcas": "Minim: K não achado (cabeçalho em texto); Minus-8: K logo oficial; G, H, C corrigidos",
       "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas (v1022/v1024)."
+    },
+    {
+      "versao": 1035,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minuteman",
+        "Mirco",
+        "Misfit"
+      ],
+      "linha_marcas": 1371,
+      "relogios": 77,
+      "linhas": "148880-148956",
+      "por_marca": {
+        "Minuteman": {
+          "relogios": 40,
+          "fontes": 36
+        },
+        "Mirco": {
+          "relogios": 7,
+          "fontes": 17
+        },
+        "Misfit": {
+          "relogios": 30,
+          "fontes": 43
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "dados_marcas": "Misfit: G misfit.com; H e K não achados. Mirco: K não achado. Sites oficiais não abriram (L preenchida nas três).",
+      "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19515,35 +19546,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T10:43:18Z",
-  "ultimo_sinal": "2026-12-02T10:57:55Z",
-  "em_andamento": {
-    "marcas": [
-      "Minuteman",
-      "Mirco",
-      "Misfit"
-    ],
-    "linha_marcas": 1369,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída; gravando v1035"
-  }
+  "adiadas_obs": {}
 }
