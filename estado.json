@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1364,
-  "ultima_versao": 1032,
+  "proxima_linha_marcas": 1365,
+  "ultima_versao": 1033,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19350,6 +19350,32 @@
       },
       "dados_marcas": "G, H, K não achados (M explica)",
       "obs": "Ming e Minim Watches ficam para a próxima (Minerva grande, sozinha). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1033,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ming"
+      ],
+      "linha_marcas": 1365,
+      "relogios": 74,
+      "linhas": "148757-148830",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 145,
+      "passadas": {
+        "1": [
+          123,
+          104
+        ],
+        "2": [
+          22,
+          3
+        ]
+      },
+      "dados_marcas": "nada vazio; H corrigido para @mingwatches (site oficial)",
+      "obs": "Minim Watches e Minor Watches ficam para a próxima (Ming grande, sozinha). Firecrawl sem créditos. Fontes pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19458,33 +19484,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T08:43:53Z",
-  "ultimo_sinal": "2026-12-02T09:01:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Ming"
-    ],
-    "linha_marcas": 1365,
-    "grande": true,
-    "relogios": "historico/parcial_Ming_relogios.txt",
-    "fontes": "historico/parcial_Ming_fontes.txt",
-    "notas": "historico/notas_Ming.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "passada2"
-    ],
-    "passada": 2,
-    "obs": "Ming tratada como grande (sozinha); Minim Watches e Minor Watches ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }

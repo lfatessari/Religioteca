@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1361,
-  "ultima_versao": 1029,
+  "proxima_linha_marcas": 1365,
+  "ultima_versao": 1033,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19288,6 +19288,94 @@
         "milus.com"
       ],
       "obs": "Pendências dos posts 70–76 já aplicadas antes (v1022–v1026); Minase fica para a próxima (Milus grande sozinha); Firecrawl sem créditos"
+    },
+    {
+      "versao": 1030,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minase"
+      ],
+      "linha_marcas": 1362,
+      "relogios": 189,
+      "linhas": "148510-148698",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 98,
+      "obs": "Minase grande, sozinha; MineRoci (já pré-pesquisada, notas em historico/notas_Minase.md) e Minerva (grande) ficam para as próximas"
+    },
+    {
+      "versao": 1031,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "MineRoci"
+      ],
+      "so_dados": [],
+      "relogios": 2,
+      "linhas": "148699-148700",
+      "fontes": {
+        "MineRoci": 19
+      },
+      "grande": false,
+      "vermelho": false,
+      "obs": "H corrigido para @mineroci_official; G e K não existem (sem site oficial); Minerva (grande) fica para a próxima; pendências dos posts 70-76 já aplicadas"
+    },
+    {
+      "versao": 1032,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minerva"
+      ],
+      "linha_marcas": 1364,
+      "relogios": 56,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 99,
+      "passadas": {
+        "1": [
+          62,
+          46
+        ],
+        "2": [
+          25,
+          12
+        ],
+        "3": [
+          12,
+          4
+        ]
+      },
+      "dados_marcas": "G, H, K não achados (M explica)",
+      "obs": "Ming e Minim Watches ficam para a próxima (Minerva grande, sozinha). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1033,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ming"
+      ],
+      "linha_marcas": 1365,
+      "relogios": 74,
+      "linhas": "148757-148830",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 145,
+      "passadas": {
+        "1": [
+          123,
+          104
+        ],
+        "2": [
+          22,
+          3
+        ]
+      },
+      "dados_marcas": "nada vazio; H corrigido para @mingwatches (site oficial)",
+      "obs": "Minim Watches e Minor Watches ficam para a próxima (Ming grande, sozinha). Firecrawl sem créditos. Fontes pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
