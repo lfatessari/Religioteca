@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1378,
-  "ultima_versao": 1038,
+  "proxima_linha_marcas": 1380,
+  "ultima_versao": 1040,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19515,6 +19515,60 @@
       "grande": true,
       "dados_marcas": "Molnar Fabry: J corrigido (tinha 'Time to Race', da Louis Moinet); I corrigido (fundadores Michal Molnár e Igor Fábry, datas, temas).",
       "obs": "Marca de peças únicas = grande, sozinha. Firecrawl teve créditos (~95) e acabou no fim; PDFs de imprensa 2010–2014 do site não lidos. Pendências dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Molnija, Momentum."
+    },
+    {
+      "versao": 1039,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Molnija"
+      ],
+      "linha_marcas": 1379,
+      "relogios": 184,
+      "linhas": "149095-149278",
+      "por_marca": {
+        "Molnija": {
+          "relogios": 184,
+          "fontes": 91,
+          "vermelho": true
+        }
+      },
+      "vermelho": true,
+      "grande": true,
+      "dados_marcas": "Molnija: B, C, D, E, F, G, H, I, J, K preenchidos (linha estava só com o nome); I com aviso 'a confirmar' (1960 e 2007–2010).",
+      "obs": "144 relógios do catálogo atual + 40 fora de linha e de bolso. 3 passadas (69+10+12 fontes). Firecrawl não usado. Fontes pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1040,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Momentum"
+      ],
+      "linha": 1380,
+      "relogios": 117,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 88,
+      "passadas": {
+        "1": [
+          62,
+          108
+        ],
+        "2": [
+          12,
+          5
+        ],
+        "3": [
+          14,
+          4
+        ]
+      },
+      "site_bloqueado": "parcial (products.json e collections/all: PROVENANCE_REQUIRED)",
+      "correcoes": [
+        "I"
+      ],
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Momo Design e Mona ficam para a próxima execução. Pendências 70–76 dos posts (Aether/Aethia) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
