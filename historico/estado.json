@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1388,
-  "ultima_versao": 1045,
+  "proxima_linha_marcas": 1391,
+  "ultima_versao": 1046,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19735,6 +19735,37 @@
       },
       "site_bloqueado": "parcial (mondiaswiss.com: PROVENANCE_REQUIRED)",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (cidade Voghera × Milão, Instagram). Próximas: MONOGRIIS, Monovant."
+    },
+    {
+      "versao": 1046,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "MONOGRIIS",
+        "Monovant",
+        "Monro Adventure"
+      ],
+      "linha_marcas": 1391,
+      "relogios": 57,
+      "linhas": "150048-150104",
+      "por_marca": {
+        "MONOGRIIS": {
+          "relogios": 7,
+          "fontes": 20
+        },
+        "Monovant": {
+          "relogios": 5,
+          "fontes": 18
+        },
+        "Monro Adventure": {
+          "relogios": 45,
+          "fontes": 25
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "dados_marcas": "Monovant H preenchido; Monro Adventure G e J corrigidos, K preenchido; MONOGRIIS K e Monro C não achados",
+      "obs": "Pendências dos posts 70-76 (Aether/Aethia) já estavam aplicadas (v1022/v1024). Sites oficiais abertos pela busca/ajudante web-fetch; Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
