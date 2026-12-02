@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1386,
-  "ultima_versao": 1043,
+  "proxima_linha_marcas": 1388,
+  "ultima_versao": 1045,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19675,6 +19675,66 @@
       },
       "site_bloqueado": "parcial nos dois (home PROVENANCE_REQUIRED)",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Mondaine (grande) fica sozinha para a próxima execução."
+    },
+    {
+      "versao": 1044,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mondaine"
+      ],
+      "linha_marcas": 1387,
+      "relogios": 274,
+      "linhas": "149642-149915",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 118,
+      "passadas": {
+        "1": [
+          82,
+          187
+        ],
+        "2": [
+          24,
+          16
+        ],
+        "3": [
+          12,
+          14
+        ]
+      },
+      "site_bloqueado": "parcial (mondaine.com home: PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (Instagram @mondaine_watch a conferir). Próximas: Mondia, MONOGRIIS."
+    },
+    {
+      "versao": 1045,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mondia"
+      ],
+      "linha_marcas": 1388,
+      "relogios": 132,
+      "linhas": "149916-150047",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 122,
+      "passadas": {
+        "1": [
+          94,
+          115
+        ],
+        "2": [
+          16,
+          14
+        ],
+        "3": [
+          12,
+          5
+        ]
+      },
+      "site_bloqueado": "parcial (mondiaswiss.com: PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (cidade Voghera × Milão, Instagram). Próximas: MONOGRIIS, Monovant."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

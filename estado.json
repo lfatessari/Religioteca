@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1387,
-  "ultima_versao": 1044,
+  "proxima_linha_marcas": 1388,
+  "ultima_versao": 1045,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19705,6 +19705,36 @@
       },
       "site_bloqueado": "parcial (mondaine.com home: PROVENANCE_REQUIRED)",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (Instagram @mondaine_watch a conferir). Próximas: Mondia, MONOGRIIS."
+    },
+    {
+      "versao": 1045,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mondia"
+      ],
+      "linha_marcas": 1388,
+      "relogios": 132,
+      "linhas": "149916-150047",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 122,
+      "passadas": {
+        "1": [
+          94,
+          115
+        ],
+        "2": [
+          16,
+          14
+        ],
+        "3": [
+          12,
+          5
+        ]
+      },
+      "site_bloqueado": "parcial (mondiaswiss.com: PROVENANCE_REQUIRED)",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Pendências 70–76 (Aether/Aethia) já estavam aplicadas. Aba Marcas sem lacunas; só anotado em M (cidade Voghera × Milão, Instagram). Próximas: MONOGRIIS, Monovant."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19813,35 +19843,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T20:43:14Z",
-  "ultimo_sinal": "2026-12-02T21:06:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Mondia"
-    ],
-    "linha_marcas": 1388,
-    "grande": true,
-    "relogios": "historico/parcial_Mondia_relogios.txt",
-    "fontes": "historico/parcial_Mondia_fontes.txt",
-    "notas": "historico/notas_Mondia.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "gravacao"
-    ],
-    "passada": 3,
-    "obs": "Mondia grande (vintage + muitas coleções modernas): sozinha; MONOGRIIS e Monovant ficam para a próxima.",
-    "vermelho": true
-  }
+  "adiadas_obs": {}
 }
