@@ -5,3 +5,6 @@ Refs vistas até agora: 17.01,17.02?,17.03 GMT,17.06 Copper/Monolith,17.09 Blue/
 Novas: 18.01 Abyss concept (2019, conceito), 19.05 (LE fecha série 19), 20.01 Series 2 AgenGraphe, 20.01 Series 3 (ouro, borossilicato), 29.01 Worldtimer (100 peças, ASE 222), 29.06 Peep Show LE50, 37.05 Lunatic, 37.06 Royal Selangor, 37.11 Odyssey, 56.00 Starfield, 17.03 BB Edition, 17.03 GMT Black/Burgundy, 17.06 Slate, 17.06 Special Edition (15), 17.03 Ultra Blue (25), 17.01 Blue/Anthracite (150 cada), LW.01 (200, CHF 19.500), 19.02 (Singapore 10, Arab Watch Club 3)
 Excluir: Donut Watch Company (outra marca). Novo modelo dress W&W 09/11/2026 = 51.01 Halo provavelmente.
 Firecrawl sem créditos (testado 08:55 UTC). /collections, /about-us, /press-room do site oficial: PROVENANCE_REQUIRED.
+Novas: 17.09 Black (Massena LAB, 200), 37.07 Monolith (hypebeast 2023), 22.09 (watchpatrol família — conferir). EveryWatch fechado (login).
+Novas: 20.09 Tourbillon (10, 2022, TSE.M1), 18.01 6.39 Concept, 18.01 H41 DLC, 17.09 WCS Edition, 37.07 Monolith (250, CHF 3.500). 22.09 Kyoto = só 1 anúncio (provável 22.01 GMT Kyoto) — não entra.
+Novas: 37.08 Sand (2023), 22.01 GMT tem versões moderna e clássica (Gilt/Kyoto), 37.06 Royal Selangor 88 pç, 57.04 Phoenix 150, 37.05 S2 'Ad Astra' 500, 17.09 Honey 50 pç, 56.00 Starfield US$28.000. Betteridge '17.10' = erro de título (é 17.09 Honey).
