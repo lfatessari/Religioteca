@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1351,
-  "ultima_versao": 1024,
+  "proxima_linha_marcas": 1352,
+  "ultima_versao": 1025,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19169,6 +19169,21 @@
         "Aethia"
       ],
       "obs": "itens 74-76 do documento de pendências (D, I, M; Relógios: PULSIQ Agate AAJA202 -> AAJA203)"
+    },
+    {
+      "versao": 1025,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Micserah"
+      ],
+      "so_dados": [],
+      "relogios": 67,
+      "linhas": "147843-147909",
+      "fontes": 35,
+      "grande": true,
+      "vermelho": false,
+      "obs": "Mido (grande) e MIH ficam para as próximas execuções; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19277,28 +19292,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T00:43:03Z",
-  "ultimo_sinal": "2026-12-02T00:52:50Z",
-  "em_andamento": {
-    "marcas": [
-      "Micserah"
-    ],
-    "linha_marcas": 1352,
-    "grande": true,
-    "relogios": "historico/parcial_Micserah_relogios.txt",
-    "fontes": "historico/parcial_Micserah_fontes.txt",
-    "notas": "historico/notas_Micserah.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
