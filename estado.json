@@ -19431,7 +19431,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T07:43:12Z",
-  "ultimo_sinal": "2026-12-02T07:43:52Z",
+  "ultimo_sinal": "2026-12-02T07:50:38Z",
   "em_andamento": {
     "marcas": [
       "Minerva"
@@ -19441,7 +19441,15 @@
     "relogios": "historico/parcial_Minerva_relogios.txt",
     "fontes": "historico/parcial_Minerva_fontes.txt",
     "notas": "historico/notas_Minerva.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
     "passada": 1,
     "obs": "Passada única: Minerva grande, sozinha; Ming e Minim Watches ficam para a próxima. Firecrawl sem créditos."
   }
