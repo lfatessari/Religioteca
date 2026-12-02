@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1356,
-  "ultima_versao": 1027,
+  "proxima_linha_marcas": 1359,
+  "ultima_versao": 1028,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19239,6 +19239,27 @@
         "mikieleta.ch"
       ],
       "obs": "Pendências dos posts 70–76 já estavam aplicadas (v1024/v1026); H da Miki Eleta não achado; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1028,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Milifortic",
+        "Militado",
+        "Milléchron"
+      ],
+      "so_dados": [],
+      "relogios": 99,
+      "linhas": "148314-148412",
+      "fontes": {
+        "Milifortic": 27,
+        "Militado": 26,
+        "Milléchron": 16
+      },
+      "grande": false,
+      "vermelho": false,
+      "obs": "Pendências dos posts 70-76 já aplicadas (v1022/v1024); Milifortic com B-J preenchidos; Milléchron D e J corrigidos; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19347,24 +19368,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T03:43:42Z",
-  "ultimo_sinal": "2026-12-02T04:01:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Milifortic",
-      "Militado",
-      "Milléchron"
-    ],
-    "linha_marcas": 1357,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída"
-    ],
-    "passada": 1,
-    "obs": "dados e marca.json prontos em historico/; falta gravar"
-  }
+  "adiadas_obs": {}
 }
