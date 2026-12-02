@@ -1,0 +1,241 @@
+{
+ "marca": "Mona",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "H": "@mona.watches",
+  "J": "Originale (Billie, Cyra, Scarlett, Vesper, Frida Movember, Monkeybird), Frankton (California, Field), Ephemera (Giro), HMS NovaLova, Braddock Carmen, Nevco (Chrono, Cushion, Prima)"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://monawatches.com/en/products/montre-automatique-billie"
+  ],
+  "J": [
+   "https://monawatches.com/en/collections/toutes-les-montres",
+   "https://monawatches.com/en/collections/quartz",
+   "https://monawatches.com/en/collections/all"
+  ]
+ },
+ "observacoes": "Relógios Mona em 02/12/2026 (35 linhas, 43 fontes). Corrigido: H @monawatches → @mona.watches (link do rodapé do site oficial); J 'Coleções dress elegantes' → coleções do site oficial. A home e /collections/all do site deram PROVENANCE_REQUIRED na leitura direta, mas as páginas de coleção e produto abriram. Ainda a verificar em I (não alterada): fundada em 2012 em Bordeaux (Fratello 2023, Francéclat, The Watch Gallery); fundadores Alex, Carine e Mavrick segundo Marques de France (o blog é assinado por Mavrick Potez e Alexandre Jugla); nome de origem 'Montres Originales Nardon et Ardilouze' e primeira coleção HMS de quartzo em 2013 (Worn & Wound, 26/11/2013); primeiro mecânico (Originale, Sellita SW100) no Kickstarter em novembro de 2023 (Fratello). D 'dress watches' é parcial: a maior parte do catálogo é quartzo (Nevco, HMS, Braddock). Fora da aba Relógios: 4 relógios de parede MONA Clock (concreto, feitos em Lyon).",
+ "fontes": [
+  {
+   "url": "https://monawatches.com/en/products/montre-automatique-billie",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/frida-edition-limitee-movember",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/ephemere-giro",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/originale-movember-full-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/originale-vesper",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/originale-cyra",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/originale-monkeybird",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/products/originale-scarlett",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/collections/swatch-originale/products/frankton-california",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monawatches.com/en/pages/notice",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/toutes-les-montres",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://monawatches.com/en/collections/originale-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/collaborations",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/nevco",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/objets-du-temps",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/products/kourou",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/products/gold-cut",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/bering",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/fury",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/ghost",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/ghost-cut",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/ghost-mesure",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/hoover",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/kalahari",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/moore",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/quartz/products/solar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/toutes-les-montres/products/frankton-field",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/collections/toutes-les-montres/products/carmen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/blogs/infos",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.marques-de-france.fr/listing/montres-mona/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/mona/originale/review/66b36f2f2d70042a77cc867c",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/mona-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/mona/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/introducing-mona-watches/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.fratellowatches.com/mona-watches-debuts-its-first-mechanical-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mensgear.net/2014/11/mona-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/pages/mona",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://international.franceclat.fr/?p=27705",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://monawatches.com/en/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/products/novalova",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monawatches.com/en/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

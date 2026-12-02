@@ -19709,7 +19709,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T17:43:42Z",
-  "ultimo_sinal": "2026-12-02T17:44:06Z",
+  "ultimo_sinal": "2026-12-02T17:54:34Z",
   "em_andamento": {
     "marcas": [
       "Mona",
@@ -19718,10 +19718,21 @@
     ],
     "linha_marcas": 1382,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "relogios": "historico/dados_<marca>.txt",
+    "fontes": "historico/marca_<marca>.json",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b"
+    ],
+    "passada": 1,
+    "obs": "pesquisa concluída; gravando v1042"
   }
 }

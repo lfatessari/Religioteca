@@ -1,0 +1,260 @@
+{
+ "marca": "Monbrey",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "H": "@monbrey_watches",
+  "J": "MB1 (L01–L11), MB2 Kenkyū (B1–B3, T1–T4), MB2 Hoi Tong Hong Kong Limited Edition, MB3 Trinova (S1–S3, U1, P1, P2)"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://monbrey.com/"
+  ],
+  "J": [
+   "https://monbrey.com/collections/all",
+   "https://monbrey.com/collections/all?page=2"
+  ]
+ },
+ "observacoes": "Relógios Monbrey em 02/12/2026 (29 linhas). Corrigido: H @monbrey → @monbrey_watches (link do site oficial); J genérico → linhas MB1, MB2 e MB3 do site oficial. Códigos de referência só aparecem no site para a MB3 (MB3R0-…); os da MB1/MB2 vêm do aBlogtoWatch (MB1RO-L01…L05), da Crown Hour (MB1R0-L09-BR, MB2R0-B1…) e da Kibble (MB2R0-HLE2). Ainda a verificar em I (não alterada): fundadores Henry Kwong e Austin Lee, designers industriais de Hong Kong (só aBlogtoWatch, 15/02/2023); MB1 lançado no Kickstarter em março de 2023; a Worn & Wound (11/2025) chama a marca de 'three-year-old'. Também há o projeto no Indiegogo.",
+ "fontes": [
+  {
+   "url": "https://monbrey.com/collections/all",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://monbrey.com/collections/mb3-series-trinova",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/products/s2-natural-bloodstone-stone",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchdrobe.com/en/categories/monbrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://crownhour.com/collections/monbrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://crownhour.com/collections/monbrey?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all?page=2",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/b01-ice-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/b02-dark-olive-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/b03-blossom-pink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/h1-neon-hong-kong",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/hle-hong-kong-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/hoi-tong-hong-kong-limited-edition-ii",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/mb1-l01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/mb1-l02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/mb1-l03",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l04-ks",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/mb1-l05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l06-turquoise",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l07-olive",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l08-indigo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l08-cherry",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l10-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/l11-anniversary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/p1-natural-onyx-stone-with-lab-grown-diamonds",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/p2-natural-tiger-eye-stone-with-lab-grown-diamonds",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/s1-natural-charoite-stone",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/s3-natural-sodalite",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/t01-indigo-purple",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/t02-starry-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/t03-fume-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/t04-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/all/products/u1-natural-burlwood",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/pages/wmt-x-monbrey",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monbrey.com/pages/demir-monbrey",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/brands/monbrey/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/monbrey/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/the-monbrey-mb1-is-a-wedge-era-inspired-antimagnetic-mechanical-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2024/01/05/the-sporty-monbrey-mb1-watch-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/monbrey-mb2-kenkyu-micro-mondays/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/quick-release/the-new-monbrey-trinova-dazzles-with-diamonds-and-dials/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://indiegogo.com/projects/monbrey-antimagnetic-mechanical-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kibblewatches.co.uk/products/2025-monbrey-mb2-vintage-begonia-flower-glass-hk-limited-37-5mm.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.opumo.com/monbrey/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monbrey.com/collections/exclusive",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2024/11/04/monbrey-mb2/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
