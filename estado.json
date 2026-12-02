@@ -19647,7 +19647,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T15:43:48Z",
-  "ultimo_sinal": "2026-12-02T15:50:52Z",
+  "ultimo_sinal": "2026-12-02T15:53:28Z",
   "em_andamento": {
     "marcas": [
       "Momentum"
@@ -19662,11 +19662,18 @@
       "2",
       "2c",
       "3",
+      "4",
       "5",
+      "6",
       "7",
-      "9"
+      "8",
+      "9",
+      "10",
+      "10b",
+      "2a passada",
+      "3a passada"
     ],
-    "passada": 1,
+    "passada": 3,
     "obs": "Momentum grande (lojas regionais us/ca/eu, dezenas de modelos); Momo Design e Mona ficam para a próxima execução. Firecrawl sem créditos; momentumwatch.com direto deu PROVENANCE_REQUIRED."
   }
 }

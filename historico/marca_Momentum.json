@@ -1,0 +1,464 @@
+{
+ "marca": "Momentum",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – momentumwatch.com/products.json e /collections/all deram PROVENANCE_REQUIRED (leitura automática); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "I": "Fundada em 1980 em Vancouver, no Canadá, por Simon Pennell, a Momentum (marca da St. Moritz Watch Corporation) construiu ao longo de décadas uma reputação sólida entre mergulhadores e aventureiros por tool watches robustos, funcionais e de excelente custo-benefício, sem a inflação de preço das marcas de moda.\n\nA marca especializou-se em dive watches sérios e relógios de aventura, com forte ênfase em resistência, legibilidade e valor real. Modelos como o M20, o Torpedo e o Deep 6 oferecem alta resistência à água, materiais robustos, movimentos suíços e japoneses confiáveis e preços muito acessíveis, conquistando mergulhadores profissionais e recreativos, além de trabalhadores que precisam de um relógio resistente para o dia a dia. A Momentum aposta na funcionalidade honesta em vez do marketing. A empresa tem ligação direta com a família da antiga Chronosport, cujo Sea Quartz 30 foi usado por Tom Selleck em Magnum P.I., e o relançou em 2023.\n\nHoje a Momentum ocupa o segmento de tool e dive watches robustos e acessíveis, dirigindo-se a quem valoriza durabilidade, função e valor sem firulas. Mais que estilo, entrega ferramentas confiáveis. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://cdn.shopify.com/s/files/1/0540/8768/0178/files/UNIFIED_BOOKLET.pdf",
+   "https://www.starterstory.com/simon-pennell",
+   "https://momentumwatch.com/blogs/momentum-blog/inside-momentum-dave-singh",
+   "https://ablogtowatch.com/watch-review-momentum-sea-quartz-30-brings-80s-selleck-swagger-to-the-wrist",
+   "https://timeandtidewatches.com/momentum-sq30-eclipse-solar-black-ion-wayfinder-gmt-micro-mondays/"
+  ]
+ },
+ "observacoes": "Bateria de relógios em 02/12/2026: I corrigida — início 'Saída de Vancouver, no Canadá, a Momentum (ligada à St. Moritz Watch Corporation)' → 'Fundada em 1980 em Vancouver, no Canadá, por Simon Pennell, a Momentum (marca da St. Moritz Watch Corporation)' (manual oficial UNIFIED_BOOKLET.pdf: 'Established in Vancouver in 1980'; entrevista de Simon Pennell na Starter Story: empresa criada em 1980; blog oficial cita Simon como CEO e fundador) e acrescentada a ligação com a Chronosport/Sea Quartz 30 de Magnum P.I., relançado em 2023 (aBlogtoWatch 25/06/2023; Time+Tide 08/01/2024). Ainda a verificar: o resto do texto é genérico e manteve o aviso. Uma página (aurifo.com) dá Phil e Lynda Young como fundadores — não usada, contradiz o manual e a entrevista. Marca em vermelho: catálogo de mais de 25 anos (Format 1–3, Titan I–II, Cobalt, M1 Splash Pro, Wayfinder GMT 1ª geração e muitas variantes de cor) sem lista completa; loja oficial não abre por products.json.",
+ "fontes": [
+  {
+   "url": "https://momentumwatch.com/collections/mens-watches",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://momentumwatch.com/collections/black-friday-featured-collections",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://momentumwatch.com",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://momentumwatch.com/collections/m20",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://momentumwatch.com/collections/sea-quartz",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchpatrol.net/discover/brands/momentum/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.northriveroutdoors.com/collections/momentum-watches",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.houseofscuba.com/collections/brand-momentum-watches/products/watch279",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://reach.dog/shop/momentum-watches/products/torpedo-pro-eclipse-44mm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.faire.com/en-ca/brand/b_9e51q01lyf",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://momentumwatch.com/collections/wayfinder",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://momentumwatch.com/products/logic-1-wood-42mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/flatline-42mm-dial-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/logic-chrono-42mm-dial-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/flatline-chrono-42mm-dial-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/logic-chrono-42mm-dial-wood",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/deep-6-mkii-47mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/deep-6-mkii-black-ion-47mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/mini-eclipse-solar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/collections/watches/products/m-ocean-38mm-dial-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/torpedo-black-ion-44mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/torpedo-44mm-dial-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/products/steelix-44mm-dial-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eu.momentumwatch.com/products/torpedo-blast-44-dial-red",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/torpedo-ion-pro-se-44mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/smokejumper-eclipse-42mm-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/collections/atlas/products/smokejumper-38",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/atlas-automatic-black-ion-38mm-lume",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://momentumwatch.com/products/atlas-automatic-38mm-gradient-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/atlas-eclipse-steel-32mm-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/sea-quartz-30-eclipse-founder-s-edition-blue-001-100",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch245",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://houseofscuba.com/products/watch246",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch194",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofscuba.com/collections/brand-momentum-watches/products/watch273",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/momentum-m1-splash-38mm-oversized-ladies-dive-watch-with-rubber-dive-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch300",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/momentum-wayfinder-base-40mm-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://houseofscuba.com/products/watch306",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch276",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/collections/apparel/products/watch297",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/solar-slk-43mm-black-ion-titanium",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/collections/womens-watches/products/atlas-32mm-dial-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/products/atlas-38mm-white",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/products/atlas-eclipse-42mm-white",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0540/8768/0178/files/UNIFIED_BOOKLET.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1954/1053/files/M1_Mini_SpecSheet.pdf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1786/0047/files/Steelix_SpecSheet.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/blogs/momentum-blog/inside-momentum-dave-singh",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/blogs/momentum-blog/best-momentum-pair-ups",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.landfallnavigation.com/momentum-m1-deep-6-watch-17546.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.landfallnavigation.com/momentum-deep-6-ceramic-17542.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.scuba.com/p-MMWM1D6/href",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://outdoorgb.com/p/Momentum_Atlas_TI_Watch_with_Cordura_Strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://outdoorgb.com/p/Momentum_Atlas_TI_Ladies_Watch_with_Rubber_Strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.starterstory.com/simon-pennell",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aurifo.com/ie/history-and-interesting-facts-about-momentum-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/momentum-sea-quartz-30-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/momentum-sq30-eclipse-solar-black-ion-wayfinder-gmt-micro-mondays/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://divernet.com/scuba-diving/momentum-deep-6-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://halifaxwatch.com/products/momentum-627496738400",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/?p=1622",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/brands/momentum/reviews/page/3/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/momentum-vortech-gmt-review/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.northriveroutdoors.com/products/momentum-base-layer-steel-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.outdoorgb.com/p/Momentum_Format_4_Watch_with_Rubber_Strap",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.outdoorgb.com/p/Momentum_Cobalt_V_Watch_with_Titanium_Strap",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.landfallnavigation.com/momentum-titan-iii-17522.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://houseofscuba.com/products/watch295",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch283",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-momentum-sea-quartz-30-brings-80s-selleck-swagger-to-the-wrist",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://dtmag.com/product/momentum-dive-watch-st-moritz-watch-corp/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gearmoose.com/momentum-watches-sea-auto-30-dive-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.diverightinscuba.com/torpedo-rubber-dive-watch.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/tag/momentum/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/momentum-pathfinder-ii-review/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/watch-review-momentum-pathfinder-iii-titanium-alarm/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://momentumwatch.com/blogs/momentum-blog?page=5",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/blogs/momentum-blog?page=3",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://momentumwatch.com/blogs/momentum-blog/tagged/dive",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/momentum-torpedo-blast-44-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.advnture.com/reviews/momentum-wayfinder-gmt",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofscuba.com/products/watch304",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://kk.org/cooltools/momentum-atlas-38",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.inverse.com/article/54254-this-men-s-sport-watch-is-comfortable-and-under-100",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://scubadiving.com/node/25471",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/deals/a594774/momentum-watches-steelix-nylon-deal/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/momentum-udt/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
