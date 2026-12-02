@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1381,
-  "ultima_versao": 1041,
+  "proxima_linha_marcas": 1384,
+  "ultima_versao": 1042,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19599,6 +19599,47 @@
       },
       "site_bloqueado": "parcial (www.momodesign.com: PROVENANCE_REQUIRED)",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Relógios feitos sob licença pela Sordi S.p.A. Pendências 70–76 dos posts (Aether/Aethia) já estavam aplicadas. Próximas: Mona, Monarte Watches."
+    },
+    {
+      "versao": 1042,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Mona",
+        "Monarte Watches",
+        "Monbrey"
+      ],
+      "linha_marcas": 1384,
+      "relogios": 71,
+      "linhas": "149532-149602",
+      "por_marca": {
+        "Mona": {
+          "relogios": 35,
+          "fontes": 43
+        },
+        "Monarte Watches": {
+          "relogios": 7,
+          "fontes": 15
+        },
+        "Monbrey": {
+          "relogios": 29,
+          "fontes": 47
+        }
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Mona": [
+          "H",
+          "J"
+        ],
+        "Monbrey": [
+          "H",
+          "J"
+        ]
+      },
+      "dados_marcas": "Monbrey: K (logo da Crown Hour). Monarte: H não achado.",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; home dos três sites oficiais deu PROVENANCE_REQUIRED, subpáginas abriram via busca."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19707,32 +19748,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T17:43:42Z",
-  "ultimo_sinal": "2026-12-02T18:07:30Z",
-  "em_andamento": {
-    "marcas": [
-      "Mona",
-      "Monarte Watches",
-      "Monbrey"
-    ],
-    "linha_marcas": 1382,
-    "grande": false,
-    "relogios": "historico/dados_<marca>.txt",
-    "fontes": "historico/marca_<marca>.json",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; gravando v1042"
-  }
+  "adiadas_obs": {}
 }
