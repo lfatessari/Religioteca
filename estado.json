@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1361,
-  "ultima_versao": 1029,
+  "proxima_linha_marcas": 1362,
+  "ultima_versao": 1030,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19288,6 +19288,22 @@
         "milus.com"
       ],
       "obs": "Pendências dos posts 70–76 já aplicadas antes (v1022–v1026); Minase fica para a próxima (Milus grande sozinha); Firecrawl sem créditos"
+    },
+    {
+      "versao": 1030,
+      "data": "2026-12-02",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Minase"
+      ],
+      "linha_marcas": 1362,
+      "relogios": 189,
+      "linhas": "148510-148698",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 98,
+      "obs": "Minase grande, sozinha; MineRoci (já pré-pesquisada, notas em historico/notas_Minase.md) e Minerva (grande) ficam para as próximas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19396,34 +19412,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-02T05:44:10Z",
-  "ultimo_sinal": "2026-12-02T06:01:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Minase"
-    ],
-    "linha_marcas": 1362,
-    "grande": true,
-    "relogios": "historico/minase_build.py",
-    "fontes": "historico/parcial_Minase_fontes.txt",
-    "notas": "historico/notas_Minase.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11b"
-    ],
-    "passada": 2,
-    "obs": "Minase é grande: sozinha. MineRoci (notas em historico/notas_Minase.md) e Minerva ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
