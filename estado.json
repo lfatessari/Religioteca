@@ -19750,7 +19750,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T18:42:56Z",
-  "ultimo_sinal": "2026-12-02T18:46:08Z",
+  "ultimo_sinal": "2026-12-02T18:52:56Z",
   "em_andamento": {
     "marcas": [
       "Monceau",
@@ -19764,9 +19764,18 @@
     "secoes_feitas": [
       "1",
       "2",
-      "3"
+      "2c",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
-    "obs": "Mondaine (3ª do plano) é grande: fica para a próxima execução, sozinha."
+    "obs": "Mondaine (3ª do plano) é grande: fica para a próxima execução, sozinha. Pesquisa concluída; gravando v1043."
   }
 }
