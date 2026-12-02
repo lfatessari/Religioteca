@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1351,
-  "ultima_versao": 1023,
+  "ultima_versao": 1024,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19160,6 +19160,15 @@
         "Michelsen"
       ],
       "obs": "C e D da Micromilspec corrigidos; lacunas K (3 marcas) e G/H da Michelsen não achadas, explicado em M"
+    },
+    {
+      "versao": 1024,
+      "data": "2026-12-02",
+      "tipo": "posts",
+      "marcas": [
+        "Aethia"
+      ],
+      "obs": "itens 74-76 do documento de pendências (D, I, M; Relógios: PULSIQ Agate AAJA202 -> AAJA203)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19270,5 +19279,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T00:43:03Z",
-  "ultimo_sinal": "2026-12-02T00:43:03Z"
+  "ultimo_sinal": "2026-12-02T00:49:38Z",
+  "em_andamento": {
+    "marcas": [
+      "Micserah"
+    ],
+    "linha_marcas": 1352,
+    "grande": true,
+    "relogios": "historico/parcial_Micserah_relogios.txt",
+    "fontes": "historico/parcial_Micserah_fontes.txt",
+    "notas": "historico/notas_Micserah.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1
+  }
 }
