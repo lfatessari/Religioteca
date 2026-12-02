@@ -19460,7 +19460,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T08:43:53Z",
-  "ultimo_sinal": "2026-12-02T08:54:13Z",
+  "ultimo_sinal": "2026-12-02T08:57:42Z",
   "em_andamento": {
     "marcas": [
       "Ming"
@@ -19473,7 +19473,8 @@
     "secoes_feitas": [
       "1",
       "2",
-      "2c-parcial",
+      "2c",
+      "3-parcial",
       "5-parcial",
       "7-parcial",
       "9"

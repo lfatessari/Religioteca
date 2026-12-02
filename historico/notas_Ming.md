@@ -8,3 +8,7 @@ Firecrawl sem créditos (testado 08:55 UTC). /collections, /about-us, /press-roo
 Novas: 17.09 Black (Massena LAB, 200), 37.07 Monolith (hypebeast 2023), 22.09 (watchpatrol família — conferir). EveryWatch fechado (login).
 Novas: 20.09 Tourbillon (10, 2022, TSE.M1), 18.01 6.39 Concept, 18.01 H41 DLC, 17.09 WCS Edition, 37.07 Monolith (250, CHF 3.500). 22.09 Kyoto = só 1 anúncio (provável 22.01 GMT Kyoto) — não entra.
 Novas: 37.08 Sand (2023), 22.01 GMT tem versões moderna e clássica (Gilt/Kyoto), 37.06 Royal Selangor 88 pç, 57.04 Phoenix 150, 37.05 S2 'Ad Astra' 500, 17.09 Honey 50 pç, 56.00 Starfield US$28.000. Betteridge '17.10' = erro de título (é 17.09 Honey).
+Novas: 27.02 Concept (peça única, 2020), 20.01 S2 (50 pç, 2022), 20.01 S3 ouro rosé (20 pç, CHF 43.500).
+Novas (Special Projects Cave): 20.01 S1 Concept (pç única 2020), 20.01 Mosaic (8, 2020), 18.01 6.39 Concept (pç única 2020), 37.04 Tantalum (25), 19.03 Burgundy (pç única 2019), Project 21 Series (10 omakase) + 21.01 Project 21 (15 pç ouro 5N).
+Novas: 19.03 Ghost (pç única 2020), 19.01 Monolith (pç única 2020), 19.02 DLC Worldtimer (pç única 2020).
+Novas: 17.03 BB Edition (25, titânio anodizado dourado-avermelhado). 29.01 Dubai (25). Coveted cita '37.05 Series 2 Once In a Blue Moon' (1 fonte só, não confiável — fora).
