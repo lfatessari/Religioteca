@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1371,
- "ultima_versao": 1035,
+ "proxima_linha_marcas": 1374,
+ "ultima_versao": 1036,
  "historico": [
   {
    "data": "2026-10-16",
@@ -19438,6 +19438,32 @@
    "grande": false,
    "dados_marcas": "Misfit: G misfit.com; H e K não achados. Mirco: K não achado. Sites oficiais não abriram (L preenchida nas três).",
    "obs": "Firecrawl sem créditos. Fontes pelo ajudante web-fetch. Pendências dos posts (Aether/Aethia) já estavam aplicadas."
+  },
+  {
+   "versao": 1036,
+   "data": "2026-12-02",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Mitch Mason",
+    "MK II"
+   ],
+   "linha_marcas": 1374,
+   "relogios": 43,
+   "linhas": "148957-148999",
+   "por_marca": {
+    "Mitch Mason": {
+     "relogios": 13,
+     "fontes": 29
+    },
+    "MK II": {
+     "relogios": 30,
+     "fontes": 54
+    }
+   },
+   "vermelho": false,
+   "grande": false,
+   "dados_marcas": "Mitch Mason: C Singapura; B, D, I, J corrigidos; K não achado. MK II: L site bloqueado.",
+   "obs": "Miyota (1373) foi para ADIADAS (fabricante de movimentos). Firecrawl sem créditos. Fontes pelo ajudante web-fetch."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -19546,34 +19572,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-02T11:43:42Z",
- "ultimo_sinal": "2026-12-02T11:54:33Z",
- "em_andamento": {
-  "marcas": [
-   "Mitch Mason",
-   "MK II"
-  ],
-  "linha_marcas": 1374,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Miyota (1373) vai para ADIADAS: fabricante de movimentos; pesquisa concluída, gravando v1036"
- }
+ "adiadas_obs": {}
 }
