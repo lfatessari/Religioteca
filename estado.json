@@ -19604,5 +19604,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-02T13:44:06Z",
-  "ultimo_sinal": "2026-12-02T13:44:06Z"
+  "ultimo_sinal": "2026-12-02T13:44:59Z",
+  "em_andamento": {
+    "marcas": [
+      "Molnar Fabry"
+    ],
+    "linha_marcas": 1378,
+    "grande": true,
+    "relogios": "historico/parcial_Molnar_Fabry_relogios.txt",
+    "fontes": "historico/parcial_Molnar_Fabry_fontes.txt",
+    "notas": "historico/notas_Molnar_Fabry.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Marca de peças únicas/sob encomenda = grande, sozinha. Molnija e Momentum ficam para a próxima."
+  }
 }
