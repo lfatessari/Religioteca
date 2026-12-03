@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1424,
-  "ultima_versao": 1064,
+  "proxima_linha_marcas": 1426,
+  "ultima_versao": 1065,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20220,6 +20220,39 @@
       "so_dados": 0,
       "firecrawl": "com créditos (~16 usados)",
       "obs": "Marca grande sozinha: uma linha por SKU oficial da loja Shopify (589) + 4 antigos (Black Hawk aço e titânio, Camouflage Hawk 2007, Silencer R2). Mu:n e Mudita ficam para a próxima. Pendências Aevig (77–78) já estavam aplicadas (v1060)."
+    },
+    {
+      "versao": 1065,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Mu:n": {
+          "linha": 1425,
+          "relogios": 16,
+          "fontes": 24
+        },
+        "Mudita": {
+          "linha": 1426,
+          "relogios": 12,
+          "fontes": 27
+        }
+      },
+      "correcoes": {
+        "Mu:n": [
+          "B",
+          "H",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Mudita": [
+          "K"
+        ]
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "com créditos (~12 créditos)",
+      "obs": "Pendências do post Aevig (itens 77-78) já estavam aplicadas desde a v1060; Mühle-Glashütte (grande) fica para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20328,23 +20361,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T15:43:18Z",
-  "ultimo_sinal": "2026-12-03T15:51:13Z",
-  "em_andamento": {
-    "marcas": [
-      "Mu:n",
-      "Mudita"
-    ],
-    "linha_marcas": 1425,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa; gravando"
-    ],
-    "passada": 1,
-    "obs": "Mühle-Glashütte (grande) fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
