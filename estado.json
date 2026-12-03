@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1416,
-  "ultima_versao": 1060,
+  "proxima_linha_marcas": 1419,
+  "ultima_versao": 1061,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20086,6 +20086,49 @@
         78
       ],
       "obs": "Pendências do post da Aevig (instagram.com/p/DgfAGtyFRLn): D e I substituídas; M acrescentada."
+    },
+    {
+      "versao": 1061,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MoVas": 29,
+        "Mozen": 4,
+        "Mr. Eatwell": 16
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "correcoes": {
+        "MoVas": [
+          "G"
+        ]
+      },
+      "lacunas": {
+        "MoVas": [
+          "K"
+        ],
+        "Mozen": [
+          "B",
+          "G",
+          "H",
+          "K"
+        ]
+      },
+      "fontes": {
+        "MoVas": 49,
+        "Mozen": 9,
+        "Mr. Eatwell": 30
+      },
+      "catalogo_fechado": {
+        "Mozen": [
+          "mozenwatches.com/blue",
+          "fratellowatches.com",
+          "theveloceapp.com"
+        ]
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos",
+      "obs": "Páginas pelo ajudante web-fetch (WebFetch direta indisponível); movas.com, mreatwell.com e mozenwatches.com (home direta) deram PROVENANCE_REQUIRED, abertos pelos links das buscas. Pendências Aevig na v1060. Próximas: Mr. Jones, MRyan Watches Design, MTK Watches."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20194,32 +20237,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T11:41:05Z",
-  "ultimo_sinal": "2026-12-03T12:03:16Z",
-  "em_andamento": {
-    "marcas": [
-      "MoVas",
-      "Mozen",
-      "Mr. Eatwell"
-    ],
-    "linha_marcas": 1417,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; gravação v1061 em curso"
-  }
+  "adiadas_obs": {}
 }
