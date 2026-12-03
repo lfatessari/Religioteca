@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1433,
-  "ultima_versao": 1069,
+  "proxima_linha_marcas": 1434,
+  "ultima_versao": 1070,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20370,6 +20370,32 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Sites oficiais abertos pelo web-fetch depois de aparecerem numa WebSearch com allowed_domains; direto deram PROVENANCE_REQUIRED."
+    },
+    {
+      "versao": 1070,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Naga Watches": {
+          "linha": 1434,
+          "relogios": 17,
+          "linhas_relogios": "153298-153314",
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "passadas": 1
+        }
+      },
+      "correcoes": {
+        "Naga Watches": [
+          "J"
+        ]
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "N.B. Yäeger (linha 1435) tratada como grande (linha alemã de relógios de aviador com dezenas de modelos e variantes C1–C4, site antigo fora do ar): fica sozinha na próxima execução, antes da N.O.A."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20478,29 +20504,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T20:43:15Z",
-  "ultimo_sinal": "2026-12-03T20:47:34Z",
-  "em_andamento": {
-    "marcas": [
-      "Naga Watches"
-    ],
-    "linha_marcas": 1434,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Naga pesquisada (17 relógios, historico/dados_Naga.txt e marca_Naga.json), gravação em curso; N.B. Yäeger tratada como grande (fica sozinha na próxima)."
-  }
+  "adiadas_obs": {}
 }
