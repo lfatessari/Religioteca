@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1406,
-  "ultima_versao": 1052,
+  "proxima_linha_marcas": 1407,
+  "ultima_versao": 1053,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19929,6 +19929,25 @@
         "Montrek (B, C, K não achados)"
       ],
       "obs": "Firecrawl sem créditos; sites oficiais das três marcas deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch; pendências Aether/Aethia já aplicadas"
+    },
+    {
+      "versao": 1053,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Montres KF": {
+          "linha": 1407,
+          "relogios": 8,
+          "fontes": 34,
+          "vermelho": false
+        }
+      },
+      "correcoes": {
+        "Montres KF": "B, D, I, J"
+      },
+      "logo": "Montres KF (perfil Watchonista)",
+      "adiadas": [],
+      "obs": "Moonswatch (1408) é grande: fica sozinha na próxima execução. Site oficial montres-kf.com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências Aether/Aethia conferidas: já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20037,33 +20056,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T04:43:27Z",
-  "ultimo_sinal": "2026-12-03T05:02:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Montres KF"
-    ],
-    "linha_marcas": 1407,
-    "grande": false,
-    "relogios": "historico/parcial_Montres_KF_relogios.txt",
-    "fontes": "historico/parcial_Montres_KF_fontes.txt",
-    "notas": "historico/notas_Montres_KF.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Moonswatch (1408) é grande: fica sozinha para a próxima execução; gravação v1053 em curso"
-  }
+  "adiadas_obs": {}
 }

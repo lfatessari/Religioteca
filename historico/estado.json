@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1406,
-  "ultima_versao": 1052,
+  "proxima_linha_marcas": 1407,
+  "ultima_versao": 1053,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19929,6 +19929,25 @@
         "Montrek (B, C, K não achados)"
       ],
       "obs": "Firecrawl sem créditos; sites oficiais das três marcas deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch; pendências Aether/Aethia já aplicadas"
+    },
+    {
+      "versao": 1053,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Montres KF": {
+          "linha": 1407,
+          "relogios": 8,
+          "fontes": 34,
+          "vermelho": false
+        }
+      },
+      "correcoes": {
+        "Montres KF": "B, D, I, J"
+      },
+      "logo": "Montres KF (perfil Watchonista)",
+      "adiadas": [],
+      "obs": "Moonswatch (1408) é grande: fica sozinha na próxima execução. Site oficial montres-kf.com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências Aether/Aethia conferidas: já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
