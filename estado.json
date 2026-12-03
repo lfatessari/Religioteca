@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1426,
-  "ultima_versao": 1065,
+  "proxima_linha_marcas": 1427,
+  "ultima_versao": 1066,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20253,6 +20253,27 @@
       "so_dados": 0,
       "firecrawl": "com créditos (~12 créditos)",
       "obs": "Pendências do post Aevig (itens 77-78) já estavam aplicadas desde a v1060; Mühle-Glashütte (grande) fica para a próxima execução"
+    },
+    {
+      "versao": 1066,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Mühle-Glashütte": {
+          "linha": 1427,
+          "relogios": 527,
+          "linhas_relogios": "152352-152878",
+          "fontes": 52,
+          "vermelho": false,
+          "grande": true,
+          "passadas": 1
+        }
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "com créditos no início (~70 usados); acabaram durante a execução (renovam 04/12 13:43 UTC)",
+      "obs": "Marca grande sozinha: 218 atuais (API da loja oficial) + descontinuados (WatchBase, Right Time, catálogos 2020/2022, Exquisite, notícias oficiais de edições limitadas). Murex e Musk ficam para a próxima. Pendências Aevig (77–78) já estavam aplicadas (v1060)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20361,33 +20382,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T16:42:54Z",
-  "ultimo_sinal": "2026-12-03T17:06:08Z",
-  "em_andamento": {
-    "marcas": [
-      "Mühle-Glashütte"
-    ],
-    "linha_marcas": 1427,
-    "grande": true,
-    "relogios": "historico/parcial_Mühle-Glashütte_relogios.txt",
-    "fontes": "historico/parcial_Mühle-Glashütte_fontes.txt",
-    "notas": "historico/notas_Mühle-Glashütte.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa pronta (52 fontes, 527 relógios); gravando."
-  }
+  "adiadas_obs": {}
 }
