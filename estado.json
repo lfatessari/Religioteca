@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1434,
-  "ultima_versao": 1070,
+  "proxima_linha_marcas": 1435,
+  "ultima_versao": 1071,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20396,6 +20396,38 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "N.B. Yäeger (linha 1435) tratada como grande (linha alemã de relógios de aviador com dezenas de modelos e variantes C1–C4, site antigo fora do ar): fica sozinha na próxima execução, antes da N.O.A."
+    },
+    {
+      "versao": 1071,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "N.B. Yäeger": {
+          "linha": 1435,
+          "relogios": 33,
+          "linhas_relogios": "153315-153347",
+          "fontes": 44,
+          "vermelho": false,
+          "grande": true,
+          "passadas": 1
+        }
+      },
+      "correcoes": {
+        "N.B. Yäeger": [
+          "B",
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "N.B. Yäeger": [
+          "K"
+        ]
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Pendências da Aevig (itens 77 e 78) já estavam na planilha; nada a aplicar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20504,31 +20536,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T21:43:50Z",
-  "ultimo_sinal": "2026-12-03T21:49:08Z",
-  "em_andamento": {
-    "marcas": [
-      "N.B. Yäeger"
-    ],
-    "linha_marcas": 1435,
-    "grande": true,
-    "relogios": "historico/parcial_nbyaeger_relogios.txt",
-    "fontes": "historico/parcial_nbyaeger_fontes.txt",
-    "notas": "historico/notas_nbyaeger.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

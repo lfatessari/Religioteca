@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1428,
-  "ultima_versao": 1067,
+  "proxima_linha_marcas": 1435,
+  "ultima_versao": 1071,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20292,6 +20292,142 @@
       },
       "dados_marcas": "BCDEFIJ",
       "obs": "Musk e MVMT ficam para a próxima (Murex grande, sozinha; MVMT grande)."
+    },
+    {
+      "versao": 1068,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MVMT": {
+          "linha": 1430,
+          "relogios": 261,
+          "linhas_relogios": "153014-153274",
+          "fontes": 135,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": 120,
+            "2": 15
+          }
+        }
+      },
+      "lacunas": {
+        "Musk": []
+      },
+      "adiadas": [
+        "Musk"
+      ],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Musk adiada (nome genérico, sem marca identificável); MW Timepieces fica para a próxima. Pendências Aevig (itens 77/78) já estavam aplicadas desde a v1060."
+    },
+    {
+      "versao": 1069,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MW Timepieces": {
+          "linha": 1431,
+          "relogios": 5,
+          "fontes": 15
+        },
+        "MW&Co": {
+          "linha": 1432,
+          "relogios": 9,
+          "fontes": 23
+        },
+        "Nadir": {
+          "linha": 1433,
+          "relogios": 9,
+          "fontes": 23
+        }
+      },
+      "correcoes": {
+        "MW Timepieces": [
+          "D",
+          "J"
+        ],
+        "MW&Co": [
+          "D",
+          "J"
+        ],
+        "Nadir": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "MW Timepieces": [
+          "C"
+        ],
+        "MW&Co": [
+          "C",
+          "G",
+          "K"
+        ],
+        "Nadir": []
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Sites oficiais abertos pelo web-fetch depois de aparecerem numa WebSearch com allowed_domains; direto deram PROVENANCE_REQUIRED."
+    },
+    {
+      "versao": 1070,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Naga Watches": {
+          "linha": 1434,
+          "relogios": 17,
+          "linhas_relogios": "153298-153314",
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "passadas": 1
+        }
+      },
+      "correcoes": {
+        "Naga Watches": [
+          "J"
+        ]
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "N.B. Yäeger (linha 1435) tratada como grande (linha alemã de relógios de aviador com dezenas de modelos e variantes C1–C4, site antigo fora do ar): fica sozinha na próxima execução, antes da N.O.A."
+    },
+    {
+      "versao": 1071,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "N.B. Yäeger": {
+          "linha": 1435,
+          "relogios": 33,
+          "linhas_relogios": "153315-153347",
+          "fontes": 44,
+          "vermelho": false,
+          "grande": true,
+          "passadas": 1
+        }
+      },
+      "correcoes": {
+        "N.B. Yäeger": [
+          "B",
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "N.B. Yäeger": [
+          "K"
+        ]
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Pendências da Aevig (itens 77 e 78) já estavam na planilha; nada a aplicar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
