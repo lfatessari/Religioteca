@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1435,
-  "ultima_versao": 1071,
+  "proxima_linha_marcas": 1436,
+  "ultima_versao": 1072,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20428,6 +20428,48 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Pendências da Aevig (itens 77 e 78) já estavam na planilha; nada a aplicar."
+    },
+    {
+      "versao": 1072,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "N.O.A": {
+          "linha": 1436,
+          "relogios": 115,
+          "linhas_relogios": "153348-153462",
+          "fontes": 149,
+          "passadas": {
+            "1": [
+              121,
+              99
+            ],
+            "2": [
+              16,
+              15
+            ],
+            "3": [
+              12,
+              8
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "correcoes": {
+        "N.O.A": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "N.O.A": [
+          "C"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Naj-Oleari e NAMICA Watches ficaram para a próxima (N.O.A grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20536,35 +20578,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T22:43:01Z",
-  "ultimo_sinal": "2026-12-03T23:01:14Z",
-  "em_andamento": {
-    "marcas": [
-      "N.O.A"
-    ],
-    "linha_marcas": 1436,
-    "grande": true,
-    "relogios": "historico/parcial_NOA_relogios.txt",
-    "fontes": "historico/parcial_NOA_fontes.txt",
-    "notas": "historico/notas_NOA.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 3,
-    "obs": "N.O.A grande: sozinha. Naj-Oleari e NAMICA ficam para a próxima. Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
