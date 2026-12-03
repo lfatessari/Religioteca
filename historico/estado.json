@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1410,
-  "ultima_versao": 1055,
+  "proxima_linha_marcas": 1412,
+  "ultima_versao": 1057,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19989,6 +19989,39 @@
         "Mooren"
       ],
       "obs": "Mooren adiada (só ~8 fontes; moorenwatch.com atual parece domínio reaproveitado). Morellato grande sozinha, vermelha (catálogo de centenas de refs). Site oficial: home PROVENANCE_REQUIRED; History/About/FAQ abriram. Firecrawl sem créditos; páginas pelo ajudante web-fetch; muitas fotos ficaram como link da página (lojas italianas não mostram imagem na leitura automática). Pendências Aether/Aethia conferidas: já aplicadas."
+    },
+    {
+      "versao": 1056,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Morgenwerk"
+      ],
+      "relogios": 8,
+      "linhas_relogios": "150765-150772",
+      "vermelho": false,
+      "fontes": 15,
+      "lote": "historico/passada_unica/lote_1056.json",
+      "obs": "Moritz Grossmann (grande) fica sozinha na próxima execução"
+    },
+    {
+      "versao": 1057,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Moritz Grossmann": {
+          "linha": 1412,
+          "relogios": 224,
+          "linhas_relogios": "150773-150996",
+          "fontes": 139,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3
+        }
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "obs": "Marca grande sozinha, vermelha (24 peças únicas Christie's 2018, encomendas Customizing). Home www.grossmann-uhren.com deu PROVENANCE_REQUIRED; en.grossmann-uhren.com abriu. Páginas pelo ajudante web-fetch (WebFetch direta indisponível). Firecrawl não usado. Pendências Aether/Aethia já estavam aplicadas. Próximas: Morpheus, Moto Koure."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
