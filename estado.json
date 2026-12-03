@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1400,
-  "ultima_versao": 1050,
+  "proxima_linha_marcas": 1403,
+  "ultima_versao": 1051,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19878,6 +19878,32 @@
         "Montera": "H"
       },
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch; pendências dos posts (Aether/Aethia) já estavam aplicadas desde a v1022"
+    },
+    {
+      "versao": 1051,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Monterey Watch Co": {
+          "linha": 1401,
+          "relogios": 37,
+          "fontes": 51,
+          "vermelho": false
+        },
+        "Montjuïc Watches": {
+          "linha": 1403,
+          "relogios": 40,
+          "fontes": 33,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Montero"
+      ],
+      "lote_dados": [
+        "Monterey Watch Co (K não achado)",
+        "Montero (C não achado)"
+      ]
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19986,23 +20012,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T02:44:02Z",
-  "ultimo_sinal": "2026-12-03T02:57:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Monterey Watch Co",
-      "Montero",
-      "Montjuïc Watches"
-    ],
-    "linha_marcas": 1401,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1051"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1400,
-  "ultima_versao": 1050,
+  "proxima_linha_marcas": 1403,
+  "ultima_versao": 1051,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19878,6 +19878,32 @@
         "Montera": "H"
       },
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch; pendências dos posts (Aether/Aethia) já estavam aplicadas desde a v1022"
+    },
+    {
+      "versao": 1051,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Monterey Watch Co": {
+          "linha": 1401,
+          "relogios": 37,
+          "fontes": 51,
+          "vermelho": false
+        },
+        "Montjuïc Watches": {
+          "linha": 1403,
+          "relogios": 40,
+          "fontes": 33,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Montero"
+      ],
+      "lote_dados": [
+        "Monterey Watch Co (K não achado)",
+        "Montero (C não achado)"
+      ]
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
