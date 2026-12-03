@@ -20538,20 +20538,27 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T22:43:01Z",
-  "ultimo_sinal": "2026-12-03T22:43:42Z",
+  "ultimo_sinal": "2026-12-03T22:52:42Z",
   "em_andamento": {
     "marcas": [
-      "N.O.A",
-      "Naj-Oleari",
-      "NAMICA Watches"
+      "N.O.A"
     ],
     "linha_marcas": 1436,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "grande": true,
+    "relogios": "historico/parcial_NOA_relogios.txt",
+    "fontes": "historico/parcial_NOA_fontes.txt",
+    "notas": "historico/notas_NOA.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
     "passada": 1,
-    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    "obs": "N.O.A grande: sozinha. Naj-Oleari e NAMICA ficam para a próxima. Firecrawl sem créditos."
   }
 }
