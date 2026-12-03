@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1408,
-  "ultima_versao": 1054,
+  "proxima_linha_marcas": 1410,
+  "ultima_versao": 1055,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19967,6 +19967,28 @@
       },
       "adiadas": [],
       "obs": "Marca grande sozinha. Páginas pelo ajudante web-fetch (WebFetch direta indisponível); várias páginas de produto swatch.com deram PROVENANCE_REQUIRED; fotos SO33 pelo padrão sa200_er005 confirmado em 7 refs. Firecrawl não usado. Pendências Aether/Aethia já aplicadas antes."
+    },
+    {
+      "versao": 1055,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Morellato": {
+          "linha": 1410,
+          "relogios": 100,
+          "fontes": 96,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3
+        }
+      },
+      "lacunas": {
+        "Morellato": "K"
+      },
+      "adiadas": [
+        "Mooren"
+      ],
+      "obs": "Mooren adiada (só ~8 fontes; moorenwatch.com atual parece domínio reaproveitado). Morellato grande sozinha, vermelha (catálogo de centenas de refs). Site oficial: home PROVENANCE_REQUIRED; History/About/FAQ abriram. Firecrawl sem créditos; páginas pelo ajudante web-fetch; muitas fotos ficaram como link da página (lojas italianas não mostram imagem na leitura automática). Pendências Aether/Aethia conferidas: já aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20075,29 +20097,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T06:44:16Z",
-  "ultimo_sinal": "2026-12-03T06:55:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Morellato"
-    ],
-    "linha_marcas": 1410,
-    "grande": true,
-    "relogios": "historico/parcial_Morellato_relogios.txt",
-    "fontes": "historico/parcial_Morellato_fontes.txt",
-    "notas": "historico/notas_Morellato.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "Mooren adiada nesta execução (ADIADAS). Morellato grande, sozinha. Lacuna K. Vermelha decidida (centenas de refs, gioiapura mostra 432 itens); 2ª passada a seguir."
-  }
+  "adiadas_obs": {}
 }
