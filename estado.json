@@ -20113,7 +20113,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T08:43:49Z",
-  "ultimo_sinal": "2026-12-03T08:44:19Z",
+  "ultimo_sinal": "2026-12-03T08:54:21Z",
   "em_andamento": {
     "marcas": [
       "Moritz Grossmann"
@@ -20123,7 +20123,13 @@
     "relogios": "historico/parcial_moritz_grossmann_relogios.txt",
     "fontes": "historico/parcial_moritz_grossmann_fontes.txt",
     "notas": "historico/notas_moritz_grossmann.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "passada": 1,
+    "obs": "lista em historico/build_mg.py (156 relógios); falta Atum Pure, imprensa, lojas, 2ª passada"
   }
 }
