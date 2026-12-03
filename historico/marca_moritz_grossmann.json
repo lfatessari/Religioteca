@@ -1,0 +1,707 @@
+{
+ "marca": "Moritz Grossmann",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://www.grossmann-uhren.com/wp-content/uploads/2026/02/Katalog-Grossmann-2025-EN_klein.pdf",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://ja.grossmann-uhren.com/wp-content/uploads/2023/06/Katalog-Moritz-Grossmann-2023_EN-klein.pdf",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://ja.grossmann-uhren.com/wp-content/uploads/2022/03/Katalog-Grossmann-2022-Maerz22_EN_klein.pdf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/benu",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://exquisitetimepieces.com/collections/moritz-grossmann",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/moritz-grossmann?page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/moritz-grossmann?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/moritz-grossmann-benu-heritage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/moritz-grossmann-benu-contemporary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/welcome/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/moritz-grossmann/watches/?paging=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/benu/heritage/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/benu/contemporary/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/benu/special-editions/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/sold-out-pieces/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/tefnut/classic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/collection/tefnut/jewellery/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/atum-enamel/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/benu-anniversary-lost-in-space/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-1001-nights/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/power-reserve/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/power-reserve-stainless-steel/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/power-reserve-vintage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/power-reserve-2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tourbillon/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/corner-stone/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/hamatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/hamatic-silverplated/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/hamatic-enamel/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/37-arabic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tremblage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/central-second/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/universalzeit/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/backpage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/art-edition-max-frintrop-stainless-steel/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-silver-plated-by-friction/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-36-silver-plated-by-friction/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-lady/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-twist/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-arabian-nights-milanaise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-sleeping-beauty/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-sleeping-beauty-milanaise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/central-second-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/hamatic-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/corner-stone-2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/only-watch-moritz-grossmann/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/xii-birthday-edition/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/reserve-de-marche-classique/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tourbillon-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/high-art/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-lady-butterfly/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-lady-butterfly-2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/benu-power-reserve-black-yellow/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/moon-in-space/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/sands-of-time/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/index/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/index-2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/moritz-grossmann-limited-edition-by-chrono24/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/backpage-2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/extreme-dubai/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/atum-pure-skull/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/benu/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/primavera-2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/37-roman/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/benu-anniversary/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-36-2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-36/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-lady-2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/watch/tefnut-twist-2/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/general-news/power-reserve-steel-limited-edition-in-mint-green-and-light-blue/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ja.grossmann-uhren.com/press-releases/art-and-time/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/press-releases/power-reserve-salmon/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/atum/mg-000703",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/atum/mg-000499",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/atum/mg-001091",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/atum/mg-001119",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/moritz-grossmann/atum",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/moritz-grossmann-mg-003869-frintrop-art-edition-gold.html",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.acollectedman.com/products/moritz-grossman-atum-pure-m-stainless-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/moritz-grossmann/235810",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/moritz-grossmann-art-edition-max-frintrop-collection-unique-pieces-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2017/11/02/moritz-grossmann-atum-homage-unique-piece-watch-2017-two-one-kinds/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/28/moritz-grossmann-tefnut-sleeping-beauty-gold-unique-piece-10th-anniversary-collection/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/moritz-grossmann-date-pink-art-in-time-introducing/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-the-artistic-moritz-grossmann-atom-moore-37-specs-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandwatches.com/2017/03/moritz-grossmann-atum-pure-and-atum.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2017/05/moritz-grossmann-atum-pure-l-long-hole.html?m=0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/moritz-grossmann-power-reserve-xii-birthday-edition-steel-models/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/1546922",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://zh-hant.grossmann-uhren.com/general-news/die-atum-pure-skull-extreme-exzentrische-schoenheit/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/10/moritz-grossman-tefnut-pure-high-art-manual-wound-watch-10th-anniversary-unique-piece/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/28/moritz-grossmann-benu-37-butterfly-10th-anniversary-collection-unique-piece-in-collaboration-with-harriet-oberlaender/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.grossmann-uhren.com/wp-content/uploads/2019/01/PM_Rene_Pape_26_06_2015_E.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4752408.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4752416.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4820940.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4731055.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4674206.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://seddiqi.com/brands/moritz-grossmann",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/moritz-grossmann/?p_number=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/moritz-grossmann.html?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/uhren-datenbank/marke/moritz-grossmann",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.prnewswire.co.uk/news-releases/moritz-grossmann-celebrates-10th-anniversary-by-auctioning-24-unique-luxury-timepieces-with-christie-s-817627379.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/christies-to-auction-24-unique-moritz-grossmann-online-for-the-brands-10th-anniversary",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/moritz-grossmann-atum-enamel-auction-overview/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-9-1-moritz-grossmann-x-kari-voutilainen-benu-37-stainless-steel-german-silver/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-9-2-moritz-grossmann-x-kari-voutilainen-benu-37-rose-gold-golden-age/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2023/8/grail-watch-moritz-grossmann-x-kari-voutilainen-benu-37-silver-bullet-release",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://therake.com/stories/moritz-grossmann-benu-37-steel-with-grand-feu-enamel-dial-for-the-rake-revolution/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2018/07/17/moritz-grossmann-atum-pure-weltmeister-edition-2018/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/10/30/moritz-grossmann-atum-schaffo-skeleton-one-of-a-kind-watch-created-in-partnership-with-christophe-schaffo/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/28/moritz-grossmann-benu-tourbillon-brown-unique-piece-10th-anniversary-collection/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/27/moritz-grossmann-benu-tourbillon-green-unique-piece-special-tenth-anniversary-collection/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/28/moritz-grossmann-atum-high-art-christmas-unique-piece-10th-anniversary-collection/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/christies-watches-online-winter-holiday-sale/moritz-grossman-benu-anniversary-blue-unique-mg-001444-202/65440",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/christies-watches-online-winter-holiday-sale/moritz-grossman-tefnut-grand-dame-mg-002088-212/65450",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/christies-watches-online/moritz-grossmann-steel-horse-seven-hand-painted-dial-no-1-1-113/77772",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/28/moritz-grossmann-atum-pure-santa-claus-unique-piece-10th-anniversary-collection/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/moritz-grossmann/153687",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/moritz-grossmann-benu-platinum-collection/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/moritz-grossmann-benu-pure-japan-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/christies-watches-online-winter-holiday-sale/moritz-grossmann-benu-37-butterfly-mg-002092-214/65452",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://sfwatchlover.substack.com/p/introducing-the-moritz-grossmann",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/1470230",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_watch-news/1511827",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/moritz-grossmann-mg-003105-mg-003105-benu-37-japan-ss-silver-dial-68876",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://deployant.com/new-moritz-grossmann-hamatic-astral-sincere-platinum-jubilee-edition/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ja.grossmann-uhren.com/press-releases/moritz-grossmann-tourbillon-tremblage-royal-blue-primavera-classic-blue/",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/sincere-haute-horlogerie-flagship-shh-boutique-and-three-limited-editions/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/atum-date",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/moritz-grossmann-date-turquoise-limited-edition.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/sincere-fine-watches-70-year-jubilee-editions/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://robbreport.com.sg/sincere-fine-watches-commemorates-70-years/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2022/08/moritz-grossmann-date-turquoise.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://senatus.net/album/view/15442",
+   "passada": 3,
+   "novos": 0
+  }
+ ],
+ "observacoes": "Vermelha: a marca fez 24 peças únicas para a Christie's em 2018 (coleção dos 10 anos) e só cerca de 14 foram achadas pelo nome; também faz peças sob encomenda (seção Customizing dos catálogos: tigre/boi pintado à mão, caixa gravada, ponteiros feitos à mão) e edições para lojas e países (Japão, Dubai, Singapura, Taipé, EUA) que não aparecem no site. Site oficial: a home www.grossmann-uhren.com não abriu na leitura automática (PROVENANCE_REQUIRED), mas o site em inglês en.grossmann-uhren.com abriu (coleções, peças esgotadas e páginas de cada relógio); 11 páginas de relógio ali não abriram (tremblage-gold, benu-enamel, enamel-roman-vintage, benu-1878, backpage-tremblage, date, perpetual-calendar, gmt, gmt-guilloche, primavera, art-edition rosé): fotos vindas da Exquisite Timepieces. Atum Pure M/L (16 refs) e Atum Polo/Matterhorn/Power Reserve vistos só na lista do WatchBase, sem foto."
+}
