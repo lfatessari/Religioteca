@@ -1,0 +1,3 @@
+# Montegrappa (linha 1399) — falta K; modelos. Tratada como NÃO grande (sem sinais de >150 anúncios; ~30 refs).
+Achados: NeroUno quartz (IDNMWAIW branco; aço/rosé PVD; Mini Sweep IDNRWAIB), NeroUno Automatic Skeleton Date 999 (aço preto, rosé marrom, all-black set IDNLWSBK), NeroUno Chrono 44 (aço, couro preto, IDNLWA00, cinza PVD), NeroUno Sport IDNUWATG, IDFOWCSG, NeroUno Lady IDLNWA11, IDLNWA14-Y, Fortuna IDFOWCID, IDFOWCLR, IDFOWCMM, IDFOWAIJ, IDFOWALG, IDOMWARC, Batman 2012 (500), Chaos prata 333 / ouro 33 (c/ e s/ esmalte), Pirates IDPTWASS/IDPTWASG (88 cada), My Guardian Angel 2014, Jean Alesi chrono 300. Ferracina pen-watch (caneta, fora).
+Fontes ~40 abertas (ver agentes).

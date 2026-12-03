@@ -1,0 +1,3 @@
+# Montega (linha 1398) — falta B C G K; modelos
+Marca real achada: Montega Genève (Genebra), designer/presidente Marc Chatila, embaixador Ronaldo (R9, 2000). Nenhuma microbrand "@montegawatches" achada (D/E/F/H da planilha parecem de outra coisa — anotar em M).
+Fontes abertas: watchcollectors coleção (0, vazia), watchcollectors butterfly (1), 1stdibs buy (vários), europastar placeover R9 (1), wip.europastar R9 serie limitee (1), europastar 1004115543 (0, Universal Genève), theswisscollector 4658, 8205, 4657, watch-deals MC01 R9, watch-deals MC01 diamonds, joieriagrau 6958, 1stdibs amore, sothebys EC 21 085. Falharam: masterhorologer, luxurycloset MC03, everywatch x4 (gate).
