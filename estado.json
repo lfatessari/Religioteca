@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1412,
-  "ultima_versao": 1057,
+  "proxima_linha_marcas": 1415,
+  "ultima_versao": 1058,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20022,6 +20022,33 @@
       "lacunas": {},
       "adiadas": [],
       "obs": "Marca grande sozinha, vermelha (24 peças únicas Christie's 2018, encomendas Customizing). Home www.grossmann-uhren.com deu PROVENANCE_REQUIRED; en.grossmann-uhren.com abriu. Páginas pelo ajudante web-fetch (WebFetch direta indisponível). Firecrawl não usado. Pendências Aether/Aethia já estavam aplicadas. Próximas: Morpheus, Moto Koure."
+    },
+    {
+      "versao": 1058,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Morpheus": 11,
+        "Moto Koure": 8
+      },
+      "adiadas": [
+        "Mount West Watch Co."
+      ],
+      "so_dados": 0,
+      "correcoes": {
+        "Morpheus": [
+          "J"
+        ],
+        "Moto Koure": [
+          "J"
+        ]
+      },
+      "fontes": {
+        "Morpheus": 19,
+        "Moto Koure": 17
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20130,23 +20157,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T09:43:43Z",
-  "ultimo_sinal": "2026-12-03T09:48:46Z",
-  "em_andamento": {
-    "marcas": [
-      "Morpheus",
-      "Moto Koure",
-      "Mount West Watch Co."
-    ],
-    "linha_marcas": 1413,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
