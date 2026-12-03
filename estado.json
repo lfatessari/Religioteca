@@ -20077,5 +20077,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T06:44:16Z",
-  "ultimo_sinal": "2026-12-03T06:44:16Z"
+  "ultimo_sinal": "2026-12-03T06:44:44Z",
+  "em_andamento": {
+    "marcas": [
+      "Mooren"
+    ],
+    "linha_marcas": 1409,
+    "grande": false,
+    "relogios": "historico/parcial_Mooren_relogios.txt",
+    "fontes": "historico/parcial_Mooren_fontes.txt",
+    "notas": "historico/notas_Mooren.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Morellato (1410) é grande: fica sozinha na próxima execução."
+  }
 }
