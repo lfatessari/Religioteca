@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1403,
-  "ultima_versao": 1051,
+  "proxima_linha_marcas": 1406,
+  "ultima_versao": 1052,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19904,6 +19904,31 @@
         "Monterey Watch Co (K não achado)",
         "Montero (C não achado)"
       ]
+    },
+    {
+      "versao": 1052,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Montoir Watches": {
+          "linha": 1405,
+          "relogios": 15,
+          "fontes": 15,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Montmartre Watchworks",
+        "Montrek"
+      ],
+      "lacunas": {
+        "Montoir Watches": "C"
+      },
+      "lote_dados": [
+        "Montoir Watches (C Chicago; K não achado)",
+        "Montrek (B, C, K não achados)"
+      ],
+      "obs": "Firecrawl sem créditos; sites oficiais das três marcas deram PROVENANCE_REQUIRED; páginas pelo ajudante web-fetch; pendências Aether/Aethia já aplicadas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
