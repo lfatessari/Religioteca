@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1396,
-  "ultima_versao": 1048,
+  "proxima_linha_marcas": 1397,
+  "ultima_versao": 1049,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19820,6 +19820,34 @@
         ]
       },
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1049,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Montblanc"
+      ],
+      "linha_marcas": 1397,
+      "relogios": 306,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 86,
+      "passadas": {
+        "1": [
+          66,
+          265
+        ],
+        "2": [
+          10,
+          17
+        ],
+        "3": [
+          10,
+          26
+        ]
+      },
+      "obs": "Firecrawl sem créditos; site oficial aberto pelas páginas de coleção vindas da busca; pendências Aether/Aethia já estavam aplicadas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -19928,33 +19956,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T00:43:19Z",
-  "ultimo_sinal": "2026-12-03T01:04:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Montblanc"
-    ],
-    "linha_marcas": 1397,
-    "grande": true,
-    "relogios": "historico/parcial_Montblanc_relogios.txt",
-    "fontes": "historico/parcial_Montblanc_fontes.txt",
-    "notas": "historico/notas_Montblanc.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }
