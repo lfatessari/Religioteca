@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1415,
-  "ultima_versao": 1058,
+  "proxima_linha_marcas": 1416,
+  "ultima_versao": 1059,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20049,6 +20049,30 @@
       },
       "vermelho": false,
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1059,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Movado": {
+          "linha": 1416,
+          "relogios": 445,
+          "linhas_relogios": "151016-151460",
+          "fontes": 122,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3
+        }
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "correcoes": {
+        "Movado": [
+          "I"
+        ]
+      },
+      "obs": "Marca grande sozinha, vermelha. Home movado.com PROVENANCE_REQUIRED; categorias e fichas oficiais abriram pelo ajudante web-fetch. Firecrawl sem créditos. Pendências Aether/Aethia (itens 70-76) já estavam aplicadas. Próximas: MoVas, Mozen."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20157,35 +20181,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T10:43:01Z",
-  "ultimo_sinal": "2026-12-03T11:20:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Movado"
-    ],
-    "linha_marcas": 1416,
-    "grande": true,
-    "relogios": "historico/parcial_Movado_relogios.txt",
-    "fontes": "historico/parcial_Movado_fontes.txt",
-    "notas": "historico/notas_Movado.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "p2",
-      "p3",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

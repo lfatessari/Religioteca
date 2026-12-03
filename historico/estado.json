@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1412,
-  "ultima_versao": 1057,
+  "proxima_linha_marcas": 1416,
+  "ultima_versao": 1059,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20022,6 +20022,57 @@
       "lacunas": {},
       "adiadas": [],
       "obs": "Marca grande sozinha, vermelha (24 peças únicas Christie's 2018, encomendas Customizing). Home www.grossmann-uhren.com deu PROVENANCE_REQUIRED; en.grossmann-uhren.com abriu. Páginas pelo ajudante web-fetch (WebFetch direta indisponível). Firecrawl não usado. Pendências Aether/Aethia já estavam aplicadas. Próximas: Morpheus, Moto Koure."
+    },
+    {
+      "versao": 1058,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Morpheus": 11,
+        "Moto Koure": 8
+      },
+      "adiadas": [
+        "Mount West Watch Co."
+      ],
+      "so_dados": 0,
+      "correcoes": {
+        "Morpheus": [
+          "J"
+        ],
+        "Moto Koure": [
+          "J"
+        ]
+      },
+      "fontes": {
+        "Morpheus": 19,
+        "Moto Koure": 17
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1059,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Movado": {
+          "linha": 1416,
+          "relogios": 445,
+          "linhas_relogios": "151016-151460",
+          "fontes": 122,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3
+        }
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "correcoes": {
+        "Movado": [
+          "I"
+        ]
+      },
+      "obs": "Marca grande sozinha, vermelha. Home movado.com PROVENANCE_REQUIRED; categorias e fichas oficiais abriram pelo ajudante web-fetch. Firecrawl sem créditos. Pendências Aether/Aethia (itens 70-76) já estavam aplicadas. Próximas: MoVas, Mozen."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
