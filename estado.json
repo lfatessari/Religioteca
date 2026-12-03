@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1427,
-  "ultima_versao": 1066,
+  "proxima_linha_marcas": 1428,
+  "ultima_versao": 1067,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20274,6 +20274,24 @@
       "so_dados": 0,
       "firecrawl": "com créditos no início (~70 usados); acabaram durante a execução (renovam 04/12 13:43 UTC)",
       "obs": "Marca grande sozinha: 218 atuais (API da loja oficial) + descontinuados (WatchBase, Right Time, catálogos 2020/2022, Exquisite, notícias oficiais de edições limitadas). Murex e Musk ficam para a próxima. Pendências Aevig (77–78) já estavam aplicadas (v1060)."
+    },
+    {
+      "versao": 1067,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marca": "Murex",
+      "linha_marcas": 1428,
+      "relogios": 135,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 79,
+      "passadas": {
+        "1": 41,
+        "2": 24,
+        "3": 14
+      },
+      "dados_marcas": "BCDEFIJ",
+      "obs": "Musk e MVMT ficam para a próxima (Murex grande, sozinha; MVMT grande)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20382,33 +20400,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T17:43:49Z",
-  "ultimo_sinal": "2026-12-03T17:53:43Z",
-  "em_andamento": {
-    "marcas": [
-      "Murex"
-    ],
-    "linha_marcas": 1428,
-    "grande": true,
-    "relogios": "historico/parcial_Murex_relogios.txt",
-    "fontes": "historico/parcial_Murex_fontes.txt",
-    "notas": "historico/notas_Murex.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 1,
-    "obs": "Murex (Riba Watch, Suíça) grande: centenas de referências; Musk e MVMT ficam para depois (MVMT grande)."
-  }
+  "adiadas_obs": {}
 }
