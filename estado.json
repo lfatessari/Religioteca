@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1416,
-  "ultima_versao": 1059,
+  "ultima_versao": 1060,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20073,6 +20073,19 @@
         ]
       },
       "obs": "Marca grande sozinha, vermelha. Home movado.com PROVENANCE_REQUIRED; categorias e fichas oficiais abriram pelo ajudante web-fetch. Firecrawl sem créditos. Pendências Aether/Aethia (itens 70-76) já estavam aplicadas. Próximas: MoVas, Mozen."
+    },
+    {
+      "versao": 1060,
+      "data": "2026-12-03",
+      "tipo": "posts",
+      "marcas": [
+        "Aevig"
+      ],
+      "itens": [
+        77,
+        78
+      ],
+      "obs": "Pendências do post da Aevig (instagram.com/p/DgfAGtyFRLn): D e I substituídas; M acrescentada."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20183,7 +20196,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T11:41:05Z",
-  "ultimo_sinal": "2026-12-03T11:48:11Z",
+  "ultimo_sinal": "2026-12-03T11:50:47Z",
   "em_andamento": {
     "marcas": [
       "MoVas",
