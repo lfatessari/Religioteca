@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1397,
-  "ultima_versao": 1049,
+  "proxima_linha_marcas": 1400,
+  "ultima_versao": 1050,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19848,6 +19848,36 @@
         ]
       },
       "obs": "Firecrawl sem créditos; site oficial aberto pelas páginas de coleção vindas da busca; pendências Aether/Aethia já estavam aplicadas"
+    },
+    {
+      "versao": 1050,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Montega": {
+          "linha": 1398,
+          "relogios": 17,
+          "fontes": 24,
+          "vermelho": false
+        },
+        "Montegrappa": {
+          "linha": 1399,
+          "relogios": 33,
+          "fontes": 62,
+          "vermelho": false
+        },
+        "Montera": {
+          "linha": 1400,
+          "relogios": 8,
+          "fontes": 17,
+          "vermelho": false
+        }
+      },
+      "lacunas": {
+        "Montega": "B C",
+        "Montera": "H"
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch; pendências dos posts (Aether/Aethia) já estavam aplicadas desde a v1022"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
