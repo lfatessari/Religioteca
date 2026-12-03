@@ -20402,7 +20402,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T18:43:28Z",
-  "ultimo_sinal": "2026-12-03T18:49:23Z",
+  "ultimo_sinal": "2026-12-03T18:53:13Z",
   "em_andamento": {
     "marcas": [
       "MVMT"
@@ -20414,7 +20414,9 @@
     "notas": "historico/notas_MVMT.md",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "3",
+      "9"
     ],
     "passada": 1,
     "obs": "Musk adiada (sem marca identificável); MVMT grande, sozinha; MW Timepieces fica para a próxima"
