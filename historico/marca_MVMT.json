@@ -1,0 +1,687 @@
+{
+ "marca": "MVMT",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – mvmt.com: products.json e páginas 2+ das coleções pedem permissão (PROVENANCE_REQUIRED); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 03/12/2026: 261 versões (códigos antigos D-xx01-… e L213…, e os atuais de 8 dígitos 28000xxx). Fontes principais: páginas da loja oficial mvmt.com que vieram em busca (automáticos, masculinos, femininos, última chance, Sport Active, Nova), a loja da Movado (movadocompanystore.com), lojas Reeds, Jamtangan (Indonésia), Timeshop4you, Watch Plaza, Watchia, Watch.co.uk/Masters in Time, Beaverbrooks, e artigos (FirstClassWatches, Money Inc, Gear Patrol, Maxim, Hypebeast). Marca pintada de vermelho: a lista completa da loja oficial (shop-all-watches, 11 páginas) e as páginas 2 em diante das coleções deram PROVENANCE_REQUIRED, o products.json foi recusado e o Firecrawl estava sem créditos; há centenas de referências antigas (Classic MM01, 40 Series, Chrono, Voyager, Revolver, Boulevard, Bloom, Signature, Gala, Dot, Coronada, Element, Powerlane, Blacktop, Legacy) que não apareceram com código e foto. Linhas só com o link da página na coluna C: a loja não mostrou a foto. Dados da aba Marcas conferidos de passagem: fundada em 2013 (Wikipedia: junho de 2013) por Jake Kassan e Kramer LaPlante, comprada pela Movado em 2018 (Wikipedia; movadogroup.com/brands/mvmt); a página Our Story do site cita a sede em Venice Beach (bairro de Los Angeles, bate com C). Revolver tem 11 nomes (Gotham, Ghost, Avalon, Opar, Vice, Myst, Atlas, Argo, Arc, Basin, Wilde; Maxim, 2017), mas só o Opar tem código confirmado (D-MR01-BLUS); as linhas 'Revolver – Grey/Black/Bronze' podem ser os mesmos relógios com outro nome (a confirmar). Ainda a verificar na I: o '[⚠️ verificar dados atuais]' continua (não se conferiu o resto do texto).",
+ "fontes": [
+  {
+   "url": "https://speidel.com/collections/mvmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://speidel.com/collections/mens-mvmt-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchplaza.com/us/brands/mvmt",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://tictacarea.com/en/mvmt-watches/?p=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rts.reeds.com/watches/brands/mvmt-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maty.com/en/montre-mvmt.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ernestjones.co.uk/l/mvmt-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/brands/mvmt.html",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.jamtangan.com/c/jam-tangan?brand=mvmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/mvmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mvmt.com/sport-automatic",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://mvmt.com/our-blog/10-year-anniversary-watch",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.mvmt.com/about-us/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.uhrzeit.org/mvmt.php",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://movadogroup.com/brands/mvmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mvmt.com/collections/mens-watches",
+   "passada": 1,
+   "novos": 40
+  },
+  {
+   "url": "https://mvmt.com/collections/womens-watches",
+   "passada": 1,
+   "novos": 35
+  },
+  {
+   "url": "https://mvmt.com/collections/last-chance",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.mvmt.com/sport-active/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.mvmt.com/womens-watches/nova/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timeshop4you.co.uk/collections/mvmt-wristwatches",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.timeshop24.com/watches/mvmt.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://in.shadestation.com/designer-watches/MVMT/mens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lyst.co.uk/shop/mens-mvmt-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/wp-json/wp/v2/posts/12383",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/2019/07/mvmt-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/?p=18043",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/mvmt-boulevard-beverly-marble-grey-leather-strap-marble-dial-d-mb01-rglama-p-54539",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://moneyinc.com/best-mvmt-watches/",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://misec.net/best-mvmt-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superwatches.com/?p=15364",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a743034/5-affordable-mvmt-watches/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://hypebeast.com/2014/7/mvmt-watches-launches-its-first-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maxim.com/style/mvmt-revolver-watches-2017-10",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a630264/mvmt-element-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2015/12/mvmt-chrono-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/mvmt-revolver-blue-silver-time-petite-seconde-watch-d-mr01-blus.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/mvmt-revolver-grey-time-petite-seconde-watch-d-mr01-sgr.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/mvmt-revolver-black-time-petite-seconde-watch-d-mr01-bbl.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/mvmt-blacktop-ii-two-tone-quartz-chronograph-with-date-28000272.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://beaverbrooks.co.uk/0119885/MVMT-Chrono-Black-Ion-Plated-Chronograph-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MVMT_Watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2014/11/mvmt-watches-2014-holiday-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-airhawk-maple-frost-bracelet-watch-42mm-28000233-d-plu20319745.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-airhawk-skyline-silver-stainless-steel-bracelet-watch-42mm-28000230-d-plu28000230-d.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-airhawk-stealth-black-ion-plated-bracelet-watch-42mm-28000232-d-plu28000232-d.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/ladies-mvmt-boulevard-beverly-grey-leather-strap-watch-d-mb01-rggr-plu20157087.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-reina-multi-eye-siren-silver-bracelet-watch-34mm-28000237-d-plu20319760.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-dot-maple-frost-mesh-bracelet-watch-36mm-28000217-d-plu20319687.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-minimal-sport-baltic-blue-watch-28000076-d-plu20156964.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-minimal-sport-adriatic-black-watch-28000077-d-plu20156972.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-classic-black-rose-leather-watch-d-mm01-bbrgl-plu20157152.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-voyager-maple-frost-taupe-ion-plated-bracelet-watch-42mm-28000242-d-plu28000242-d.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-raptor-molten-black-chronograph-watch-28000149-d-plu20201067.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-element-collection-nitro-blue-watch-28000041-d-plu20156881.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-havoc-chrono-trooper-green-black-dial-canvas-strap-watch-44mm-28000200-d-plu20252110.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rts.reeds.com/mvmt-blacktop-ii-hornet-green-dial-and-stainless-steel-bracelet-watch-42mm-28000268-d-plu28000268-d.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-chrono-monochrome-watch-set-cbx-monochrome-plu20157053.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reeds.com/men-s-mvmt-element-chrono-collection-bronze-ore-watch-28000043-d-plu20156899.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-nova-cashmere-taupe-ceramic-watch-38mm-28000202-d-plu20252177.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reeds.com/mvmt-blacktop-ii-cali-prix-two-tone-bracelet-watch-42mm-28000272-d-plu28000272-d.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://movadocompanystore.com/us/en/shop-watches/navy-prix-chronograph-mens-watch%2C-45mm/28000369.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://movadocompanystore.com/us/en/shop-watches/ash-black-mens-watch,-43mm/28000039.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/blacktop-ceramic-mens-watch%2C-47mm/28000234.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/triple-black-automatic-mens-watch%2C-43mm/28000137.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/at-green-mens-watch%2C-41mm/28000014.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/blacktop-mens-chronograph-watch%2C-47mm/28000214.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/rise-mini-womens-watch,-30mm/28000298.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/mvmt-boulevard-womens-watch%2C-38mm/MB01-RG.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/black-link-mens-watch%2C-40mm/MT01-BL.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/white-tan-mens-watch%2C-45mm/L213.1L.331.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-classic-grey-quartz-watch-with-date-d-mm01-grgr.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-profile-two-tone-rose-fashion-gents-watch-28000246.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-classic-ll-stainless-steel-quartz-watch-with-with-date-28000314.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-blacktop-ii-gold-quartz-chronograph-with-date-28000266.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-airhawk-two-tone-stainless-steel-quartz-watch-with-day-date-28000233.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-bloom-two-tone-rose-ladies-quartz-watch-d-fr01-tirgw.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-revolver-retro-vibe-watch-with-small-second-dial-d-mr01-brbl.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/mvmt-element-chrono-steel-quartz-chronograph-with-date-28000046-d.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119893/MVMT-Classic-Tan-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119880/MVMT-40-Series-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119898/MVMT-Revolver-Mens-Watch/p",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119891/MVMT-Classic-Tan-Mens-Watch/p",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119884/MVMT-Blacktop-Chronograph-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-nova-28000244d-dual-time-brown-dial-dual-tone-stainless-steel-strap-533882",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-profile-28000247d-maple-frost-brown-dial-dual-tone-stainless-steel-strap-533902",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-signature-square-28000335d-galaxy-midnight-purple-dial-rose-gold-stainless-steel-strap-679432",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-rise-mini-28000336d-blue-dial-rose-gold-stainless-steel-strap-679442",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-profile-28000186d-pulse-silver-dial-stainless-steel-strap-532592",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-signature-square-dmf03ss-skylar-blue-dial-stainless-steel-strap-535202",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-rise-28000296d-mini-pink-dial-stainless-steel-strap-679102",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-boulevard-dmb01sma-ladies-white-marble-dial-mesh-strap-386582",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/mvmt-28000060d-ladies-black-dial-black-leather-strap-385892.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-nova-dfc01g-ladies-white-dial-gold-stainless-steel-strap-386452",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-legacy-slim-28000310d-cloudbreak-ladies-white-dial-grey-leather-strap-679212",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-getaway-28000127d-chrono-white-dial-stainless-steel-strap-536292",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-nova-28000134d-crystal-dual-time-silver-dial-gold-stainless-steel-strap-536542",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-boulevard-dmb01tima-ladies-white-dial-grey-leather-strap-403852",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-reina-28000240d-tide-taupe-sunray-dial-taupe-stainless-steel-strap-533792",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-dot-28000032d-ladies-vibe-purple-dial-purple-mesh-strap-679062",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-reina-28000279d-white-dial-latte-tan-leather-strap-679292",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-reina-28000238d-ripple-black-dial-black-stainless-steel-strap-533702",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-mod-dfb01sgr-ladies-silver-dial-grey-leather-strap-386432",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-signature-dmf03rg-ladies-brown-dial-rose-gold-stainless-steel-strap-386682",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-nova-dfc01rgnu-luna-white-dial-beige-leather-strap-257862",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-28000263.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/mvmt-legacy-traveler-gold-quartz-watch-with-second-time-zone-28000283.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/mvmt-airhawk-gunmetal-gents-watch-with-day-date-28000231.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/gr/mvmt-ocean-plastic-recycled-plastic-quartz-watch-28000207.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mastersintime.com/mvmt-chrono-modern-chronograph-with-date-28000008-d.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119902/MVMT-Voyager-Black-Ion-Plated-Chronograph-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119881/MVMT-Blacktop-Black-Ion-Plated-Chronograph-Mens-Watch/p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/15067313621",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/mvmt-blacktop-8th-anniversary",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-gala-cosmo-fj01swh-ladies-white-dial-stainless-steel-strap-404152",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-reina-28000303d-gala-silver-dial-gold-stainless-steel-strap-679122",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119883/MVMT-Blacktop-Gunmetal-Chronograph-Mens-Watch/p",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/42mm-mvmt-voyager-dual-time-mens-quartz-wristwatch-japan-steel-black-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jamtangan.com/p/mvmt-bloom-dfr01s-ladies-rose-gold-dial-stainless-steel-strap-386512",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rescapement.com/blog/2018/10/24/mvmt-quietly-released-its-first-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/chrono-ii-ceramic-mens-watch%2C-44mm/28000542.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.movadocompanystore.com/us/en/shop-watches/chrono-40mm-white-titanium/MC02-WS.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119890/MVMT-Chrono-Caramel-Chronograph-Mens-Watch/p",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://speidel.com/products/mvmt-chrono-ceramic-watch-45mm-gunmetal",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.beaverbrooks.co.uk/0119886/MVMT-Chrono-Grey-Ion-Plated-Chronograph-Mens-Watch/p",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.asos.com/mvmt/mvmt-chronograph-watch/prd/22782921",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.asos.com/mvmt/mvmt-blacktop-bracelet-watch/prd/12678467",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uncrate.com/mvmt-chrono-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.lk/products/284310566-mvmt-chrono-mens-watch-analog",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/MVMT",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://il.shadestation.com/designer-watches/MVMT/mens",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ernestjones.co.uk/discover-mvmt",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lyst.com/shop/mvmt-watches/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/brands/mvmt/mvmt-mens.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.primermagazine.com/go/mvmt8",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
