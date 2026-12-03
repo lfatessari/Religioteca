@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1428,
-  "ultima_versao": 1067,
+  "proxima_linha_marcas": 1430,
+  "ultima_versao": 1068,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20292,6 +20292,34 @@
       },
       "dados_marcas": "BCDEFIJ",
       "obs": "Musk e MVMT ficam para a próxima (Murex grande, sozinha; MVMT grande)."
+    },
+    {
+      "versao": 1068,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MVMT": {
+          "linha": 1430,
+          "relogios": 261,
+          "linhas_relogios": "153014-153274",
+          "fontes": 135,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": 120,
+            "2": 15
+          }
+        }
+      },
+      "lacunas": {
+        "Musk": []
+      },
+      "adiadas": [
+        "Musk"
+      ],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Musk adiada (nome genérico, sem marca identificável); MW Timepieces fica para a próxima. Pendências Aevig (itens 77/78) já estavam aplicadas desde a v1060."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20400,32 +20428,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T18:43:28Z",
-  "ultimo_sinal": "2026-12-03T18:59:34Z",
-  "em_andamento": {
-    "marcas": [
-      "MVMT"
-    ],
-    "linha_marcas": 1430,
-    "grande": true,
-    "relogios": "historico/parcial_MVMT_relogios.txt",
-    "fontes": "historico/parcial_MVMT_fontes.txt",
-    "notas": "historico/notas_MVMT.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Pesquisa encerrada (136 fontes, 261 relógios); gravando v1068"
-  }
+  "adiadas_obs": {}
 }
