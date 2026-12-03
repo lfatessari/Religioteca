@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1423,
-  "ultima_versao": 1063,
+  "proxima_linha_marcas": 1424,
+  "ultima_versao": 1064,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20199,6 +20199,27 @@
       "vermelho": false,
       "firecrawl": "com créditos (~45 usados)",
       "obs": "WebFetch só pelo ajudante web-fetch; Firecrawl voltou a ter créditos e abriu mtkwatches.com (robots inacessível na WebFetch) e os produtos do mtw.watch (PROVENANCE_REQUIRED na WebFetch). MRyan gravada com a exceção 'só site oficial'. Pendências Aevig (itens 77–78) já estavam aplicadas (v1060)."
+    },
+    {
+      "versao": 1064,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MTM Special Ops": {
+          "linha": 1424,
+          "relogios": 593,
+          "linhas_relogios": "151731-152323",
+          "fontes": 39,
+          "vermelho": false,
+          "grande": true,
+          "passadas": 1
+        }
+      },
+      "lacunas": {},
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "com créditos (~16 usados)",
+      "obs": "Marca grande sozinha: uma linha por SKU oficial da loja Shopify (589) + 4 antigos (Black Hawk aço e titânio, Camouflage Hawk 2007, Silencer R2). Mu:n e Mudita ficam para a próxima. Pendências Aevig (77–78) já estavam aplicadas (v1060)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20307,31 +20328,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T14:44:08Z",
-  "ultimo_sinal": "2026-12-03T14:51:10Z",
-  "em_andamento": {
-    "marcas": [
-      "MTM Special Ops"
-    ],
-    "linha_marcas": 1424,
-    "grande": true,
-    "relogios": "historico/parcial_MTM Special Ops_relogios.txt",
-    "fontes": "historico/parcial_MTM Special Ops_fontes.txt",
-    "notas": "historico/notas_MTM Special Ops.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Marca grande (628 produtos na loja Shopify); Mu:n e Mudita ficam para a próxima. Pesquisa concluída (39 fontes, 593 relógios); gravação v1064 em andamento."
-  }
+  "adiadas_obs": {}
 }
