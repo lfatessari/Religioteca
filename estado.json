@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1420,
-  "ultima_versao": 1062,
+  "proxima_linha_marcas": 1423,
+  "ultima_versao": 1063,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20150,6 +20150,55 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Marca grande sozinha (arquivo de design oficial com ~160 modelos 2007–2023 + 2024–2026). Páginas pelo ajudante web-fetch. MRyan Watches Design e MTK Watches ficam para a próxima (mryanwatchdesigns.com deu PROVENANCE_REQUIRED). Sem pendências de posts novas (Aevig já na v1060)."
+    },
+    {
+      "versao": 1063,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MRyan Watches Design": {
+          "linha": 1421,
+          "relogios": 5,
+          "fontes": 11,
+          "so_site_oficial": true
+        },
+        "MTK Watches": {
+          "linha": 1422,
+          "relogios": 5,
+          "fontes": 15
+        },
+        "MT&W": {
+          "linha": 1423,
+          "relogios": 9,
+          "fontes": 16
+        }
+      },
+      "linhas_relogios": "151712-151730",
+      "adiadas": [],
+      "so_dados": 0,
+      "correcoes": {
+        "MT&W": [
+          "H",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "MTK Watches": [
+          "G",
+          "H",
+          "I",
+          "K"
+        ],
+        "MT&W": [
+          "B",
+          "C",
+          "G",
+          "K"
+        ]
+      },
+      "vermelho": false,
+      "firecrawl": "com créditos (~45 usados)",
+      "obs": "WebFetch só pelo ajudante web-fetch; Firecrawl voltou a ter créditos e abriu mtkwatches.com (robots inacessível na WebFetch) e os produtos do mtw.watch (PROVENANCE_REQUIRED na WebFetch). MRyan gravada com a exceção 'só site oficial'. Pendências Aevig (itens 77–78) já estavam aplicadas (v1060)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20258,24 +20307,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T13:43:45Z",
-  "ultimo_sinal": "2026-12-03T14:06:45Z",
-  "em_andamento": {
-    "marcas": [
-      "MRyan Watches Design",
-      "MTK Watches",
-      "MT&W"
-    ],
-    "linha_marcas": 1421,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa",
-      "dados e marca.json prontos; gravação em curso"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
