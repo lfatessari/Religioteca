@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1407,
- "ultima_versao": 1053,
+ "proxima_linha_marcas": 1408,
+ "ultima_versao": 1054,
  "historico": [
   {
    "data": "2026-10-16",
@@ -19948,6 +19948,25 @@
    "logo": "Montres KF (perfil Watchonista)",
    "adiadas": [],
    "obs": "Moonswatch (1408) é grande: fica sozinha na próxima execução. Site oficial montres-kf.com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências Aether/Aethia conferidas: já estavam aplicadas."
+  },
+  {
+   "versao": 1054,
+   "data": "2026-12-03",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Moonswatch": {
+     "linha": 1408,
+     "relogios": 39,
+     "fontes": 38,
+     "vermelho": false,
+     "grande": true
+    }
+   },
+   "lacunas": {
+    "Moonswatch": "K"
+   },
+   "adiadas": [],
+   "obs": "Marca grande sozinha. Páginas pelo ajudante web-fetch (WebFetch direta indisponível); várias páginas de produto swatch.com deram PROVENANCE_REQUIRED; fotos SO33 pelo padrão sa200_er005 confirmado em 7 refs. Firecrawl não usado. Pendências Aether/Aethia já aplicadas antes."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -20056,31 +20075,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-03T05:43:33Z",
- "ultimo_sinal": "2026-12-03T05:52:00Z",
- "em_andamento": {
-  "marcas": [
-   "Moonswatch"
-  ],
-  "linha_marcas": 1408,
-  "grande": true,
-  "relogios": "historico/parcial_Moonswatch_relogios.txt",
-  "fontes": "historico/parcial_Moonswatch_fontes.txt",
-  "notas": "historico/notas_Moonswatch.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "6",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "gravação v1054 em andamento"
- }
+ "adiadas_obs": {}
 }
