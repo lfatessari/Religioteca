@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1419,
- "ultima_versao": 1061,
+ "proxima_linha_marcas": 1420,
+ "ultima_versao": 1062,
  "historico": [
   {
    "data": "2026-10-16",
@@ -20129,6 +20129,27 @@
    "vermelho": false,
    "firecrawl": "sem créditos",
    "obs": "Páginas pelo ajudante web-fetch (WebFetch direta indisponível); movas.com, mreatwell.com e mozenwatches.com (home direta) deram PROVENANCE_REQUIRED, abertos pelos links das buscas. Pendências Aevig na v1060. Próximas: Mr. Jones, MRyan Watches Design, MTK Watches."
+  },
+  {
+   "versao": 1062,
+   "data": "2026-12-03",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Mr. Jones": {
+     "linha": 1420,
+     "relogios": 202,
+     "linhas_relogios": "151510-151711",
+     "fontes": 83,
+     "vermelho": false,
+     "grande": true,
+     "passadas": 1
+    }
+   },
+   "lacunas": {},
+   "adiadas": [],
+   "so_dados": 0,
+   "firecrawl": "sem créditos",
+   "obs": "Marca grande sozinha (arquivo de design oficial com ~160 modelos 2007–2023 + 2024–2026). Páginas pelo ajudante web-fetch. MRyan Watches Design e MTK Watches ficam para a próxima (mryanwatchdesigns.com deu PROVENANCE_REQUIRED). Sem pendências de posts novas (Aevig já na v1060)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -20237,32 +20258,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-03T12:44:25Z",
- "ultimo_sinal": "2026-12-03T12:58:00Z",
- "em_andamento": {
-  "marcas": [
-   "Mr. Jones"
-  ],
-  "linha_marcas": 1420,
-  "grande": true,
-  "relogios": "historico/parcial_Mr_Jones_relogios.txt",
-  "fontes": "historico/parcial_Mr_Jones_fontes.txt",
-  "notas": "historico/notas_Mr_Jones.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "9",
-   "5",
-   "6",
-   "7",
-   "8",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Mr. Jones é grande (arquivo de design com ~160 modelos): feita sozinha; MRyan e MTK ficam para a próxima."
- }
+ "adiadas_obs": {}
 }
