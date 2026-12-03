@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1430,
-  "ultima_versao": 1068,
+  "proxima_linha_marcas": 1433,
+  "ultima_versao": 1069,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20320,6 +20320,56 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Musk adiada (nome genérico, sem marca identificável); MW Timepieces fica para a próxima. Pendências Aevig (itens 77/78) já estavam aplicadas desde a v1060."
+    },
+    {
+      "versao": 1069,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "MW Timepieces": {
+          "linha": 1431,
+          "relogios": 5,
+          "fontes": 15
+        },
+        "MW&Co": {
+          "linha": 1432,
+          "relogios": 9,
+          "fontes": 23
+        },
+        "Nadir": {
+          "linha": 1433,
+          "relogios": 9,
+          "fontes": 23
+        }
+      },
+      "correcoes": {
+        "MW Timepieces": [
+          "D",
+          "J"
+        ],
+        "MW&Co": [
+          "D",
+          "J"
+        ],
+        "Nadir": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "MW Timepieces": [
+          "C"
+        ],
+        "MW&Co": [
+          "C",
+          "G",
+          "K"
+        ],
+        "Nadir": []
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Sites oficiais abertos pelo web-fetch depois de aparecerem numa WebSearch com allowed_domains; direto deram PROVENANCE_REQUIRED."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20428,25 +20478,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T19:43:24Z",
-  "ultimo_sinal": "2026-12-03T19:48:39Z",
-  "em_andamento": {
-    "marcas": [
-      "MW Timepieces",
-      "MW&Co",
-      "Nadir"
-    ],
-    "linha_marcas": 1431,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1069.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
