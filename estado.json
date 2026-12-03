@@ -19988,7 +19988,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T02:44:02Z",
-  "ultimo_sinal": "2026-12-03T02:55:23Z",
+  "ultimo_sinal": "2026-12-03T02:57:52Z",
   "em_andamento": {
     "marcas": [
       "Monterey Watch Co",
@@ -20001,9 +20001,7 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "Monterey:fim",
-      "Montero:adiada",
-      "Montjuic:2,7"
+      "pesquisa concluída; gravando v1051"
     ],
     "passada": 1
   }
