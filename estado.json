@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1410,
-  "ultima_versao": 1055,
+  "proxima_linha_marcas": 1411,
+  "ultima_versao": 1056,
   "historico": [
     {
       "data": "2026-10-16",
@@ -19989,6 +19989,20 @@
         "Mooren"
       ],
       "obs": "Mooren adiada (só ~8 fontes; moorenwatch.com atual parece domínio reaproveitado). Morellato grande sozinha, vermelha (catálogo de centenas de refs). Site oficial: home PROVENANCE_REQUIRED; History/About/FAQ abriram. Firecrawl sem créditos; páginas pelo ajudante web-fetch; muitas fotos ficaram como link da página (lojas italianas não mostram imagem na leitura automática). Pendências Aether/Aethia conferidas: já aplicadas."
+    },
+    {
+      "versao": 1056,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Morgenwerk"
+      ],
+      "relogios": 8,
+      "linhas_relogios": "150765-150772",
+      "vermelho": false,
+      "fontes": 15,
+      "lote": "historico/passada_unica/lote_1056.json",
+      "obs": "Moritz Grossmann (grande) fica sozinha na próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20097,20 +20111,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T07:43:39Z",
-  "ultimo_sinal": "2026-12-03T07:44:13Z",
-  "em_andamento": {
-    "marcas": [
-      "Morgenwerk"
-    ],
-    "linha_marcas": 1411,
-    "grande": false,
-    "relogios": "historico/parcial_Morgenwerk_relogios.txt",
-    "fontes": "historico/parcial_Morgenwerk_fontes.txt",
-    "notas": "historico/notas_Morgenwerk.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Foco nos modelos: Moritz Grossmann (2ª da lista) é grande, fica para a próxima execução sozinha."
-  }
+  "adiadas_obs": {}
 }
