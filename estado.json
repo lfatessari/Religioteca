@@ -20480,19 +20480,27 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-03T20:43:15Z",
-  "ultimo_sinal": "2026-12-03T20:43:48Z",
+  "ultimo_sinal": "2026-12-03T20:47:34Z",
   "em_andamento": {
     "marcas": [
-      "Naga Watches",
-      "N.B. Yäeger",
-      "N.O.A"
+      "Naga Watches"
     ],
     "linha_marcas": 1434,
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10b"
+    ],
+    "passada": 1,
+    "obs": "Naga pesquisada (17 relógios, historico/dados_Naga.txt e marca_Naga.json), gravação em curso; N.B. Yäeger tratada como grande (fica sozinha na próxima)."
   }
 }
