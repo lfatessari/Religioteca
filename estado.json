@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1443,
-  "ultima_versao": 1075,
+  "proxima_linha_marcas": 1446,
+  "ultima_versao": 1076,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20586,6 +20586,34 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Pendências da Aevig (itens 77 e 78) já estavam aplicadas desde a v1060; nada regravado. Nautica grande: feita sozinha; Nauticfish e Navanos ficam para a próxima."
+    },
+    {
+      "versao": 1076,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nauticfish": {
+          "linhas": 23,
+          "fontes": 27
+        },
+        "Navanos": {
+          "linhas": 4,
+          "fontes": 12,
+          "so_site_oficial": true
+        },
+        "Nazareno Rossetti": {
+          "linhas": 9,
+          "fontes": 17
+        }
+      },
+      "so_dados": [],
+      "lacunas": {
+        "Navanos": [
+          "B"
+        ]
+      },
+      "vermelho": false,
+      "obs": "Pendências Aevig (itens 77/78) já estavam aplicadas; sites oficiais abriram só por links de busca; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20694,24 +20722,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T02:43:01Z",
-  "ultimo_sinal": "2026-12-04T02:50:53Z",
-  "em_andamento": {
-    "marcas": [
-      "Nauticfish",
-      "Navanos",
-      "Nazareno Rossetti"
-    ],
-    "linha_marcas": 1444,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "sites oficiais deram PROVENANCE_REQUIRED direto; Firecrawl sem créditos"
-  }
+  "adiadas_obs": {}
 }
