@@ -1,0 +1,129 @@
+{
+ "marca": "Nevo",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "I": "A Névo (ou Nevo) foi um projeto de relógio conectado de desenho francês que estreou no Indiegogo em novembro de 2014. A ideia era esconder as funções de um smartwatch num relógio analógico minimalista: mostrador branco sem números, um anel de LEDs que acende para mostrar o progresso de passos e distância, e vibração para avisar chamadas e mensagens, sem tela e sem precisar de recarga diária.\n\nO relógio tem caixa de aço 316L de 40 mm, vidro de safira e quartzo suíço ETA. Usa duas baterias: uma para as horas, que dura cerca de cinco anos, e outra para as funções inteligentes, que dura cerca de seis meses. Saiu em três edições, Paris, New York e Shanghai, que mudam a cor da caixa e do couro, e em 2015 a marca anunciou uma versão com recarga solar.\n\n[⚠️ a confirmar: a sede (as fontes falam em França, Hong Kong e fabricação na China), o cofundador e CEO Sébastien Druvent (só LEDinside) e o valor arrecadado no Indiegogo (US$ 238 mil na LEDinside, mais de US$ 385 mil na SmartWorld e na WatchPro)]",
+  "J": "Névo — edições Paris, New York e Shanghai; quartzo suíço ETA, 40 mm\n\nNévo Solar — versão com recarga solar (2015)"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.lowyat.net/2014/11/nevo-is-a-modern-watch-with-smartwatch-capabilities",
+   "https://www.geeky-gadgets.com/nevo-minimalist-smartwatch-never-needs-to-be-charged-24-11-2014/",
+   "https://ablogtowatch.com/nevo-analog-smartwatch-minimalist-looks-activity-tracking-notifications",
+   "https://www.trustedreviews.com/news/nevo-is-a-minimalist-smartwatch-with-a-swiss-movement-2922683",
+   "https://www.mac4ever.com/watch/101943-test-la-montre-connectee-francaise-nevo-concurrente-de-l-apple-watch",
+   "https://wristwatchreview.com/nevo-watch",
+   "https://www.smartworld.it/recensioni/nevo-connected-watch",
+   "https://www.ledinside.com/node/21969",
+   "https://dcrainmaker.com/2014/12/first-activity-tracker.html"
+  ],
+  "J": [
+   "https://www.mac4ever.com/watch/101943-test-la-montre-connectee-francaise-nevo-concurrente-de-l-apple-watch",
+   "https://www.smartworld.it/recensioni/nevo-connected-watch",
+   "https://wristwatchreview.com/nevo-watch"
+  ]
+ },
+ "observacoes": "Relógios pesquisados em 04/12/2026 (v1081): 4 relógios (edições Paris, New York e Shanghai e a versão Solar). O site oficial nevowatch.com não abriu (PROVENANCE_REQUIRED; Firecrawl sem créditos); as fontes são de 2014 a 2016 e nenhuma fala da marca depois disso (provavelmente encerrada — a confirmar). Corrigido: I (história genérica com avisos) → história nova (Indiegogo nov/2014: Lowyat, Geeky Gadgets, LEDinside, SmartWorld; funções e baterias: aBlogtoWatch, Trusted Reviews, DC Rainmaker, Lowyat; 40 mm, aço 316L, safira, ETA: WristWatchReview, Mac4Ever, Vandrico; edições e cores: Mac4Ever, SmartWorld, LEDinside; Solar: Mac4Ever, SmartWorld, WristWatchReview); J genérica → as edições e a Solar (Mac4Ever, SmartWorld, WristWatchReview). Só anotado: a Ubuy cita 'Nevo One', 'Nevo Shuffle', fundadores Guillaume Pommier e Laurent Le Pen, Paris e 2013, sem fonte (não usado); resistência à água 5 ATM (WristWatchReview, Mac4Ever, SmartWorld) ou 3 ATM (LEDinside, DC Rainmaker); a WristWatchReview cita também nevocollection.com.",
+ "fontes": [
+  {
+   "url": "https://ablogtowatch.com/nevo-analog-smartwatch-minimalist-looks-activity-tracking-notifications",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dcrainmaker.com/2014/12/first-activity-tracker.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.wareable.com/fitness-trackers/nevo-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=31043",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.behance.net/gallery/21545909/nevo-the-first-minimalist-smart-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trustedreviews.com/news/nevo-is-a-minimalist-smartwatch-with-a-swiss-movement-2922683",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lowyat.net/2014/11/nevo-is-a-modern-watch-with-smartwatch-capabilities",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.irishtimes.com/business/technology/tech-review-nevo-smartwatch-178-1.2252700",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vandrico.com/wearables/device/nevo-watch.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://macmyths.com/nevo-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shortlist.com/news/the-smartwatch-in-disguise",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ubuy.com.cv/en/brand/nevo-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/26751632",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/nevo-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mac4ever.com/watch/101943-test-la-montre-connectee-francaise-nevo-concurrente-de-l-apple-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.geeky-gadgets.com/nevo-minimalist-smartwatch-never-needs-to-be-charged-24-11-2014/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.smartworld.it/recensioni/nevo-connected-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ledinside.com/node/21969",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dcrainmaker.com/2014/12/first-activity-tracker.html/comment-page-2",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
