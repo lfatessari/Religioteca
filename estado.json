@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1455,
-  "ultima_versao": 1080,
+  "proxima_linha_marcas": 1458,
+  "ultima_versao": 1081,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20735,6 +20735,39 @@
         "Neucarl": 15
       },
       "obs": "Nethuns revelou-se grande no meio da pesquisa; Nepto e Neucarl já estavam concluídas. Sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos."
+    },
+    {
+      "versao": 1081,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Neuhaus",
+        "Neumann",
+        "Nevo"
+      ],
+      "linhas_marcas": [
+        1456,
+        1457,
+        1458
+      ],
+      "relogios": {
+        "Neuhaus": 5,
+        "Neumann": 17,
+        "Nevo": 4
+      },
+      "vermelho": [],
+      "grande": [],
+      "fontes": {
+        "Neuhaus": 18,
+        "Neumann": 17,
+        "Nevo": 19
+      },
+      "lacunas": {
+        "Neuhaus": "H não achado",
+        "Neumann": "C e G preenchidos; K não achado",
+        "Nevo": "B preenchido; C, H e K não achados"
+      },
+      "obs": "Corrigidos na aba Marcas: Neumann B (Alemanha→Suécia), D, I, J; Nevo I e J. Sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos. Pendências Aevig já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20843,25 +20876,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T07:43:03Z",
-  "ultimo_sinal": "2026-12-04T07:49:33Z",
-  "em_andamento": {
-    "marcas": [
-      "Neuhaus",
-      "Neumann",
-      "Nevo"
-    ],
-    "linha_marcas": 1456,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação em curso"
-    ],
-    "passada": 1,
-    "obs": "dados_/marca_ das 3 marcas já em historico/; falta gravar (gravar_marca.py com lacunas lote_1081)"
-  }
+  "adiadas_obs": {}
 }
