@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1473,
-  "ultima_versao": 1091,
+  "proxima_linha_marcas": 1474,
+  "ultima_versao": 1092,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20988,6 +20988,42 @@
       "so_dados": 0,
       "firecrawl": "sem créditos",
       "obs": "Nivrel (1474) parece grande (fundada em 1936, dezenas de referências): fica sozinha na próxima execução. Pendências da Aevum (79–81) já estavam aplicadas."
+    },
+    {
+      "versao": 1092,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nivrel": {
+          "linha": 1474,
+          "relogios": 137,
+          "fontes": 173,
+          "passadas": {
+            "1": [
+              140,
+              115
+            ],
+            "2": [
+              14,
+              15
+            ],
+            "3": [
+              19,
+              9
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "so_dados": 0,
+      "correcoes": {
+        "Nivrel": [
+          "C",
+          "I"
+        ]
+      },
+      "obs": "Pendências do post da Aevum já estavam aplicadas (v1083). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch. Nixoid e Nixon ficaram para a próxima (Nivrel grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21096,30 +21132,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T17:43:09Z",
-  "ultimo_sinal": "2026-12-04T17:58:46Z",
-  "em_andamento": {
-    "marcas": [
-      "Nivrel"
-    ],
-    "linha_marcas": 1474,
-    "grande": true,
-    "relogios": "historico/parcial_Nivrel_relogios.txt",
-    "fontes": "historico/parcial_Nivrel_fontes.txt",
-    "notas": "historico/notas_Nivrel.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c-parcial",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "Firecrawl sem créditos; WebFetch só via ajudante web-fetch; pesquisa concluída, gravando"
-  }
+  "adiadas_obs": {}
 }
