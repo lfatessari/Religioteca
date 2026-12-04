@@ -6,3 +6,5 @@ Modernos: Neprosolar 2025/2026 (36,2 mm aço, OLED vermelho, CHF 850; Europa Sta
 Bamford × Neprosolar 2024 (PVD preto, OLED azul; bamfordlondon.com/collections/nepro); vintage Minu-Stop (vintagewatchroom.com).
 Família Spadini (Paolo Spadini 1926–2024; filho Daniele lidera a volta) — Europa Star. Sem Instagram achado. Site oficial neprowatch.com não abriu (PROVENANCE_REQUIRED).
 masterhorologer.com/2025/05/16/nepro-solar-2025/ deu erro. Firecrawl sem créditos em 04/12.
+
+## v1079 (04/12/2026): FEITA — 28 relógios, 37 fontes (ver marca_nepro.json). H sem Instagram. Não vermelha.

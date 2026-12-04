@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1451,
-  "ultima_versao": 1078,
+  "proxima_linha_marcas": 1452,
+  "ultima_versao": 1079,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20683,6 +20683,26 @@
         "Neo Kung": "G,K"
       },
       "obs": "Nepro (linha 1452) ficou para a próxima execução por ser grande (linha antiga extensa); notas em historico/notas_nepro.md. Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; sites oficiais não abriram (PROVENANCE_REQUIRED)."
+    },
+    {
+      "versao": 1079,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nepro"
+      ],
+      "relogios": {
+        "Nepro": 28
+      },
+      "fontes": {
+        "Nepro": 37
+      },
+      "vermelho": false,
+      "grande": true,
+      "lacunas": {
+        "Nepro": "H não achado"
+      },
+      "obs": "Nepro grande, feita sozinha; corrigidos D, I e J na aba Marcas; L = site bloqueado (PROVENANCE_REQUIRED). Pendências Aevig (77/78) já aplicadas. Firecrawl sem créditos. Próximas: Nepto e Nethuns."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20791,37 +20811,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T05:41:19Z",
-  "ultimo_sinal": "2026-12-04T05:47:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Nepro"
-    ],
-    "linha_marcas": 1452,
-    "grande": true,
-    "relogios": "historico/parcial_nepro_relogios.txt",
-    "fontes": "historico/parcial_nepro_fontes.txt",
-    "notas": "historico/notas_nepro.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "falta": {
-      "Nepro": [
-        "H"
-      ]
-    }
-  }
+  "adiadas_obs": {}
 }
