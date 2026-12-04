@@ -1,0 +1,781 @@
+{
+ "marca": "Nethuns",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 04/12/2026 (v1080): 119 relógios (Scuba 500, Scuba 500 Bronze e Dual-Time, Aqua, Aqua 300, Aqua Bronze, Aqua II, Lava, Lava Bronze, Lava Special Edition com mostradores de meteorito e pedras, Lava II, Lava II Power Reserve, Ocean 300, Sub-Abyss, No. 5.1.1.7 e No. 7.1.2.7). Marca grande (passou de 80 referências no meio da pesquisa) e pintada de vermelho: cada busca por código vizinho ainda trazia edições novas, então é provável que existam outras referências não listadas. O site da coluna G (nethuns.com) está à venda; não há site oficial no ar. A loja Serious Watches (Alemanha) e a Watchia (Reino Unido/Dinamarca) foram as fontes principais; quase tudo aparece como esgotado. SS523B e A2S301 entraram só com o link da página da Watchia (não abriu por limite de acesso). Só anotado: a KeepTheTime e a WatchReport citam como site da marca nethunswatch.com (não aberto; nenhuma busca o trouxe). B 'Itália' continua sem confirmação: nenhuma das fontes abertas diz o país da marca. I fala em movimentos 'suíços e japoneses': a maioria usa Seiko NH35/NH36 e Miyota; só as séries No. 5.1.1.7 e No. 7.1.2.7 usam ETA 6497. Corrigido: J 'Coleções de dive watches' → linhas reais (Serious Watches e Watchia).",
+ "correcoes": {
+  "J": "Lava II (600 m), Scuba 500, Lava (com edições especiais de mostrador de meteorito, malaquita, madrepérola e aço damasco), Aqua e Aqua II (300 m), Ocean 300 em bronze, Sub-Abyss, No. 5.1.1.7 e No. 7.1.2.7 (ETA 6497, edições de 299 peças)"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://www.seriouswatches.com/products/nethuns-lava-ii-ls252",
+   "https://www.seriouswatches.com/products/nethuns-scuba-500-ss522",
+   "https://www.seriouswatches.com/products/nethuns-lava-lb123-special-edition",
+   "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s302",
+   "https://www.watchia.com/world/nethuns-scuba-500-automatic-diver-ss524.html",
+   "https://www.watchia.com/world/nethuns-lava-steel-meteorite-special-edition-299-pieces-worldwide-500m-automatic-diver-ls121.html",
+   "https://www.seriouswatches.com/products/nethuns-no-7-1-2-7-03"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.watchia.com/world/nethuns-scuba-500-automatic-diver-ss524.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-scuba-500-automatic-diver-ss514b.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-scuba-500-automatic-diver-ss511.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1468008/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/446243707",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss512",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s300",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sb512",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss515",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-scuba-500-ss541",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sps512",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-scuba-500-sps531",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/brands/nethuns.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-scuba-500-ss514",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sps521",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss522",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sps511",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sps522",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-scuba-500-sps513",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss531b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss523",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-scuba-500-sb542",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-scuba-500-sps530-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sb531b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-ii-ls213",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls232",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls221",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls252",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls255",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-ii-ls253",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls241",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/nethuns/products/nethuns-lava-ii-ls212",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls251",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls211",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-lava-ii-ls233",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls262",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls214",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-ii-ls231",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls113",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb113",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-ls114",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls115",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-power-reserve-ls-pr-211",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-power-reserve-ls-pr-221",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-power-reserve-ls-pr-212",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-bronze-ab322",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/all/products/nethuns-aqua-bronze-ab301-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s331",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s302",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-aqua-ii-a2s312",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob322-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/nethuns/products/nethuns-sub-abyss-sab102",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-sub-abyss-sab303-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-no-7-1-2-7-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-no-7-1-2-7-03",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-scuba-500-automatic-diver-ss513b.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/nethuns-scuba-500-automatic-diver-ss522.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-scuba-500-bronze-automatic-diver-sb521.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/nethuns-scuba-500-automatic-diver-ss515.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/nethuns-aqua-bronze-300m-automatic-diver-ab301.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-aqua-ii-steel-300m-automatic-diver-a2s302.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/nethuns-lava-ii-600m-automatic-diver-ls255.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/nethuns-lava-ii-power-reserve-limited-edition-100-pieces-worldwide-ls-pr-211.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-dual-time-sdts511",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-dual-time-sdts521",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-dual-time-sdts512",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as301",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-300-as324",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as305-b-stock",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/nethuns-5-1-1-7-02-swiss-made-limited-edition-299-pieces-worldwide-bronze-diver.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://keepthetime.com/product/nethuns-ocean-300-bronze",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://conteenium.com/?p=36165",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://conteenium.com/?p=105211",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://conteenium.com/?p=34411",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/84229583-nethuns-no-reserve-price-aqua-300-m-automatic-sapphire-44-mm-men-2011-present",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-lava-steel-meteorite-special-edition-299-pieces-worldwide-500m-automatic-diver-ls121.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://bespokeunit.com/watches/italian/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/nethuns/products/nethuns-sub-abyss-sab101",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-sub-abyss-sab201",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-sub-abyss-sab303",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-no-7-1-2-7-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-no-5-1-1-7-02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-5-1-1-7-01-swiss-made-limited-edition-299-pieces-worldwide-bronze-diver.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-300-as331",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s303",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-300-as323",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-scuba-500-sb511",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss513",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/nethuns/products/nethuns-lava-ls111",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls112",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls116",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls117",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob311",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob312",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob313",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob321-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob331-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-ocean-300-ob332-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/nethuns-ocean-300-bronze.135189/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s311",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-aqua-ii-a2s304",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-aqua-ii-a2s321",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s322",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as306",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-300-as322",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/nethuns/products/nethuns-aqua-bronze-ab301",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/micro-brand-watch-digest-inventive-divers-anti-magnetic-field-watch-one-charming-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchcollectorsclub.com/blog/microbrands-everywhere/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as304",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as303",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as302",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-steel-as305",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls254",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/nethuns-aqua-steel-300m-automatic-diver-as323.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/nethuns-lava-bronze-hands-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.dialicious.com/en/nethuns/review/63bb3c258ba3522958601803",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-lava-ii-600m-automatic-diver-ls261.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/nethuns-lava-ii-600m-automatic-diver-ls233.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb112",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb111",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb114",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb115",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://seriouswatches.com/products/nethuns-lava-lb141-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb121-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb122-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb123-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-lb124-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-lb125-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sb541",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sb522b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sb521b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls131-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls133-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-lb132-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-sps510-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls122-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-lb131-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls121-special-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ls132-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-lb126-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-scuba-500-ss521b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s332",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-ii-a2s313",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-aqua-bronze-ab302",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/225933875595",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/194057463536",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls231-b-stock",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/nethuns-lava-ii-ls261",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/nethuns-lava-ii-ls262-pre-owned",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/267156957017",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/nethuns-lava-ii-600m-automatic-diver-ls262.html",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
