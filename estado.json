@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1471,
-  "ultima_versao": 1089,
+  "proxima_linha_marcas": 1472,
+  "ultima_versao": 1090,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20941,6 +20941,31 @@
         "Niton": "H e K preenchidas"
       },
       "obs": "Nivada Grenchen (1472) é grande: fica sozinha na próxima execução. Pendências da Aevum (itens 79–81) já estavam aplicadas desde a v1083. Firecrawl: 3 páginas e sem créditos diários."
+    },
+    {
+      "versao": 1090,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nivada Grenchen"
+      ],
+      "linhas_marcas": [
+        1472
+      ],
+      "relogios": 228,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 103,
+      "passadas": {
+        "1": 51,
+        "2": 33,
+        "3": 19
+      },
+      "correcoes": {
+        "G": "nivadagrenchenofficial.com",
+        "H": "@nivadawatches"
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21049,35 +21074,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T15:43:14Z",
-  "ultimo_sinal": "2026-12-04T16:20:43Z",
-  "em_andamento": {
-    "marcas": [
-      "Nivada Grenchen"
-    ],
-    "linha_marcas": 1472,
-    "grande": true,
-    "relogios": "historico/parcial_Nivada_relogios.txt",
-    "fontes": "historico/parcial_Nivada_fontes.txt",
-    "notas": "historico/notas_Nivada.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 3,
-    "obs": "pesquisa completa; gravando v1090"
-  }
+  "adiadas_obs": {}
 }
