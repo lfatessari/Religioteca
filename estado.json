@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1475,
-  "ultima_versao": 1093,
+  "proxima_linha_marcas": 1476,
+  "ultima_versao": 1094,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21041,6 +21041,36 @@
       },
       "so_dados": 0,
       "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. nixoid.store PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. K da Nixoid não achado. Nixon (grande) fica sozinha na próxima execução."
+    },
+    {
+      "versao": 1094,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nixon": {
+          "linha": 1476,
+          "relogios": 417,
+          "fontes": 142,
+          "passadas": {
+            "1": [
+              110,
+              358
+            ],
+            "2": [
+              17,
+              47
+            ],
+            "3": [
+              15,
+              20
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "so_dados": 0,
+      "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. nixon.com/products.json PROVENANCE_REQUIRED; rota usada: oembed de coleções e páginas que apareceram em busca. Passada 1 encerrada por volume (marca com milhares de códigos), não pelo critério das 3 fontes sem novidade."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21149,29 +21179,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T19:43:04Z",
-  "ultimo_sinal": "2026-12-04T20:01:04Z",
-  "em_andamento": {
-    "marcas": [
-      "Nixon"
-    ],
-    "linha_marcas": 1476,
-    "grande": true,
-    "relogios": "historico/parcial_Nixon_relogios.txt",
-    "fontes": "historico/parcial_Nixon_fontes.txt",
-    "notas": "historico/notas_Nixon.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "pesquisa concluída; gravando v1094"
-  }
+  "adiadas_obs": {}
 }
