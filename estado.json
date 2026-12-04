@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1472,
-  "ultima_versao": 1090,
+  "proxima_linha_marcas": 1473,
+  "ultima_versao": 1091,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20966,6 +20966,28 @@
         "H": "@nivadawatches"
       },
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1091,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nivari Watches"
+      ],
+      "linhas_marcas": [
+        1473
+      ],
+      "relogios": 12,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 15,
+      "correcoes": {
+        "I": "história genérica trocada pela confirmada",
+        "J": "Eden 40/Eden 36"
+      },
+      "so_dados": 0,
+      "firecrawl": "sem créditos",
+      "obs": "Nivrel (1474) parece grande (fundada em 1936, dezenas de referências): fica sozinha na próxima execução. Pendências da Aevum (79–81) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21074,20 +21096,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T16:44:12Z",
-  "ultimo_sinal": "2026-12-04T16:44:50Z",
-  "em_andamento": {
-    "marcas": [
-      "Nivari Watches"
-    ],
-    "linha_marcas": 1473,
-    "grande": false,
-    "relogios": "historico/parcial_Nivari_relogios.txt",
-    "fontes": "historico/parcial_Nivari_fontes.txt",
-    "notas": "historico/notas_Nivari.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Nivrel (1474) parece grande: fica sozinha na próxima execução."
-  }
+  "adiadas_obs": {}
 }
