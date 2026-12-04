@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1449,
- "ultima_versao": 1077,
+ "proxima_linha_marcas": 1451,
+ "ultima_versao": 1078,
  "historico": [
   {
    "data": "2026-10-16",
@@ -20661,6 +20661,28 @@
    "so_dados": 0,
    "vermelho": false,
    "obs": "Pendências Aevig (itens 77/78) já aplicadas desde a v1060; Firecrawl sem créditos; sites oficiais nectere.watch e neodewatches.com abertos por link de busca; neminuslab.com não abriu"
+  },
+  {
+   "versao": 1078,
+   "data": "2026-12-04",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Neo Kung",
+    "Neotype"
+   ],
+   "relogios": {
+    "Neo Kung": 1,
+    "Neotype": 13
+   },
+   "fontes": {
+    "Neo Kung": 15,
+    "Neotype": 22
+   },
+   "vermelho": false,
+   "lacunas": {
+    "Neo Kung": "G,K"
+   },
+   "obs": "Nepro (linha 1452) ficou para a próxima execução por ser grande (linha antiga extensa); notas em historico/notas_nepro.md. Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; sites oficiais não abriram (PROVENANCE_REQUIRED)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -20769,22 +20791,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-04T04:43:19Z",
- "ultimo_sinal": "2026-12-04T05:05:48Z",
- "em_andamento": {
-  "marcas": [
-   "Neo Kung",
-   "Neotype",
-   "Nepro"
-  ],
-  "linha_marcas": 1450,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "pesquisa concluida (Neo Kung, Neotype); gravando v1078; Nepro fica para a proxima (grande)"
- }
+ "adiadas_obs": {}
 }
