@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1446,
-  "ultima_versao": 1076,
+  "proxima_linha_marcas": 1449,
+  "ultima_versao": 1077,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20614,6 +20614,53 @@
       },
       "vermelho": false,
       "obs": "Pendências Aevig (itens 77/78) já estavam aplicadas; sites oficiais abriram só por links de busca; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1077,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nectere": {
+          "linha": 1447,
+          "relogios": 4,
+          "fontes": 15,
+          "catalogo_fechado": true
+        },
+        "Neminus": {
+          "linha": 1448,
+          "relogios": 7,
+          "fontes": 20
+        },
+        "Neode": {
+          "linha": 1449,
+          "relogios": 2,
+          "fontes": 15
+        }
+      },
+      "linhas_relogios": "153913-153925",
+      "correcoes": {
+        "Nectere": [
+          "D",
+          "J"
+        ],
+        "Neminus": [
+          "D",
+          "J"
+        ],
+        "Neode": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Neminus": [
+          "G",
+          "K"
+        ]
+      },
+      "adiadas": [],
+      "so_dados": 0,
+      "vermelho": false,
+      "obs": "Pendências Aevig (itens 77/78) já aplicadas desde a v1060; Firecrawl sem créditos; sites oficiais nectere.watch e neodewatches.com abertos por link de busca; neminuslab.com não abriu"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20722,23 +20769,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T03:42:53Z",
-  "ultimo_sinal": "2026-12-04T03:59:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Nectere",
-      "Neminus",
-      "Neode"
-    ],
-    "linha_marcas": 1447,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluida; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
