@@ -21151,7 +21151,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-04T19:43:04Z",
-  "ultimo_sinal": "2026-12-04T19:47:41Z",
+  "ultimo_sinal": "2026-12-04T19:49:58Z",
   "em_andamento": {
     "marcas": [
       "Nixon"
@@ -21163,7 +21163,10 @@
     "notas": "historico/notas_Nixon.md",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "2c",
+      "3",
+      "7"
     ],
     "passada": 1
   }
