@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1436,
-  "ultima_versao": 1072,
+  "proxima_linha_marcas": 1439,
+  "ultima_versao": 1073,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20470,6 +20470,39 @@
         ]
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch. Naj-Oleari e NAMICA Watches ficaram para a próxima (N.O.A grande, sozinha)."
+    },
+    {
+      "versao": 1073,
+      "data": "2026-12-03",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "NAMICA Watches": {
+          "linha": 1438,
+          "relogios": 18,
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": true
+        },
+        "Naoya Hida": {
+          "linha": 1439,
+          "relogios": 30,
+          "fontes": 49,
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "adiadas": [
+        "Naj-Oleari"
+      ],
+      "so_dados": 0,
+      "correcoes": {
+        "Naoya Hida": [
+          "H"
+        ]
+      },
+      "lacunas": {},
+      "obs": "Pendências 77/78 da Aevig já estavam aplicadas. Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20578,24 +20611,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-03T23:43:37Z",
-  "ultimo_sinal": "2026-12-03T23:47:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Naj-Oleari",
-      "NAMICA Watches",
-      "Naoya Hida"
-    ],
-    "linha_marcas": 1437,
-    "grande": false,
-    "notas": "historico/notas_Naoya_Hida.md; historico/notas_NAMICA.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "9"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
