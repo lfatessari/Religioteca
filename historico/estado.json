@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1460,
-  "ultima_versao": 1082,
+  "proxima_linha_marcas": 1466,
+  "ultima_versao": 1086,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20784,6 +20784,83 @@
         "New Orleans"
       ],
       "obs": "Nezumi tratada como grande, fica para a próxima execução; Firecrawl sem créditos; site oficial pelo ajudante web-fetch via links de busca"
+    },
+    {
+      "data": "2026-12-04",
+      "versao": 1083,
+      "tipo": "posts",
+      "marcas": [
+        "Aevum"
+      ],
+      "obs": "Itens 79–81 do documento de pendências dos posts (Aevum D, I, K + M), escritos no prompt da tarefa agendada."
+    },
+    {
+      "data": "2026-12-04",
+      "versao": 1084,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nezumi"
+      ],
+      "linhas": 60,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 93,
+      "obs": "Site oficial não lido (ajudante web-fetch recusou nezumi.se; Firecrawl sem créditos). NFW e Niall ficam para a próxima execução."
+    },
+    {
+      "data": "2026-12-04",
+      "versao": 1085,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "NFW",
+        "Niall",
+        "Nicholas Hacko Watchmaker"
+      ],
+      "linhas_marcas": [
+        1462,
+        1463,
+        1464
+      ],
+      "relogios": {
+        "NFW": 97,
+        "Niall": 17,
+        "Nicholas Hacko Watchmaker": 19
+      },
+      "vermelho": [],
+      "grande": [
+        "NFW"
+      ],
+      "fontes": {
+        "NFW": 31,
+        "Niall": 16,
+        "Nicholas Hacko Watchmaker": 21
+      },
+      "lacunas": {
+        "Niall": "K não achado",
+        "Nicholas Hacko Watchmaker": "K não achado"
+      },
+      "obs": "Pendências dos posts da Aevum (itens 79–81) já estavam aplicadas na v1083. Sites oficiais abertos pelo ajudante web-fetch só por links de busca; páginas de produto da NFW recusadas (coluna C com link da página). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1086,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nico Gerard": {
+          "linha": 1465,
+          "relogios": 3,
+          "fontes": 19,
+          "vermelho": false
+        },
+        "NIMA Watches": {
+          "linha": 1466,
+          "relogios": 13,
+          "fontes": 20,
+          "vermelho": false
+        }
+      },
+      "so_dados": 0,
+      "obs": "Nina Ricci (linha 1467) ficou para a próxima execução por ser provavelmente grande (dezenas de referências licenciadas N0xxxx/NRxxxxx)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
