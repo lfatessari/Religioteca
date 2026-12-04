@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-04",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Narbel & Co": {
+   "M": "K não preenchido: o site oficial narbelandco.com não abriu (bloqueia leitura automática; Firecrawl sem créditos) e nenhuma das 16 fontes lidas (Monochrome, Revolution, The Watch Press, GPHG, The Limited Edition, Dialicious, WatchProSite…) mostra o logo da marca."
+  },
+  "Nautage": {
+   "K": "https://nautage.com/wp-content/uploads/Nautage_icon.jpg",
+   "M": "K: ícone oficial da marca no site nautage.com (imagem 'Nautage_icon.jpg' da meta tag do site); o cabeçalho não tem arquivo de imagem com o nome escrito (logo embutido na página) — trocar por um logo com o nome se aparecer."
+  },
+  "nardin": {
+   "M": "Não pesquisada: tudo indica que 'nardin' é um pedaço do nome da Ulysse Nardin, que já tem linha completa (como a fase Marcas de 14/11/2026 já anotara); posta em ADIADAS no proxima_marca.py — o usuário decide se a linha sai da tabela."
+  }
+ }
+}

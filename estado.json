@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1439,
- "ultima_versao": 1073,
+ "proxima_linha_marcas": 1442,
+ "ultima_versao": 1074,
  "historico": [
   {
    "data": "2026-10-16",
@@ -20503,6 +20503,48 @@
    },
    "lacunas": {},
    "obs": "Pendências 77/78 da Aevig já estavam aplicadas. Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch."
+  },
+  {
+   "versao": 1074,
+   "data": "2026-12-04",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Narbel & Co": {
+     "linha": 1440,
+     "relogios": 4,
+     "linhas_relogios": "153511-153514",
+     "fontes": 16,
+     "vermelho": false,
+     "grande": false,
+     "site_bloqueado": true
+    },
+    "Nautage": {
+     "linha": 1442,
+     "relogios": 16,
+     "linhas_relogios": "153515-153530",
+     "fontes": 29,
+     "vermelho": false,
+     "grande": false
+    }
+   },
+   "correcoes": {
+    "Narbel & Co": [
+     "D",
+     "J"
+    ]
+   },
+   "lacunas": {
+    "Nautage": [
+     "K"
+    ],
+    "Narbel & Co": [],
+    "nardin": []
+   },
+   "adiadas": [
+    "nardin"
+   ],
+   "so_dados": 0,
+   "obs": "Pendências dos posts da Aevig (itens 77 e 78) já estavam aplicadas na planilha; Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -20611,24 +20653,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-04T00:43:12Z",
- "ultimo_sinal": "2026-12-04T00:49:04Z",
- "em_andamento": {
-  "marcas": [
-   "Narbel & Co",
-   "Nautage"
-  ],
-  "linha_marcas": 1440,
-  "grande": false,
-  "relogios": "historico/dados_Narbel_Co.txt, historico/dados_Nautage.txt",
-  "fontes": "historico/marca_Narbel_Co.json, historico/marca_Nautage.json",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "pesquisa concluída",
-   "gravação em curso"
-  ],
-  "passada": 1,
-  "obs": "nardin (linha 1441) vai para ADIADAS: provável fragmento da Ulysse Nardin"
- }
+ "adiadas_obs": {}
 }
