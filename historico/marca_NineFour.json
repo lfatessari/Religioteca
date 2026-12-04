@@ -1,0 +1,107 @@
+{
+ "marca": "Nine Four Watches",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 04/12/2026 (v1088): 24 modelos (Culture Chronograph, Successor Automatic, Successor 2 e Culture Chronograph 2). J corrigido: 'Successor 2 Midnight Blue — Seiko NH35' → 'Miyota 9039' (o Successor 2 usa Miyota 9039 sem data ou 9015 com data: loja oficial, Watch Clicker e The Time Bum; o NH35 é do primeiro Successor). Ficou de fora a linha de quartzo minimalista de 2017 (Gadget Flow), sem nomes de modelos.",
+ "correcoes": {
+  "J": "Successor 2 Midnight Blue — Miyota 9039; cerca de US$ 400\n\nCulture Chronograph 2 (Constellation) — VK63 mecaquartzo; cerca de US$ 250\n\nSuccessor Automatic Rose Gold/Black — Seiko NH35; cerca de US$ 200\n\nCulture Chronograph 2 Panda/Red — cronógrafo a quartzo; cerca de US$ 250"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://ninefourwatches.com/products.json?limit=250",
+   "https://watchclicker.com/nine-four-successor-2-review/",
+   "https://www.thetimebum.com/?p=7050"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://ninefourwatches.com/sitemap_products_1.xml",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://ninefourwatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ninefourwatches.com/products.json?limit=20&page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ninefourwatches.com/products.json?limit=20&page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/nine-four-successor-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/introducing-the-ninefour-successor",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/nine-four-successor-2-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thetimebum.com/?p=65",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=7050",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/nine-four-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wristwatchreview.com/nine-four-culture-chrono-is-an-affordable-mecha-quartz-chrono",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=3184",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/portfolio/nine-four-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=129",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ninefourwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ninefourwatches.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ninefourwatches.com/collections/successor",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

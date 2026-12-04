@@ -1,0 +1,358 @@
+{
+ "marca": "Nite",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 04/12/2026 (v1088): 63 modelos, marca pintada de vermelho (há linhas antigas sem lista publicada: GX, Vision, MBS e TX aparecem só nos nomes de pulseiras e peças da loja oficial; Marquess em cinco acabamentos e MX30/MX40 em várias cores sem nomes). J corrigido: 'Icon, Alpha, MX10, Highlander' → 'MX10, Alpha, Alpha Z, Hawk, Atlas, Icon' ('Highlander' não existe; o modelo é o Hawk Highland). I: acrescentado o fundador e o ano (site oficial, página Our Story: 'In 2003, our founder Roger Green'; o primeiro modelo foi escolhido pelas forças especiais britânicas; comunicado do Atlas: o MX10 foi relógio padrão das forças especiais). Fundador e fundação também na WatchGecko (2023). O site oficial está marcado 'noindex' e redireciona para us.nitewatches.com conforme o país.",
+ "correcoes": {
+  "J": "MX10, Alpha, Alpha Z, Hawk, Atlas, Icon",
+  "I": "Legibilidade no escuro é a obsessão da Nite. Fundada em 2003 por Roger Green, em Christchurch, no sul da Inglaterra, a marca teve o primeiro modelo escolhido pelas forças especiais britânicas, e o MX10 chegou a ser relógio de uso padrão dessas tropas. Marca britânica de tool watches, especializou-se no uso da tecnologia de iluminação por trítio (GTLS - Gaseous Tritium Light Sources) — pequenos tubos de gás trítio que brilham continuamente por até 25 anos sem necessidade de exposição à luz, garantindo visibilidade permanente em qualquer condição.\n\nOs relógios Nite são construídos com forte vocação funcional e robusta, voltados a profissionais que precisam de legibilidade absoluta — militares, mergulhadores, profissionais de emergência e aventureiros. Os modelos combinam essa tecnologia de iluminação com cases resistentes, movimentos suíços e japoneses, boa resistência à água e estética tool britânica sóbria. A marca aposta na funcionalidade real e na durabilidade em vez do luxo.\n\nHoje a Nite ocupa o nicho dos tool watches britânicos com iluminação a trítio, dirigindo-se a profissionais e entusiastas que valorizam legibilidade permanente e robustez. Mais que estilo, entrega função em qualquer condição. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://us.nitewatches.com/pages/our-story",
+   "https://uae.nitewatches.com/collections"
+  ],
+  "I": [
+   "https://us.nitewatches.com/pages/our-story",
+   "https://nitewatches.com/pages/atlas-press-release",
+   "https://www.watchgecko.com/en-au/blogs/magazine/the-evolution-of-the-field-watch-the-nite-atlas",
+   "https://www.nitewatches.com/pages/all-components"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://nitewatches.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nitewatches.com/products.json?limit=40&page=1",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://nitewatches.com/products.json?limit=40&page=2",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://nitewatches.com/sitemap_products_1.xml",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://us.nitewatches.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/the-nite-mx10-400t-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchgecko.com/blogs/magazine/find-light-is-darkness-with-nite-watches-introducing-the-alpha-and-hawk-models",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchgecko.com/en-au/blogs/magazine/the-evolution-of-the-field-watch-the-nite-atlas",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.fifthwrist.com/nite-watches-mx10-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.candlepowerforums.com/threads/watch-review-nite-hawk-t100-tritium-gtls-self-illuminated.369633/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nitewatches.com/store/mx10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a566916/best-tritium-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.outdoorgb.com/p/nite_mx30_new_watch_collection",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://outdoorgb.com/p/nite_mx50_new_watch_collection",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/mx10-sky",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/mx10-209st25green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.nitewatches.com/products/mx10201t25green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uae.nitewatches.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-winner-review-nite-icon-212-green-t100-automatic",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/nite-icon-t100-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/nite-lights-up-the-night",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nitewatches.com/pages/all-components",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/hands-on-with-the-nite-alpha-202",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/an-affordable-tritium-option-nite-alpha",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/nite-alpha-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/nite-aqua-tritium-dive-watch-review",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.nitewatches.com/collections/store-alpha",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/atlas-208t100green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/alpha209st100blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegaforums.net/threads/nite-alpha-diver-tritium-t100.146182/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.nitewatches.com/products/atlas-pioneer-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/atlas-polar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.nitewatches.com/products/atlas-forest",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nitewatches.com/products/atlas-explorer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/atlas-210t100green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nitewatches.com/products/atlas-201t100green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nitewatches.com/pages/atlas-press-release",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nitewatches.com/products/hawk-eod",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/hawk-flare",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.nitewatches.com/products/hawkz400tt25green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.nitewatches.com/products/hawk300tt100blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/nite-watches-icon-automatic-hands-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://attitude.co.uk/uncategorised/iconic-nite-watches-280719",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceanictime.blogspot.com/2009/08/nite-mx-series-intro.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theregister.com/offbeat/2005/09/29/tritium-fuelled-watches-debut-at-cashncarrion/1130359",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchpro.com/?p=32460",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpro.com/?p=32939",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mena.entrepreneur.com/lifestyle/the-executive-selection-nite-watches/368534",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.nitewatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bushcraftuk.com/community/threads/nite-mx10-tritium-watch.54876/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://arniesairsoft.co.uk/news2/1329",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.used.forsale/nite-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0585/0562/5809/files/Marquess_Series_Handbook_2021_GB.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0585/0562/5809/files/Hawk_Series_Handbook_2021_GB.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0585/0562/5809/files/Atlas_Handbook.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=41445",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uae.nitewatches.com/collections/alpha-z/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uae.nitewatches.com/products/hawk300tst100blue",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uae.nitewatches.com/products/alpha-230t100blue",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nitewatches.com/pages/handbooks",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.manualslib.com/brand/nite-watches/watch.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.notice-facile.com/et/manual/1092331/nite+icon-201",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://manuall.co.uk/nite-icon-212-blue-t100-automatic-watch/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0585/0562/5809/files/Icon_Series_Handbook_2021_GB.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0585/0562/5809/files/Icon_Auto_Series_Handbook_2021_GB.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nitewatches.com/",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
