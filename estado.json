@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1479,
-  "ultima_versao": 1096,
+  "proxima_linha_marcas": 1481,
+  "ultima_versao": 1097,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21109,6 +21109,25 @@
       "grande": true,
       "so_dados": [],
       "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nodus tratada como grande, sozinha; vermelha com 2ª passada (15 fontes, 9 novos) e 3ª passada (12 fontes, 0 novos). Site oficial direto recusado (PROVENANCE_REQUIRED); páginas abertas pelos links de busca via ajudante web-fetch. Firecrawl sem créditos. Nohmad e Nomadic ficam para a próxima."
+    },
+    {
+      "versao": 1097,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nohmad",
+        "Nomadic"
+      ],
+      "relogios": {
+        "Nohmad": 3,
+        "Nomadic": 74
+      },
+      "fontes": {
+        "Nohmad": 7,
+        "Nomadic": 34
+      },
+      "vermelho": false,
+      "obs": "Nohmad pela exceção só site oficial; Nomadic J corrigida; Firecrawl sem créditos; NOMOS (grande) fica para a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21217,23 +21236,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T22:42:54Z",
-  "ultimo_sinal": "2026-12-04T22:52:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Nohmad",
-      "Nomadic"
-    ],
-    "linha_marcas": 1480,
-    "grande": false,
-    "relogios": "historico/parcial_Nohmad_relogios.txt",
-    "fontes": "historico/parcial_Nohmad_fontes.txt",
-    "notas": "historico/notas_Nohmad.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "Passada única v1097: modelos Nohmad (+C) e Nomadic; NOMOS (grande) fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
