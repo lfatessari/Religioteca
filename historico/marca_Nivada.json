@@ -1,0 +1,539 @@
+{
+ "marca": "Nivada Grenchen",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "G": "nivadagrenchenofficial.com",
+  "H": "@nivadawatches"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://nivadagrenchenofficial.com"
+  ],
+  "H": [
+   "https://nivadagrenchenofficial.com"
+  ]
+ },
+ "observacoes": "Passada única em 04/12/2026 (v1090): G corrigido nivada.com → nivadagrenchenofficial.com (nivada.com é uma loja coreana da NIVADA; o site oficial é nivadagrenchenofficial.com, que se apresenta como a marca e vende toda a coleção). H corrigido @nivadagrenchen → @nivadawatches (link de Instagram da home do site oficial). Ainda a verificar: fundação — o site oficial diz 'Swiss Vintage Watches Since 1926' e trata 2026 como o centenário; a Wikipedia diz fundada em 1879 por Jacob Schneider em Grenchen, com o nome Wüllimann Schneider Nivada S.A. a partir de 1926. Relançamento: I diz 2020, mas o WatchBase registra o Chronomaster Aviator Sea Diver Automatic 86001A como de 2018 e a The Watch Pages fala em relançamento em 2018. Marca pintada de vermelho: centenas de referências vintage (o EveryWatch cita 448 anúncios só da 85001 e bloqueou o resto com login) e muitas edições limitadas antigas sem foto nem referência publicada; 3 passadas feitas.",
+ "fontes": [
+  {
+   "url": "https://nivadagrenchenofficial.com/llms-full.txt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/our-watches.oembed?page=5",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/nivada-grenchen-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nivada",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/nivada-grenchen",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://thewatchpreserve.com/collections/nivada-grenchen",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.watchgecko.com/collections/nivada-grenchen-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.watchnation.com/collections/nivada-grenchen-watches.oembed",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/f77-watches",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/stone-dials-2026",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/antarctic",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/aquamar-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/super-antarctic-100-years",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/casd",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/autochron-watches-1",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/depthmaster",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/womens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/valjoux-23",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/chronoking-racing-26",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/nivada-grenchen-antarctic.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/nivada-grenchen-f77.oembed",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/nivada-grenchen-chronomaster.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/nivada-grenchen-depthmaster.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/nivada-grenchen.oembed?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/nivada-grenchen.oembed?page=3",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/nivada-grenchen-f77.oembed?page=2",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://kingjewelers.com/collections/nivada-grenchen.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/chrono-master-watches.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/nivada-grenchen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nivada-grenchen/chronomaster-aviator-sea-diver/86001a-oyst",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/nivada/85001/watch-31079238",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/nivada-grenchen-depthomatic-as10920",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/nivada-grenchen-depthomatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/nivada-sold/products/nivada-grenchen-chronomaster-as01362",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-aquamar-diver-as11269",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/nivada-grenchen-wanderer-alarm-as09837",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/featured-diving-watches/products/nivada-grenchen-antarctic-diver-as09636",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-x-analog-shift-chronomaster-big-eye-yachting-limited-edition-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/croton-nivada-grenchen-colorama-as10822",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/nivada-grenchen-chronograph-panda-dial-as00263",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/vintage-watches-1/products/nivada-grenchen-compensamatic-as11268",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/nivada-grenchen-fiber-star-nos-as10887",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/watches/products/nivada-grenchen-chronomaster-aviator-sea-diver-as13017",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/croton-chronomaster-aviator-sea-diver-as08829",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/blogs/transmissions/chronomaster-aviator-sea-diver-watch-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.craftandtailored.com/products/manual-chronomaster-aviator-sea-diver-ref-85008m14-lollipop-tropical-sub-dials-w-leather-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/products/nivada-grenchen-sub-seconds-as11265.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/category/nivada-grenchen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/nivada-grenchen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yourwatchhub.com/nivada-grenchen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/pages/retrospective-limited-editions",
+   "passada": 2,
+   "novos": 24
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/products/datomaster-88001q04",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/collections/our-watches/products/datomaster-88001q10",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/products/datomaster-88001q15",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/es/products/blue-depthmaster",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/pages/paul-newman",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/nivada-grenchen-x-exquisite-timepieces-depthmaster-ghost",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://exquisitetimepieces.com/nivada-grenchen-14129a24-depthmaster-blue-limited-edition-on-rubber-strap.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://exquisitetimepieces.com/nivada-grenchen-14117a08-dephtmaster-green-bezel-limited-edition.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/depthmaster-blue-coral-nivada-limited-edition-50-123308.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/nivada-and-exquisite-timepieces-team-up-for-a-purple-toned-limited-edition-depthmaster/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hourstriker.com/news/nivada-grenchen-depthmaster-the-big-blue",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-nivada-grenchen-depthmaster-orange-limited-edition-nos-new-old-stock-dial-vintage-movement-eta-specs-price",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-with-the-nivada-grenchen-depthmaster/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acejewelers.com/en/nivada-grenchen-chronoking-paul-newman-orange-87034q17",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://acejewelers.com/en/nivada-grenchen-chronoking-paul-newman-orange-black-87041q04",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://acejewelers.com/en/nivada-grenchen-f77-amsterdam-68014a77",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-ace-jewelers-x-nivada-grenchen-f77-amsterdam-specs-price/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/chronograph/nivada-grenchen-limitierte-chronoking-paul-newman",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://kibblewatches.co.uk/products/2022-nivada-grenchen-datomaster-mecaquartz-36mm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2022/04/nivada-grenchen-chronomaster-perpetuel.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/nivada-chronosport-paul-newman/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/re-introducing-nivada-grenchen-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/nivada-grenchen-depthmaster-as01905",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/nivada-grenchen-depthomatic-oranus-as09635",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/nivada-grenchen-fiber-star-mini-as11835",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/nivada-grenchen-depthomatic-as07015",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/pocket-watches/nivada-grenchen-stainless-steel-depthmaster-wristwatch-circa-1960s/id-j_174758",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/nivada-depthmaster-scubapro-divers-watch-tuna-can-monocoque-case-1970s/id-j_22952982",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/nivada-grenchen-divers-circa-1960s/id-j_4056713",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/nivada-grenchen-vintage",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_1969_nivada_wrist_watch_a13941/as170a13941",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/167867339999",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://chronopedia.club/Croton_Nivada_Grenchen",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://loopli.ch/en/products/vintage-nivada-reglavit-self-timer-wristwatch-technical-rarity-collectors-31576",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_1950s_nivada_visualmatic_wristwatch_a8968/as170a8968",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_1970s_nivada_f77_wrist_watch_a8961/as170a8961",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/mid-size_nivada_compensamatic_wrist_watch_a12467/as170a12467",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_1960s_nivada_wrist_watch_a11747/as170a11747",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://analogshift.com/products/croton-aquamatic-as01127",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/0-inventory/products/nivada-grenchen-travelmaster-alarm-as09662",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/257397828193",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/356749588366",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/187532886355",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/pages/antarcticdiver-green",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://nivadagrenchenofficial.com/products/antarctic-diver-green",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/nivada-grenchen-32053a01-antarctic-diver-green-date-on-rubber-tropic.oembed",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/nivada-32059a01-antarctic-diver-green-no-date-ns21000932782",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/products/chronosport",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/products/super-antarctic",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nivada-grenchen.html?page=8",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nivada-grenchen.html?page=5",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
