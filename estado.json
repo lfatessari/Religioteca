@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1474,
-  "ultima_versao": 1092,
+  "proxima_linha_marcas": 1475,
+  "ultima_versao": 1093,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21024,6 +21024,23 @@
         ]
       },
       "obs": "Pendências do post da Aevum já estavam aplicadas (v1083). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch. Nixoid e Nixon ficaram para a próxima (Nivrel grande, sozinha)."
+    },
+    {
+      "versao": 1093,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nixoid": {
+          "linha": 1475,
+          "relogios": 20,
+          "fontes": 35,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": true
+        }
+      },
+      "so_dados": 0,
+      "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. nixoid.store PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. K da Nixoid não achado. Nixon (grande) fica sozinha na próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21132,31 +21149,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T18:43:09Z",
-  "ultimo_sinal": "2026-12-04T18:47:47Z",
-  "em_andamento": {
-    "marcas": [
-      "Nixoid"
-    ],
-    "linha_marcas": 1475,
-    "grande": false,
-    "relogios": "historico/parcial_Nixoid_relogios.txt",
-    "fontes": "historico/parcial_Nixoid_fontes.txt",
-    "notas": "historico/notas_Nixoid.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

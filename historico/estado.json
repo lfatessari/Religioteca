@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1474,
-  "ultima_versao": 1092,
+  "proxima_linha_marcas": 1475,
+  "ultima_versao": 1093,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21024,6 +21024,23 @@
         ]
       },
       "obs": "Pendências do post da Aevum já estavam aplicadas (v1083). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch. Nixoid e Nixon ficaram para a próxima (Nivrel grande, sozinha)."
+    },
+    {
+      "versao": 1093,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nixoid": {
+          "linha": 1475,
+          "relogios": 20,
+          "fontes": 35,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": true
+        }
+      },
+      "so_dados": 0,
+      "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. nixoid.store PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. K da Nixoid não achado. Nixon (grande) fica sozinha na próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
