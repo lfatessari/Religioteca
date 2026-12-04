@@ -20655,7 +20655,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-04T01:40:57Z",
-  "ultimo_sinal": "2026-12-04T01:55:10Z",
+  "ultimo_sinal": "2026-12-04T01:57:37Z",
   "em_andamento": {
     "marcas": [
       "Nautica"
@@ -20676,8 +20676,12 @@
       "7",
       "8",
       "9",
-      "10"
+      "10",
+      "10b",
+      "2a passada",
+      "3a passada"
     ],
-    "passada": 3
+    "passada": 3,
+    "obs": "pesquisa concluída; dados_Nautica.txt e marca_Nautica.json em historico/; falta só gravar (gravar_marca.py) e salvar"
   }
 }

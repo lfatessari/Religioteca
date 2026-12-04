@@ -1,0 +1,941 @@
+{
+ "marca": "Nautica",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – nautica.com: a home deu PROVENANCE_REQUIRED e a página /watches carrega os produtos por JavaScript (veio vazia); só fichas soltas de produto abriram; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "J": "NST (cronógrafos esportivos, inclusive NST 101 e NST Chrono com movimento Seiko)\n\nNCT Blue Sail, NCT Sea Dive e NCT Windrose\n\nLinha N83: Finn World, Coronado Bay, Java Sea e Cocoa Beach (solar)\n\nNautica One e Nautica Vintage (solar)\n\nSpettacolare — desenho de Giorgio Galli de 2006, reeditado em 2022 e em edição de 40 anos em 2023\n\nBFD 101 e NSR (mergulhadores dos anos 2000 e 2010)",
+  "I": "Com o icônico logotipo da vela colorida (o \"spinnaker\"), a Nautica construiu desde 1983 uma identidade de moda americana inspirada no mar, na vela e no estilo de vida náutico. A grife estendeu essa estética a acessórios, incluindo uma ampla linha de relógios.\n\nOs relógios Nautica são produtos fashion licenciados que traduzem o DNA náutico e esportivo da marca para o pulso — peças de quartzo resistentes à água, cronógrafos, cores vivas e forte apelo casual e jovem, a preços acessíveis. Funcionam como acessório de estilo de vida, com forte distribuição no varejo global.\n\nOs relógios são feitos sob licença pela Timex: o acordo mundial foi assinado em 1994 (os primeiros saíram pela Callanen, subsidiária da Timex) e, em 1996, a Timex criou uma empresa só para desenhar, fabricar e vender os relógios Nautica. Hoje a coleção traz linhas como NST, NCT Blue Sail, Finn World e a reedição do Spettacolare."
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://www.nywatchstore.com/nauticawatches.html",
+   "https://www.kohls.com/product/prd-7922866/nautica-nct-blue-sail-mens-chronograph-silicone-strap-watch-napbsf401.jsp",
+   "https://www.nautica.com/spettacolare-reissue-silicone-chronograph-watch/6869812.html",
+   "https://thecalibratedwrist.com/2023/01/01/other-watchy-bits-a-history-of-nautica-watches/",
+   "https://prnewswire.com/news-releases/nautica-debuts-fall-winter-2023-watch-collection-301933779.html"
+  ],
+  "I": [
+   "https://thecalibratedwrist.com/2023/01/01/other-watchy-bits-a-history-of-nautica-watches/",
+   "https://justwatches.com/collections/nautica-watches",
+   "https://issuu.com/rapidsport.eu/docs/basel_2012_nautica_lookbook_hires",
+   "https://www.nautica.com/spettacolare-reissue-silicone-chronograph-watch/6869812.html"
+  ]
+ },
+ "observacoes": "Relógios gravados em 04/12/2026 (346 linhas, 3 passadas, marca pintada de vermelho: são milhares de referências licenciadas desde 1994 e só parte delas foi listada). J corrigido (antes: 'Coleções náuticas e esportivas'), com base na lista da NY Watch Store, Kohl's, fichas do nautica.com, The Calibrated Wrist e comunicado de 2023. I corrigida: o 3º parágrafo ('[⚠️ … verificar licenciado/fabricante …]') foi trocado pelo fato confirmado da licença Timex desde 1994 (The Calibrated Wrist; JustWatches; contato @timex.com no lookbook de Basel 2012). Só anotado: segundo o The Calibrated Wrist, a VF vendeu a Nautica à Authentic Brands Group, que hoje aprova as coleções de relógios com a Timex. Referências antigas com prefixo A (ex.: A19583G) são as versões internacionais das N… americanas. Site nautica.com: grade de relógios não abre para leitura automática (coluna L).",
+ "fontes": [
+  {
+   "url": "https://www.nautica.com/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-3-hand-silicone-watch/NAPNVF501.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-silicone-watch/NAPNVF401.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-silicone-watch/NAPNVF403.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-silicone-quartz-analog-watch/7394091.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.macys.com/shop/brands/nautica/nautica-mens-watches?id=57439",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922866/nautica-nct-blue-sail-mens-chronograph-silicone-strap-watch-napbsf401.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922871/nautica-nct-sea-dive-mens-silicone-strap-watch-napsds501.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922845/nautica-one-mens-chronograph-silicone-strap-watch-napnos404.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922874/nautica-nst-mens-chronograph-silicone-strap-watch-napnsas33.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.newegg.com/Nautica-Watches/BrandSubCat/ID-13744-1015",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922823/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922813/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922851/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922807/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922811/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922812/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922859/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922883/nautica-pacific-beach-mens-silicone-strap-watch-nappbf144.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922864/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922819/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922827/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922825/target=",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922869/nautica-nct-blue-sail-mens-chronograph-silicone-strap-watch-napbss501.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922870/nautica-nct-blue-sail-mens-chronograph-silicone-strap-watch-napbss503.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922850/nautica-mens-interchangeable-silicone-strap-watch-set-n09915g.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922887/nautica-mens-chronograph-resin-strap-watch-n14536g.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922873/nautica-mens-multifunction-stainless-steel-bracelet-watch-n10061.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922872/nautica-nct-sea-dive-mens-silicone-strap-watch-napsds503.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/menawa.html",
+   "passada": 1,
+   "novos": 63
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napp39s25.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf212.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf211.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf206.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf203.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf205.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napcwf301.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcf204.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcs302.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-naptcs303.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-tin-can-bay-naptcs223-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-tin-can-bay-chronograph-naptcs303-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/nautica-tin-can-bay-naptcs220-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-tin-can-bay-naptcs222-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://justwatches.com/collections/nautica-watches",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/nautica-debuts-fall-winter-2023-watch-collection-301933779.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=5110",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/nautica",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2023/01/01/other-watchy-bits-a-history-of-nautica-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://issuu.com/rapidsport.eu/docs/basel_2012_nautica_lookbook_hires",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/156905212364",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156910703485",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/spettacolare-reissue-silicone-chronograph-watch/6869812.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.simon.com/products/nautica-spettacolare-reissue-chronograph-45mm-mens-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.simon.com/products/nautica-spettacolare-chronograph-quartz-black-silicone-mens-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napspf203.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napspf202.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-stainless-steel-quartz-analog-watch/7394109.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nct-blue-sail-chronograph-silicone-watch/7466600.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napwwf502.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922875/nautica-nst-mens-chronograph-silicone-strap-watch.jsp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orologioblog.net/en/nautica-pier-25-collection/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mannpublications.com/mannabouttown/2023/11/15/nautica-fall-winter-2023-collection/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1704081925",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156922361382",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/156942566946",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/itm/126996898301",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/154424924082",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/1050817405",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/2287671202",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/used-nautica-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/nautica-watch-2020/id-j_14030992",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156945770413",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/b/Nautica-Diver-Watches/31387/bn_80619305",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.ebay.com/p/15014736608",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tryrelic.app/antiques/nautica-chronograph-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfws301.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfws220.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfwf407.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napfws501.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfwf301.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfwf310.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napfws502.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napfws503.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napwvf303.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napcns404.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napcnf109.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfwf309.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napjss223.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napcns214.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napfwf303.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-watch-napcgp903.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nautica.com/coral-gables-3-hand-watch---red%2Fwhite/NAPCGS003.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/nautica-vintage-3-hand-stainless-steel-watch/7261266.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-coral-gables-napcgs008-ladies-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-coral-gables-napcgs003-ladies-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/nautica-coral-gables-napcgs009-ladies-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.macys.com/shop/product/nautica-ladies-napcgp907-coral-gables-silver-mesh-stainless-steel-bracelet-watch-box-set-blue-white-saffiano-leather-strap?ID=8797143",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-stainless-steel-blue-dial-nautica-nt-napcpr006",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-rubber-light-blue-dial-nautica-nt-napcpr003",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/549908660",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/166380707908",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/136249247967",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/235577594792",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/335087690818",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://888lots.com/item/nautica-mens-napfwf310-finn-world-stainless-steel-bracelet-888-b0cbcpf2vj-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nauticawatches.html",
+   "passada": 1,
+   "novos": 92
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-nsr-105-silicone-grey-dial-nautica-nt-nad12537g",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/pid/47548/mens-nsr-105-silicone-grey-dial-nautica-nt-nad14004g",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-nsr-105-silicone-black-dial-nautica-nt-nad13527g",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/clearwater-beach-recycled-stainless-steel-3-hand-watch/NAPCWS301.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/nautica-n16529g-watch-flatters-high-style-riveted-style-for-designer-looks",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.zalando.de/uhren/nautica",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.galaxus.be/en/s8/product/nautica-naptcs225-analogue-wristwatch-42-mm-wristwatches-59814434",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-chronograph-man-nautica-nautica-vintage-napnvs405-P386132.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/335406716814",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/335087692683",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/171993958942",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/nautica-napnrs402-analogue-wristwatch-42-mm-wristwatches-65162023",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.zalando.de/nautica-watch-silver-tone-n0052m02v-d11.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922818/target=",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922815/target=",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napkbf305.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napkbf304.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napkbf301.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ececile.it/products/nautica-mod-napkbs227",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/nautica-key-biscayne-chrono-napkbs226-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922876/nautica-nst-mens-chronograph-silicone-strap-watch.jsp",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922826/target=",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napmbf201.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napmbf204.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-nappbf201.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nywatchstore.com/nautica-napkmf304.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/nautica-nmx-1000-dive-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1035868175",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.simon.com/products/nautica-mens-cocoa-beach-solar-powered-recycled-3-hand-watch-2.oembed",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A19583G",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://skroutz.eu/s/31287828/Nautica-Watch-Solar-with-Yellow-Rubber-Strap-NAPCBS023.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-nst-1000-chronograph-silicone-black-dial-nautica-nt-nad20015g",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A13502G",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A36501G",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kohls.com/product/prd-7922861/nautica-mens-chronograph-nautical-flag-bezel-silicone-strap-watch-nad19562g.jsp",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://macys.com/shop/product/nautica-mens-n16553g-nst-chrono-flags-black-resin-coated-leather-strap-watch?ID=8773428",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/354701454740",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/235014643138",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/4062145277",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/10059176547",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/6060049264",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A14582G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A17596",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A13551G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A09603G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A14581G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A15023G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A17537G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A16515G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A21530G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A35516G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A35517G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A18587G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A15602",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A29523G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A43006G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A36509G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A19582",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A12561G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A16593G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Nautica/A09559G",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nykaa.com/nautica-men-nst-blue-round-dial-analog-watch-napnsf305-m/p/19531106",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nykaa.com/nautica-men-nautica-one-black-round-dial-analog-watch-napnof305-m/p/19531292",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nykaa.com/nautica-men-nautica-vintage-yellow-round-dial-analog-watch-napnvs401-m/p/19531257",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://luxury.tatacliq.com/nautica-napnvf302-vintage-analog-watch-for-men/p-mp000000024167864",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://luxury.tatacliq.com/nautica-napnvf305-vintage-analog-watch-for-men/p-mp000000024167839",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://luxury.tatacliq.com/nautica-napkms305-koh-may-bay-analog-watch-for-men/p-mp000000024167849",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.justwatches.com/collections/discount/products/nautica-nsr-men-blue-round-dial-analog-watch-napnrf405",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.justwatches.com/collections/discount/products/nautica-nsr-men-black-round-dial-analog-watch-napnrs404",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/bfd-101-chronograph-classic-watch/N14699G.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-nsw-01-stainless-steel-black-dial-nautica-nt-nad16531l",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.nautica.com/sydney-ladies-watch/NAPSYD009.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/ip/Nautica-Men-s-Bfd-101-N17664G-Silver-Stainless-Steel-Quartz-Watch/47668752",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/1635396565",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ajio.com/nautica-men-analogue-watch/p/701205891_red",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
