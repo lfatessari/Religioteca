@@ -21201,7 +21201,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-04T21:44:00Z",
-  "ultimo_sinal": "2026-12-04T21:53:20Z",
+  "ultimo_sinal": "2026-12-04T21:59:48Z",
   "em_andamento": {
     "marcas": [
       "Nodus"
@@ -21214,11 +21214,20 @@
     "secoes_feitas": [
       "1",
       "2",
+      "2c",
       "3",
+      "4",
       "5",
-      "7"
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b",
+      "11",
+      "11b"
     ],
-    "passada": 1,
-    "obs": "Nodus tratada como grande (muitas variações de cor por linha); Nohmad e Nomadic ficam para a próxima."
+    "passada": 3,
+    "obs": "Nodus tratada como grande (muitas variações de cor por linha); Nohmad e Nomadic ficam para a próxima. Pesquisa concluída; gravando v1096."
   }
 }
