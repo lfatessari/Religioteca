@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1475,
-  "ultima_versao": 1093,
+  "proxima_linha_marcas": 1479,
+  "ultima_versao": 1096,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21041,6 +21041,74 @@
       },
       "so_dados": 0,
       "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. nixoid.store PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. K da Nixoid não achado. Nixon (grande) fica sozinha na próxima execução."
+    },
+    {
+      "versao": 1094,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nixon": {
+          "linha": 1476,
+          "relogios": 417,
+          "fontes": 142,
+          "passadas": {
+            "1": [
+              110,
+              358
+            ],
+            "2": [
+              17,
+              47
+            ],
+            "3": [
+              15,
+              20
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "so_dados": 0,
+      "obs": "Pendências do post da Aevum (79–81) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. nixon.com/products.json PROVENANCE_REQUIRED; rota usada: oembed de coleções e páginas que apareceram em busca. Passada 1 encerrada por volume (marca com milhares de códigos), não pelo critério das 3 fontes sem novidade."
+    },
+    {
+      "versao": 1095,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Noble Timepieces",
+        "Noctua Watch Corp."
+      ],
+      "relogios": {
+        "Noble Timepieces": 25,
+        "Noctua Watch Corp.": 13
+      },
+      "fontes": {
+        "Noble Timepieces": 47,
+        "Noctua Watch Corp.": 19
+      },
+      "vermelho": false,
+      "so_dados": [],
+      "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Firecrawl sem créditos; páginas pelo ajudante web-fetch (site oficial direto recusado: PROVENANCE_REQUIRED; abertos pelos links de busca). H da Noble não achado. Nodus (1479) parece grande: fica sozinha na próxima execução."
+    },
+    {
+      "versao": 1096,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Nodus"
+      ],
+      "relogios": {
+        "Nodus": 139
+      },
+      "fontes": {
+        "Nodus": 101
+      },
+      "vermelho": true,
+      "grande": true,
+      "so_dados": [],
+      "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nodus tratada como grande, sozinha; vermelha com 2ª passada (15 fontes, 9 novos) e 3ª passada (12 fontes, 0 novos). Site oficial direto recusado (PROVENANCE_REQUIRED); páginas abertas pelos links de busca via ajudante web-fetch. Firecrawl sem créditos. Nohmad e Nomadic ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

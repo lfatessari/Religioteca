@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1478,
-  "ultima_versao": 1095,
+  "proxima_linha_marcas": 1479,
+  "ultima_versao": 1096,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21091,6 +21091,24 @@
       "vermelho": false,
       "so_dados": [],
       "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Firecrawl sem créditos; páginas pelo ajudante web-fetch (site oficial direto recusado: PROVENANCE_REQUIRED; abertos pelos links de busca). H da Noble não achado. Nodus (1479) parece grande: fica sozinha na próxima execução."
+    },
+    {
+      "versao": 1096,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Nodus"
+      ],
+      "relogios": {
+        "Nodus": 139
+      },
+      "fontes": {
+        "Nodus": 101
+      },
+      "vermelho": true,
+      "grande": true,
+      "so_dados": [],
+      "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nodus tratada como grande, sozinha; vermelha com 2ª passada (15 fontes, 9 novos) e 3ª passada (12 fontes, 0 novos). Site oficial direto recusado (PROVENANCE_REQUIRED); páginas abertas pelos links de busca via ajudante web-fetch. Firecrawl sem créditos. Nohmad e Nomadic ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21199,35 +21217,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T21:44:00Z",
-  "ultimo_sinal": "2026-12-04T21:59:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Nodus"
-    ],
-    "linha_marcas": 1479,
-    "grande": true,
-    "relogios": "historico/parcial_nodus_relogios.txt",
-    "fontes": "historico/parcial_nodus_fontes.txt",
-    "notas": "historico/notas_nodus.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11",
-      "11b"
-    ],
-    "passada": 3,
-    "obs": "Nodus tratada como grande (muitas variações de cor por linha); Nohmad e Nomadic ficam para a próxima. Pesquisa concluída; gravando v1096."
-  }
+  "adiadas_obs": {}
 }
