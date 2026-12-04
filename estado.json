@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1470,
- "ultima_versao": 1088,
+ "proxima_linha_marcas": 1471,
+ "ultima_versao": 1089,
  "historico": [
   {
    "data": "2026-10-16",
@@ -20922,6 +20922,25 @@
    },
    "so_dados": 0,
    "obs": "Pendências do post da Aevum (itens 79–81) já estavam aplicadas (v1083). Firecrawl com créditos (~90 usados). K de Nine Four e Nite não achado."
+  },
+  {
+   "versao": 1089,
+   "data": "2026-12-04",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Niton": {
+     "linha": 1471,
+     "relogios": 12,
+     "fontes": 38,
+     "vermelho": false,
+     "grande": false
+    }
+   },
+   "so_dados": 0,
+   "lacunas": {
+    "Niton": "H e K preenchidas"
+   },
+   "obs": "Nivada Grenchen (1472) é grande: fica sozinha na próxima execução. Pendências da Aevum (itens 79–81) já estavam aplicadas desde a v1083. Firecrawl: 3 páginas e sem créditos diários."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -21030,32 +21049,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-04T14:43:19Z",
- "ultimo_sinal": "2026-12-04T14:49:27Z",
- "em_andamento": {
-  "marcas": [
-   "Niton"
-  ],
-  "linha_marcas": 1471,
-  "grande": false,
-  "relogios": "historico/parcial_Niton_relogios.txt",
-  "fontes": "historico/parcial_Niton_fontes.txt",
-  "notas": "historico/notas_Niton.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Nivada Grenchen (1472) é grande: fica sozinha na próxima execução"
- }
+ "adiadas_obs": {}
 }
