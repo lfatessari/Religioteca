@@ -21076,5 +21076,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-04T16:44:12Z",
-  "ultimo_sinal": "2026-12-04T16:44:12Z"
+  "ultimo_sinal": "2026-12-04T16:44:50Z",
+  "em_andamento": {
+    "marcas": [
+      "Nivari Watches"
+    ],
+    "linha_marcas": 1473,
+    "grande": false,
+    "relogios": "historico/parcial_Nivari_relogios.txt",
+    "fontes": "historico/parcial_Nivari_fontes.txt",
+    "notas": "historico/notas_Nivari.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Nivrel (1474) parece grande: fica sozinha na próxima execução."
+  }
 }
