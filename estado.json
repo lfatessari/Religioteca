@@ -21098,7 +21098,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-04T17:43:09Z",
-  "ultimo_sinal": "2026-12-04T17:44:04Z",
+  "ultimo_sinal": "2026-12-04T17:47:07Z",
   "em_andamento": {
     "marcas": [
       "Nivrel"
@@ -21109,7 +21109,12 @@
     "fontes": "historico/parcial_Nivrel_fontes.txt",
     "notas": "historico/notas_Nivrel.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8"
     ],
     "passada": 1,
     "obs": "Firecrawl sem créditos; WebFetch só via ajudante web-fetch"
