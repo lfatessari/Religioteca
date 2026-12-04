@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1461,
-  "ultima_versao": 1084,
+  "proxima_linha_marcas": 1464,
+  "ultima_versao": 1085,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20806,6 +20806,40 @@
       "grande": true,
       "fontes": 93,
       "obs": "Site oficial não lido (ajudante web-fetch recusou nezumi.se; Firecrawl sem créditos). NFW e Niall ficam para a próxima execução."
+    },
+    {
+      "data": "2026-12-04",
+      "versao": 1085,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "NFW",
+        "Niall",
+        "Nicholas Hacko Watchmaker"
+      ],
+      "linhas_marcas": [
+        1462,
+        1463,
+        1464
+      ],
+      "relogios": {
+        "NFW": 97,
+        "Niall": 17,
+        "Nicholas Hacko Watchmaker": 19
+      },
+      "vermelho": [],
+      "grande": [
+        "NFW"
+      ],
+      "fontes": {
+        "NFW": 31,
+        "Niall": 16,
+        "Nicholas Hacko Watchmaker": 21
+      },
+      "lacunas": {
+        "Niall": "K não achado",
+        "Nicholas Hacko Watchmaker": "K não achado"
+      },
+      "obs": "Pendências dos posts da Aevum (itens 79–81) já estavam aplicadas na v1083. Sites oficiais abertos pelo ajudante web-fetch só por links de busca; páginas de produto da NFW recusadas (coluna C com link da página). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20914,32 +20948,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T10:43:04Z",
-  "ultimo_sinal": "2026-12-04T10:53:49Z",
-  "em_andamento": {
-    "marcas": [
-      "NFW",
-      "Niall",
-      "Nicholas Hacko Watchmaker"
-    ],
-    "linha_marcas": 1462,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "gravacao"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
