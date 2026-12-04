@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1467,
-  "ultima_versao": 1087,
+  "proxima_linha_marcas": 1470,
+  "ultima_versao": 1088,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20894,6 +20894,34 @@
         "Nina Ricci": "K não achado"
       },
       "obs": "Pendências da Aevum (79–81) já aplicadas na v1083. Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Próximas: Nine Four Watches e Ninov."
+    },
+    {
+      "versao": 1088,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nine Four Watches": {
+          "linha": 1468,
+          "relogios": 24,
+          "fontes": 17,
+          "vermelho": false
+        },
+        "Ninov": {
+          "linha": 1469,
+          "relogios": 29,
+          "fontes": 16,
+          "vermelho": false
+        },
+        "Nite": {
+          "linha": 1470,
+          "relogios": 63,
+          "fontes": 66,
+          "vermelho": true,
+          "passada2": 14
+        }
+      },
+      "so_dados": 0,
+      "obs": "Pendências do post da Aevum (itens 79–81) já estavam aplicadas (v1083). Firecrawl com créditos (~90 usados). K de Nine Four e Nite não achado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21002,23 +21030,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T13:43:33Z",
-  "ultimo_sinal": "2026-12-04T14:16:33Z",
-  "em_andamento": {
-    "marcas": [
-      "Nine Four Watches",
-      "Ninov",
-      "Nite"
-    ],
-    "linha_marcas": 1468,
-    "grande": false,
-    "relogios": "historico/parcial_Nite_relogios.txt",
-    "fontes": "historico/parcial_fontes.txt",
-    "notas": "historico/notas_Nite.md",
-    "secoes_feitas": [
-      "pesquisa completa das 3 marcas; gravando v1088"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
