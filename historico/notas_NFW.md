@@ -1,0 +1,4 @@
+# NFW — notas (v1085)
+Fontes abertas: nfwonline mens-collection p1 (40 itens), pages/mens-collection, purpose-driven/mens p1, purpose-driven/44mm, mens-collection/metal p1, microbrandatlas.
+Linhas: AutoPilot (06908, 06908B, 13117, 11615 FireFighter, 11715 Law Enforcement, 12616 RailRoader, 12816 Green Beret, 13317 Chris Kyle, Operation Enduring Warrior), Regulator 02005, 01705; Vector 00905, 00605; Munich 01305/01405/01505; Block 00205/00405/00505; Valor 13617/13717/13817/13917/14117/14217 ST e DLC; Shumate Diver 15620/15720/15920/16120/16220 (+DLC), Shumate Chrono 16922, Shumate GMT 17623/17823/17923/18023; Nous Defions Shumate; coleções the-fly-digital, viperfish, lotus, milan (femininas), chris-kyle-frog, lone-survivor.
+Falta: fotos (listas sem imagem), página 2/3 das coleções, Fly, Viperfish, Lotus, Milan.
