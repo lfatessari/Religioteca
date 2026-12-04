@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1452,
-  "ultima_versao": 1079,
+  "proxima_linha_marcas": 1455,
+  "ultima_versao": 1080,
   "historico": [
     {
       "data": "2026-10-16",
@@ -20703,6 +20703,38 @@
         "Nepro": "H não achado"
       },
       "obs": "Nepro grande, feita sozinha; corrigidos D, I e J na aba Marcas; L = site bloqueado (PROVENANCE_REQUIRED). Pendências Aevig (77/78) já aplicadas. Firecrawl sem créditos. Próximas: Nepto e Nethuns."
+    },
+    {
+      "versao": 1080,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Nepto",
+        "Nethuns",
+        "Neucarl"
+      ],
+      "linhas_marcas": [
+        1453,
+        1454,
+        1455
+      ],
+      "relogios": {
+        "Nepto": 22,
+        "Nethuns": 119,
+        "Neucarl": 7
+      },
+      "vermelho": [
+        "Nethuns"
+      ],
+      "grande": [
+        "Nethuns"
+      ],
+      "fontes": {
+        "Nepto": 24,
+        "Nethuns": 151,
+        "Neucarl": 15
+      },
+      "obs": "Nethuns revelou-se grande no meio da pesquisa; Nepto e Neucarl já estavam concluídas. Sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -20811,36 +20843,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T06:43:46Z",
-  "ultimo_sinal": "2026-12-04T07:03:33Z",
-  "em_andamento": {
-    "marcas": [
-      "Nepto",
-      "Nethuns",
-      "Neucarl"
-    ],
-    "linha_marcas": 1453,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1080.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "Nethuns revelou-se grande (~90 refs; seriouswatches+watchia). Nepto e Neucarl com pesquisa fechada."
-  }
+  "adiadas_obs": {}
 }
