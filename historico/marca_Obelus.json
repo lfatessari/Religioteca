@@ -1,0 +1,167 @@
+{
+ "marca": "Obelus",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – obelus-watches.com (home) e o antigo obelus-watches-eshop.odoo.com recusaram a leitura automática (PROVENANCE_REQUIRED/robots); a loja /en_GB/shop abriu; revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 05/12/2026 (passada única, iniciada na v1110 e concluída na v1111): 40 modelos, a maioria da loja oficial www.obelus-watches.com/en_GB/shop (foto oficial /web/image/product.template/<nº>/image_1024), mais os da campanha Retro Chronoscope (Prelaunch/Kickstarter 2022) e da loja antiga obelus-watches-eshop.odoo.com. K vazio: logo não encontrado (a home oficial recusou a leitura automática e o Firecrawl estava sem créditos). Não achados em nenhuma fonte: 'Cherry on the cake' e 'The Jaw'. Ainda a verificar: M diz fundador Christophe Berthommier (ficha do Atlas), mas a entrevista do watchisthis.com e o texto da coluna I apontam Thomas Lardière.",
+ "fontes": [
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/hydro-matic-1000ft",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/collection-flashpoint",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/retro-collection",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/qui-sommes-nous",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/foire-aux-qestions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.prelaunch.com/projects/retro-chronoscope-useless-but-definitely-essential",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://watchisthis.com/?p=4429",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/collection-1948",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/retro-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://microbrandatlas.com/brand/obelus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/shop/st-622-012-the-seaweed-hydro-matic-65",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://obelus-watches-eshop.odoo.com/en_GB/shop/ss-040-001-oc-001-bubba-gump-54",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/ss-822-001-op-001-taylor-57",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/flashpoint-collection-14/st-62x-013-boussole-the-forest-106",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/retro-collection-18/st-145-202-chronoscope-the-fudge-101",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/montres-simplissime-30/st-133-302-retro-simplissime-turquoise-112",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/retro-collection-18/st-145-204a-chronoscope-the-dirty-panda-a-103",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/st-110-g01-chronoscope-voyager-ante-panda-206",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montresalafrancaise.fr/produit/flashpoint-boussole/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchisthis.com/interview-thomas-lardiere-founder-of-obelus-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mrwatch93.com/obelus-watches-kickstarter/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/category/watches-from-our-early-days-at-affordable-prices-31",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/category/retro-watches-18",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/category/hydro-matic-watches-16",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/category/flashpoint-watches-14",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/shop/category/simplissime-watches-30",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/collection-simplissime",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.obelus-watches.com/en_GB/collection-flashpoint",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
