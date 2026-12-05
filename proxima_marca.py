@@ -12,6 +12,7 @@ import sys, re, unicodedata, collections, openpyxl
 
 # nome na aba Marcas -> nome usado na aba Relógios
 APELIDOS = {
+    "Nuun Official": "Nuncier",  # mesma marca: Nuun é o nome antigo da Nuncier (aBlogtoWatch 15/10/2026); gravar os modelos só sob "Nuncier"; 05/12/2026 (v1108)
     "Victorinox Swiss Army": "Victorinox",
     "Zeno-Watch Basel": "Zeno Watch-Basel",
     "Cabot Watch Company": "CWC",  # mesma marca da linha CWC (82 relógios, v.  bateria CWC); 16/11/2026
@@ -33,6 +34,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Nuun Official": "mesma marca da Nuncier (Nuun é o nome antigo; aBlogtoWatch 15/10/2026): os modelos entram na linha Nuncier, que tem APELIDOS; não pesquisar esta linha à parte (05/12/2026, v1108)",
     "No-Watch": "marca britânica de Greenwich (relógios de 24 horas e de um ponteiro, Ronda 515.24H, 2013–2016, dada como inativa pelo Microbrand Atlas): no-watch.co.uk deu PROVENANCE_REQUIRED pelo ajudante web-fetch e não aparece em busca; Firecrawl sem créditos; fora do site só o blog 24hourtime.info (2 posts; modelo 24 Hours CM1-2513) — muito abaixo de 15 fontes, sem como usar a exceção do site oficial; revisitar com navegador (05/12/2026, v1105)",
     "North Sea Time Co": "marca não identificada: 2 tentativas na fase Marcas (14 e 22/11/2026) e mais 4 buscas em 05/12/2026 ('\"North Sea Time\" watch', '\"North Sea Time Co\" watches' em modo ampliado, Instagram/Noruega/Escócia/Dinamarca, 'northseatimeco') só trouxeram homônimos (Edox North Sea, NorthTimeCo, swisstime.no); sem site, Instagram, loja nem modelos — o usuário pode mandar o @ exato do Instagram (05/12/2026, v1103)",
     "New Orleans": "marca não identificada: 4 buscas na fase Marcas (14/11/2026) e mais 3 em 04/12/2026 ('\"New Orleans\" relógio marca', '\"New Orleans\" relógios loja oficial instagram marca brasileira' e outras) só trouxeram a New Orleans Watch Company (Craig von Babylon, peças caras sob encomenda — não bate com a faixa 1/R$ 600), relógios Timex dos New Orleans Saints e mapas da Zazzle; sem site, Instagram ou loja; D/I/J da planilha são genéricos — o usuário decide se a linha fica (04/12/2026, v1082)",
