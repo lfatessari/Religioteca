@@ -28,7 +28,7 @@ for l in open('ng_raw.txt'):
     e+=EXTRA.get(mod,'')
     url=img if img.startswith('http') else 'https://cdn.shopify.com/s/files/1/0927/1240/3287/files/'+img
     out.append(f"{MOD[mod]} {size}mm|{sku}|{url}|{e}")
-for f in ('ng_extra.txt','ng_extra2.txt'):
+for f in ('ng_extra.txt','ng_extra2.txt','ng_extra3.txt'):
     for l in open(f):
         c,n,u,e=l.rstrip('\n').split('|')
         if c and c in seen: continue
