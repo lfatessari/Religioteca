@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1511,
- "ultima_versao": 1118,
+ "proxima_linha_marcas": 1512,
+ "ultima_versao": 1119,
  "historico": [
   {
    "data": "2026-10-16",
@@ -21598,6 +21598,38 @@
    },
    "so_dados": 0,
    "obs": "OceanX (1512) é grande (só a Serious Watches lista ~144 referências em 3 páginas): fica sozinha na próxima; Ochs und Junior (1513) depois. Firecrawl sem créditos; site oficial direto recusado (PROVENANCE_REQUIRED), páginas www abertas por links de busca. Pendências da Agavus (itens 82–85) gravadas na v1117; ferramenta de Projetos indisponível, documento não marcado como aplicado."
+  },
+  {
+   "versao": 1119,
+   "data": "2026-12-05",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "OceanX": {
+     "linha": 1512,
+     "relogios": 193,
+     "fontes": 90,
+     "grande": true,
+     "vermelho": true,
+     "passadas": {
+      "1": [
+       62,
+       121
+      ],
+      "2": [
+       17,
+       26
+      ],
+      "3": [
+       11,
+       5
+      ]
+     },
+     "lacunas": "B e K não achados (só M)",
+     "site_bloqueado": "oceanxwatches.com (L)"
+    }
+   },
+   "so_dados": 0,
+   "obs": "Site oficial e páginas 2-3 da coleção Serious Watches recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. 33 relógios com link da página na coluna C. Próximas: Ochs und Junior (1513), Octanis (1514)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -21706,35 +21738,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-05T19:41:05Z",
- "ultimo_sinal": "2026-12-05T19:57:55Z",
- "em_andamento": {
-  "marcas": [
-   "OceanX"
-  ],
-  "linha_marcas": 1512,
-  "grande": true,
-  "relogios": "historico/parcial_OceanX_relogios.txt",
-  "fontes": "historico/parcial_OceanX_fontes.txt",
-  "notas": "historico/notas_OceanX.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "2a passada",
-   "3a passada"
-  ],
-  "passada": 3,
-  "obs": "Pesquisa concluída; dados_OceanX.txt e marca_OceanX.json em historico/; falta só gravar (gravar_marca.py ... lacunas lote_1119.json com M de B/K não achados)."
- }
+ "adiadas_obs": {}
 }
