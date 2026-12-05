@@ -1,0 +1,2 @@
+# Northern Star Watch — notas
+Sentinel: Black/White/Gunmetal/Icy (couro e aço), Gold Rotor LE das 4 cores (10 de cada cor), Verdant (pré-venda gen 2), Icy pré-venda. Knights: Original (1 só), Dark, Teal, Dusk, Heavenly, Illuminous, Silver. Fundadores Shaheen e Noraida Miller, 2021, Orlando FL (Atlas, WatchDNA). IG instagram.com/NorthernStarWatch. Logo static.wixstatic.com/media/111a41_02172c8666164caf8e61574bbfba20e7~mv2.png
