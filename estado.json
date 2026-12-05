@@ -21493,7 +21493,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T10:42:58Z",
-  "ultimo_sinal": "2026-12-05T10:43:52Z",
+  "ultimo_sinal": "2026-12-05T10:51:37Z",
   "em_andamento": {
     "marcas": [
       "Nuncier",
@@ -21505,7 +21505,9 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "O.G: 1-11 (só imprensa; site oficial travou)"
+    ],
     "passada": 1
   }
 }
