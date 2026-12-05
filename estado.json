@@ -21659,7 +21659,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T17:43:10Z",
-  "ultimo_sinal": "2026-12-05T18:04:39Z",
+  "ultimo_sinal": "2026-12-05T18:10:27Z",
   "em_andamento": {
     "marcas": [
       "Oceaneva"
@@ -21685,6 +21685,6 @@
       "passada2"
     ],
     "passada": 3,
-    "obs": "Oceaneva tratada como grande (sozinha); Oceanica e OceanX ficam para a próxima. Firecrawl sem créditos; sites oficiais recusados (PROVENANCE_REQUIRED) pelo web-fetch."
+    "obs": "Oceaneva tratada como grande (sozinha); Oceanica e OceanX ficam para a próxima. Firecrawl sem créditos; sites oficiais recusados (PROVENANCE_REQUIRED) pelo web-fetch. Pesquisa encerrada (112 fontes, 183 relógios); gravação v1116 em andamento."
   }
 }

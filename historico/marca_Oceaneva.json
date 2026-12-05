@@ -1,0 +1,580 @@
+{
+ "marca": "Oceaneva",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Marca grande (~290 produtos na loja oficial, contando recondicionados e repetidos; 131 na watches.com) e pintada de vermelho: muitas variações de cor (WorldTime, Damascus, DME II/III, Tenuis, Dodeca-Trench) só têm nome, sem código nem foto lidos, e outras certamente faltam. Site oficial: a leitura direta foi recusada (PROVENANCE_REQUIRED); páginas internas abertas por links de busca. H corrigido: @oceaneva → @oceanevawatches (link do Instagram na página About us oficial). Só anotado: D fala em 'até 3000m', mas desde 2025 a marca tem a linha 6000 m (Deep Marine Explorer VI, Dodeca-Trench, WorldTime) e relógios de titânio grau 5; fundada em 2019 por Darrell Spencer (About us oficial; marca registrada em abril de 2018). 'Titanis 6K' é o nome de menu da linha Deep Marine Explorer VI 6000 m. Relógios com C = link da página: foto não lida pela leitura automática.",
+ "correcoes": {
+  "H": "@oceanevawatches"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://oceaneva.com/pages/about-us"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://oceaneva.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceaneva.com/pages/the-brand-mens-diving-watches-online-by-oceaneva-under-1000",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://watches.com/collections/oceaneva-watches",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://www.watches.com/collections/oceaneva-watches.oembed?page=3",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/oceaneva-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-five-year-anniversary/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/oceaneva/sponsored-discover-the-oceaneva-6000m-grade-5-titanium-diver-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/oceaneva-watches/10-atm.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-tempus-pure-classic-dress-watch-sw210-manual-wind-grade-5-titanium-blue.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-tempus-pure-classic-dress-watch-sw210-manual-wind-grade-5-titanium-full-lume-x1.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-tempus-pure-classic-dress-watch-sw210-manual-wind-grade-5-titanium-full-lume-black.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-deep-marine-explorer-vi-grade-5-titanium-gmt-true-dive-purple-automatic-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-full-lume-dial-deep-marine-explorer-vi-grade-5-titanium-gmt-automatic-watch-orange.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-deep-marine-explorer-ii-blue-damascus-steel-dial-watch-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-mens-deep-marine-explorer-ii-coffee-brown-damascus-steel-dial-watch-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-deep-marine-explorer-ii-white-dial-damascus-steel-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-mens-deep-marine-explorer-ii-damascus-steel-watch-white-dial-black-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-mens-deep-marine-explorer-ii-damascus-steel-dial-watch-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/new-watches/products/oceaneva-mens-deep-marine-explorer-ii-rose-gold-damascus-steel-dial-watch-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-deep-marine-explorer-ii-silver-damascus-steel-dial-watch-white-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/new-watches/products/oceaneva-mens-deep-marine-explorer-ii-damascus-steel-watch-blue-dial-white-rubber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/new-watches/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-automatic-navy-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-blue-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/collections/all?page=8",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://oceaneva.com/collections/best-selling?page=5",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://oceaneva.com/collections/oceaneva-6000m-power-reserve",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://oceaneva.com/products/mechanical-chronograph-automatic-watch-mop",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/pages/mechanical-chronograph-watch-automatic",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://oceaneva.com/pages/oceaneva-6000m-titanium-power-reserve",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-worldtime-6000m-automatic-grade-5-titanium-gmt-watch-light-blue-1",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-gmt-deep-marine-explorer-vi-grade-5-titanium-automatic-watch-black-dial",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-gmt-deep-marine-explorer-vi-grade-5-titanium-automatic-watch-blue-black-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/gmt-watches/products/oceaneva-6000m-gmt-deep-marine-explorer-vi-grade-5-titanium-automatic-watch-burgundy-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-full-lume-dial-deep-marine-explorer-vi-grade-5-titanium-gmt-true-dive-full-lume-automatic-watch",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-deep-marine-explorer-vi-grade-5-titanium-automatic-watch",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-deep-marine-explorer-vi-grade-5-titanium-automatic-watch-white-dial",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-6000m-deep-marine-explorer-vi-grade-5-titanium-automatic-watch-blue-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-waveracer-1000m-mechanical-chronograph-automatic-grade-5-titanium-watch-mint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-tenuis-ultra-thin-swiss-movement-automatic-thin-watch-blue",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-tenuis-ultra-thin-swiss-movement-automatic-thin-watch-light-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-tenuis-ultra-thin-swiss-movement-automatic-thin-watch-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/cool-watches/products/oceaneva-mens-tenuis-ultra-thin-swiss-movement-automatic-thin-watch-salmon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-tenuis-automatic-calendar-thin-watch-blue-dial",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36718324",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceaneva.com/products/oceaneva-waveracer-500m-pro-diver-black-dial-steel-bezel-chronograph-watch-under-500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/products/waveracer-500m-pro-diver-blue-dial-racing-stripes-chronograph-mens-watch-under-500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/products/oceaneva-mens-waveracer-500m-pro-diver-chronograph-watch-under-500-online",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/products/oceaneva-mens-waveracer-500m-pro-diver-white-dial-panda-chronograph-watch-under-500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/collections/all/products/oceaneva-mens-deep-marine-explorer-1250m-pro-diver-watch-under-1000-online-15",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/oceaneva-deep-marine-explorer-1000m-pro-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-dodeca-trench-6000m/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/oceaneva-dodeca-trench-6000m-titanium-gmt-salmon-hands-on",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-6000m-deep-marine-explorer-vi-titanium-second-series-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.watchgang.com/products/swiss-gmt-1250m-deep-marine-explorer-slblrhbkgmtst",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.watchgang.com/products/swiss-gmt-1250m-deep-marine-explorer-slrdrhbkgmtst",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.watchgang.com/products/swiss-automatic-sw200-deep-marine-explorer-ii-bkiihblbst",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.watchgang.com/products/titanium-swiss-automatic-sw200-deep-marine-explorer-ii-bkiihblbtt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micro-mondays-the-oceaneva-deep-marine-explorer-pro-diver-gmt-has-a-long-name-and-an-impressive-spec-sheet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-oceantrek-gmt-automatic/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/oceaneva-worldtime-gmt-6000m-2026",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-deep-marine-explorer-ii1250-m-pro-diver-automatic-blue-black-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceaneva.com/products/oceaneva%e2%84%a2-mens-gmt-auotmatic-deep-marine-explorer-1250m-pro-diver-silver-dial-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/products/oceaneva-gmt-deep-marine-explorer-1250-m-pro-diver-automatic-blue-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/oceaneva-gmt-deep-marine-explorer-1250-m-pro-diver-automatic-silver-yellow",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.watchgang.com/products/seiko-nh34-automatic-gmt-1250m-deep-marine-explorer-ii-blblnhbkgmtst",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/oceaneva-gmt-automatic-deep-marine-explorer-1250m-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-gmt-automatic-1250m/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-titanium-gmt-automatic-1250m/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cinciwatches.com/my-reviews-and-articles/2179730_an-introduction-of-oceaneva-deep-marine-explorer-ii-damascus-watch-with-damascus-dial",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/oceaneva-6000m-deep-marine-explorer-vi-grade-5-titanium-vi200rdbkwvdmnt-pre-owned-pre1977",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/all-products/products/oceaneva-deep-marine-explorer-iii-pro-diver-bkiiinbmp200bk-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-mens-deep-marine-explorer-ii-damascus-steel-watch-green-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-brown-yellow-gold-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-yellow-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/oceaneva-watches/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-copper-burst",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-deep-marine-explorer-ii-1250-m-pro-diver-black-rose-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceaneva.com/collections/all/products/oceaneva-mens-deep-marine-explorer-1250m-pro-diver-watch-under-1000-online-8",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-deep-marine-explorer-ii-pro-diver-damascus-steel-collection-limited-edition-colours/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/sponsored-oceaneva-launches-new-colors-deep-marine-explorer-ii-damascus-steel-limited-edition-1250m",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.watchgang.com/products/damascus-swiss-automatic-sw200-deep-marine-explorer-ii-dm200rgdm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2057514/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3003332/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1920152/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-6000m-world-timer/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=240243",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-6000m-deep-marine-explorer-vi-titanium-gmt-true-dive-full-lume-watch-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-6000m-deep-marine-explorer-vi-watch-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-deep-marine-explorer-vi-6000m-power-reserve/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-waveracer-chronograph-1000m/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/oceaneva-6000m-gmt",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/oceaneva-tenuis-calendar",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/date-watches/products/oceaneva-ocean-trek-gmt-200-m-automatic-olive-brown",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-ocean-trek-gmt-200-m-automatic-all-black",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/oceaneva-ocean-trek-gmt-200-m-automatic-gray-brown",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.watchgang.com/products/oceaneva-mens-oceantrek-automatic-gmt-200m-gray-leather-watch-gray-black-grey-dial",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/tag/world-timer",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thecoolector.com/?p=170520",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/sponsored-oceaneva-unveils-the-exquisite-and-ultra-thin-tenuis-automatic-dress-watch-collection",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-tempus-pure-titanium-manual-winding-movement/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/brands/featured/sponsored-unveiling-oceanevas-masterpiece-in-time",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-deep-marine-explorer-iii-3000m/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-new-deep-marine-explorer-ii-titanium-1250m-dive-collection/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceneaneva-damascus-steel-deep-marine-explorer-ii/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-deep-marine-explorer-ii-damascus-coffee-brown-watch-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/oceaneva-deep-marine-explorer-vi-6000m-gmt-watch-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=163678",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=176036",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/watches/products/oceaneva-deep-marine-explorer-iii-3000-m-pro-diver-automatic-gold-blue-mother-of-pearl-limited-edition",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.loox.io/s/Nyv775YeY?page=9",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.loox.io/s/Nyv775YeY?page=16",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://squaremile.com/watches/oceaneva-deep-marine-explorer-ii-damascus-steel/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/advertisement/oceaneva-damascus-series-relaunch-enhanced-dials-limited-edition",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
