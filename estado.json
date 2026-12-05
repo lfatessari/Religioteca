@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1502,
- "ultima_versao": 1110,
+ "proxima_linha_marcas": 1504,
+ "ultima_versao": 1111,
  "historico": [
   {
    "data": "2026-10-16",
@@ -21444,6 +21444,31 @@
     ]
    },
    "obs": "Pendências da Aevum já aplicadas (v1083). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Oan.Gio grande (39 projetos sob encomenda) e sozinha; Obelus e Objest em em_andamento."
+  },
+  {
+   "versao": 1111,
+   "data": "2026-12-05",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Obelus": {
+     "linha": 1503,
+     "relogios": 40,
+     "fontes": 31,
+     "vermelho": false,
+     "site_bloqueado": "parcial",
+     "lacunas": "K não achado"
+    },
+    "Objest": {
+     "linha": 1504,
+     "relogios": 9,
+     "fontes": 30,
+     "vermelho": false,
+     "site_bloqueado": true,
+     "lacunas": "K preenchido (logo da loja Gessato)"
+    }
+   },
+   "so_dados": 0,
+   "obs": "Retomada da bateria iniciada na v1110. Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Pendências da Aevum (itens 79–81) já estavam aplicadas desde a v1083. Pendentes: 1035 (644 com modelos)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -21552,24 +21577,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_andamento": {
-  "marcas": [
-   "Obelus",
-   "Objest"
-  ],
-  "linha_marcas": 1503,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/fontes_bateria.txt",
-  "notas": "historico/notas_bateria.md",
-  "secoes_feitas": [
-   "1",
-   "2"
-  ],
-  "passada": 1,
-  "obs": "Começadas na v1110 junto com a Oan.Gio, que se revelou grande e ficou sozinha. Obelus: 43 linhas no parcial (31 da loja oficial www.obelus-watches.com/en_GB/shop, foto = /web/image/product.template/<nº final do slug>/image_1024) e ~40 fontes já abertas; faltam K e conferir Cherry on the cake/The Jaw. Objest: 8 linhas provisórias e ~25 fontes; objest.com recusou (PROVENANCE_REQUIRED), faltam fotos de produto e K. Não reabrir as fontes de fontes_bateria.txt. | 05/12 (v1111): pesquisa concluída, gravando."
- },
- "em_execucao": "2026-12-05T12:43:06Z",
- "ultimo_sinal": "2026-12-05T12:45:40Z"
+ "adiadas_obs": {}
 }
