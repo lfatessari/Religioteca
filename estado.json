@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1486,
-  "ultima_versao": 1100,
+  "proxima_linha_marcas": 1487,
+  "ultima_versao": 1101,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21193,6 +21193,21 @@
         ]
       },
       "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "data": "2026-12-05",
+      "versao": 1101,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Norqain"
+      ],
+      "linha_marcas": 1487,
+      "relogios": 118,
+      "fontes": 72,
+      "vermelho": false,
+      "grande": true,
+      "logo": true,
+      "obs": "Pendências da Aevum (itens 79-81) já estavam aplicadas na v1083. North Edge e Northern Star Watch ficam para a próxima (Norqain grande, sozinha). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21301,38 +21316,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T02:43:18Z",
-  "ultimo_sinal": "2026-12-05T02:56:21Z",
-  "em_andamento": {
-    "marcas": [
-      "Norqain"
-    ],
-    "linha_marcas": 1487,
-    "grande": true,
-    "relogios": "historico/parcial_norqain_relogios.txt",
-    "fontes": "historico/parcial_norqain_fontes.txt",
-    "notas": "historico/notas_norqain.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "falta": {
-      "Norqain": [
-        "K"
-      ]
-    },
-    "obs": "passada única v1101; North Edge e Northern Star ficam para a próxima (Norqain grande, sozinha)"
-  }
+  "adiadas_obs": {}
 }

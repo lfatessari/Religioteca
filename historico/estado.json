@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1486,
-  "ultima_versao": 1100,
+  "proxima_linha_marcas": 1487,
+  "ultima_versao": 1101,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21193,6 +21193,21 @@
         ]
       },
       "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "data": "2026-12-05",
+      "versao": 1101,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Norqain"
+      ],
+      "linha_marcas": 1487,
+      "relogios": 118,
+      "fontes": 72,
+      "vermelho": false,
+      "grande": true,
+      "logo": true,
+      "obs": "Pendências da Aevum (itens 79-81) já estavam aplicadas na v1083. North Edge e Northern Star Watch ficam para a próxima (Norqain grande, sozinha). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
