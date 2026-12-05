@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1501,
-  "ultima_versao": 1109,
+  "proxima_linha_marcas": 1506,
+  "ultima_versao": 1113,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21426,6 +21426,85 @@
       },
       "so_dados": 0,
       "obs": "Firecrawl sem créditos; sites oficiais deram PROVENANCE_REQUIRED pelo ajudante web-fetch; páginas abertas pelo ajudante web-fetch. Pendências Aevum (itens 79–81) já estavam aplicadas desde a v1083."
+    },
+    {
+      "versao": 1110,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Oan.Gio"
+      ],
+      "relogios": 70,
+      "fontes": 48,
+      "grande": true,
+      "vermelho": false,
+      "lacunas": {
+        "Oan.Gio": [
+          "K"
+        ]
+      },
+      "obs": "Pendências da Aevum já aplicadas (v1083). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Oan.Gio grande (39 projetos sob encomenda) e sozinha; Obelus e Objest em em_andamento."
+    },
+    {
+      "versao": 1111,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Obelus": {
+          "linha": 1503,
+          "relogios": 40,
+          "fontes": 31,
+          "vermelho": false,
+          "site_bloqueado": "parcial",
+          "lacunas": "K não achado"
+        },
+        "Objest": {
+          "linha": 1504,
+          "relogios": 9,
+          "fontes": 30,
+          "vermelho": false,
+          "site_bloqueado": true,
+          "lacunas": "K preenchido (logo da loja Gessato)"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Retomada da bateria iniciada na v1110. Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Pendências da Aevum (itens 79–81) já estavam aplicadas desde a v1083. Pendentes: 1035 (644 com modelos)."
+    },
+    {
+      "versao": 1112,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Oblvlo": {
+          "linha": 1505,
+          "relogios": 661,
+          "fontes": 42,
+          "grande": true,
+          "vermelho": false,
+          "site_bloqueado": "parcial",
+          "lacunas": "H e K preenchidos"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Oblvlo grande (660 produtos na loja oficial, lida pela API WooCommerce via Firecrawl, que voltou a ter créditos) e sozinha. Obris Morgan começada (em_andamento). Pendências da Aevum já aplicadas desde a v1083. Sem WebFetch direta (ajudante web-fetch)."
+    },
+    {
+      "versao": 1113,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Obris Morgan"
+      ],
+      "relogios": 19,
+      "fontes": 32,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "dados": [
+        "K",
+        "L",
+        "M"
+      ],
+      "obs": "Retomada da v1112. Ocean Crawler (próxima) provavelmente grande: fica sozinha na próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

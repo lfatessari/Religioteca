@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1505,
-  "ultima_versao": 1112,
+  "proxima_linha_marcas": 1506,
+  "ultima_versao": 1113,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21487,6 +21487,24 @@
       },
       "so_dados": 0,
       "obs": "Oblvlo grande (660 produtos na loja oficial, lida pela API WooCommerce via Firecrawl, que voltou a ter créditos) e sozinha. Obris Morgan começada (em_andamento). Pendências da Aevum já aplicadas desde a v1083. Sem WebFetch direta (ajudante web-fetch)."
+    },
+    {
+      "versao": 1113,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Obris Morgan"
+      ],
+      "relogios": 19,
+      "fontes": 32,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "dados": [
+        "K",
+        "L",
+        "M"
+      ],
+      "obs": "Retomada da v1112. Ocean Crawler (próxima) provavelmente grande: fica sozinha na próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21595,25 +21613,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_andamento": {
-    "marcas": [
-      "Obris Morgan"
-    ],
-    "linha_marcas": 1506,
-    "grande": false,
-    "relogios": "historico/parcial_ObrisMorgan_relogios.txt",
-    "fontes": "historico/parcial_ObrisMorgan_fontes.txt",
-    "notas": "historico/notas_Oblvlo_ObrisMorgan_OceanCrawler.md",
-    "secoes_feitas": [
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "v1113 em curso: 27 fontes, 19 relógios; falta K e critério de parada."
-  },
-  "em_execucao": "2026-12-05T14:42:59Z",
-  "ultimo_sinal": "2026-12-05T14:45:15Z"
+  "adiadas_obs": {}
 }
