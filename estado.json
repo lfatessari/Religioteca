@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1495,
-  "ultima_versao": 1106,
+  "proxima_linha_marcas": 1496,
+  "ultima_versao": 1107,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21321,6 +21321,36 @@
         ]
       },
       "obs": "Nsquare grande e sozinha (NTH e Nubeo, linhas 1496–1497, ficam para a próxima). Loja oficial real: nsquarewatch.myshopify.com (achada por busca; páginas de produto dão PROVENANCE_REQUIRED). Corrigidos D, G, H, I, J; K = logo oficial. Pendências da Aevum (79–81) já estavam aplicadas (v1083). Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1107,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas": [
+        "NTH"
+      ],
+      "linha_marcas": 1496,
+      "relogios": 83,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 115,
+      "passadas": {
+        "1": [
+          87,
+          96
+        ],
+        "2": [
+          16,
+          8
+        ],
+        "3": [
+          12,
+          0
+        ]
+      },
+      "so_dados": [],
+      "obs": "NTH grande e sozinha (Nubeo e Nuncier ficam para a próxima). nthwatches.com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Corrigido J. C (Filadélfia, 1 fonte) e K não preenchidas. Pendências da Aevum (79–81) já estavam aplicadas (v1083)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21429,39 +21459,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T08:43:06Z",
-  "ultimo_sinal": "2026-12-05T09:02:10Z",
-  "em_andamento": {
-    "marcas": [
-      "NTH"
-    ],
-    "linha_marcas": 1496,
-    "grande": true,
-    "relogios": "historico/parcial_NTH_relogios.txt",
-    "fontes": "historico/parcial_NTH_fontes.txt",
-    "notas": "historico/notas_NTH.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada",
-      "gravando"
-    ],
-    "passada": 1,
-    "falta": [
-      "C",
-      "K"
-    ]
-  }
+  "adiadas_obs": {}
 }
