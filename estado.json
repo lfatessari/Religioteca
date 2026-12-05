@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1517,
-  "ultima_versao": 1122,
+  "ultima_versao": 1123,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21710,6 +21710,16 @@
       "so_dados": 0,
       "obs": "Offbeat Watches e Officina del Tempo ficam para a próxima execução (ODM grande, sozinha). Firecrawl sem créditos.",
       "lote": "historico/passada_unica/lote_1122.json"
+    },
+    {
+      "versao": 1123,
+      "data": "2026-12-05",
+      "tipo": "posts",
+      "marcas": [
+        "Agelocer"
+      ],
+      "itens": "86, 87, 88 (C, I, K esvaziada)",
+      "lote": "historico/posts/lote_1123.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21820,5 +21830,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T23:43:16Z",
-  "ultimo_sinal": "2026-12-05T23:43:16Z"
+  "ultimo_sinal": "2026-12-05T23:53:06Z",
+  "em_andamento": {
+    "marcas": [
+      "Officine Tecniche"
+    ],
+    "linha_marcas": 1520,
+    "grande": false,
+    "relogios": "historico/dados_officine_tecniche.txt",
+    "fontes": "historico/marca_officine_tecniche.json",
+    "notas": "pesquisa concluída, gravando v1124",
+    "secoes_feitas": [
+      "todas"
+    ],
+    "passada": 1
+  }
 }
