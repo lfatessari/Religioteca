@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1510,
-  "ultima_versao": 1116,
+  "ultima_versao": 1117,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21572,6 +21572,15 @@
       },
       "so_dados": 0,
       "obs": "Oceaneva grande (sozinha). Oceanica Watch Co. e OceanX ficam para a próxima. Firecrawl sem créditos; site oficial recusado na leitura direta (PROVENANCE_REQUIRED), páginas internas abertas por links de busca. Pendências da Aevum já estavam aplicadas (v1083); ferramenta de Projetos indisponível."
+    },
+    {
+      "versao": 1117,
+      "data": "2026-12-05",
+      "tipo": "posts",
+      "marcas": [
+        "Agavus"
+      ],
+      "itens": "82–85 (D, I, K, L e M)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21682,7 +21691,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T18:43:12Z",
-  "ultimo_sinal": "2026-12-05T18:44:31Z",
+  "ultimo_sinal": "2026-12-05T18:50:12Z",
   "em_andamento": {
     "marcas": [
       "Oceanica Watch Co.",
