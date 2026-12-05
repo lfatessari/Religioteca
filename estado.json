@@ -21708,7 +21708,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-05T19:41:05Z",
- "ultimo_sinal": "2026-12-05T19:55:57Z",
+ "ultimo_sinal": "2026-12-05T19:57:55Z",
  "em_andamento": {
   "marcas": [
    "OceanX"
@@ -21723,13 +21723,18 @@
    "2",
    "2c",
    "3",
+   "4",
    "5",
    "6",
    "7",
    "8",
    "9",
-   "10"
+   "10",
+   "10b",
+   "2a passada",
+   "3a passada"
   ],
-  "passada": 2
+  "passada": 3,
+  "obs": "Pesquisa concluída; dados_OceanX.txt e marca_OceanX.json em historico/; falta só gravar (gravar_marca.py ... lacunas lote_1119.json com M de B/K não achados)."
  }
 }

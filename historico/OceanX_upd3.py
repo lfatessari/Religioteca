@@ -1,5 +1,5 @@
 OC='https://images.ocarat.com/'
-def oc(n,s): return f'{OC}{n}-large_default/{s}.jpg'
+def oc(n,s): return f'{OC}{n}-home_default/{s}.jpg'
 NOVOS={ # ref: (nome, url, img)
 'V2SMS-0501':('Sharkmaster-V2 40 mm','https://ocarat.com/montre-sharkmaster-v2-40mm-v2sms-0501-oceanx-125869.html',oc(567945,'montre-sharkmaster-v2-40mm-v2sms-0501-oceanx')),
 'V2SMS-0513':('Sharkmaster-V2 40 mm','https://ocarat.com/montre-sharkmaster-v2-40mm-v2sms-0513-oceanx-125872.html',oc(568017,'montre-sharkmaster-v2-40mm-v2sms-0513-oceanx')),
