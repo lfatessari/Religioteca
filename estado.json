@@ -21493,7 +21493,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T10:42:58Z",
-  "ultimo_sinal": "2026-12-05T10:58:21Z",
+  "ultimo_sinal": "2026-12-05T11:03:01Z",
   "em_andamento": {
     "marcas": [
       "Nuncier",
@@ -21506,9 +21506,9 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "O.G: concluída (16 fontes, 2 relógios)",
-      "Oak & Oscar: concluída (63 fontes, 33 relógios)",
-      "Nuncier: 1ª passada em curso (~36 fontes); grande e vermelha"
+      "O.G concluída",
+      "Oak & Oscar concluída",
+      "Nuncier concluída (1ª passada 40, 2ª passada 10); gravando v1109"
     ],
     "passada": 1
   }
