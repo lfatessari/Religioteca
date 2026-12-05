@@ -21461,19 +21461,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T09:43:02Z",
-  "ultimo_sinal": "2026-12-05T09:43:45Z",
+  "ultimo_sinal": "2026-12-05T09:49:35Z",
   "em_andamento": {
     "marcas": [
-      "Nubeo",
-      "Nuncier"
+      "Nubeo"
     ],
     "linha_marcas": 1497,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "grande": true,
+    "relogios": "historico/parcial_Nubeo_relogios.txt",
+    "fontes": "historico/parcial_Nubeo_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "7",
+      "9"
+    ],
     "passada": 1,
-    "obs": "Nuun Official (1499) = mesma marca da Nuncier (antigo nome); modelos vão sob Nuncier e Nuun Official entra em APELIDOS"
+    "obs": "Nubeo é grande: só ela nesta bateria; Nuncier e Nuun Official ficam para a próxima (Nuun Official = mesma marca, antigo nome; pôr em APELIDOS)"
   }
 }
