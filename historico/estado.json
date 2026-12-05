@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1496,
-  "ultima_versao": 1107,
+  "proxima_linha_marcas": 1497,
+  "ultima_versao": 1108,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21351,6 +21351,38 @@
       },
       "so_dados": [],
       "obs": "NTH grande e sozinha (Nubeo e Nuncier ficam para a próxima). nthwatches.com PROVENANCE_REQUIRED; Firecrawl sem créditos; páginas pelo ajudante web-fetch. Corrigido J. C (Filadélfia, 1 fonte) e K não preenchidas. Pendências da Aevum (79–81) já estavam aplicadas (v1083)."
+    },
+    {
+      "versao": 1108,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Nubeo"
+      ],
+      "linha_marcas": 1497,
+      "relogios": 229,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 116,
+      "passadas": {
+        "1": [
+          86,
+          196
+        ],
+        "2": [
+          17,
+          12
+        ],
+        "3": [
+          13,
+          10
+        ]
+      },
+      "correcoes": {
+        "H": "@nubeowatches -> @nubeo_watches"
+      },
+      "lacunas": "C não achado",
+      "obs": "Nuun Official posta em APELIDOS/ADIADAS (mesma marca da Nuncier)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
