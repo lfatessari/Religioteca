@@ -1,0 +1,6 @@
+# Bateria 05/12/2026 (v1112): Oblvlo / Obris Morgan / Ocean Crawler
+Sites oficiais oblvlowatches.com e obrismorgan.com -> PROVENANCE_REQUIRED (web-fetch). Sem WebFetch direta.
+Ocean Crawler: Shopify com muitas versões (Core Diver V1-V4 cores, Champion, Great Barrier, Paladino, Bolt, Crawler One, Ocean Navigator) -> GRANDE provável; fica para outra execução.
+## Obris Morgan (fontes 1ª rodada; contagem 'novos' a ajustar): Explorer II (Miyota 9015, 42mm), Explorer (2013), Nevon BPGO, Nevon BPNO (LIW, SKU NEVON-BPGO/BPNO, fotos LIW cdn), Branco (2012, titânio) e Branco PVD, Port (39mm, $369), Aegis II (9015, 42mm, MOP), Aegis, Pradata, Infinity 44mm 300M, Seastar 70's, Seastar 60s, Nautilus Bronze. Fundada 1997 (watchpatrol), Hong Kong (hypebeast).
+## Oblvlo: oficial real parece oblvlowatch.com (Trustpilot) — G diz oblvlowatches.com. "Designed in Paris, produced in China".
+Códigos: XM-XSK (preto/vermelho), OBL-BLM-FX Starship, OBL-DK-JUMP Heures Sautantes, GC-SW Constellations, OBL-JM-EARTH Earth, OBL-SK-JM Joker, OBL-KM-YBBL KM, LM-YBB/TBB/YBLB/TTB/YBL/TBR/PBB/BBB, Rotor (215-210A, foto jimchungblog), JM-ROTOR carbon, CM-T tourbillon (OBL.1525), BM-BBB World Time, EM-ST, AM-PW, BR-TB-IWWR, FM-DSL-YWBL (J). VM-TB/IM-SK tourbillons (jwlraddicts review).

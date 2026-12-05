@@ -1,0 +1,222 @@
+{
+ "marca": "Oblvlo",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – oblvlowatches.com recusou a leitura direta (PROVENANCE_REQUIRED); lido pelo Firecrawl",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 05/12/2026 (passada única, v1112): 661 relógios — 655 da loja oficial oblvlowatches.com (lida inteira pela API da loja WooCommerce com o Firecrawl: 660 produtos, menos 5 óculos de sol), com nome da série, código, foto e preço do site, mais 6 vistos só fora do site (JM-DRAGON-YPBL na China Watch Shop, OBL-KM-YBBL na Tata CLiQ, Dome of Light 3D Tourbillon, Crystal Glacier e EM02 Fiery Horse Red na loja AJTIME da Pinkoi, e Kafyase num anúncio da Amazon). Coluna B: nome da série + código do site; quando o site usa o mesmo código para várias cores (GC-SIM, TM-ASP-SIM, TM-ASP-SJ-SIM etc.), a cor do mostrador/pulseira foi acrescentada. Dois produtos do site têm título e código idênticos a outro (TM-ASP-SJ-SIM azul e GC-SIM preto) e entraram como '(outra versão no site)'. Só anotado: a página da empresa na Trustpilot diz 'Designed in Paris and produced in China' e indica o domínio oblvlowatch.com; um blog (jimchungblog, 2024) fala em produção em Hong Kong; B e C (Hong Kong) não mudaram.",
+ "fontes": [
+  {
+   "url": "https://www.oblvlowatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oblvlowatches.com/shop",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=1&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=2&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=3&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 95
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=4&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=5&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=6&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://www.oblvlowatches.com/wp-json/wc/store/v1/products?per_page=100&page=7&_fields=id,name,sku,permalink,images,prices,categories",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2803",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2800",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2876",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/en-ca/products/2796",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2758",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/en-au/products/2787",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2804",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/en-au/products/2795",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxury.tatacliq.com/oblvlo-km-series-men-42-mm/p-mp000000026914223",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/oblvlo-lm-series-sport-skeleton-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/oblvlo-rotor-automatic-skeleton-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/oblvlo-mens-carbon-rotor-dial-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/oblvlo-mens-automatic-tourbillon-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/oblvlo-world-time-sports-mens-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=165162",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=164437",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jimchungblog.com/2024/09/23/an-truly-affordable-rotary-engine-themed-mechanical-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trustpilot.com/review/oblvlowatch.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2764",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2785",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2783",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2786",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chinawatchshop.com/products/2038",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://chinawatchshop.com/en-ca/products/2039",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.pinkoi.com/product/2vWd78Td",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.pinkoi.com/product/SXu3riFA",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.pinkoi.com/product/4u4vfTCq",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=90852",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/157033181546",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vu/products/806367088-oblvlo-kafyase-luxury-mens-carbon-fibre-bezel-stainless-steel-mechanical.md",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.us/products/678503872-luxury-brand-rose-gold-earth-dial-automatic-watch-stainless-steel.md",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.com.cy/products/600983823-oblvlo-luxury-brand-rose-gold-earth-dial-automatic-watch-stainless.md",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/678503738-oblvlo-luxury-brand-rose-gold-earth-dial-automatic-watch-stainless.md",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
