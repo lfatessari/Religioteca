@@ -21356,5 +21356,22 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T05:43:15Z",
-  "ultimo_sinal": "2026-12-05T05:43:15Z"
+  "ultimo_sinal": "2026-12-05T05:44:02Z",
+  "em_andamento": {
+    "marcas": [
+      "Nouvelle Horlogerie Calabrese (NHC)"
+    ],
+    "linha_marcas": 1492,
+    "grande": true,
+    "relogios": "historico/parcial_NHC_relogios.txt",
+    "fontes": "historico/parcial_NHC_fontes.txt",
+    "notas": "historico/notas_NHC.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "falta": [
+      "C",
+      "H",
+      "K"
+    ]
+  }
 }
