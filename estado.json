@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1488,
-  "ultima_versao": 1102,
+  "proxima_linha_marcas": 1491,
+  "ultima_versao": 1103,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21223,6 +21223,29 @@
       "grande": true,
       "logo": true,
       "obs": "North Edge tratada como grande (sozinha). Pendências da Aevum (itens 79-81) já estavam aplicadas na v1083. G não preenchido (northedgewatches.com só pela Trustpilot). Firecrawl sem créditos. Northern Star Watch e Northgate ficam para a próxima."
+    },
+    {
+      "versao": 1103,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Northern Star Watch",
+        "Northgate"
+      ],
+      "relogios": {
+        "Northern Star Watch": 17,
+        "Northgate": 44
+      },
+      "fontes": {
+        "Northern Star Watch": 28,
+        "Northgate": 66
+      },
+      "adiadas": [
+        "North Sea Time Co"
+      ],
+      "so_dados": 0,
+      "vermelho": false,
+      "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). WebFetch só pelo ajudante web-fetch; Firecrawl sem créditos. Lote de dados: H, I, K de Northern Star e Northgate; North Sea Time Co só M (3ª tentativa, adiada)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21331,32 +21354,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T04:43:15Z",
-  "ultimo_sinal": "2026-12-05T04:53:34Z",
-  "em_andamento": {
-    "marcas": [
-      "Northern Star Watch",
-      "Northgate",
-      "North Sea Time Co"
-    ],
-    "linha_marcas": 1489,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch"
-  }
+  "adiadas_obs": {}
 }
