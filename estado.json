@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1510,
-  "ultima_versao": 1117,
+  "proxima_linha_marcas": 1511,
+  "ultima_versao": 1118,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21581,6 +21581,23 @@
         "Agavus"
       ],
       "itens": "82–85 (D, I, K, L e M)"
+    },
+    {
+      "versao": 1118,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Oceanica Watch Co.": {
+          "linha": 1511,
+          "relogios": 13,
+          "fontes": 19,
+          "grande": false,
+          "vermelho": false,
+          "lacunas": "H, I (nova, com 'a confirmar') e K preenchidos"
+        }
+      },
+      "so_dados": 0,
+      "obs": "OceanX (1512) é grande (só a Serious Watches lista ~144 referências em 3 páginas): fica sozinha na próxima; Ochs und Junior (1513) depois. Firecrawl sem créditos; site oficial direto recusado (PROVENANCE_REQUIRED), páginas www abertas por links de busca. Pendências da Agavus (itens 82–85) gravadas na v1117; ferramenta de Projetos indisponível, documento não marcado como aplicado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21689,21 +21706,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T18:43:12Z",
-  "ultimo_sinal": "2026-12-05T18:50:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Oceanica Watch Co.",
-      "OceanX"
-    ],
-    "linha_marcas": 1511,
-    "grande": false,
-    "relogios": "historico/parcial_Oceanica_relogios.txt",
-    "fontes": "historico/parcial_Oceanica_fontes.txt",
-    "notas": "historico/notas_Oceanica.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Pendências Agavus (itens 82–85) sendo gravadas como v1117; Firecrawl sem créditos; site oficial direto recusado (PROVENANCE_REQUIRED)"
-  }
+  "adiadas_obs": {}
 }
