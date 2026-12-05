@@ -21402,5 +21402,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T07:43:00Z",
-  "ultimo_sinal": "2026-12-05T07:43:00Z"
+  "ultimo_sinal": "2026-12-05T07:44:17Z",
+  "em_andamento": {
+    "marcas": [
+      "Nsquare"
+    ],
+    "linha_marcas": 1495,
+    "grande": true,
+    "relogios": "historico/parcial_Nsquare_relogios.txt",
+    "fontes": "historico/parcial_Nsquare_fontes.txt",
+    "notas": "historico/notas_Nsquare.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Passada única: Nsquare grande, sozinha (NTH e Nubeo ficam para depois). Sites oficiais nsquaretiming.com e nthwatches.com deram PROVENANCE_REQUIRED no ajudante web-fetch. Firecrawl sem créditos."
+  }
 }
