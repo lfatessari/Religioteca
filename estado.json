@@ -21790,5 +21790,17 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T22:42:51Z",
-  "ultimo_sinal": "2026-12-05T22:42:51Z"
+  "ultimo_sinal": "2026-12-05T22:43:45Z",
+  "em_andamento": {
+    "marcas": [
+      "ODM"
+    ],
+    "linha_marcas": 1517,
+    "grande": true,
+    "relogios": "historico/parcial_ODM_relogios.txt",
+    "fontes": "historico/parcial_ODM_fontes.txt",
+    "notas": "historico/notas_ODM.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
