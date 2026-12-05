@@ -1,0 +1,8 @@
+# Bateria Oan.Gio / Obelus / Objest (05/12/2026)
+Sites oficiais: oangio.watch, obelus-watches.com, objest.com -> PROVENANCE_REQUIRED (web-fetch). Firecrawl sem créditos.
+## Oan.Gio: Ginkgo Prestige (gphg, 5 peças, CHF 3990), Wajima, Astral Reflection (Raden), Legend of Long (hautetime); J: Doodle Spooky Pumpkin, Damascene Origins, Aethusa, Gotham Black (Atlas); Occulus (Watch Vault, ed. 10)
+## Obelus: Retro Chronoscope Derty Panda ST.145.001, Pink Robin ST.145.006, Midnight Express ST.145.004, cinza s/ nome, M.A.S.H. PB.145.001, Black Sheep PB.145.002 (prelaunch); retro cores Pink, Ice Blue, Green, Black, Cream, Sand, Grey; OC.001 Military Chronograph, OP.001 Military Automatic (flashpoint); Hydro-Matic 1000ft; J: Boussole The Seas, Simplissime Turquoise, Flashpoint Taylor, Hydromatic Dark Smoke
+## Objest: Hach quartz Charcoal Grey, Silver Grey, Charcoal Black, Gold Nude (gessato); Hach Automatic/Hach+ customizável 2017; Hach Grey Automatic (monochrome); Swiss Automatic 2021 preto/branco; Hach V (Kickstarter 2021)
+## DECISÃO 05/12: Oan.Gio é GRANDE (39 projetos sob encomenda/peças únicas + 20 modelos) -> sozinha nesta execução. Obelus e Objest ficam parciais para a próxima (em_andamento).
+Obelus: loja oficial www.obelus-watches.com/en_GB/shop deu 31 relógios (categorias 14,16,18,30,31); foto = /web/image/product.template/<nº final do slug>/image_1024 (confirmado em 6 fichas). Falta: Cherry on the cake, The Jaw, cinza sem nome do Kickstarter; Instagram/K. Fontes já abertas em fontes_bateria.txt (+ shop, categorias, collection-1948, retro-collection novo domínio, home, atlas, fichas, montresalafrancaise, watchisthis entrevista, mrwatch93).
+Objest: 8 linhas provisórias; faltam fotos de produto; objest.com recusou; sem logo/Instagram.
