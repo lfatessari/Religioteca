@@ -1,5 +1,5 @@
-# Bateria Nepto, Nethuns, Neucarl (v1080) — notas
-- Firecrawl sem créditos. Sites oficiais nepto.net e neucarl.com: PROVENANCE_REQUIRED via web-fetch (1 tentativa cada).
-- Nethuns: nethuns.com à venda (GoDaddy, nota de 14/11). Fontes: watchia (muitas refs), seriouswatches.
-- Nepto: 121time, franceclat, lucire, conteenium, faire, adesignaward, maty (5 páginas com dados).
-- Neucarl: Sept Mai (Founders, Roma, Berlin, New York, Reykjavik, Paris) e Model 2 (protótipo 2023). Fundador François Carlier, França; fundação 07/05/2015 (Oracle of Time).
+# Bateria Oan.Gio / Obelus / Objest (05/12/2026)
+Sites oficiais: oangio.watch, obelus-watches.com, objest.com -> PROVENANCE_REQUIRED (web-fetch). Firecrawl sem créditos.
+## Oan.Gio: Ginkgo Prestige (gphg, 5 peças, CHF 3990), Wajima, Astral Reflection (Raden), Legend of Long (hautetime); J: Doodle Spooky Pumpkin, Damascene Origins, Aethusa, Gotham Black (Atlas); Occulus (Watch Vault, ed. 10)
+## Obelus: Retro Chronoscope Derty Panda ST.145.001, Pink Robin ST.145.006, Midnight Express ST.145.004, cinza s/ nome, M.A.S.H. PB.145.001, Black Sheep PB.145.002 (prelaunch); retro cores Pink, Ice Blue, Green, Black, Cream, Sand, Grey; OC.001 Military Chronograph, OP.001 Military Automatic (flashpoint); Hydro-Matic 1000ft; J: Boussole The Seas, Simplissime Turquoise, Flashpoint Taylor, Hydromatic Dark Smoke
+## Objest: Hach quartz Charcoal Grey, Silver Grey, Charcoal Black, Gold Nude (gessato); Hach Automatic/Hach+ customizável 2017; Hach Grey Automatic (monochrome); Swiss Automatic 2021 preto/branco; Hach V (Kickstarter 2021)
