@@ -1,0 +1,477 @@
+{
+ "marca": "NOMOS",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 04/12/2026 (passada única, v1098): 616 linhas. Marca grande e pintada de vermelho: o WatchBase lista 528 referências (Tetra 66, Orion 54, Ludwig 45, Zürich 21) e a NOMOS fez dezenas de edições especiais (.S1, .S2…) para lojas e jornais; nem todas as antigas de Tetra, Orion, Ludwig e Zürich foram achadas. Fotos: catálogo atual com as fotos oficiais (cdn.nomos-glashuette.com); referências antigas vistas só no WatchBase têm o link da ficha do WatchBase na coluna C. K continua vazio: o site oficial usa o logo em SVG embutido no código, sem arquivo de imagem (conferido de novo na loja oficial em 04/12/2026); a Wikipedia não abriu.",
+ "fontes": [
+  {
+   "url": "https://nomos-glashuette.com/en/store",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/tangente",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/tangente/all-tangente-models",
+   "passada": 1,
+   "novos": 37
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/club",
+   "passada": 1,
+   "novos": 40
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/metro",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/ludwig",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/orion",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/tetra",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/ahoi",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/tangomat",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/autobahn",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/zuerich",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/lux",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/watches/lambda",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/store/refurbished",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tangente",
+   "passada": 1,
+   "novos": 120
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/club",
+   "passada": 1,
+   "novos": 80
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/metro",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/ahoi",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/lambda",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.thewatchpages.com/brands/nomos-glashutte",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/nomos-glashutte/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches.html?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches.html?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches.html?page=4",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches.html?page=5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches/sold-out.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tangomat",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/minimatik",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/ludwig/260",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tetra/490",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/nomos-glashutte/orion",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/nomos-glashutte/minimatik",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/nomos-glashutte/tetra/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/nomos-glashutte/club",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/nomos-glashuette/watches/?paging=5",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchonista.com/brands/nomos-glashuette/watches/?paging=4",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/tetra/all-tetra-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/orion/all-orion-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/ludwig/all-ludwig-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/families/club/all-club-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/new-releases",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/tetra/tetra-neomatik-39-silvercut-423",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/new-releases/twice-unique",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.fratellowatches.com/new-nomos-orion-neomatik-175/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchtime.com/wristwatch-industry-news/watches/nomos-glashutte-celebrates-175-years-with-three-limited-edition-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-new-limited-editions-nomos-orion-neomatik-175-years-watchmaking-glashutte-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/orologi/novita/tetra-neomatik-175-years-watchmaking-glashutte",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/orologi/novita/ludwig-175-years-watchmaking-glashuette",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chronext.com/journal/buyers-guide/nomos-jahr-2018-sonderedition-bauhaus-und-die-top-5-des-jahres",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raffiboyadjian.blogspot.com/2020/05/raffi-boyadjian-chrono24-buyers-guide.html",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://majestixcollection.com/watches/nomos-glashutte-tetra-zartbitter-487",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/nomos-tetra/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://analogshift.com/products/nomos-tetra-as09070",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/nomos-glashutte-watches/zurich.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/watch-brands/nomos-glashutte-watches/orion.html",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.thehourglass.com/brand/nomos-glashutte",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/collections/nomos-glashuette-zuerich",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/nomos-glashutte-zurich-braungold-823.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/nomos-glashutte-zurich-datum-802.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/zurich/zurich-date-802",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wempe.com/en-us/watches/nomos-glashuette/zuerich/zuerich-world-time-midnight-blue-807",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/new-releases/autobahn-directors-cut",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/new-nomos-glashuette-autobahn-directors-cut-collection/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/nomos-autobahn-directors-cut-steel-bracelet-collection-review-price/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/autobahn/1301-s2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2021/10/nomos-glashutte-autobahn-neomatik-41.html",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://hodinkee.jp/articles/these-new-nomos-models-conjure-fast-driving-in-the-dark-of-night",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/watches/nomos-glashutte-orion-35-anthracite-open-case-back-307/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/nomos-glashutte-orion-anthrazit-307.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/orion/orion-rose-352",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acejewelers.com/en/watches/nomos/orion",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/ludwig/271",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://majestixcollection.com/watches/nomos-glashutte-ludwig-automatik-datum-anthrazit-272/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/nomos-glashutte-ludwig-automatik-datum-271.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.presseportal.de/download/document/5f0ed876400000d5196eb880-9-nomos-pressemeldun-nd-datenbl-tter.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/series/petit-four",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/watches/new-releases/tetra-symphony",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2014/02/pre-basel-2014-introducing-the-nomos-tetra-berlin-set-four-square-watches-in-striking-colours.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tetra/491",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tetra/485",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/nomos-glashutte/tetra/421-s1",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://majestixcollection.com/watches/nomos-glashutte-tetra-clarchen-489/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-nomos-glashutte-tetra-492.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://nomos-glashuette.com/en/zurich/zurich-806",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/nomos-glashutte-zurich-blaugold-822-watch-nms-063",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2012/03/introducing-the-nomos-zurich-now-available-in-metallic-blue-and-brown-with-specs-and-price.html",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://www.analogshift.com/collections/nomos-sold/products/nomos-tangente-sport-limited-edition-for-hodinkee-as04330",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://www.analogshift.com/collections/nomos-sold/products/nomos-glashutte-club-date-38-for-hodinkee-as12302",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/products/as04806-nomos-tangente-35-18k",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/nomos-sold/products/nomos-club-campus-neomatik-as05598",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
