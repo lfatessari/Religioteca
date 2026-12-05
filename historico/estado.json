@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1491,
-  "ultima_versao": 1103,
+  "proxima_linha_marcas": 1492,
+  "ultima_versao": 1104,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21246,6 +21246,33 @@
       "so_dados": 0,
       "vermelho": false,
       "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). WebFetch só pelo ajudante web-fetch; Firecrawl sem créditos. Lote de dados: H, I, K de Northern Star e Northgate; North Sea Time Co só M (3ª tentativa, adiada)."
+    },
+    {
+      "versao": 1104,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Nouvelle Horlogerie Calabrese (NHC)"
+      ],
+      "linha_marcas": 1492,
+      "relogios": 58,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 78,
+      "passadas": {
+        "1": 45,
+        "2": 18,
+        "3": 15
+      },
+      "lacunas": [
+        "C",
+        "K"
+      ],
+      "correcoes": {
+        "B": "Itália → Suíça"
+      },
+      "obs": "Pendências da Aevum (itens 79–81) já estavam aplicadas; nada a fazer."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
