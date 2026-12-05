@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1512,
-  "ultima_versao": 1119,
+  "proxima_linha_marcas": 1513,
+  "ultima_versao": 1120,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21630,6 +21630,39 @@
       },
       "so_dados": 0,
       "obs": "Site oficial e páginas 2-3 da coleção Serious Watches recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. 33 relógios com link da página na coluna C. Próximas: Ochs und Junior (1513), Octanis (1514)."
+    },
+    {
+      "versao": 1120,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Ochs und Junior": {
+          "linha": 1513,
+          "relogios": 83,
+          "fontes": 132,
+          "grande": true,
+          "vermelho": true,
+          "passadas": {
+            "1": [
+              104,
+              87
+            ],
+            "2": [
+              16,
+              8
+            ],
+            "3": [
+              12,
+              1
+            ]
+          },
+          "lacunas": "K não existe (marca sem logo) — só M",
+          "correcoes": "C Lucerna -> La Chaux-de-Fonds",
+          "site_bloqueado": "Parcial – home ochsundjunior.swiss PROVENANCE_REQUIRED"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Octanis (1514) e OCTO (1515) ficam para a próxima execução (Ochs und Junior tratada como grande). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21738,35 +21771,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T20:43:15Z",
-  "ultimo_sinal": "2026-12-05T20:58:23Z",
-  "em_andamento": {
-    "marcas": [
-      "Ochs und Junior"
-    ],
-    "linha_marcas": 1513,
-    "grande": true,
-    "relogios": "historico/parcial_Ochs und Junior_relogios.txt",
-    "fontes": "historico/parcial_Ochs und Junior_fontes.txt",
-    "notas": "historico/notas_Ochs und Junior.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "p2",
-      "p3"
-    ],
-    "passada": 3,
-    "obs": "Passada única: Octanis e OCTO ficam para a próxima (Ochs und Junior tratada como grande: configurador/sob encomenda). Pesquisa concluída (132 fontes, 83 relógios); gravando v1120."
-  }
+  "adiadas_obs": {}
 }
