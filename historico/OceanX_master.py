@@ -66,3 +66,67 @@ a('Hawkmaster II','HMS2121','oceanx-hawkmaster-ii-hms2121')
 a('Hawkmaster II','HMS2102','oceanx-hawkmaster-ii-hms2102','https://images.ocarat.com/565650-home_default/hawkmaster-ii-blue-watch-hms2102-oceanx.jpg')
 if __name__=='__main__':
     print(len(M),'com imagem:',sum(1 for v in M.values() if v[2]))
+# --- rodada 2 (buscas §2c) ---
+X='https://www.seriouswatches.com/'
+def b(nome,ref,url,img=''): M[ref]=[nome,url,img,True]
+b('Sharkmaster 1000 Titanium','SMTi1011','https://www.seriouswatches.com/products/oceanx-sharkmaster-1000-titanium-smti1011-limited-edition')
+b('Sharkmaster 1000 Titanium','SMTi1012','https://seriouswatches.com/products/oceanx-sharkmaster-1000-titanium-smti1012-limited-edition')
+b('Sharkmaster 1000 Titanium','SMTi1021','https://seriouswatches.com/products/oceanx-sharkmaster-1000-titanium-smti1021-limited-edition')
+b('Sharkmaster 1000','SMS1003','https://www.seriouswatches.com/collections/chrono24/products/oceanx-sharkmaster-1000-sms1003')
+b('Sharkmaster 1000','SMS1004','https://www.seriouswatches.com/products/oceanx-sharkmaster-1000-sms1004')
+b('Sharkmaster 1000','SMS1083','https://seriouswatches.com/products/oceanx-sharkmaster-1000-sms1083')
+b('Sharkmaster 1000','SMS1051B','https://www.seriouswatches.com/products/oceanx-sharkmaster-1000-sms1051b-pre-owned')
+b('Sharkmaster 1000','SMS1055','https://www.ebay.com/itm/226455538067','https://i.ebayimg.com/images/g/kFgAAOSwE3dnO5d8/s-l1600.jpg')
+b('Sharkmaster 1000 M9','SMS1002M9','https://seriouswatches.com/products/oceanx-sharkmaster-1000-sms1002m9')
+b('Sharkmaster 1000 M9','SMS1003M9','https://www.seriouswatches.com/products/oceanx-sharkmaster-1000-sms1003m9')
+b('Sharkmaster 1000 M9','SMS1004M9','https://www.seriouswatches.com/products/oceanx-sharkmaster-1000-sms1004m9')
+b('Sharkmaster Bronze M9','SMB531','https://seriouswatches.com/products/oceanx-sharkmaster-bronze-m9-smb531')
+b('Sharkmaster Bronze M9','SMB532SW','https://seriouswatches.com/products/oceanx-sharkmaster-bronze-m9-smb532sw-limited-edition')
+b('Sharkmaster Bronze M9','SMB533','https://www.seriouswatches.com/products/oceanx-sharkmaster-bronze-m9-smb533')
+b('Sharkmaster Bronze Malachite','SMB543','https://www.seriouswatches.com/collections/all-watches/products/oceanx-sharkmaster-bronze-smb543-malachite-limited-edition')
+# urls exatas de busca para os que falharam
+F={'SMB553':X+'collections/all-products/products/oceanx-sharkmaster-bronze-smb553-malachite-stone-limited-edition',
+'SMB554':X+'collections/diving-watches/products/oceanx-sharkmaster-bronze-smb554-tiger-iron-stone-limited-edition',
+'SMTi1005':X+'products/oceanx-sharkmaster-1000-titanium-smti1005-turquoise-stone-limited-edition',
+'SMTi1001':X+'collections/all-products/products/oceanx-sharkmaster-1000-titanium-smti1001-black-gold-sand-stone-limited-edition',
+'SMTi1022':X+'products/oceanx-sharkmaster-1000-titanium-smti1022-limited-edition',
+'SMB541':X+'collections/bronze-watches/products/oceanx-sharkmaster-bronze-smb541-onyx-limited-edition',
+'SMB544':X+'collections/micro-brands/products/oceanx-sharkmaster-bronze-smb544-tiger-iron-limited-edition',
+'SMS1111M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1111m9-limited-edition'.replace('sms1111m9','sms1112m9') if False else X+'collections/limited-editions/products/oceanx-sharkmaster-1000-m9-sms1111m9-limited-edition',
+'SMS1112M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1112m9-limited-edition',
+'SMS1151M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1151m9-limited-edition',
+'SMS1161M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1161m9-limited-edition',
+'SMS1121M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1121m9-limited-edition',
+'SMS1122M9':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-m9-sms1122m9-limited-edition',
+'SMS1011M9':'https://seriouswatches.com/products/oceanx-sharkmaster-1000-m9-sms1011m9',
+'SMS1012M9':X+'collections/b-stock/products/oceanx-sharkmaster-1000-m9-sms1012m9-pre-owned',
+'SMS1022M9':X+'collections/all-watches/products/oceanx-sharkmaster-1000-m9-sms1022m9',
+'SMS1043M9':X+'collections/summer-watches/products/oceanx-sharkmaster-1000-m9-sms1043m9-limited-edition',
+'SMS1011':X+'collections/diving-watches/products/oceanx-sharkmaster-1000-sms1011',
+'SMS1028':X+'collections/oceanx/products/oceanx-sharkmaster-1000-sms1028',
+'SMS1084':'https://seriouswatches.com/collections/oceanx/products/oceanx-sharkmaster-1000-sms1084',
+'SMS1089':X+'collections/mechanical-watches/products/oceanx-sharkmaster-1000-sms1089',
+'SMS1151':X+'collections/micro-brands/products/oceanx-sharkmaster-1000-sms1151',
+'SMS613':X+'collections/categories/products/oceanx-sharkmaster-600-sms613',
+'SMS622':X+'collections/categories/products/oceanx-sharkmaster-600-sms622',
+'SMS642':X+'collections/oceanx/products/oceanx-sharkmaster-600-sms642',
+'SMS322':X+'collections/categories/products/oceanx-sharkmaster-300-sms322',
+'SMS-GMT-502':X+'collections/oceanx/products/oceanx-sharkmaster-gmt-automatic-sms-gmt-502',
+'SMS-GMT-0502':X+'collections/gmt-watches/products/oceanx-sharkmaster-gmt-automatic-sms-gmt-0502',
+'SMS-GMT-0511':X+'collections/all-products/products/oceanx-sharkmaster-gmt-automatic-sms-gmt-0511',
+'SMS-GMT-0223':X+'collections/all-watches/products/oceanx-sharkmaster-gmt-sms-gmt-0223',
+'NVS312':X+'collections/micro-brands/products/oceanx-navigator-nvs312',
+'NVS322':X+'collections/oceanx/products/oceanx-navigator-nvs322',
+'NVS331':X+'collections/oceanx/products/oceanx-navigator-nvs331',
+'SRS233':X+'collections/oceanx/products/oceanx-speed-racer-ii-chronograph-srs233',
+'VSMS527':'https://seriouswatches.com/products/oceanx-sharkmaster-v-vsms527',
+'VSMS533':X+'products/oceanx-sharkmaster-v-vsms533',
+'V2SMS-0515':X+'products/oceanx-sharkmaster-v2-v2sms-0515',
+}
+for k,u in F.items(): M[k][1]=u; M[k][3]=True
+M['VSMS541'][1]='https://thewatchpreserve.com/products/43mm-oceanx-vsms-541-0113-sharkmaster-v-diver-mens-automatic-wristwatch-steel'; M['VSMS541'][2]='https://thewatchpreserve.com/cdn/shop/files/43mm-oceanx-vsms-541-0113-sharkmaster-v-diver-mens-sn0j5hba.jpg?v=1792960782'
+M['V2SMS521'][1]='https://www.watchpatrol.net/listing/2135821/'; M['V2SMS521'][2]='https://img.watchpatrol.net/DXBbe0Vltd5ijGo0_0sm6UaX-hxk7J6GwOfOsV2jaIM/rs:fill:600:600/plain/img/full/cf2ba50fce3e5f1cea383703d339fdc2b47349a5.jpg'
+M['SMS-GMT-521'][1]='https://www.ebay.de/itm/226055451283'
+M['SMTi1022'][2]='https://i.ebayimg.com/images/g/doUAAOSwMyhnkWXh/s-l1600.jpg'
+M['SMS1012M9'][2]='https://i.ebayimg.com/images/g/OHMAAOSwYlRmRNiF/s-l1600.jpg'
+M['SMS600-12'][1]='https://www.newegg.com/p/00I-04JZ-00002'
