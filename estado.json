@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1483,
-  "ultima_versao": 1099,
+  "proxima_linha_marcas": 1486,
+  "ultima_versao": 1100,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21167,6 +21167,32 @@
       },
       "so_dados": [],
       "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nordgreen grande, sozinha; NORD Zeitmaschine e Nordic Marine Instruments ficam para a próxima. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; nordgreen.com direto deu PROVENANCE_REQUIRED, mas as páginas internas vindas de busca abriram."
+    },
+    {
+      "versao": 1100,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "NORD Zeitmaschine": 13,
+        "Nordic Marine Instruments": 24,
+        "Normalzeit": 4
+      },
+      "fontes": {
+        "NORD Zeitmaschine": 15,
+        "Nordic Marine Instruments": 19,
+        "Normalzeit": 17
+      },
+      "vermelho": false,
+      "lacunas": {
+        "NORD Zeitmaschine": "G"
+      },
+      "correcoes": {
+        "NORD Zeitmaschine": [
+          "D",
+          "J"
+        ]
+      },
+      "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21275,32 +21301,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T01:40:59Z",
-  "ultimo_sinal": "2026-12-05T01:50:15Z",
-  "em_andamento": {
-    "marcas": [
-      "NORD Zeitmaschine",
-      "Nordic Marine Instruments",
-      "Normalzeit"
-    ],
-    "linha_marcas": 1484,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravando v1100"
-  }
+  "adiadas_obs": {}
 }

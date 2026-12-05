@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1483,
-  "ultima_versao": 1099,
+  "proxima_linha_marcas": 1486,
+  "ultima_versao": 1100,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21167,6 +21167,32 @@
       },
       "so_dados": [],
       "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nordgreen grande, sozinha; NORD Zeitmaschine e Nordic Marine Instruments ficam para a próxima. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; nordgreen.com direto deu PROVENANCE_REQUIRED, mas as páginas internas vindas de busca abriram."
+    },
+    {
+      "versao": 1100,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "NORD Zeitmaschine": 13,
+        "Nordic Marine Instruments": 24,
+        "Normalzeit": 4
+      },
+      "fontes": {
+        "NORD Zeitmaschine": 15,
+        "Nordic Marine Instruments": 19,
+        "Normalzeit": 17
+      },
+      "vermelho": false,
+      "lacunas": {
+        "NORD Zeitmaschine": "G"
+      },
+      "correcoes": {
+        "NORD Zeitmaschine": [
+          "D",
+          "J"
+        ]
+      },
+      "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
