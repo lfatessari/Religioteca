@@ -1,0 +1,917 @@
+{
+ "marca": "Ocean Crawler",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 05/12/2026: marca GRANDE e pintada de VERMELHO — a loja oficial tem 183 itens publicados e mais de 100 páginas de produto escondidas (peças vendidas), com dezenas de peças únicas de mostrador Fordite, protótipos e amostras; devem existir outras peças únicas não publicadas. Fundada em 2017 (ideia de 2016) por Christian Champion em Rochester, Nova York (aBlogtoWatch, WatchTime, Money Inc); o endereço atual do site é Charlotte, Carolina do Norte (C confere). Primeiro modelo vendido: Champion Diver (2017; a Money Inc fala em \"Ocean Diver\"). Ainda a verificar: J cita \"Great Barrier\", nome que não apareceu em nenhuma fonte — provavelmente é o Great Lakes Diver. Esoteric Bathyal (Oscuro, Azul, Verde), vendido na loja da Ocean Crawler, é de outra marca (Esoteric) e ficou de fora; amostras e protótipos que repetem modelos já listados também.",
+ "fontes": [
+  {
+   "url": "https://www.oceancrawler.com/collections/all",
+   "passada": 1,
+   "novos": 110
+  },
+  {
+   "url": "https://www.oceancrawler.com/pages/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/all-fordite-dial-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/champion-diver-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/paladino-wavemaker",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/pages/faqs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/pages/the-brand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/pages/ocean-crawler-the-patriot",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/great-lakes-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceancrawler.com/products/ocean-crawler-shipwreck-hunter-chrono-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceancrawler.com/products/great-lakes-diver-blue-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-gmt-diver-black-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-blue-red-refractor-v4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-bronze-green-dlc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-v3-blackout-dlc-store-sample",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-apex-racer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-v4-orange-bezel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-red",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/esoteric-bathyal-oscuro-pre-order",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-black-dlc-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-gmt-black-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-barracuda-point-v2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-teal-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-gmt-v2-black-brown",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-v4-black-white-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-gold-blue-v3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-black-orange-v2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-sample-black-ss",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-aqua-pink-v3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-black-white-v3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-red-bezel-v3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/esoteric-bathyal-azul-pre-order",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/lume-rush-black-pvd",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-silver-dial",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-silver-dlc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-gmt-core-diver-blue-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/esoteric-bathyal-verde-pre-order",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-barracuda-point-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-blue-orange-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-yellow-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-prototype-2-fordite",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-g-blue-dlc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ceramic-enamel-dial-abyssal-duel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-sample-4-new",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-gmt-diver-black-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-v3-black-textured-store-sample",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-dlc-full-lume",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-2025-aqua",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-dlc-red",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-g-blue-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/lume-rush-diver-stainless-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-red-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-meteorite-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/custom-made-to-order-orange-core-diver-full-kit",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-sample-2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-gmt-v3-green-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-full-lume",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-2025-full-lume",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-blue-carbon-fiber-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-black-orange-preorder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-great-lakes-prototype-mermaid-dial",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-dream-diver-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-v2-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-prototype-fordite",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-v2-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-v2-full-lume",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-v2-yellow",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-v2-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-orange-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-paladino-wavemaker-silver",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-dlc-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-45-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-mint",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-extra-special-dark-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-limited-editon-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-sample",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-nitro-blaze",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-chassis-mirage",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-velocity-vortex",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-rallymaster",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-great-lakes-diver-fordite-unique-piece-burnout-blaze",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-motor-mile-icon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-motor-city-maverick",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-lacquered-thunder",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/bolt-fordite-unique-piece-full-throttle",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/bolt-fordite-unique-piece-chromatic-fury",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-steel-city-signature",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-riveted-rebel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/bolt-fordite-unique-piece-detroit-unleashed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-torque-titan",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-detroit-dynamo",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-heritage-hauler",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-apex-ace",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-rev-star",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-dashboard-duel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-formula-fusion",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-speeddemon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-cruise-commander",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-drive-in-dream",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-revmeter-race",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-american-grit",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-gran-torino",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-powerslide",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-luminous-lap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-blue-fury",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/ocean-crawler-1/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-core-diver-swiss-automatic-watch-with-ar-sapphire-crystal-cd-v3-1321",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-paladino-wavemaker-dive-watch-cd-1335",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-paladino-wavemaker-dive-watch-cd-1333",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-great-lakes-diver-with-blue-dial-oc-gl-v2-bl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-great-lakes-diver-with-green-dial-oc-gl-v2-gr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-great-lakes-dive-watch-cd-1232",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-great-lakes-dive-watch-cd-1230",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/ocean-crawler-great-lakes-dive-watch-cd-1231",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-champion-diver-with-fordite-dial-b-oc-cd-frab",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-core-diver-v4-with-aqua-dial-oc-cr-v4-aq",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-core-diver-v4-with-blue-dial-oc-cr-v4-bo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-paladino-wavemaker-with-yellow-dial-oc-pl-v2-yl",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-paladino-wavemaker-with-blue-dial-oc-pl-v2-bl",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/ocean-crawler-paladino-wavemaker-with-full-lume-dial-oc-pl-v2-fl",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/ocean-crawler-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://touchofmodern.com/collections/ocean-crawler-watch-co-automatic-dive-watches.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/ocean-crawler-ocean-crawler-champion-diver-automatic-g-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/products/ocean-crawler-core-diver-v3-as07060.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://touchofmodern.com/products/great-lakes-diver-seaway-trail",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/products/ocean-crawler-ocean-crawler-great-lakes-diver-automatic-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/ocean-crawler-great-lakes-automatic-diver-v3-purple",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://keepthetime.com/product/ocean-crawler-core-diver-batman",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbandit.com/products/watches/ocean-crawler",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/Pre+Owned-Ocean-Crawler-Core-Diver-V3-001+103+02334/p/40990761",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.watchgang.com/products/champion-diver-cmp-frtb",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.co.uk/shop/ocean-crawler",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/ocean-crawler-ocean-navigator-dive-watch-review/2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/ocean-crawler-dredges-up-three-new-great-lakes-divers",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=116997",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/diving-into-the-ocean-crawler-champion",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://moneyinc.com/ocean-crawler-ocean-navigator-45/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/?p=100080",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/unique-fordite-event-1",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/unique-fordite-event-2",
+   "passada": 2,
+   "novos": 6
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/fordite-collections",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/core-diver-fordite",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/all-unique-dial-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/ocean-crawler-paladino-wavemaker-v2-collection",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/collections/core-divers-and-wavemakers",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.thetimebum.com/2023/03/ocean-crawler-champion-diver-fordite.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-motor-city-legacy",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-color-forge",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/champion-diver-fordite-unique-piece-chrome-heritage",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-fordite-unique-piece-racetrack-racer",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-fordite-unique-piece-thundertrack",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-champion-diver-1",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oceancrawler.com/products/ocean-crawler-kraken-vs-neptune-2022",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://oceancrawler.com/products/ocean-crawler-kraken-vs-neptune-preorder",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://oceancrawler.com/products/ocean-crawler-neptune-mythic-2023-black-case",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/ocean-crawler-kraken-vs-neptune-diver-oc-kn-v2-bl",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/the-ocean-crawler-dream-diver-limited-edition/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://compeve.com/mens-watches-c-310_390/ocean-crawler-kraken-vs-neptune-2022-432mm-automatic-mens-diver-watch-limited-p-17015.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://touchofmodern.com/products/leviathan-ceramic-enamel-dial-le",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-great-lakes-diver-ceramic-enamel-kraken-dial",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-kraken-vs-neptune-blue-blue-prototype",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-great-lakes-prototype-kraken-dial",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-great-lakes-copper-v2",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-lumed-carbon-fiber-prototype-kraken-vs-neptune",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-prototype-aqua",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-prototype-yellow-dlc",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-bolt-prototype-purple",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-ocean-navigator-dlc-blue",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-black-orange-dlc-preorder",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-blue-steel",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-meteorite-refractor-dlc",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oceancrawler.com/products/ocean-crawler-core-diver-collectors-bronze-blue-preorder",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}

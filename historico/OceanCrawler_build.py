@@ -1,12 +1,12 @@
 import json,re
 pub=json.load(open('oc_items.json'))   # (handle,title,img,price)
 hid=json.load(open('agent_hid.json'))
-extra2=json.load(open('agent2.json')) if __import__('os').path.exists('agent2.json') else []
+extra2=json.load(open('agent2.json'))+json.load(open('agent3.json'))
 CODES={'ocean-crawler-paladino-wavemaker-v2-yellow':'OC-PL-V2-YL','ocean-crawler-paladino-wavemaker-v2-blue':'OC-PL-V2-BL',
  'ocean-crawler-paladino-wavemaker-v2-full-lume':'OC-PL-V2-FL','ocean-crawler-paladino-wavemaker-green':'CD-1333'}
 ENOTE={'ocean-crawler-champion-diver-fordite-type-b':'Códigos de lojas: OC-CD-FRAB (Long Island Watch) e CMP-FRTB (Watch Gang). ',
  'ocean-crawler-core-diver-v4-orange-bezel':'A Long Island Watch vendeu um "Core Diver V4 with Blue Dial" OC-CR-V4-BO que pode ser este modelo. '}
-SKIP=re.compile(r'(sample|prototype-ultra-black|champion-le-prototype|bolt-prototype|dct-|esoteric|custom-made|lume-rush-diver-v2-blue-sample|core-diver-2024-.*-sample|black-mother-of-pearl-carbon-fiber-bezel-2-straps-included-preorder-copy)',re.I)
+SKIP=re.compile(r'(sample|prototype-ultra-black|champion-le-prototype|bolt-prototype-yellow$|dct-|esoteric|custom-made|lume-rush-diver-v2-blue-sample|core-diver-2024-.*-sample|black-mother-of-pearl-carbon-fiber-bezel-2-straps-included-preorder-copy)',re.I)
 KEEP_SAMPLE=re.compile(r'fordite-sample|v3-black-textured|v3-blackout|champion-diver-fordite-unique-piece-sample')
 def clean(t):
     t=t.replace('\\|','-').replace('|','-')

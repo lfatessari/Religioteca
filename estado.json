@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1506,
-  "ultima_versao": 1113,
+  "proxima_linha_marcas": 1507,
+  "ultima_versao": 1114,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21505,6 +21505,25 @@
         "M"
       ],
       "obs": "Retomada da v1112. Ocean Crawler (próxima) provavelmente grande: fica sozinha na próxima execução."
+    },
+    {
+      "versao": 1114,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ocean Crawler"
+      ],
+      "linha_marcas": 1507,
+      "relogios": 258,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 181,
+      "passadas": {
+        "1": 146,
+        "2": 22,
+        "3": 13
+      },
+      "obs": "Ocean To Orbit e Ocean7 ficaram para a próxima execução (Ocean Crawler é grande). Firecrawl com créditos (~90 créditos)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21613,33 +21632,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T15:43:08Z",
-  "ultimo_sinal": "2026-12-05T16:15:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Ocean Crawler"
-    ],
-    "linha_marcas": 1507,
-    "grande": true,
-    "relogios": "historico/parcial_OceanCrawler_relogios.txt",
-    "fontes": "historico/notas_OceanCrawler.md",
-    "notas": "historico/notas_OceanCrawler.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "2a passada"
-    ],
-    "passada": 3,
-    "obs": "Ocean Crawler é grande: Ocean To Orbit e Ocean7 ficam para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
