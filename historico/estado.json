@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1487,
-  "ultima_versao": 1101,
+  "proxima_linha_marcas": 1488,
+  "ultima_versao": 1102,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21208,6 +21208,21 @@
       "grande": true,
       "logo": true,
       "obs": "Pendências da Aevum (itens 79-81) já estavam aplicadas na v1083. North Edge e Northern Star Watch ficam para a próxima (Norqain grande, sozinha). Firecrawl sem créditos."
+    },
+    {
+      "data": "2026-12-05",
+      "versao": 1102,
+      "tipo": "passada_unica",
+      "marcas": [
+        "North Edge"
+      ],
+      "linha_marcas": 1488,
+      "relogios": 31,
+      "fontes": 68,
+      "vermelho": false,
+      "grande": true,
+      "logo": true,
+      "obs": "North Edge tratada como grande (sozinha). Pendências da Aevum (itens 79-81) já estavam aplicadas na v1083. G não preenchido (northedgewatches.com só pela Trustpilot). Firecrawl sem créditos. Northern Star Watch e Northgate ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
