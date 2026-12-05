@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1492,
-  "ultima_versao": 1104,
+  "proxima_linha_marcas": 1494,
+  "ultima_versao": 1105,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21273,6 +21273,25 @@
         "B": "Itália → Suíça"
       },
       "obs": "Pendências da Aevum (itens 79–81) já estavam aplicadas; nada a fazer."
+    },
+    {
+      "versao": 1105,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nove": {
+          "linha": 1493,
+          "relogios": 59,
+          "fontes": 53,
+          "vermelho": false,
+          "site_bloqueado": true
+        }
+      },
+      "adiadas": [
+        "No-Watch"
+      ],
+      "so_dados": [],
+      "obs": "Nsquare (grande) fica para a próxima execução; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21381,24 +21400,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T06:43:28Z",
-  "ultimo_sinal": "2026-12-05T06:50:30Z",
-  "em_andamento": {
-    "marcas": [
-      "Nove",
-      "No-Watch",
-      "Nsquare"
-    ],
-    "linha_marcas": 1493,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "Nove: pesquisa concluída, gravando",
-      "No-Watch: adiada"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
