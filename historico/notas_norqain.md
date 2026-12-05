@@ -11,9 +11,3 @@ Fontes:
 - Firecrawl: sem créditos.
 - norqain.com/products/* : 20 fichas abertas (via agente, com og:image); demais PROVENANCE_REQUIRED.
 Imagens obtidas (ref -> og:image) estão em imgs_norqain.txt
-- shop.timeandtidewatches.com/collections/norqain-adventure — 19 (com fotos, refs antigas NN…)
-- cwsellors.co.uk — 0 (só texto)
-- jurawatches.co.uk — 10 refs (sem foto)
-- bucherer.com/us/en/watches/norqain — 48 de 110 (fotos asset.bucherer.com)
-- watches-of-switzerland.co.uk — 0; borsheims — 0; reeds marcas — 0
-(dados brutos das lojas: ver relatórios; consolidar no fim)

@@ -1,53 +1,144 @@
-import json,re,sys
-sys.path.insert(0,'.')
-from fichas import FICHA
-CATN={'Sports':'Sports','Dress':'Dress','Women':'Women','Classic':'Classic','Kids':'Kids'}
-GEN={'M':'masculino','W':'feminino','G':'infantil (menina)','B':'infantil (menino)'}
-def tipo(t):
-    t=t.lower()
-    if 'cronógrafo' in t and 'digital' not in t and 'solar' in t: return 'Cronógrafo solar'
-    if 'cronógrafo' in t and 'digital' not in t and 'analógico-digital' not in t: return 'Cronógrafo'
-    if 'analógico-digital' in t or 'duo display' in t: return 'Analógico-digital'
-    if 'digital' in t: return 'Digital'
-    if 'automático' in t: return 'Automático'
-    if 'solar' in t: return 'Solar'
-    if 'fob' in t or 'lapela' in t: return 'Relógio de lapela'
-    return 'Quartzo'
-rows=[];seen=set()
-def add(nome,cod,img,e):
-    k=re.sub(r'[^A-Z0-9]','',cod.upper()) if cod else nome
-    if k in seen: return False
-    seen.add(k); rows.append(f'{nome}|{cod}|{img}|{e}'); return True
-OFI='https://www.loruswatches.com/storage/product/%s.PNG'
-for l in open('oficial.txt'):
-    cat,items=l.strip().split('|')
-    for it in items.split(','):
-        ref,g=it.split()
-        if ref in FICHA:
-            e=FICHA[ref]+'. Coleção '+cat+' do site oficial.'
-        else:
-            e=f'Coleção {cat} do site oficial, {GEN[g]}; ficha não lida (o site limitou as leituras); foto pelo padrão das fotos oficiais.'
-        t=tipo(FICHA.get(ref,'')) if ref in FICHA else ('Digital' if ref.startswith('R23') else 'Quartzo')
-        if cat=='Kids' and not t.startswith('Digital'): t='Infantil'
-        add(f'{cat} {t.lower() if t!="Infantil" else "infantil"}'.replace(f'{cat} infantil','Kids infantil'),ref,OFI%ref,e[0].upper()+e[1:])
-for ref,cat in [('R2333QX9','Sports'),('R2331QX9','Sports'),('R2329QX9','Sports'),('R2327QX9','Sports'),('RL413CX9','Sports'),('RT399KX9','Classic'),('RX397AX9','Classic')]:
-    if ref in FICHA: e=FICHA[ref]+'. Destaque da página inicial do site oficial (fora das listas de coleção).'
-    else: e='Destaque/relacionado no site oficial (fora das listas de coleção); ficha não lida (limite do site); foto pelo padrão das fotos oficiais.'
-    add(f'{cat} {tipo(FICHA.get(ref,"digital" if ref.startswith("R23") else "")).lower()}',ref,OFI%ref,e)
-for ref in 'RL409CX9 RL411CX9 RL415CX9 RL416CX9 RL417CX9 RT301LX9 RT302LX9 RT304LX9 RT305LX9 RT395KX9 RT397KX9'.split():
-    t='automático' if ref.startswith('RL') else 'cronógrafo'
-    add(f'Sports {t}' if ref.startswith('RL') else f'Classic {t}',ref,OFI%ref,f'Modelo relacionado mostrado nas fichas oficiais da RL413CX9/RT399KX9 (fora das listas de coleção); ficha não aberta; foto pelo padrão das fotos oficiais. Tipo deduzido da família ({t}), a confirmar.')
-nofi=len(rows)
-for f in ['externos.txt','externos2.txt','passada2.txt','passada3.txt']:
-    for l in open(f):
-        if not l.strip(): continue
-        ref,d,img=l.rstrip('\n').split('|')
-        e=d
-        if not re.search(r'\.(jpe?g|png|webp|avif)',img,re.I):
-            e+='. Visto só na página da loja (link da página na coluna C)'
-        add(tipo(d),ref,img,e[0].upper()+e[1:]+('' if e.endswith('.') else '.'))
-for l in open('vintage.txt'):
-    n,c,img,e=l.rstrip('\n').split('|'); add(n.split(' - ')[0],c,img,e)
-add('Quartzo','RXN063L9','https://watch.co.uk/historical-rxn063l9.htm','Modelo descontinuado visto só no título da página histórica da watch.co.uk (link da página).')
-open('dados_Lorus.txt','w').write('\n'.join(rows)+'\n')
-print('oficiais',nofi,'total',len(rows))
+import json
+P='https://norqain.com/products/'
+B='https://asset.bucherer.com/image/upload/f_auto,w_1000/Assets/Watches/OTHER%20WATCH%20BRANDS/Norqain/Automatic/'
+T='https://shop.timeandtidewatches.com/cdn/shop/files/'
+X='https://www.exquisitetimepieces.com/cdn/shop/files/'
+A='https://www.ablogtowatch.com/wp-content/uploads/'
+ALL='https://norqain.com/en-us/collections/all'
+LE='https://norqain.com/en-au/collections/limited-edition'
+og={}
+for l in open('/home/claude/trabalho/imgs_norqain.txt'):
+    r,u,e=l.rstrip('\n').split('|'); og[r]=(u,e)
+L=[]
+def add(n,c,i,e=''): L.append((n,c,i,e))
+def o(n,c,extra=''):
+    u,e=og[c]; add(n,c,u,(e+('. '+extra if extra else '')).strip())
+# WILD ONE
+o('Wild ONE Skeleton 42mm Turquoise','N3000.07Q27.B07')
+o('Wild ONE Skeleton 42mm Grey','N3000.07Q42.B18','Referência antiga NNQ3000QGB1AS/B018')
+o('Wild ONE Skeleton 42mm Coral','N3000.07Q31.B13','Referência antiga NNQ3000QBR2AS/B013')
+o('Wild ONE Skeleton 42mm Gecko','N3000.07Q20.B14','Referência antiga NNQ3000QBE2AS/B014')
+o('Wild ONE Skeleton 42mm Mint Titanium','N3000.26T01.B01')
+o('Wild ONE Skeleton 42mm Red Gold','N3000.07G04.N01')
+o('Wild ONE Skeleton 39mm Purple Ice Blue','N3001.07Q05.P01')
+o('Wild ONE Skeleton 39mm Sky Blue','N3001.07Q02.B02')
+o('Wild ONE Skeleton 39mm Hyper Pink','N3001.07Q04.B03')
+o('Wild ONE Skeleton 39mm Titanium – edição limitada de 400 peças','N3001.26T01.B01')
+add('Wild ONE Skeleton 39mm Red Gold','N3001.07G01.W01',P+'wild-one-skeleton-39mm-redgold','Caixa de 39 mm com ouro vermelho. Foto não obtida: link da página oficial do produto')
+add('Wild ONE Skeleton 39mm Yellow Gold – edição limitada','N3001.07G06.B01',P+'wild-one-skeleton-39mm-limited-edition-yellowgold','Caixa de 39 mm com ouro amarelo; esgotado. Foto não obtida: link da página oficial do produto')
+add('Wild ONE 42mm Meteorite Special Edition – edição de 300 peças','N3000.21Q47.M02','https://cdn.shopify.com/s/files/1/0725/6047/6479/files/N300021Q47M02_WildONE_42mm_Meteorite_Website_2160x2700_620b66b0-67da-4dc8-95f3-4ca42160ad3a.jpg?v=1782994052','Mostrador de meteorito, gaiola NORTEQ cor bordô com recipiente de titânio jateado, 42 mm, calibre de manufatura NN20/1 (COSC), 200 m; 2025; 300 peças segundo a Time+Tide')
+add('Wild ONE Meteorite Titanium 42mm','N3000.21T01.M01',B+'1471-098-4_FP.png','Mostrador de meteorito, caixa de 42 mm em titânio')
+o('Wild ONE 42mm Khaki','N3000.21Q24.B02','Referência antiga NNQ3000QBK1A/B002')
+add('Wild ONE 42mm All Black','N3000.21Q34.B02',ALL,'Caixa de NORTEQ preta; visto só na lista da loja oficial (link da página). Lançado em 2023 (aBlogtoWatch: Wild ONE All Black)')
+add('Wild ONE 42mm Blue','N3000.21Q06.A01',ALL,'Visto só na lista da loja oficial (link da página). Referência antiga NNQ3000QBA1A/A001 (Jura Watches)')
+o('Wild ONE Skeleton Chrono 42mm Black','N3002.40Q01.B07')
+o('Wild ONE Skeleton Chrono 42mm Burgundy – edição limitada de 400 peças','N3002.40Q02.B01')
+o('Wild ONE Skeleton Chrono 42mm Red Gold – edição limitada de 75 peças','N3002.40G01.B01')
+add('Wild ONE Skeleton X-Lite 41mm Turquoise','N3003.26X02.B07',X+'NORQAIN_WildONE_Skeleton_X-Lite_Turquoise-front.webp?v=1793309273&width=1200','Caixa de 41 mm em NORTEQ, versão ultraleve')
+add('Wild ONE Skeleton X-Lite 41mm Yellow – edição limitada','N3003.26X01.B01',P+'wild-one-skeleton-x-lite-41mm-limited-edition','Caixa de 41 mm, versão ultraleve; esgotado. Foto não obtida: link da página oficial do produto')
+add('Wild ONE Skeleton 42mm Purple – edição limitada','N3000.07Q26.B23',B+'1441-668-5_FP.png','Caixa de 42 mm em carbono (NORTEQ) e titânio')
+add('Wild ONE Skeleton 42mm Spengler Cup – edição limitada','N3000.07Q07.B01',ALL,'Visto só na lista da loja oficial (link da página)')
+add('Wild ONE Skeleton 42mm "Stan The Man" – edição limitada','N3000.07Q25.B29',B+'1435-695-7_FP.png','Esgotado na loja oficial; a Bucherer mostra a referência como N3001.07Q25.B29')
+add('Wild ONE Skeleton 39mm Mint – edição limitada','N3001.07Q03.B01',B+'1427-912-8_FP.png','Caixa de 39 mm em NORTEQ')
+add('Wild ONE Skeleton 42mm Burgundy & Grey – edição limitada de 300 peças','N3000.07Q45.B08','https://www.norqain.com/watches/wild-one-42mm-burgundy-grey/','Gaiola NORTEQ bordô com recipiente de titânio jateado, 42 mm, calibre N08S (COSC), 200 m. Foto não obtida: link da página oficial')
+add('Wild ONE Gold 42mm – edição limitada','NNQ3000GGB1LA/B003',LE,'Calibre de manufatura; ouro 18k (aBlogtoWatch: Wild ONE All Black e versão em ouro 18k, 2023). Visto só na lista oficial de edições limitadas (link da página)')
+add('Wild ONE Skeleton 42mm – edição limitada','NNQ3000QUB1LAS/B008',LE,'Visto só na lista oficial de edições limitadas (link da página)')
+add('Wild ONE BMW BERLIN-MARATHON – edição limitada de 50 peças','NNQ3000QBB4LA/B017',LE,'Calibre de manufatura; 50º aniversário da maratona. Visto só na lista oficial de edições limitadas (link da página)')
+add('Wild ONE TCS New York City Marathon – edição limitada de 262 peças','NNQ3000QBW1LA/B004',A+'2022/11/norqain-wild-one-tcs-2.jpg','Caixa NORTEQ, calibre NN20/1; 2022')
+add('Wild ONE Hakuna Mipaka – edição limitada de 500 peças','NNQ3000QNX1LA/X001',A+'2022/12/norqain-wild-one-6.jpg','Caixa NORTEQ preta, calibre NN20/1; 2022')
+add('Wild ONE Hakuna Mipaka (versão preta)','NNQ3000QBX1LA/B001',LE,'Calibre de manufatura. Visto só na lista oficial de edições limitadas (link da página)')
+add('Wild ONE NHLPA – edição limitada de 300 peças','NNQ3000QBB1LA/W001',LE,'Gaiola NORTEQ preta com recipiente de titânio jateado, 42 mm, calibre NN20/1 (COSC), 200 m. Foto não obtida: link da lista oficial de edições limitadas')
+add('Wild ONE World Cleanup Day – edição limitada de 15 peças','NNQ3000QBB5LA/B002',LE,'Visto só na lista oficial de edições limitadas (link da página)')
+# INDEPENDENCE
+o('Independence Skeleton Chrono 42mm Black','N3200.40S01.B01','Referência antiga NN3200SC/B323')
+o('Independence Skeleton Chrono 42mm Orange','N3200.40S01.O01')
+o('Independence Skeleton Chrono 42mm Titanium Purple','N3200.40T03.P01')
+add('Independence Skeleton Chrono 42mm Titanium Jade Green – edição limitada','N3200.40T02.J01',B+'1432-005-9_FP.png','Caixa de 42 mm em titânio; esgotado na loja oficial')
+add('Independence Skeleton Chrono 42mm – edição limitada','NNT3200BC/P321',LE,'Titânio, calibre de manufatura. Visto só na lista oficial de edições limitadas (link da página)')
+add('Independence Skeleton 40mm','N3008.07S01.Q01',B+'1471-133-0_FP.png','Caixa de 40 mm em aço')
+o('Independence Skeleton 40mm Anthracite Turquoise','N3008.07S01.G01')
+add('Independence Skeleton 40mm DLC Anthracite Orange','N3008.07B01.G01',B+'1432-006-0_FP.png','Caixa de 40 mm em aço com DLC')
+add('Independence Skeleton 42mm Steel Black','N3000.07S01.B01',P+'independence-skeleton-42mm','Caixa de 42 mm em aço. Foto não obtida: link da página oficial do produto')
+add('Independence Skeleton 42mm Blue','N3000.07S01.A01',B+'1448-612-7_FP.png','Caixa de 42 mm em aço; lançado em 2023 (cinco anos da marca)')
+add('Independence Skeleton 42mm Grey Gold','N3000.07S02.G01',P+'independence-skeleton-42mm-grey-gold','Caixa de 42 mm. Foto não obtida: link da página oficial do produto')
+add('Independence Skeleton Titanium DLC 42mm','N3000.07T01.B03',X+'N3000.07T01.B03-front.webp?v=1788531558&width=1200','Caixa de 42 mm em titânio com DLC')
+add('Independence Skeleton 42mm DLC','N3000.07B01.B02',ALL,'Esgotado; visto só na lista da loja oficial (link da página). Provavelmente o Skeleton 42mm DLC de 2023 (calibre NN08S), sem confirmação')
+add('Independence 36 Gold','N3800.08S02.G01',B+'1441-672-1_FP.png','Caixa de 36 mm em aço')
+add('Independence 36 Turquoise','N3800.08S02.Q01',X+'N380008S02Q01_Independence_36mm_Steel-front_7faf0aad-466f-4672-91b6-3df8f4c27f46.webp?v=1795445577&width=1200','Caixa de 36 mm em aço')
+add('Independence 40mm Green','N3008S03A/ES301',B+'1373-661-9_FP.jpg','Caixa de 40 mm em aço; provavelmente o Independence 40mm Green Gradient de 2023 (calibre NN08)')
+add('Independence 40mm – edição limitada','NB3008SD03A/BM303',LE,'Visto só na lista oficial de edições limitadas (link da página)')
+add('Independence 40mm Mint MOP & Diamonds','', 'https://norqain.com/blogs/press/norqain-celebrates-five-years-of-independence-with-five-new-independence-timepieces','Mostrador de madrepérola menta com diamantes, 40 mm, calibre NN08 (COSC); 2023. Visto só no comunicado oficial (link da página)')
+add('Independence 40mm Brown Gradient','', 'https://norqain.com/blogs/press/norqain-celebrates-five-years-of-independence-with-five-new-independence-timepieces','40 mm, calibre NN08 (COSC); 2023. Visto só no comunicado oficial (link da página)')
+add('Independence 19 – edição limitada de 300 peças','','https://norqain.com/blogs/news/introducing-the-new-independence-collection','Caixa de 41 mm em aço, 100 m, Sellita SW 200-1 cronômetro. Visto só no texto do blog oficial (link da página)')
+add('Independence 19 DLC – edição limitada de 100 peças','','https://norqain.com/blogs/news/introducing-the-new-independence-collection','Caixa de 41 mm com DLC e luneta com 60 diamantes, 100 m, Sellita SW 200-1 cronômetro. Visto só no texto do blog oficial (link da página)')
+add('Independence 20 – edição limitada de 200 peças','',A+'2020/07/NORQAIN-Independence-20-5.jpg','Mostrador verde-floresta riscado, caixa de 42 mm em aço, primeiro calibre de manufatura NN20/1 (Kenissi, COSC, 70 h), 100 m; 2020')
+add('Independence 21 – edição limitada de 200 peças','',A+'2021/06/NORQAIN-Independence-21-5.jpg','Mostrador azul riscado, cada um único, caixa de 42 mm em aço, calibre NN20/1 (COSC), 100 m; 2021')
+add('Independence 21 DLC Skeleton – edição limitada de 100 peças','',A+'2021/06/NORQAIN-Independence-21-DLC-Skeleton-2.jpg','Primeiro esqueleto da marca, caixa de 42 mm em aço com DLC, Sellita SW200-1 S esqueletizado (COSC), 100 m; 2021')
+add('Independence 22 Skeleton Special Edition','',A+'2022/11/norqain-independence-22-1.jpg','Caixa de 42 mm em aço 316L, calibre NN08S esqueletizado (COSC); 2022; 300 peças no lançamento, depois produção sob demanda')
+# FREEDOM
+add('Freedom GMT Enjoy Life "Holiday" – edição limitada','N2100.22S02.W01',X+'5890868671.jpg?v=1784854454&width=1200','Caixa de 40 mm em aço; esgotado')
+add('Freedom Chrono Enjoy Life "Sprinkles" Pink','N2201.19S04.K01',B+'1470-033-3_FP.png','Cronógrafo, caixa de 40 mm em aço; 2026')
+o('Freedom Chrono Enjoy Life "Sprinkles" Blue','N2201.19S04.A01')
+add('Freedom Chrono Enjoy Life "Ice Cream" Special Edition','N2201.19S01.C01',B+'1432-008-2_FP.png','Cronógrafo, caixa de 40 mm em aço; 2025')
+add('Freedom 60 Chrono 43mm Black','N2200.18S01.B01',B+'1359-905-0_FP.png','Cronógrafo, caixa de 43 mm em aço')
+add('Freedom 60 Chrono 43mm Cream','N2200.18S01.C01',B+'1397-562-7_FP.png','Cronógrafo, caixa de 43 mm em aço')
+add('Freedom Chrono 43mm – edição limitada','N2200.19S02.C01',P+'freedom-60-chrono-43mm-limited-edition','Cronógrafo de 43 mm; esgotado. Foto não obtida: link da página oficial do produto')
+add('Freedom 60 Chrono 40mm (A03)','N2201.19S01.A03',ALL,'Cronógrafo de 40 mm. Visto só na lista da loja oficial (link da página)')
+add('Freedom 60 Chrono 40mm (E01)','N2201.19S01.E01',ALL,'Cronógrafo de 40 mm. Visto só na lista da loja oficial (link da página)')
+add('Freedom 60 Chrono 40mm – edição limitada (F221)','N2201S22LC/F221',LE,'Visto só na lista oficial de edições limitadas (link da página)')
+add('Freedom 60 Chrono 40mm – edição limitada (IA221)','N2201S22C/IA221',LE,'Visto só na lista oficial de edições limitadas (link da página)')
+add('Freedom 60 Chrono 40mm Bronze – edição limitada','NZ2201ZC/B225',A+'2022/11/norqain-freedom-60-bronze-1.jpg','Caixa de 40 mm em bronze; 2022 (aBlogtoWatch: 200 peças; referência da lista oficial de edições limitadas, ligação com o bronze pelo "Z" do código)')
+add('Freedom 60 GMT 40mm Blue','N2100.22S01.A01',ALL,'GMT, calibre NN20/2. Visto só na lista da loja oficial (link da página)')
+add('Freedom 60 GMT 40mm Black','N2100.22S01.B01',B+'1450-525-4_FP.png','GMT, caixa de 40 mm em aço, calibre NN20/2')
+add('Freedom 60 GMT 40mm Bronze – edição limitada','N2100.22Z02.G01',B+'1437-588-3_FP.png','GMT, caixa de 40 mm em bronze, calibre NN20/2 (COSC); a versão de bronze de 2020 tinha 300 peças (blog oficial)')
+add('Freedom 60 GMT 40mm Forest Green – edição limitada','',A+'2021/11/NORQAIN-Freedom-60-GMT-3.jpg','GMT, caixa de bronze; 2021')
+add('Freedom 60 GMT (O211)','NN2100SG/O211','https://jurawatches.co.uk/collections/norqain-watches/Gender:-Mens?page=2','GMT. Visto só na lista da Jura Watches (link da página)')
+add('Freedom 60 39mm (três ponteiros, aço)','','https://norqain.com/blogs/news/pure-freedom-norqain-presents-gmt-and-3-hand-freedom-models-in-stylish-steel-bold-bronze-with-exclusive-manufacture-calibre','Caixa de 39 mm, 11,7 mm de espessura, calibre NN20/1; 2020. Visto só no blog oficial (link da página)')
+add('Freedom 60 39mm Bronze (três ponteiros)','','https://norqain.com/blogs/news/pure-freedom-norqain-presents-gmt-and-3-hand-freedom-models-in-stylish-steel-bold-bronze-with-exclusive-manufacture-calibre','Caixa de 39 mm em bronze, calibre NN20/1; 2020. Visto só no blog oficial (link da página)')
+# ADVENTURE
+add('Adventure Chrono 41mm NHL – edição limitada','N1500.17S05.W01',T+'N1500.17S05.W01.R01.png?v=1795592167&width=1200',og['N1500.17S05.W01'][1])
+add('Adventure Chrono 41mm Swiss Football National Team – edição limitada','N1500.19S01.E01',X+'N1500.19S01.E01-front.webp?v=1788533976&width=1200','Caixa de 41 mm em aço; esgotado')
+add('Adventure Chrono 44mm DLC','N1200.19B01.B01',T+'N1200.19B01.B01.F03.png?v=1795593076&width=1200','Cronógrafo de 44 mm com DLC. Referência antiga NB1200B21C/B123')
+add('Adventure Sport Chrono 44mm – edição limitada','N1200.18B02.Q01',ALL,'Cronógrafo de 44 mm. Referência antiga NB1200B21LC/Q126. Visto só na lista da loja oficial (link da página)')
+add('Adventure Chrono Tricolour','N1200.19B03.B01',B+'1450-522-1_FP.png','Cronógrafo')
+add('Adventure Sport Chrono Day/Date 41mm','N1500.17S02.B01','https://wempe-media.com/media/image/N1500GA1ICB153150SC_NN000039_wempe_01.jpg','Cronógrafo dia/data, caixa de 41 mm em aço 316L com luneta de ouro rosa 18k, calibre NN17, 100 m. Referência antiga N1500GA1IC/B153')
+add('Adventure Sport Chrono Day/Date 41mm – edição limitada','N1500GA1ILC/E153',LE,'Esgotado. Visto só na lista oficial de edições limitadas (link da página)')
+add('Adventure Sport Chrono Day/Date 41mm (B151)','N1500SIC/B151','https://wempe.com/en-int/watches/norqain/adventure-sport/norqain-chronograph-adventure-sport-n1500sic-b151-150sc','Cronógrafo dia/data, caixa de 41 mm em aço, calibre NN17, 100 m. Visto só na página da Wempe (link da página)')
+add('Adventure 40mm Grey','N1300.08S01.G01',X+'5914645217.jpg?v=1784854447&width=1200','Caixa de 40 mm em aço')
+add('Adventure 40mm Green','N1300.08S02.E01',P+'adventure-40mm-green','Caixa de 40 mm em aço; esgotado. Foto não obtida: link da página oficial do produto')
+add('Adventure NEVEREST 40mm – edição limitada','N1300.08B01.B01',X+'5879609666.jpg?v=1784854447&width=1200','Caixa de 40 mm; esgotado')
+add('Adventure Sport 42mm Black','N1000.08S01.B01',T+'N1000.08S01.B01.S02.png?v=1795592849&width=1200','Caixa de 42 mm em aço. Referência antiga N1000C01A/B101')
+add('Adventure Sport 42mm Blue','N1000.08S02.A01',T+'N1000.08S02.A01.R01.png?v=1795592959&width=1200','Caixa de 42 mm em aço. Referência antiga N1000C02A/A101')
+add('Adventure Sport 42mm Grey','N1000.08S04.G01',T+'N1000.08S04.G01.S02.png?v=1795592664&width=1200','Caixa de 42 mm em aço. Referência antiga N1000C03A/G101')
+add('Adventure Sport 42mm DLC','N1000.08B01.B01',B+'1437-580-5_FP.png','Caixa de 42 mm com PVD/DLC. Referência antiga NB1000B01A/B102')
+add('Adventure Sport 42mm Bronze','N1000.08Z01.E01',T+'N1000.08Z01.E01.R02.png?v=1795592621&width=1200','Caixa de 42 mm em bronze, calibre NN08 (Sellita SW200-1); 2022')
+add('Adventure Sport 42mm Bronze – edição limitada','N1000.08Z02.B01',T+'N1000.08Z02.B01.R01.png?v=1795593047&width=1200','Caixa de 42 mm em bronze')
+add('Adventure Sport 37mm White','N1800.08S05.W01',T+'N1800.08S05.W01.R03.png?v=1795592526&width=1200','Caixa de 37 mm em aço. Referência antiga N1800C89A/W181')
+add('Adventure Sport 37mm White (W183)','N1800.08S09.W01',T+'N1800.08S09.W01.R02.png?v=1795592250&width=1200','Caixa de 37 mm em aço. Referência antiga N1800CG89GA/W183')
+add('Adventure Sport 37mm Green','N1800.08S01.E01',P+'adventure-sport-37mm-green','Caixa de 37 mm em aço. Foto não obtida: link da página oficial do produto')
+add('Adventure Sport 37mm Steel/Gold Mother-of-Pearl','N1800.08S08.W01',T+'N1800.08S08.W01.R03.png?v=1795661144&width=1200','Caixa de 37 mm em aço e ouro rosa, mostrador de madrepérola. Referência antiga N1800CG89A/M18DG')
+add('Adventure Sport 37mm Steel/Gold Grey','N1800.08S07.G01',T+'N1800.08S07.G01.R01.png?v=1795661241&width=1200','Caixa de 37 mm em aço e ouro. Referência antiga N1800CG83A/G18G')
+add('Adventure Sport 37mm DLC Gold','N1800.08B02.B01',X+'5879608947.jpg?v=1784854440&width=1200','Caixa de 37 mm com DLC e detalhes dourados. Referência antiga NB1800BG81A/B183')
+add('Adventure Sport 37mm Purple Gradient Diamond Bezel','N1800.08S11.P01',T+'N1800.08S11.P01.S01.png?v=1795592203&width=1200','Caixa de 37 mm em aço com luneta de diamantes; esgotado')
+add('Adventure Sport 37mm Purple','N1800.08S02.P01',T+'N1800.08S02.P01.S01.png?v=1795592390&width=1200','Caixa de 37 mm, luneta de alumínio roxa, calibre NN08; 2022 (Dia Internacional da Mulher)')
+add('Adventure Sport 37mm Mother-of-Pearl Diamond Bezel','N1800.08S10.W01',T+'N1800.08S10.W01.R02.png?v=1795592435&width=1200','Caixa de 37 mm em aço, mostrador de madrepérola, luneta de diamantes')
+add('Adventure Sport 37mm (S14)','N1800.08S14.W01',B+'1437-592-9_FP.png','Caixa de 37 mm em aço')
+add('Adventure Sport 37mm Pink','N1800.08S06.W01',ALL,'Caixa de 37 mm. Visto só na lista da loja oficial (link da página); nome "Pink" da Cortina Watch')
+add('Adventure NEVEREST Glacier 40mm','N1001.21S07.W01',ALL,'Calibre de manufatura NN20/1. Visto só na lista da loja oficial (link da página)')
+add('Adventure NEVEREST Glacier 40mm (GL101)','NN1001SC3CA/GL101',T+'NORQAIN-Adventure-NEVEREST-Glacier-40mm-Stainless-Steel-Bracelet-NN1001SC3CAGL101150SS_e6be2e6e-5756-4821-b0c2-8b30c055a0a9.png?v=1754874324&width=1200','Caixa de 40 mm em aço, calibre NN20/1 (COSC, 70 h), 200 m; 2021')
+add('Adventure NEVEREST Glacier 40mm Black & Gold','NN1001SC1CA/BG103',T+'NORQAIN-Adventure-Neverest-40mm-Glacier-Black-and-Gold-Dial-Steel-Bracelet-NN1001SC1CABG103150SS_a15033c9-61d8-4b65-bfae-a2e224c4be5a.png?v=1754874162&width=1200','Caixa de 40 mm em aço, calibre NN20/1')
+add('Adventure NEVEREST Glacier 40mm Ice Blue – edição limitada','NN1001SC2CA/IAGL109',LE,'Calibre de manufatura. Visto só na lista oficial de edições limitadas (link da página)')
+add('Adventure NEVEREST 40mm Green','NN1001SC1CA/EB101',B+'1359-650-6_FP.png','Caixa de 40 mm em aço, luneta de aço com anel de cerâmica preta, calibre NN20/1 (COSC), 200 m; 2021')
+add('Adventure NEVEREST 40mm Steel & Gold – edição limitada de 100 peças','NN1001SGC1CA/GB103','https://www.ethoswatches.com/product-norqain-adventure-nn1001sgc1ca-gb103-15br-18s.html','Caixa de 40 mm em aço com luneta de ouro vermelho 18k 5N e cerâmica, calibre NN20/1; 2021; "One of 100" no fundo (blog oficial). Foto não obtida: link da página da Ethos')
+add('Adventure NEVEREST Night Sight 40mm DLC','N1001.21B01.C01',B+'1359-907-2_FP.jpg','Caixa de 40 mm em aço com DLC, mostrador todo luminoso, calibre NN20/1 (Kenissi, COSC, 70 h), 200 m; 2021. Referência antiga NNB1001BBWA/IL107')
+add('Adventure NEVEREST GMT 41mm Blue','NN1100SC1CG/BA111',T+'NN1100SC1CGBA111_NEVEREST_GMT_Blue_Steel_Website_2160x2700_6c10e163-cc7d-42d5-8a84-aa761d3a93fc.jpg?v=1754874115&width=1200','GMT, caixa de 41 mm em aço, calibre NN20/2 (COSC, 70 h); 2021')
+add('Adventure NEVEREST GMT 41mm (S01.B02)','N1100.22S01.B02',B+'1450-521-0_FP.png','GMT, caixa de 41 mm em aço')
+add('NEVEREST GMT Glacier 41mm Grey & Gold','N1100.22S02.G01',P+'neverest-gmt-glacier-41mm-grey-gold','GMT de 41 mm em aço. Referência antiga NN1100SC3CG/G113. Foto não obtida: link da página oficial do produto')
+add('NEVEREST GMT Glacier 41mm DLC','N1100.22B02.B01',T+'NNB1100BC1CGBGL113_NEVEREST_GMT_Anthracite_Glacier_BlackRubber_Website_2160x2700_aa5c3acf-8159-4c58-a885-e21d8c7d6395.jpg?v=1754874200&width=1200','GMT de 41 mm com DLC. Referência antiga NNB1100BC1CG/BGL113')
+with open('/home/claude/trabalho/dados_norqain.txt','w') as f:
+    for n,c,i,e in L:
+        assert '|' not in n+c+i+e
+        f.write(f'{n}|{c}|{i}|{e}\n')
+import collections
+print(len(L)); print([k for k,v in collections.Counter(c for _,c,_,_ in L if c).items() if v>1])
+print([k for k,v in collections.Counter(n for n,c,_,_ in L).items() if v>1])
