@@ -1,0 +1,5 @@
+# NORD Zeitmaschine (linha 1484) — falta G,H,K
+Fundador Daniel Nebel (Büsserach?), one-man show. D da planilha cita "David Zanetta" e J "Fat Boy, Trilobit" — não confirmados (provável erro). Site oficial desconhecido.
+Modelos: Mecatron (c.2000, ETA autoquartz), U71 (ETA 2824-2), Radial (ETA 2836), CR-S Beta (Valjoux 7750), Variocurve (2011, 4 versões), Quickindicator (2013; V4 DLC preto 2015), Freesdial V1/V2 (2016, 97 pç cada, CHF 23.700, 44,3mm), Crossnroll (2018).
+Fontes: watchprosite overview (7), monochrome 2013 (0 novos), masterhorologer freesdial (V1/V2). Falharam: masterhorologer index, crossnroll.
+Lote2: site oficial nord-zeitmaschine.ch (monochrome/quill). Daniel Nebel morreu 20/09/2020; oficina no norte da Suíça. Versões: Variocurve V1-V4 (V4 rodio branco/azul 2013; cores black-gold, pink-gold, yellow-gold, blue), 97 pç, 43,6mm, N2; Quickindicator V1 (rodio/black gold azul), V2 (black gold/rodio), V3 (black gold/ouro amarelo), V4 DLC (2015, CHF 13.800), 97 pç 44,3mm N3; Freesdial V1/V2. 14 fontes.
