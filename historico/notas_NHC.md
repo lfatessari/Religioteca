@@ -6,3 +6,9 @@
 - falta: C, H, K.
 - Seções feitas: 1, 2 (bloqueado), 3 (parcial), 8, 9 parcial. Falta: 5 agregadores (WatchBase, EveryWatch), 6 Chrono24, 7 mais lojas, 10 buracos (Calasys, imagens de Mobile/Transvolt/2+/Horus...), H/K/C.
 - C: Lausanne (WatchProSite 2008, ateliê a 2 min da estação); AHCI dá Morges; Oracle/Watchonista citam Morges como oficina própria (histórico). Decidir só com fonte atual.
+- 1ª passada encerrada: 46 fontes abertas (+ site oficial recusado), 3 últimas sem novidade. Vermelha: coleção Spatiales/Personnelles com peças únicas por letra/símbolo não listáveis; dezenas de lotes de leilão sem nome.
+- 2ª passada (tarefa própria): Artcurial (Mobil/Power/Daily/Mona Lisa/Night&Day vers 2000), Christie's lotes, Antiquorum (Balladin No.4, Esprit ouro, Beauty Fuel, Central Power), Personnelles letras, Two Hands, Commedia, Calasutra, Vincent.
+- C: Morges (ficha AHCI, endereço Les Résidences de la Côte 50, 1110 Morges; Watchonista cita oficina própria em Morges). Lausanne era 2005-2008.
+- K: logo AHCI https://www.ahci.ch/wp-content/uploads/2022/03/Vincent-Calabrese_logo-uai-258x129.jpg
+- H: @calabrese.vincent só WatchPro 2017 (conta pessoal); busca site:instagram não confirmou → não preencher.
+- Escopo: "Mystery" Jean Marcel, Hebdomas Baladin, Blancpain, Corum, L'Epée, MAD = outras marcas.
