@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1513,
-  "ultima_versao": 1120,
+  "proxima_linha_marcas": 1516,
+  "ultima_versao": 1121,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21663,6 +21663,23 @@
       },
       "so_dados": 0,
       "obs": "Octanis (1514) e OCTO (1515) ficam para a próxima execução (Ochs und Junior tratada como grande). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1121,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Octopuskraken Watch"
+      ],
+      "relogios": 21,
+      "fontes": 28,
+      "vermelho": false,
+      "site_bloqueado": "parcial",
+      "adiadas": [
+        "Octanis",
+        "OCTO"
+      ],
+      "lote": "historico/passada_unica/lote_1121.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21771,32 +21788,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T21:43:10Z",
-  "ultimo_sinal": "2026-12-05T21:49:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Octanis",
-      "OCTO",
-      "Octopuskraken Watch"
-    ],
-    "linha_marcas": 1514,
-    "grande": false,
-    "relogios": "historico/parcial_Octopuskraken_Watch_relogios.txt",
-    "fontes": "historico/parcial_Octopuskraken_Watch_fontes.txt",
-    "notas": "historico/notas_Octopuskraken_Watch.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
