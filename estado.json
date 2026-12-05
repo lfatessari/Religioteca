@@ -21682,5 +21682,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T18:43:12Z",
-  "ultimo_sinal": "2026-12-05T18:43:12Z"
+  "ultimo_sinal": "2026-12-05T18:44:31Z",
+  "em_andamento": {
+    "marcas": [
+      "Oceanica Watch Co.",
+      "OceanX"
+    ],
+    "linha_marcas": 1511,
+    "grande": false,
+    "relogios": "historico/parcial_Oceanica_relogios.txt",
+    "fontes": "historico/parcial_Oceanica_fontes.txt",
+    "notas": "historico/notas_Oceanica.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Pendências Agavus (itens 82–85) sendo gravadas como v1117; Firecrawl sem créditos; site oficial direto recusado (PROVENANCE_REQUIRED)"
+  }
 }
