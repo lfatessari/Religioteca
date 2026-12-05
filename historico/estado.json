@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1516,
-  "ultima_versao": 1121,
+  "proxima_linha_marcas": 1517,
+  "ultima_versao": 1122,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21680,6 +21680,36 @@
         "OCTO"
       ],
       "lote": "historico/passada_unica/lote_1121.json"
+    },
+    {
+      "versao": 1122,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "ODM": {
+          "linha": 1517,
+          "relogios": 135,
+          "fontes": 89,
+          "grande": true,
+          "vermelho": true,
+          "passadas": {
+            "1": [
+              75,
+              134
+            ],
+            "2": [
+              14,
+              2
+            ]
+          },
+          "lacunas": "K não achado (só M)",
+          "correcoes": "I (parágrafo com fatos confirmados) e J (linhas reais)",
+          "site_bloqueado": "odmdesign.com"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Offbeat Watches e Officina del Tempo ficam para a próxima execução (ODM grande, sozinha). Firecrawl sem créditos.",
+      "lote": "historico/passada_unica/lote_1122.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
