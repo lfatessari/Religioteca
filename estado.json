@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1482,
-  "ultima_versao": 1098,
+  "proxima_linha_marcas": 1483,
+  "ultima_versao": 1099,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21147,6 +21147,26 @@
         "3": 15
       },
       "obs": "Nordgreen e NORD Zeitmaschine ficam para a próxima (NOMOS grande, sozinha). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1099,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Nordgreen"
+      ],
+      "linha_marcas": 1483,
+      "relogios": 367,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 119,
+      "passadas": {
+        "1": 87,
+        "2": 21,
+        "3": 11
+      },
+      "so_dados": [],
+      "obs": "Pendências da Aevum (79–81) já estavam aplicadas (v1083). Nordgreen grande, sozinha; NORD Zeitmaschine e Nordic Marine Instruments ficam para a próxima. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch; nordgreen.com direto deu PROVENANCE_REQUIRED, mas as páginas internas vindas de busca abriram."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21255,35 +21275,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T00:43:07Z",
-  "ultimo_sinal": "2026-12-05T01:22:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Nordgreen"
-    ],
-    "linha_marcas": 1483,
-    "grande": true,
-    "relogios": "historico/parcial_Nordgreen_relogios.txt",
-    "fontes": "historico/parcial_Nordgreen_fontes.txt",
-    "notas": "historico/notas_Nordgreen.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 3,
-    "obs": "Nordgreen grande (loja com 16+ páginas em collections/all) -> sozinha; NORD Zeitmaschine e Nordic Marine Instruments ficam para a próxima. Firecrawl sem créditos; WebFetch só via ajudante web-fetch; nordgreen.com direto deu PROVENANCE_REQUIRED. Pesquisa concluída (119 fontes, 367 relógios); gravando v1099."
-  }
+  "adiadas_obs": {}
 }
