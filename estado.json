@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1481,
-  "ultima_versao": 1097,
+  "proxima_linha_marcas": 1482,
+  "ultima_versao": 1098,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21128,6 +21128,25 @@
       },
       "vermelho": false,
       "obs": "Nohmad pela exceção só site oficial; Nomadic J corrigida; Firecrawl sem créditos; NOMOS (grande) fica para a próxima"
+    },
+    {
+      "versao": 1098,
+      "data": "2026-12-04",
+      "tipo": "passada_unica",
+      "marcas": [
+        "NOMOS"
+      ],
+      "linha_marcas": 1482,
+      "relogios": 616,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 93,
+      "passadas": {
+        "1": 59,
+        "2": 19,
+        "3": 15
+      },
+      "obs": "Nordgreen e NORD Zeitmaschine ficam para a próxima (NOMOS grande, sozinha). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21236,34 +21255,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-04T23:43:15Z",
-  "ultimo_sinal": "2026-12-05T00:01:53Z",
-  "em_andamento": {
-    "marcas": [
-      "NOMOS"
-    ],
-    "linha_marcas": 1482,
-    "grande": true,
-    "relogios": "historico/parcial_NOMOS_relogios.txt",
-    "fontes": "historico/parcial_NOMOS_fontes.txt",
-    "notas": "historico/notas_NOMOS.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada",
-      "gravando"
-    ],
-    "passada": 3,
-    "obs": "Lote: NOMOS (grande, sozinha); Nordgreen e NORD Zeitmaschine ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
