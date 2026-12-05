@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1497,
-  "ultima_versao": 1108,
+  "proxima_linha_marcas": 1501,
+  "ultima_versao": 1109,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21383,6 +21383,49 @@
       },
       "lacunas": "C não achado",
       "obs": "Nuun Official posta em APELIDOS/ADIADAS (mesma marca da Nuncier)"
+    },
+    {
+      "versao": 1109,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Nuncier": {
+          "linha": 1498,
+          "relogios": 48,
+          "fontes": 50,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              40,
+              49
+            ],
+            "2": [
+              10,
+              2
+            ]
+          },
+          "site_bloqueado": true
+        },
+        "O.G (Oliver Gallaugher)": {
+          "linha": 1500,
+          "relogios": 2,
+          "fontes": 16,
+          "vermelho": false,
+          "site_bloqueado": true,
+          "lacunas": "BCDEFGIJ"
+        },
+        "Oak & Oscar": {
+          "linha": 1501,
+          "relogios": 33,
+          "fontes": 63,
+          "vermelho": false,
+          "site_bloqueado": true,
+          "lacunas": "K"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Firecrawl sem créditos; sites oficiais deram PROVENANCE_REQUIRED pelo ajudante web-fetch; páginas abertas pelo ajudante web-fetch. Pendências Aevum (itens 79–81) já estavam aplicadas desde a v1083."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
