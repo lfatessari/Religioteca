@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1509,
-  "ultima_versao": 1115,
+  "proxima_linha_marcas": 1510,
+  "ultima_versao": 1116,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21549,6 +21549,29 @@
       },
       "so_dados": 0,
       "obs": "Oceaneva (1510) parece grande: fica sozinha na próxima. Firecrawl sem créditos; site oficial recusado pelo web-fetch (PROVENANCE_REQUIRED) nas duas marcas. Pendências da Aevum já aplicadas na v1083."
+    },
+    {
+      "versao": 1116,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Oceaneva": {
+          "linha": 1510,
+          "relogios": 183,
+          "fontes": 112,
+          "grande": true,
+          "vermelho": true,
+          "passadas": {
+            "1": 83,
+            "2": 17,
+            "3": 12
+          },
+          "lacunas": "C preenchido (Lynchburg, Virgínia)",
+          "correcoes": "H @oceaneva -> @oceanevawatches"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Oceaneva grande (sozinha). Oceanica Watch Co. e OceanX ficam para a próxima. Firecrawl sem créditos; site oficial recusado na leitura direta (PROVENANCE_REQUIRED), páginas internas abertas por links de busca. Pendências da Aevum já estavam aplicadas (v1083); ferramenta de Projetos indisponível."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21657,34 +21680,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-05T17:43:10Z",
-  "ultimo_sinal": "2026-12-05T18:10:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Oceaneva"
-    ],
-    "linha_marcas": 1510,
-    "grande": true,
-    "relogios": "historico/parcial_Oceaneva_relogios.txt",
-    "fontes": "historico/parcial_Oceaneva_fontes.txt",
-    "notas": "historico/notas_Oceaneva.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2"
-    ],
-    "passada": 3,
-    "obs": "Oceaneva tratada como grande (sozinha); Oceanica e OceanX ficam para a próxima. Firecrawl sem créditos; sites oficiais recusados (PROVENANCE_REQUIRED) pelo web-fetch. Pesquisa encerrada (112 fontes, 183 relógios); gravação v1116 em andamento."
-  }
+  "adiadas_obs": {}
 }
