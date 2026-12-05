@@ -21740,7 +21740,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-05T20:43:15Z",
-  "ultimo_sinal": "2026-12-05T20:47:43Z",
+  "ultimo_sinal": "2026-12-05T20:52:10Z",
   "em_andamento": {
     "marcas": [
       "Ochs und Junior"
@@ -21753,7 +21753,10 @@
     "secoes_feitas": [
       "1",
       "2",
-      "9-parcial"
+      "3",
+      "7",
+      "8",
+      "9"
     ],
     "passada": 1,
     "obs": "Passada única: Octanis e OCTO ficam para a próxima (Ochs und Junior tratada como grande: configurador/sob encomenda)."
