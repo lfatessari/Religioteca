@@ -29,3 +29,21 @@ Mark 85|FQ 8|(só título no carousell)|43 mm, automático, carbono NTPT
 Q8: FQ 25 99 Forged Carbon https://www.q8-horology.com/cdn/shop/files/FQ25_4.webp?v=1791723185 ; FQ 54 Vegas .../FQ54_4_-2.webp?v=1791723157 ; FQ 52 Macau .../FQ52_4.webp?v=1791723130 ; FQ 51 Fox .../FQ51_4.webp?v=1791723116 ; FQ 21 Ice Cream Black .../FQ21IceCream-Black_1.webp?v=1791723296 ; FQ 20 Ice Cream White .../FQ20IceCream-White_1.webp?v=1791723282 ; FQ 19 Ice Cream Pink .../FQ19IceCream-Pink_1.webp?v=1791723268 ; FQ 18 Diamante Titanium Pink/Black/White .../FQ18DiamanteTitanium-{Pink,Black,White}_1.webp ; FQ 16 Diamante Carbon White .../FQ16DiamanteCarbon-White_1.webp?v=1791723212 (prefixo https://www.q8-horology.com/cdn/shop/files/)
 ## Falta
 Q8 páginas 2–3 e coleções 28g-super-lightweight, ofteq-26g, men-collection, ofteq-ladies-collection (links não vieram de busca: usar Firecrawl); ofteq.co pelo Firecrawl; watchtemptation label OFTEQ (15 posts); hobijam FQ 28-1/28-2/28-7; YouTube msjn1iXKCWI.
+
+## Execução v1126 (06/12/2026, 01:45 UTC em diante)
+Firecrawl sem créditos de novo. Pistas: marca parece INDONÉSIA (lojas OFTEQ WATCH MDN na Tokopedia = Medan; revendas em Jacarta/Surabaya; "Indonesia Edition").
+Fontes novas abertas:
+- shop.officialtimewatch.com/products/ofteq-fq-28-7 (0; foto 28-7 melhor: https://shop.officialtimewatch.com/cdn/shop/files/04cb663fdc84d2e06fee668869df0778.png?v=1785452550&width=1024)
+- watchtemptation 2025/05 FQ 8 Black Gold Mark 85 (1: FQ 8, ed. 100, 43x50, Miyota auto, carbono, 50 m)
+- theluxeculture.com/brand/ofteq (0), ofteq.co/collections-ladies (0, meta), thewatchscanner FQ 28-3 (0, cai na lista geral)
+- tokopedia.com/find/ofteq (FQ 1 Hades, FQ 16, FQ 2 Blue Gundam, FQ 7 Panda, FQ8)
+- tokopedia.com/find/ofteq-tourbillon (FQ 1 Red Hades, FQ 11 Orange Lava; Hades ed. 100)
+- hobijam FQ 28-2 Green (foto 2026/11/IMG-20261124-WA0043.jpg), hobijam FQ 28-5 Red (foto 2025/06/IMG-20250615-WA0041.jpg)
+- Falharam: pgjwatches FQ 1 Hades, tokopedia produto Indonesia Edition, radatime 3025, YouTube uThTb1O2FBE
+- watchtemptation 2025/05 FQ 7 Panda (FQ 7 ed. 100, Miyota auto, carbono 43x49, safira, 50 m; foto blogger ...1000415329.jpg)
+- q8-horology.com/collections/men-collection (8: FQ 11 LAVA, FQ 9 NAVY SEAL, FQ RED INDONESIA EDITION, FQ 1 HADES, FQ 7 PANDA, FQ 2 GUNDAM, FQ 4 YODA, FQ 5 HELIOS; fotos cdn/shop/files/FQ11OrangeTourbillonLava_4.webp, FQ9BlueBlackNavySeal_4.webp, RedIndonesiaEdition_4.webp, FQ1RedTourbillonHades_4.webp, FQ7BlackWhitePanda_4.webp, FQ-2.webp, FQ4Yoda_4.webp, FQ5YellowHelios_4.webp)
+- tokopedia.com/ofteq-1 (loja; FQ 16, FQ 19; Jakarta Barat) (0 novos)
+- tokopedia.com/find/jam-ofteq (0 novos)
+- biggo.id/s/ofteq watch (1 novo: FQ 17 Diamante Carbon Black; FQ 18 Titanium Black)
+- Falhou: YouTube H-ilmhCcm3o
+TikTok oficial @ofteq.co (Helios Series, #OWNEDTOBESEEN).
