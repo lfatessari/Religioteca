@@ -22434,7 +22434,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T21:42:34Z",
-  "ultimo_sinal": "2026-12-06T21:54:10Z",
+  "ultimo_sinal": "2026-12-06T22:00:46Z",
   "em_andamento": {
     "marcas": [
       "Out Of Order"
@@ -22447,9 +22447,12 @@
     "secoes_feitas": [
       "1",
       "2",
+      "2c",
       "3",
       "5",
-      "9 parcial"
+      "6",
+      "7",
+      "9"
     ],
     "passada": 1,
     "obs": "Pendências: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos. Out Of Order dimensionada como GRANDE (site oficial com dezenas de produtos, casanova com 2+ páginas): sozinha; OVD e Ovsky ficam para a próxima (dados já vistos: OVD 39 no watches.com; Ovsky só Dark Stargazer no site oficial)."
