@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1525,
-  "ultima_versao": 1127,
+  "ultima_versao": 1128,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21796,6 +21796,15 @@
         "Okepo"
       ],
       "lote": "historico/passada_unica/lote_1127.json"
+    },
+    {
+      "versao": 1128,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "ÁIGI"
+      ],
+      "obs": "Itens 89-92 das pendências dos posts: C Trondheim, D e I do post, M; 5 relógios Arctic Lineage 36 na aba Relógios"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21906,7 +21915,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T03:43:03Z",
-  "ultimo_sinal": "2026-12-06T03:55:12Z",
+  "ultimo_sinal": "2026-12-06T04:00:50Z",
   "em_andamento": {
     "marcas": [
       "Olio",
