@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1549,
-  "ultima_versao": 1146,
+  "proxima_linha_marcas": 1552,
+  "ultima_versao": 1147,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22225,6 +22225,32 @@
         "Airain"
       ],
       "obs": "Pendências 102–105 do post da Airain (E 5, F 20571, D, I, foto do Type 20 70 Ans). Item 101 (fotos da Aion Watch): aionwatch.com de novo recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; nada mudou."
+    },
+    {
+      "versao": 1147,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Orloff",
+        "Orologi Calamai",
+        "Orphic"
+      ],
+      "linhas_marcas": "1550-1552",
+      "relogios": {
+        "Orologi Calamai": 14
+      },
+      "fontes": {
+        "Orologi Calamai": 15
+      },
+      "vermelho": false,
+      "site_bloqueado": {
+        "Orologi Calamai": true
+      },
+      "adiadas": [
+        "Orloff",
+        "Orphic"
+      ],
+      "dados": "K da Orologi Calamai; M nas três"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22333,24 +22359,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T18:42:07Z",
-  "ultimo_sinal": "2026-12-06T18:52:06Z",
-  "em_andamento": {
-    "marcas": [
-      "Orloff",
-      "Orologi Calamai",
-      "Orphic"
-    ],
-    "linha_marcas": 1550,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída: Calamai 14 relógios; Orloff e Orphic adiadas"
-    ],
-    "passada": 1,
-    "obs": "pendências do post (Airain) em gravação como v1146; lote da passada será v1147"
-  }
+  "adiadas_obs": {}
 }
