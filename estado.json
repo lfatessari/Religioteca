@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1528,
-  "ultima_versao": 1129,
+  "proxima_linha_marcas": 1529,
+  "ultima_versao": 1130,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21827,6 +21827,23 @@
       },
       "vermelho": false,
       "lote": "historico/passada_unica/lote_1129.json"
+    },
+    {
+      "versao": 1130,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ollech & Wajs"
+      ],
+      "relogios": {
+        "Ollech & Wajs": 50
+      },
+      "fontes": {
+        "Ollech & Wajs": 113
+      },
+      "vermelho": false,
+      "grande": true,
+      "obs": "G corrigido owatches.com -> ow-watch.com; Olto-8 e Omega ficam para as próximas (Omega grande)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21935,32 +21952,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T04:41:28Z",
-  "ultimo_sinal": "2026-12-06T04:54:14Z",
-  "em_andamento": {
-    "marcas": [
-      "Ollech & Wajs"
-    ],
-    "linha_marcas": 1529,
-    "grande": true,
-    "relogios": "historico/parcial_ow_relogios.txt",
-    "fontes": "historico/parcial_ow_fontes.txt",
-    "notas": "historico/notas_ow.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
