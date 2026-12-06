@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1541,
-  "ultima_versao": 1138,
+  "proxima_linha_marcas": 1542,
+  "ultima_versao": 1139,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22031,6 +22031,25 @@
         "Orbita": "só M"
       },
       "obs": "Orfina (linha 1542) tratada como grande: fica sozinha na próxima execução"
+    },
+    {
+      "versao": 1139,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orfina": {
+          "linha_marcas": 1542,
+          "relogios": 37,
+          "linhas_relogios": "160295-160331",
+          "fontes": 72,
+          "vermelho": false,
+          "grande": true
+        }
+      },
+      "dados": {
+        "Orfina": "C"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; orfina.ch PROVENANCE_REQUIRED; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; próxima: Orient (grande, sozinha)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22139,28 +22158,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T12:40:51Z",
-  "ultimo_sinal": "2026-12-06T12:51:35Z",
-  "em_andamento": {
-    "marcas": [
-      "Orfina"
-    ],
-    "linha_marcas": 1542,
-    "grande": true,
-    "relogios": "historico/parcial_Orfina_relogios.txt",
-    "fontes": "historico/parcial_Orfina_fontes.txt",
-    "notas": "historico/notas_Orfina.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
