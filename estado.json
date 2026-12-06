@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1553,
-  "ultima_versao": 1149,
+  "proxima_linha_marcas": 1556,
+  "ultima_versao": 1150,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22300,6 +22300,30 @@
       "dados": "B C D E F G H I J K da Oslo Watches (I com 'a confirmar' no ano de lançamento)",
       "obs": "Oslo Watches = Oslo do Grupo Orient (Brasil, Manaus), site oslorelogios.com.br. Otsuka Lotec e Otumm ficam para a próxima execução (marca grande sozinha).",
       "lote": "historico/passada_unica/lote_1149.json"
+    },
+    {
+      "versao": 1150,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Otsuka Lotec": {
+          "relogios": 9,
+          "fontes": 34,
+          "vermelho": false
+        },
+        "Outline": {
+          "relogios": 45,
+          "fontes": 19,
+          "vermelho": false,
+          "site_bloqueado": true
+        }
+      },
+      "adiadas": [
+        "Otumm"
+      ],
+      "lote": "historico/passada_unica/lote_1150.json",
+      "correcoes": "Otsuka Lotec D e I (Jun Otsuka -> Jiro Katayama)",
+      "pendencias_posts": "Airain e Aision já aplicadas (v1146/v1148); Aion Watch item 101: site recusou de novo, nada mudou"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22408,34 +22432,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T20:42:33Z",
-  "ultimo_sinal": "2026-12-06T20:56:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Otsuka Lotec",
-      "Otumm",
-      "Outline"
-    ],
-    "linha_marcas": 1554,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pendências dos posts: Airain e Aision já aplicadas (v1146, v1148); Aion Watch: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
