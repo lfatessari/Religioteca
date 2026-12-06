@@ -21906,7 +21906,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T03:43:03Z",
-  "ultimo_sinal": "2026-12-06T03:45:40Z",
+  "ultimo_sinal": "2026-12-06T03:55:12Z",
   "em_andamento": {
     "marcas": [
       "Olio",
@@ -21918,7 +21918,17 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b"
+    ],
     "passada": 1,
     "obs": "pendências ÁIGI (itens 89-92) em gravação como v1128"
   }
