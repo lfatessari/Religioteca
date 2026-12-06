@@ -22370,21 +22370,29 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T19:42:11Z",
-  "ultimo_sinal": "2026-12-06T19:50:04Z",
+  "ultimo_sinal": "2026-12-06T20:03:32Z",
   "em_andamento": {
     "marcas": [
       "Oslo Watches"
     ],
     "linha_marcas": 1553,
     "grande": true,
-    "relogios": "historico/parcial_Oslo_Watches_dados.py",
-    "fontes": "historico/parcial_Oslo_Watches_dados.py",
-    "notas": "historico/parcial_Oslo_Watches_dados.py",
+    "relogios": "historico/dados_Oslo_Watches.txt",
+    "fontes": "historico/marca_Oslo_Watches.json",
+    "notas": "historico/lote_1149.json",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "2ª passada",
+      "3ª passada"
     ],
-    "passada": 1,
+    "passada": 3,
     "obs": "Oslo Watches = marca Oslo do Grupo Orient (Brasil), site oslowatches.com (Revista Pulso 18/09/2017). Grande (Timeland 105 produtos): só ela nesta bateria; Otsuka Lotec e Otumm ficam para a próxima."
   }
 }
