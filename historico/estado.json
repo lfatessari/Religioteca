@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1530,
-  "ultima_versao": 1131,
+  "proxima_linha_marcas": 1536,
+  "ultima_versao": 1136,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21862,6 +21862,113 @@
       "site_bloqueado": true,
       "lote": "historico/passada_unica/lote_1131.json",
       "obs": "C=Hong Kong; J corrigido; olto8.com bloqueado; Firecrawl sem créditos; Omega (grande) é a próxima"
+    },
+    {
+      "versao": 1132,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Omega"
+      ],
+      "relogios": {
+        "Omega": 571
+      },
+      "fontes": {
+        "Omega": 100
+      },
+      "passadas": {
+        "1": 74,
+        "2": 15,
+        "3": 11
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "linhas_relogios": "159540-160110",
+      "lote": "historico/passada_unica/lote_1132.json",
+      "obs": "K (logo) preenchido; pendências ÁIGI 89-92 já estavam aplicadas na v1128; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1133,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Omnis"
+      ],
+      "relogios": {
+        "Omnis": 25
+      },
+      "fontes": {
+        "Omnis": 21
+      },
+      "vermelho": false,
+      "site_bloqueado": true,
+      "lote": "historico/passada_unica/lote_1133.json",
+      "obs": "omnis-watches.com PROVENANCE_REQUIRED; Firecrawl sem créditos; H e K não achados; Omologato tratada como grande (próxima execução, sozinha); Ondrej Berkus depois"
+    },
+    {
+      "versao": 1134,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Omologato"
+      ],
+      "relogios": {
+        "Omologato": 64
+      },
+      "fontes": {
+        "Omologato": 113
+      },
+      "passadas": {
+        "1": 101,
+        "2": 12
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "linhas_relogios": "160136-160199",
+      "lote": "historico/passada_unica/lote_1134.json",
+      "obs": "omologatowatches.com bloqueado (só lemanscentenaire abriu); K = logo do Trustpilot; H não achado; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; Ondrej Berkus e OnePlus são as próximas"
+    },
+    {
+      "versao": 1135,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "AIM Watches"
+      ],
+      "obs": "itens 93-97 das pendências dos posts: E/F, D, I, J da aba Marcas; aba Relógios: BETA novo, LEGENDS MKIIa renomeado, fichas LEGENDS/ALPHA"
+    },
+    {
+      "versao": 1136,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "OnePlus": {
+          "relogios": 12,
+          "fontes": 23,
+          "vermelho": false
+        },
+        "Ontic Watches": {
+          "relogios": 9,
+          "fontes": 19,
+          "vermelho": false,
+          "catalogo_fechado": true
+        }
+      },
+      "adiadas": [
+        "Ondrej Berkus"
+      ],
+      "lacunas": {
+        "OnePlus": [
+          "K"
+        ],
+        "Ontic Watches": [
+          "H",
+          "K"
+        ],
+        "Ondrej Berkus": []
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1533,
-  "ultima_versao": 1135,
+  "proxima_linha_marcas": 1536,
+  "ultima_versao": 1136,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21938,6 +21938,37 @@
         "AIM Watches"
       ],
       "obs": "itens 93-97 das pendências dos posts: E/F, D, I, J da aba Marcas; aba Relógios: BETA novo, LEGENDS MKIIa renomeado, fichas LEGENDS/ALPHA"
+    },
+    {
+      "versao": 1136,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "OnePlus": {
+          "relogios": 12,
+          "fontes": 23,
+          "vermelho": false
+        },
+        "Ontic Watches": {
+          "relogios": 9,
+          "fontes": 19,
+          "vermelho": false,
+          "catalogo_fechado": true
+        }
+      },
+      "adiadas": [
+        "Ondrej Berkus"
+      ],
+      "lacunas": {
+        "OnePlus": [
+          "K"
+        ],
+        "Ontic Watches": [
+          "H",
+          "K"
+        ],
+        "Ondrej Berkus": []
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22046,28 +22077,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T09:43:16Z",
-  "ultimo_sinal": "2026-12-06T10:11:49Z",
-  "em_andamento": {
-    "marcas": [
-      "Ondrej Berkus",
-      "OnePlus",
-      "Ontic Watches"
-    ],
-    "linha_marcas": 1534,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1136.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "pendências AIM Watches (itens 93-97) sendo gravadas como v1135 em /home/claude/trab"
-  }
+  "adiadas_obs": {}
 }
