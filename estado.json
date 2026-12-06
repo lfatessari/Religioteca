@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1549,
-  "ultima_versao": 1145,
+  "ultima_versao": 1146,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22216,6 +22216,15 @@
       "dados": {},
       "obs": "Oris: K (logo) não achado. Aion Watch item 101 tentado de novo, só anotado em M (site sem fotos legíveis).",
       "lote": "historico/passada_unica/lote_1145.json"
+    },
+    {
+      "versao": 1146,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "Airain"
+      ],
+      "obs": "Pendências 102–105 do post da Airain (E 5, F 20571, D, I, foto do Type 20 70 Ans). Item 101 (fotos da Aion Watch): aionwatch.com de novo recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22326,7 +22335,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T18:42:07Z",
-  "ultimo_sinal": "2026-12-06T18:48:17Z",
+  "ultimo_sinal": "2026-12-06T18:52:06Z",
   "em_andamento": {
     "marcas": [
       "Orloff",
