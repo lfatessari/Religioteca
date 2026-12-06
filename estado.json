@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1521,
-  "ultima_versao": 1125,
+  "proxima_linha_marcas": 1522,
+  "ultima_versao": 1126,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21761,6 +21761,24 @@
       ],
       "deixada_para_proxima": "OFTEQ (grande; notas em historico/notas_OFTEQ.md)",
       "site_bloqueado": "officinadeltempo.com"
+    },
+    {
+      "versao": 1126,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "OFTEQ": {
+          "linha": 1522,
+          "relogios": 32,
+          "fontes": 43,
+          "grande": true,
+          "vermelho": false,
+          "lacunas": "B, C, D, E, F, G, H, I, J (K não achado); L parcial"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Firecrawl sem créditos; ofteq.co é JavaScript. Pendências Agelocer já estavam aplicadas (v1123). Oisa 1937 e Okepo ficam para a próxima.",
+      "lote": "historico/passada_unica/lote_1126.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21869,30 +21887,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T01:43:08Z",
-  "ultimo_sinal": "2026-12-06T01:50:42Z",
-  "em_andamento": {
-    "marcas": [
-      "OFTEQ"
-    ],
-    "linha_marcas": 1522,
-    "grande": true,
-    "relogios": "historico/parcial_OFTEQ_relogios.txt",
-    "fontes": "historico/parcial_OFTEQ_fontes.txt",
-    "notas": "historico/notas_OFTEQ.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

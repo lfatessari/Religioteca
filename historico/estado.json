@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1517,
-  "ultima_versao": 1122,
+  "proxima_linha_marcas": 1522,
+  "ultima_versao": 1126,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21710,6 +21710,75 @@
       "so_dados": 0,
       "obs": "Offbeat Watches e Officina del Tempo ficam para a próxima execução (ODM grande, sozinha). Firecrawl sem créditos.",
       "lote": "historico/passada_unica/lote_1122.json"
+    },
+    {
+      "versao": 1123,
+      "data": "2026-12-05",
+      "tipo": "posts",
+      "marcas": [
+        "Agelocer"
+      ],
+      "itens": "86, 87, 88 (C, I, K esvaziada)",
+      "lote": "historico/posts/lote_1123.json"
+    },
+    {
+      "versao": 1124,
+      "data": "2026-12-05",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Officine Tecniche": {
+          "linha": 1520,
+          "relogios": 21,
+          "fontes": 35,
+          "grande": false,
+          "vermelho": false,
+          "correcoes": "H, I, J",
+          "lacunas": "C, G (K não achado)"
+        }
+      },
+      "adiadas": [
+        "Offbeat Watches"
+      ],
+      "so_dados": 0,
+      "obs": "Officina del Tempo fica para a próxima execução: site oficial só abre com Firecrawl (sem créditos hoje) e a linha antiga (OT1029, OT1033, OT1050…) pode ser grande. Pendências Agelocer na v1123.",
+      "lote": "historico/passada_unica/lote_1124.json"
+    },
+    {
+      "versao": 1125,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Officina del Tempo"
+      ],
+      "relogios": 17,
+      "fontes": 22,
+      "linhas_marcas": [
+        1519,
+        1521
+      ],
+      "adiadas": [
+        "Offshore Limited"
+      ],
+      "deixada_para_proxima": "OFTEQ (grande; notas em historico/notas_OFTEQ.md)",
+      "site_bloqueado": "officinadeltempo.com"
+    },
+    {
+      "versao": 1126,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "OFTEQ": {
+          "linha": 1522,
+          "relogios": 32,
+          "fontes": 43,
+          "grande": true,
+          "vermelho": false,
+          "lacunas": "B, C, D, E, F, G, H, I, J (K não achado); L parcial"
+        }
+      },
+      "so_dados": 0,
+      "obs": "Firecrawl sem créditos; ofteq.co é JavaScript. Pendências Agelocer já estavam aplicadas (v1123). Oisa 1937 e Okepo ficam para a próxima.",
+      "lote": "historico/passada_unica/lote_1126.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
