@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1552,
-  "ultima_versao": 1148,
+  "proxima_linha_marcas": 1553,
+  "ultima_versao": 1149,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22260,6 +22260,46 @@
         "Aision"
       ],
       "obs": "Pendências 106–107 do post da Aision (D e I substituídas, M acrescentada). Item 101 (fotos da Aion Watch): aionwatch.com de novo recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; nada mudou."
+    },
+    {
+      "versao": 1149,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Oslo Watches"
+      ],
+      "linhas_marcas": "1553",
+      "relogios": {
+        "Oslo Watches": 537
+      },
+      "linhas_relogios": "161692-162228",
+      "fontes": {
+        "Oslo Watches": 81
+      },
+      "passadas": {
+        "1": [
+          56,
+          474
+        ],
+        "2": [
+          13,
+          47
+        ],
+        "3": [
+          12,
+          44
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": {
+        "Oslo Watches": "parcial"
+      },
+      "fotos_confirmadas": 56,
+      "link_em_vez_de_foto": 481,
+      "dados": "B C D E F G H I J K da Oslo Watches (I com 'a confirmar' no ano de lançamento)",
+      "obs": "Oslo Watches = Oslo do Grupo Orient (Brasil, Manaus), site oslorelogios.com.br. Otsuka Lotec e Otumm ficam para a próxima execução (marca grande sozinha).",
+      "lote": "historico/passada_unica/lote_1149.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22368,31 +22408,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T19:42:11Z",
-  "ultimo_sinal": "2026-12-06T20:03:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Oslo Watches"
-    ],
-    "linha_marcas": 1553,
-    "grande": true,
-    "relogios": "historico/dados_Oslo_Watches.txt",
-    "fontes": "historico/marca_Oslo_Watches.json",
-    "notas": "historico/lote_1149.json",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "2ª passada",
-      "3ª passada"
-    ],
-    "passada": 3,
-    "obs": "Oslo Watches = marca Oslo do Grupo Orient (Brasil), site oslowatches.com (Revista Pulso 18/09/2017). Grande (Timeland 105 produtos): só ela nesta bateria; Otsuka Lotec e Otumm ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
