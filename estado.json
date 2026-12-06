@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1532,
-  "ultima_versao": 1133,
+  "proxima_linha_marcas": 1533,
+  "ultima_versao": 1134,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21905,6 +21905,30 @@
       "site_bloqueado": true,
       "lote": "historico/passada_unica/lote_1133.json",
       "obs": "omnis-watches.com PROVENANCE_REQUIRED; Firecrawl sem créditos; H e K não achados; Omologato tratada como grande (próxima execução, sozinha); Ondrej Berkus depois"
+    },
+    {
+      "versao": 1134,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Omologato"
+      ],
+      "relogios": {
+        "Omologato": 64
+      },
+      "fontes": {
+        "Omologato": 113
+      },
+      "passadas": {
+        "1": 101,
+        "2": 12
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "linhas_relogios": "160136-160199",
+      "lote": "historico/passada_unica/lote_1134.json",
+      "obs": "omologatowatches.com bloqueado (só lemanscentenaire abriu); K = logo do Trustpilot; H não achado; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; Ondrej Berkus e OnePlus são as próximas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22013,33 +22037,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T08:42:57Z",
-  "ultimo_sinal": "2026-12-06T08:57:00Z",
-  "em_andamento": {
-    "marcas": [
-      "Omologato"
-    ],
-    "linha_marcas": 1533,
-    "grande": true,
-    "relogios": "historico/parcial_Omologato_relogios.txt",
-    "fontes": "historico/parcial_Omologato_fontes.txt",
-    "notas": "historico/notas_Omologato.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }
