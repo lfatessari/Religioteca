@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1541,
-  "ultima_versao": 1138,
+  "proxima_linha_marcas": 1543,
+  "ultima_versao": 1140,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22031,6 +22031,58 @@
         "Orbita": "só M"
       },
       "obs": "Orfina (linha 1542) tratada como grande: fica sozinha na próxima execução"
+    },
+    {
+      "versao": 1139,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orfina": {
+          "linha_marcas": 1542,
+          "relogios": 37,
+          "linhas_relogios": "160295-160331",
+          "fontes": 72,
+          "vermelho": false,
+          "grande": true
+        }
+      },
+      "dados": {
+        "Orfina": "C"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; orfina.ch PROVENANCE_REQUIRED; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; próxima: Orient (grande, sozinha)"
+    },
+    {
+      "versao": 1140,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orient": {
+          "linha_marcas": 1543,
+          "relogios": 370,
+          "linhas_relogios": "160332-160701",
+          "fontes": 85,
+          "passadas": {
+            "1": [
+              48,
+              291
+            ],
+            "2": [
+              23,
+              54
+            ],
+            "3": [
+              14,
+              23
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "dados": {
+        "Orient": "só M (nada vazio)"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl com créditos no início (≈20 usados: products.json da Orient USA e coleções oficiais), depois esgotou; orientwatch.com PROVENANCE_REQUIRED; relógios RE- (Orient Star) da loja dos EUA guardados em historico/orient_us_watches.json para a próxima marca; Orient Star e Original Grain ficam para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

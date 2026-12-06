@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1542,
-  "ultima_versao": 1139,
+  "proxima_linha_marcas": 1543,
+  "ultima_versao": 1140,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22050,6 +22050,39 @@
         "Orfina": "C"
       },
       "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; orfina.ch PROVENANCE_REQUIRED; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; próxima: Orient (grande, sozinha)"
+    },
+    {
+      "versao": 1140,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orient": {
+          "linha_marcas": 1543,
+          "relogios": 370,
+          "linhas_relogios": "160332-160701",
+          "fontes": 85,
+          "passadas": {
+            "1": [
+              48,
+              291
+            ],
+            "2": [
+              23,
+              54
+            ],
+            "3": [
+              14,
+              23
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "dados": {
+        "Orient": "só M (nada vazio)"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl com créditos no início (≈20 usados: products.json da Orient USA e coleções oficiais), depois esgotou; orientwatch.com PROVENANCE_REQUIRED; relógios RE- (Orient Star) da loja dos EUA guardados em historico/orient_us_watches.json para a próxima marca; Orient Star e Original Grain ficam para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22158,34 +22191,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T13:43:24Z",
-  "ultimo_sinal": "2026-12-06T14:06:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Orient"
-    ],
-    "linha_marcas": 1543,
-    "grande": true,
-    "relogios": "historico/parcial_Orient_relogios.txt",
-    "fontes": "historico/parcial_Orient_fontes.txt",
-    "notas": "historico/notas_Orient.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "6",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 1,
-    "obs": "Orient grande: sozinha nesta execução; Orient Star e Original Grain ficam para a próxima; dados e marca.json prontos em historico/, falta gravar"
-  }
+  "adiadas_obs": {}
 }
