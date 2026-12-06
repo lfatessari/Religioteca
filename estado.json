@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1525,
-  "ultima_versao": 1128,
+  "proxima_linha_marcas": 1528,
+  "ultima_versao": 1129,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21805,6 +21805,28 @@
         "ÁIGI"
       ],
       "obs": "Itens 89-92 das pendências dos posts: C Trondheim, D e I do post, M; 5 relógios Arctic Lineage 36 na aba Relógios"
+    },
+    {
+      "versao": 1129,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Olio",
+        "Olivier Jonquet",
+        "Olivier Meylan"
+      ],
+      "relogios": {
+        "Olio": 4,
+        "Olivier Jonquet": 30,
+        "Olivier Meylan": 31
+      },
+      "fontes": {
+        "Olio": 24,
+        "Olivier Jonquet": 44,
+        "Olivier Meylan": 37
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1129.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21913,32 +21935,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T03:43:03Z",
-  "ultimo_sinal": "2026-12-06T04:00:50Z",
-  "em_andamento": {
-    "marcas": [
-      "Olio",
-      "Olivier Jonquet",
-      "Olivier Meylan"
-    ],
-    "linha_marcas": 1526,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pendências ÁIGI (itens 89-92) em gravação como v1128"
-  }
+  "adiadas_obs": {}
 }
