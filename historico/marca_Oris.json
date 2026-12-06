@@ -1,0 +1,1007 @@
+{
+ "marca": "Oris",
+ "usa_codigos": true,
+ "logo": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "site_bloqueado": "Parcial – oris.ch: a listagem de relógios só abre até a página 2 (Atuais, Edições limitadas e Anteriores) e várias fichas de produto não abrem na leitura automática; revisitar com navegador",
+ "observacoes": "Relógios gravados na v1145. Marca VERMELHA: o site oficial tem cerca de 207 modelos atuais e centenas de anteriores/limitados, mas a listagem só abriu até a página 2 de cada aba; o banco Majestix fala em 1.608 relógios Oris e o arquivo do Masterhorologer lista 172 lançamentos de 2016 a 2023, a maioria com a página recusada pela leitura automática. Faltam sobretudo as linhas antigas (ProDiver, Williams, Artix, TT1, BC3, Flight Timer, Chronoris, Artelier antigos, Big Crown antigos) e edições como Hangang, Hammerhead (ref. só da loja), El Hierro, GIGN, Audi Sport, Robert Kubica, Reno Air Races 55/56, Tycho Brahe, Royal Navy, Martini Racing. 131 linhas têm na coluna C o link de uma página (ficha oficial, página da família Social Club ou arquivo do Masterhorologer) em vez da foto; trocar com navegador. Conferido no site oficial (oris.ch/en/history/1904-1969): fundada em 1904 por Paul Cattin e Georges Christian em Hölstein (bate com B e C).",
+ "fontes": [
+  {
+   "url": "https://www.oris.ch/en-US/product/watch",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?page=1",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?page=2",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?mode=watches_limited",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?mode=watches_limited&page=1",
+   "passada": 1,
+   "novos": 44
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?mode=watches_archived",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch?mode=watches_archived&page=1",
+   "passada": 1,
+   "novos": 45
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/big-crown-propilot-calibre-111/01-111-7808-4164-07-6-20-19LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/big-crown-propilot-calibre-111/01-111-7808-4164-07-8-20-04LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/big-crown-propilot-calibre-111/01-111-7808-4167-07-6-20-19LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/big-crown-propilot-calibre-111/01-111-7808-4167-07-8-20-04LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-calibre-113/01-113-7806-4051-07-5-22-96FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-calibre-113/01-113-7806-4051-07-8-23-79PS",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-calibre-113/01-113-7806-4057-07-5-22-96FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-calibre-113/01-113-7806-4088-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot-x/propilot-x-calibre-115/01-115-7759-7117-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot-x/propilot-x-calibre-115/01-115-7759-7180-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/payoon-limited-edition/01-400-7763-4117-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4125-07-4-22-75FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4125-07-8-22-09PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4127-07-4-22-77FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4127-07-8-22-09PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date-calibre-400/01-400-7769-4188-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/10-years-mr-porter-limited-edition/01-400-7772-4217-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five-calibre-400/01-400-7774-4015-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot-x/propilot-x-0/01-400-7778-7115-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot-x/propilot-x-calibre-400/01-400-7778-7116-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/coulson-limited-edition/01-400-7784-8786-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five-calibre-400/01-400-7794-4784-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-0/01-400-7803-4781-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/wings-hope-limited-edition/01-401-7781-4081-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/wings-hope-limited-edition/01-401-7782-6081-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-0/01-401-7812-4081-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date-calibre-403/01-403-7776-4017-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/new-big-crown-0/01-403-7799-4067-07-6-20-09FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/new-big-crown-0/01-403-7799-4068-07-6-20-11FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/classic/classic-date/01-531-7718-4015-07-8-14-10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/classic/classic-date/01-531-7718-4071-07-8-14-10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/classic/classic-date/01-531-7718-4075-07-8-14-10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/classic/classic-date/01-531-7718-4371-07-8-14-12",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot-x/propilot-x-0/01-531-7796-4158-07-8-17-05LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-534-7804-4052-07-5-14-02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-534-7804-4052-07-8-14-02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-534-7804-4054-07-5-14-01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-534-7804-4054-07-8-14-02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/full-steel/holstein-edition-2022/01-690-7780-4085-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7730-4118-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7730-4195-07-8-24-05PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/herzog-loibner-edition/01-733-7747-3986-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-s/01-733-7762-4004-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7766-4185-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7766-4187-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/watches-switzerland-edition/01-733-7766-4734-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7770-4118-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five-date-0/01-733-7771-3114-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/new-divers/01-733-7771-4011-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/divers-sixty-five/01-733-7771-4015-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4116-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4118-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4150-07-8-22-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4157-07-4-22-37FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4157-07-8-22-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7787-4187-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4111-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4121-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4150-07-8-23-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4154-07-8-23-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4157-07-4-23-37FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4157-07-8-23-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-date/01-733-7789-4158-07-8-23-04PEB",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/new-divers/01-733-7795-4018-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/divers/new-divers/01-733-7795-4057-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7802-8766-07-4-20-30GLC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-3164-07-6-2022BRLC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4163-07-6-20-15LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4163-07-8-20-04LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4164-07-6-20-14LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4164-07-8-20-04LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4167-07-6-20-16LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-733-7805-4167-07-8-20-04LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-date/01-733-7810-4051-07-6-20-17FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-date/01-733-7810-4051-07-8-20-20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-date/01-733-7810-4054-07-6-20-18FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-date/01-733-7810-4054-07-8-20-20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/heritage/heritage/01-733-7813-4151-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/aquis/aquis-small-second-date-0/01-743-7734-4197-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-751-7760-4015-07-8-22-08P",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-751-7760-4018-07-5-22-07LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-751-7760-4018-07-8-22-08P",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-751-7760-4115-07-8-22-08",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-date/01-751-7761-4134-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-day-date/01-752-7760-4017-07-3-22-02LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-day-date/01-752-7760-4017-07-3-22-05LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-day-date/01-752-7760-4017-07-5-22-08LC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-bronze-pointer-date/01-754-7741-3161-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7779-4018-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4018-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4038-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4068-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4081-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4084-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/big-crown-pointer-date/01-754-7785-4091-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/new-big-crown-0/01-754-7798-4038-07-8-20-06",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/big-crown/new-big-crown-0/01-754-7798-4064-07-8-20-06",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-complication/01-782-7811-4051-07-6-20-17FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-complication/01-782-7811-4051-07-8-20-20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-complication/01-782-7811-4056-07-6-20-17FC",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/artelier/artelier-complication/01-782-7811-4056-07-8-20-20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-US/product/watch/propilot/propilot-altimeter/01-793-7775-8724-Set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/oris.oembed",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/sold-out-oris-watches.oembed",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/oris-blue.oembed",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/oris-aquis.oembed?page=2",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/oris/watches/?paging=8",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/oris/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://majestixcollection.com/blog/oris-aquis-buying-guide/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-36-stainless-steel-blue-diamond-rubber-01-733-7652-4195-07-4-18-34/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-36-5-stainless-steel-pink-mop-bracelet-01-733-7770-4158-07-8-18-05p/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-36-stainless-steel-mop-rubber-01-733-7652-4151-07-4-18-31/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-40-stainless-steel-silver-bracelet-01-733-7676-4141-07-8-21-10p/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-36-5-stainless-steel-black-bracelet-01-733-7731-4154-07-8-18-05p/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-43-stainless-steel-black-yellow-rubber-01-733-7653-4127-07-4-26-33eb/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-43-stainless-steel-white-bracelet-01-733-7653-4156-07-8-26-01peb/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-aquis-date-diamonds-36-stainless-steel-black-diamond-bracelet-01-733-7652-4194-07-8-18-01p/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/brand/oris/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-chronoris-limited-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-dive-control-limited-edition-a-robust-chronograph-with-bezel-locking-device/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-aquis-date-ben-bridge-limited-editions-introducing-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/introducing-the-oris-big-crown-waldenburgerbahn-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/oris-limited-editions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/oris-limited-editions/case-width-40mm.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/oris-watch-collection-new-models-features-technical-details-images-retail-price-availability/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2023/11/17/oris-sixty-five-date-cotton-candy-sepia/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2023/09/20/oris-divers-sixty-five-chronograph-new-model-2023/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2023/06/27/oris-divers-sixty-five-cotton-candy-steel/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://masterhorologer.com/2023/03/29/oris-propilot-altimeter-new-model-with-carbon-fibre-case/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2023/03/28/oris-propilot-x-kermit-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2022/08/10/oris-divers-sixty-five-cotton-candy-collection-2022/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2021/10/13/oris-big-crown-propilot-big-date-bronze/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2021/09/02/oris-aquis-date-upcycle/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2021/09/02/oris-big-crown-propilot-rega-fleet-l-e/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2022/01/12/oris-x-cervo-volante-big-crown-pointer-date/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oris.ch/en/watch/social-club-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en/orissocialclubedition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/big-crown-propilot-rega-fleet-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/125-jahre-pletzsch-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oris.ch/carysfort",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/oris/divers-65/01-733-7707-4051-osc-bcn-set",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en/history/1904-1969",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oris.ch/watch/oris-carysfort-reef-limited-edition/01-798-7754-4185-set-rs",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-NO/product/watch/aquis/carysfort-reef-gold-limited-edition/01-798-7754-6185-Set",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/clipperton-limited-edition/01-733-7730-4185-set-mb",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/staghorn-restoration-limited-edition/01-735-7734-4185-set-mb",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/williams-fw41-limited-edition",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-IE/product/watch/williams/williamsf1-team-limited-edition/01-773-7685-4184-Set-RS",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-BE/product/watch/williams/williams-chronograph/01-774-7717-4164-07-8-24-50",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-BE/product/watch/aquis/great-barrier-reef-limited-edition-ii/01-735-7673-4185-Set-MB",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/art-blakey-limited-edition",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/watch/oris-big-crown/01-754-7741-4087-set-ls",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/big-crown-1917-limited-edition",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/movember-edition-2018",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-SE/product/watch/propilot/rega-fleet-limited-edition/01-798-7773-4284-HB-ZRQ-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-TW/product/watch/propilot/rega-fleet-limited-edition/01-798-7773-4284-HB-ZRS-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-IE/product/watch/divers/oris-social-club-edition/01-733-7707-4051-OSC-TYO-Set",
+   "passada": 2,
+   "novos": 51
+  },
+  {
+   "url": "https://www.oris.ch/en-NZ/product/watch/divers/oris-social-club-edition/01-733-7707-4051-OSC-AMS-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-CH/product/watch/divers/oris-social-club-edition/01-733-7707-4051-OSC-MNL-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-HK/product/watch/divers/oris-social-club-edition/01-733-7707-4051-OSC-SEL-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/social-club-edition/01-733-7707-4051-osc-can-set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oris.ch/en-AT/product/watch/aquis/aquis-date/01-733-7770-4118-Set",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-ocean-trilogy-set-box-new-oris-blue-whale-limited-edition-price/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-oris-blue-whale-limited-edition-chronograph-and-the-ocean-trilogy-collection/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-oris-big-crown-pointer-date-d-26-286-hb-rag-limited-edition-green-dial-price",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-oris-clipperton-limited-edition-aquis-dive-watch-price",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://majestixcollection.com/watches/oris-williams-chronograph-carbon-fw41-limited-edition-01-774-7725-8794-set-rs/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/oris-great-barrier-reef-limited-edition-iii",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/oris-carysfort-reef-gold-limited-edition",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-oris-art-blakey-limited-edition/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-oris-chronoris-movember-edition/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/0-inventory/products/oris-big-crown-1917-limited-edition-as10422",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-aquis-lake-baikal-limited-edition-introducing-price/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.my-watchsite.com/oris-aquis/6580-oris-source-of-life-le.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-gmt-rega-limited-edition-specs-price",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-royal-flying-doctor-service-limited-edition-ii-price/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en-IE/product/watch/propilot/altimeter-rega-limited-edition/01-733-7705-4234-Set5-23-16GFC",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/carl-brashear-chronograph-limited-edition/01-771-7744-3185-set-ls",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.oris.ch/en/watch/carl-brashear-limited-edition/01-733-7720-3185-set-ls",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-divers-sixty-five-momotaro-jeans-review-price/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.prestigetime.com/Oris-Divers-Sixty-Five-40mm-01-733-7707-4337-Set-X-Momotaro.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2019/03/oris-divers-sixty-five-ctime.html?amp=1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/oris-big-crown-propilot-rega-fleet-limited-edition-introducing-price/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/tbt-diving-essentials-with-the-oris-star-watch/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_1960s_good-sized_oris_super_wristwatch_a11350/as170a11350",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://fratellowatches.com/tbt-oris-star-chronoris",
+   "passada": 2,
+   "novos": 1
+  }
+ ]
+}

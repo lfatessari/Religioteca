@@ -22296,7 +22296,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T17:42:12Z",
-  "ultimo_sinal": "2026-12-06T18:03:24Z",
+  "ultimo_sinal": "2026-12-06T18:07:22Z",
   "em_andamento": {
     "marcas": [
       "Oris"
@@ -22313,9 +22313,12 @@
       "3",
       "5",
       "7",
-      "9"
+      "9",
+      "10",
+      "10b",
+      "2a passada"
     ],
     "passada": 2,
-    "obs": "Item 101 Aion: site sem fotos legíveis; anotar em M no lote."
+    "obs": "Item 101 Aion: site sem fotos legíveis; anotar em M no lote. | Pesquisa feita, gravando v1145 (dados_Oris.txt e marca_Oris.json em historico/)."
   }
 }
