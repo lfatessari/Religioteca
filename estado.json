@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1533,
-  "ultima_versao": 1134,
+  "ultima_versao": 1135,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21929,6 +21929,15 @@
       "linhas_relogios": "160136-160199",
       "lote": "historico/passada_unica/lote_1134.json",
       "obs": "omologatowatches.com bloqueado (só lemanscentenaire abriu); K = logo do Trustpilot; H não achado; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; Ondrej Berkus e OnePlus são as próximas"
+    },
+    {
+      "versao": 1135,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "AIM Watches"
+      ],
+      "obs": "itens 93-97 das pendências dos posts: E/F, D, I, J da aba Marcas; aba Relógios: BETA novo, LEGENDS MKIIa renomeado, fichas LEGENDS/ALPHA"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22039,7 +22048,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T09:43:16Z",
-  "ultimo_sinal": "2026-12-06T09:50:34Z",
+  "ultimo_sinal": "2026-12-06T09:58:49Z",
   "em_andamento": {
     "marcas": [
       "Ondrej Berkus",
