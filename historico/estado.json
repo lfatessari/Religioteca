@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1529,
-  "ultima_versao": 1130,
+  "proxima_linha_marcas": 1530,
+  "ultima_versao": 1131,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21844,6 +21844,24 @@
       "vermelho": false,
       "grande": true,
       "obs": "G corrigido owatches.com -> ow-watch.com; Olto-8 e Omega ficam para as próximas (Omega grande)"
+    },
+    {
+      "versao": 1131,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Olto-8"
+      ],
+      "relogios": {
+        "Olto-8": 55
+      },
+      "fontes": {
+        "Olto-8": 43
+      },
+      "vermelho": false,
+      "site_bloqueado": true,
+      "lote": "historico/passada_unica/lote_1131.json",
+      "obs": "C=Hong Kong; J corrigido; olto8.com bloqueado; Firecrawl sem créditos; Omega (grande) é a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
