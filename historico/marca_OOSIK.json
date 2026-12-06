@@ -1,0 +1,211 @@
+{
+ "marca": "OOSIK Tactical Timepieces",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados só com o site oficial (oosiktacticaltimepieces.com, Wix): 25 relógios das categorias All Products (2 páginas), Dive, Field, Women's, Limited Editions e Cerakote; a categoria One-of-a-kind estava vazia. Exceção 'marca nova só com o site oficial' (pedido do usuário, 23/11/2026): 6 buscas (nome da marca, domínio, nomes dos modelos, Instagram/review, eBay) não trouxeram nenhuma loja, matéria ou anúncio de fora; o Firecrawl estava sem créditos. Fora da lista: boné, moedas e protetor de silicone (não são relógios).",
+ "so_site_oficial": {
+  "dominio": "oosiktacticaltimepieces.com",
+  "motivo": "6 buscas (OOSIK Tactical Timepieces; oosiktacticaltimepieces.com; OOSIK Sgt. Rock dive; nomes dos modelos + Rockwall Texas; Instagram/review veterano; for sale) só trouxeram o próprio site e anúncios de eBay de outras marcas; Firecrawl sem créditos."
+ },
+ "fontes": [
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/all-products",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/all-products?page=2",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/about-4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/field-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/?page=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/one-of-a-kind-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/limited-editions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/cerakote",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/category/dive-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/sgt-rock-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/the-spectrum",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/charlie-don-t-surf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/rebel-frogman",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/sf-halo-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/sf-combat-diver-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/custom-bronze",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/snake-eater-ranger",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/hero-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/hunters-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/ott-compass-field-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/field-watch-officers-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/ott-lone-star-field-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/field-recon-dark-cerakote",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/the-field-recon-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/aleutian-phantom-cerakote",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/aleutian-phantom-diver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/aleutian-diver-limited-edition-500m-tactical-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/snake-eater-cerakote-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/the-snake-eater-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/cerakote-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/ott-psyop-field-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/tiffany-trident-women-s-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/whitecap-women-s-dive-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oosiktacticaltimepieces.com/product-page/black-tide-women-s-dive-watch",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
