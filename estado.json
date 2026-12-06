@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1520,
-  "ultima_versao": 1124,
+  "proxima_linha_marcas": 1521,
+  "ultima_versao": 1125,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21742,6 +21742,25 @@
       "so_dados": 0,
       "obs": "Officina del Tempo fica para a próxima execução: site oficial só abre com Firecrawl (sem créditos hoje) e a linha antiga (OT1029, OT1033, OT1050…) pode ser grande. Pendências Agelocer na v1123.",
       "lote": "historico/passada_unica/lote_1124.json"
+    },
+    {
+      "versao": 1125,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Officina del Tempo"
+      ],
+      "relogios": 17,
+      "fontes": 22,
+      "linhas_marcas": [
+        1519,
+        1521
+      ],
+      "adiadas": [
+        "Offshore Limited"
+      ],
+      "deixada_para_proxima": "OFTEQ (grande; notas em historico/notas_OFTEQ.md)",
+      "site_bloqueado": "officinadeltempo.com"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21850,25 +21869,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T00:43:07Z",
-  "ultimo_sinal": "2026-12-06T00:52:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Officina del Tempo",
-      "Offshore Limited",
-      "OFTEQ"
-    ],
-    "linha_marcas": 1519,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "OdT pesquisa completa",
-      "Offshore adiada",
-      "OFTEQ grande: notas salvas"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
