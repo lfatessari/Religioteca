@@ -10,3 +10,7 @@ Coleções: Whiskey (barril de bourbon), Jack Daniel's, Taylor Guitars, Military
 5 originalgrain.com/pages/ford-collection 9
 6 originalgrain.com/pages/solar-timepieces 1
 7 originalgrain.com/pages/military-refresh 6
+## Estado 16:00 UTC
+201 relógios. Passada 1 quase encerrada. Vermelha: série MLB (Wrigley, Yankee, Red Sox, Astros… outros times?), Fender, Sixty40, Grainmaster, ~100 produtos só com link de página (foto não lida: WebFetch trouxe cópia em texto).
+Dados Marcas: falta só K. Logo: og:image Tree_icon_black_gold (ícone da árvore) — procurar logo com nome (brandfetch).
+Fatos: irmãos Ryan e Andrew Beltran, 2013 (Kickstarter), San Diego (builtin: 404 14th St), @originalgrain.
