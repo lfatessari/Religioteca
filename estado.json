@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1544,
-  "ultima_versao": 1141,
+  "proxima_linha_marcas": 1545,
+  "ultima_versao": 1142,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22120,6 +22120,41 @@
       },
       "dados": {},
       "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1142,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Original Grain": {
+          "linha_marcas": 1545,
+          "relogios": 247,
+          "linhas_relogios": "161004-161250",
+          "fontes": 243,
+          "passadas": {
+            "1": [
+              202,
+              231
+            ],
+            "2": [
+              20,
+              37
+            ],
+            "3": [
+              21,
+              12
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial",
+          "sem_foto": 129
+        }
+      },
+      "dados": {
+        "Original Grain": "K"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; originalgrain.com direto PROVENANCE_REQUIRED, páginas de produto abertas pelos links de busca (muitas em cópia de texto sem foto); próximas: Origin Watch Co. e Orion"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22228,35 +22263,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T15:43:17Z",
-  "ultimo_sinal": "2026-12-06T16:06:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Original Grain"
-    ],
-    "linha_marcas": 1545,
-    "grande": true,
-    "relogios": "historico/parcial_Original_Grain_relogios.txt",
-    "fontes": "historico/parcial_Original_Grain_fontes.txt",
-    "notas": "historico/notas_Original_Grain.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "8",
-      "9",
-      "6",
-      "10",
-      "2a passada",
-      "10b",
-      "3a passada"
-    ],
-    "passada": 3,
-    "obs": "passada única: Original Grain grande (sozinha); Origin Watch Co. e Orion ficam para a próxima; sites oficiais PROVENANCE_REQUIRED pelo web-fetch; Firecrawl sem créditos; pesquisa terminada, gravando"
-  }
+  "adiadas_obs": {}
 }

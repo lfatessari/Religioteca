@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1543,
-  "ultima_versao": 1140,
+  "proxima_linha_marcas": 1545,
+  "ultima_versao": 1142,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22083,6 +22083,78 @@
         "Orient": "só M (nada vazio)"
       },
       "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl com créditos no início (≈20 usados: products.json da Orient USA e coleções oficiais), depois esgotou; orientwatch.com PROVENANCE_REQUIRED; relógios RE- (Orient Star) da loja dos EUA guardados em historico/orient_us_watches.json para a próxima marca; Orient Star e Original Grain ficam para a próxima execução"
+    },
+    {
+      "versao": 1141,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orient Star": {
+          "linha_marcas": 1544,
+          "relogios": 302,
+          "linhas_relogios": "160702-161003",
+          "fontes": 123,
+          "passadas": {
+            "1": [
+              93,
+              279
+            ],
+            "2": [
+              16,
+              23
+            ],
+            "3": [
+              14,
+              41
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial"
+        }
+      },
+      "correcoes": {
+        "Orient Star": {
+          "H": "@orientstar_official -> @orientstar_global"
+        }
+      },
+      "dados": {},
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1142,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Original Grain": {
+          "linha_marcas": 1545,
+          "relogios": 247,
+          "linhas_relogios": "161004-161250",
+          "fontes": 243,
+          "passadas": {
+            "1": [
+              202,
+              231
+            ],
+            "2": [
+              20,
+              37
+            ],
+            "3": [
+              21,
+              12
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial",
+          "sem_foto": 129
+        }
+      },
+      "dados": {
+        "Original Grain": "K"
+      },
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; originalgrain.com direto PROVENANCE_REQUIRED, páginas de produto abertas pelos links de busca (muitas em cópia de texto sem foto); próximas: Origin Watch Co. e Orion"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
