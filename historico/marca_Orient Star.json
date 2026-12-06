@@ -1,0 +1,635 @@
+{
+ "marca": "Orient Star",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – orientstarwatch.com PROVENANCE_REQUIRED; páginas de série semi-skeleton/elegant-classic/three-hand/diver de orient-watch.com deram erro; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 06/12/2026 (v1141): 3 passadas, marca pintada de vermelho porque há centenas de referências antigas (linhas WZ do mercado japonês, exportação SDV/SEL/SAF/SDK/SDE, Retro Future, vintage dos anos 1950–60) que não aparecem em lista completa nenhuma. H: @orientstar_official → @orientstar_global (link do Instagram no rodapé do site oficial orient-watch.com/en/orientstar/). Ainda a verificar: G orientstarwatch.com não abriu (PROVENANCE_REQUIRED); o site oficial da linha hoje é orient-watch.com/en/orientstar/ e a loja oficial é global.orientstar-watch.com. Referências RK- são as japonesas e RE- as de exportação; em alguns modelos o número muda (ex.: RK-AT0004S = RE-AT0003S, pela loja oficial global), por isso algumas linhas RK- podem repetir um RE- já listado.",
+ "correcoes": {
+  "H": "@orientstar_global"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://orient-watch.com/en/orientstar/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://shop.orientwatchusa.com/products.json",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/collections-watches-products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchcompany.com/orient-star",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.gnomonwatches.com/collections/orient-star?page=2",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/orient-star-1",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://watchnation.com/collections/orient-star",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.orientwatch.co.uk/or/en_GB/orient-star/m-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/special/75th-anniversary/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/classic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/sports/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/search/",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/special/m-collections/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/lp/three-hand-2026aw/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/classic/lp/m45_f8_mechanical-moon-phase-hand-winding_2025aw/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/lp/m34_f8_date_limited-edition_2025ss/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/lp/m34_avant-garde_f8_skeleton_2025ss/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/classic/m45_f7_mechanical-moon-phase/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/sports/m42_diver-1964_1st-edition_f6_date-200m/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/sports/m42_diver-1964_2nd-edition_f6_date-200m/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/m34_f8_skeleton-hand-winding/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/m34_f7_mechanical-moon-phase/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/contemporary/modern-skeleton/",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://orient-watch.com/en/orientstar/collection/flagship/orientstar-skeleton/RE-BR0001N/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/collections/orient-star",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ocarat.com/en/orient-star/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchnation.com/collections/orient-star.oembed?page=2",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.watchnation.com/de/collections/orient-star.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-star-sale.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-star-semi-skeleton.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-star-contemporary.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-star-classic.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hrd-web.com/?gid=3054304&mode=grp",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://hrd-web.com/?gid=3131363&mode=grp",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/0000008021/p2/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/0000008021/p3/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.gressive.jp/brand/orient-star/hotitem?page=5",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.gressive.jp/brand/orient-star/hotitem?page=14",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2021/02/a-brief-history-of-orient-star.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/70th-anniversary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/orient-star/profile-Orient-Watch-Company",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hodinkee.jp/brands/orient-star",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://global.orientstar-watch.com/collections/all.oembed?page=2",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.watchpatrol.net/discover/brands/orient/star/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://global.orientstar-watch.com/products/re-at0006l",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR:-Mechanical-Contemporary-Watch/p/RE-AV0120L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-de00003b-watch-de00003b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-de00004d-watch-de00004d",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-de00002w-watch-de00002w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-de00002b-watch-de00002b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-jc00002d-watch-jc00002d",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/sdk05004k0.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/orient-star-sdk05005t-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/orient/products/orient-star-sdk05002d",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.helveti.eu/orient-star-sde00002w",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-re-aw0005l00b.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-re-aw0003s00b.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-re-dk0002l00a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2021/11/orients-retrograde-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2021/11/orient-star-retrograde-wz0041de-review.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2020/03/orients-world-time-and-gmt-watches.html",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2024/01/the-sky-sports-orient-star-ref-wz0021fz.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchpatrol.net/ja/listing/1965752/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR:-Mechanical-Contemporary-Watch/p/RE-AV0118L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AV0116L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AV0127L",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AV0132L",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR:-Mechanical-Contemporary-Watch/p/RE-AV0B09N",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AV0B05E",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR-Contemporary-Contemporary-Watch/p/RE-AU0406L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AV0B11E",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2021/09/new-limited-edition-orient-star-watches.html",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2021/05/orients-skeleton-watch-history.html",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://longislandwatch.com/products/orient-star-el05003w-watch-el05003w",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://longislandwatch.com/products/orient-star-af02002b-watch-af02002b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/orient-star-da02002w-watch-da02002w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2010/06/10/orient-star-300m-diver-new-models-wz0181el-and-wz0191el/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.sakurawatches.com/orient-star-classic-wz0331el",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchcrunch.com/theossifrage/posts/nwa-orient-star-explorient-but-this-time-in-blue-23921",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.skywatches.com.sg/products/re-dx0001s00b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/brand/orient-star/catalog/151486",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/orient2-2.pdf",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://global.orientstar-watch.com/collections/contemporary.oembed?page=3",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR:-Mechanical-Contemporary-Watch/p/RE-AT0015L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR%3A-Mechanical-Contemporary-Watch/p/RE-AT0017L",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Sports/ORIENT-STAR%3A-Mechanical-Sports-Watch/p/RE-AU0501B",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Sports/ORIENT-STAR%3A-Mechanical-Sports-Watch/p/RE-AT0101B",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Sports/ORIENT-STAR:-Mechanical-Sports-Watch/p/RE-AU0702B",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://global.orientstar-watch.com/products/re-at0019l",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2022/08/orient-star-diver-1964-2nd-edition-au060.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/en-ro/collections/orient-star-avant-garde.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-dv02002b-watch-dv02002b",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-dj00001b-watch-dj00001b",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/orient-star-dv02003w-watch-dv02003w",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/orient-watches-252/orient-star-automatic-power-reserve-japan-made-sel09004w0-mens-watch-12161.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/orient-watches-252/orientstar-open-heart-power-reserve-sda02002b0-sda02002b-mens-watch-4658.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://azfinetime.com/products/orient-star-automatic-wz0061dv-rare-classic-automatic-discontinued",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1936497",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://www.sakurawatches.com/orient-star-classic-wz0261el",
+   "passada": 2,
+   "novos": 11
+  },
+  {
+   "url": "https://www.sakurawatches.com/orient-star-classic-limited-model-wz0311el",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/136304639931",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/397731062992",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/388550815897",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/special/75th-anniversary/milestone/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2023/02",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://collectorsweekly.com/wristwatches/orient",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/HistoryTimeline",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2023/01/a-retrospective-of-orients-retro-future.html",
+   "passada": 3,
+   "novos": 7
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2023/05/orient-star-retro-future-bicycle-watch.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/0000008559/",
+   "passada": 3,
+   "novos": 26
+  },
+  {
+   "url": "https://www.shoppinginjapan.net/wz0021ae",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1715063",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/de/eintrag/1722366",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/brand/orient-star/catalog/151483",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/orient-star/catalog/151481",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Contemporary/ORIENT-STAR-Mechanical-Contemporary-Watch/p/RE-AY0003S",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/Classic/ORIENT-STAR:-Mechanical-Classic-Watch/p/RE-AM0001S",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2019/03/?m=0",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/tokimegu/2020/brand/orient-star/03.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT-STAR/M45/ORIENT-STAR%3A-Mechanical-M42-Watch/p/RE-AY0116A",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2024/01",
+   "passada": 3,
+   "novos": 3
+  }
+ ]
+}
