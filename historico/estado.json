@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1545,
-  "ultima_versao": 1142,
+  "proxima_linha_marcas": 1557,
+  "ultima_versao": 1151,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22155,6 +22155,206 @@
         "Original Grain": "K"
       },
       "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; originalgrain.com direto PROVENANCE_REQUIRED, páginas de produto abertas pelos links de busca (muitas em cópia de texto sem foto); próximas: Origin Watch Co. e Orion"
+    },
+    {
+      "versao": 1143,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "Aion Watch"
+      ],
+      "itens": "98, 99, 100 aplicados; 101 não feito (site sem acesso)"
+    },
+    {
+      "versao": 1144,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Origin Watch Co.",
+        "Orion",
+        "Oriorwaith J. Sarnowski"
+      ],
+      "relogios": {
+        "Origin Watch Co.": 19,
+        "Orion": 30,
+        "Oriorwaith J. Sarnowski": 9
+      },
+      "fontes": {
+        "Origin Watch Co.": 37,
+        "Orion": 62,
+        "Oriorwaith J. Sarnowski": 17
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1144.json"
+    },
+    {
+      "versao": 1145,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Oris": {
+          "linha_marcas": 1549,
+          "relogios": 369,
+          "linhas_relogios": "161309-161677",
+          "fontes": 199,
+          "passadas": {
+            "1": [
+              155,
+              291
+            ],
+            "2": [
+              44,
+              79
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial",
+          "link_em_vez_de_foto": 131
+        }
+      },
+      "dados": {},
+      "obs": "Oris: K (logo) não achado. Aion Watch item 101 tentado de novo, só anotado em M (site sem fotos legíveis).",
+      "lote": "historico/passada_unica/lote_1145.json"
+    },
+    {
+      "versao": 1146,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "Airain"
+      ],
+      "obs": "Pendências 102–105 do post da Airain (E 5, F 20571, D, I, foto do Type 20 70 Ans). Item 101 (fotos da Aion Watch): aionwatch.com de novo recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; nada mudou."
+    },
+    {
+      "versao": 1147,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Orloff",
+        "Orologi Calamai",
+        "Orphic"
+      ],
+      "linhas_marcas": "1550-1552",
+      "relogios": {
+        "Orologi Calamai": 14
+      },
+      "fontes": {
+        "Orologi Calamai": 15
+      },
+      "vermelho": false,
+      "site_bloqueado": {
+        "Orologi Calamai": true
+      },
+      "adiadas": [
+        "Orloff",
+        "Orphic"
+      ],
+      "dados": "K da Orologi Calamai; M nas três"
+    },
+    {
+      "versao": 1148,
+      "data": "2026-12-06",
+      "tipo": "posts",
+      "marcas": [
+        "Aision"
+      ],
+      "obs": "Pendências 106–107 do post da Aision (D e I substituídas, M acrescentada). Item 101 (fotos da Aion Watch): aionwatch.com de novo recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; nada mudou."
+    },
+    {
+      "versao": 1149,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Oslo Watches"
+      ],
+      "linhas_marcas": "1553",
+      "relogios": {
+        "Oslo Watches": 537
+      },
+      "linhas_relogios": "161692-162228",
+      "fontes": {
+        "Oslo Watches": 81
+      },
+      "passadas": {
+        "1": [
+          56,
+          474
+        ],
+        "2": [
+          13,
+          47
+        ],
+        "3": [
+          12,
+          44
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": {
+        "Oslo Watches": "parcial"
+      },
+      "fotos_confirmadas": 56,
+      "link_em_vez_de_foto": 481,
+      "dados": "B C D E F G H I J K da Oslo Watches (I com 'a confirmar' no ano de lançamento)",
+      "obs": "Oslo Watches = Oslo do Grupo Orient (Brasil, Manaus), site oslorelogios.com.br. Otsuka Lotec e Otumm ficam para a próxima execução (marca grande sozinha).",
+      "lote": "historico/passada_unica/lote_1149.json"
+    },
+    {
+      "versao": 1150,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Otsuka Lotec": {
+          "relogios": 9,
+          "fontes": 34,
+          "vermelho": false
+        },
+        "Outline": {
+          "relogios": 45,
+          "fontes": 19,
+          "vermelho": false,
+          "site_bloqueado": true
+        }
+      },
+      "adiadas": [
+        "Otumm"
+      ],
+      "lote": "historico/passada_unica/lote_1150.json",
+      "correcoes": "Otsuka Lotec D e I (Jun Otsuka -> Jiro Katayama)",
+      "pendencias_posts": "Airain e Aision já aplicadas (v1146/v1148); Aion Watch item 101: site recusou de novo, nada mudou"
+    },
+    {
+      "versao": 1151,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Out Of Order": {
+          "linha_marcas": 1557,
+          "relogios": 168,
+          "linhas_relogios": "162283-162450",
+          "fontes": 217,
+          "passadas": {
+            "1": [
+              179,
+              181
+            ],
+            "2": [
+              24,
+              10
+            ],
+            "3": [
+              14,
+              4
+            ]
+          },
+          "vermelho": true,
+          "grande": true
+        }
+      },
+      "dados": {},
+      "obs": "Out Of Order grande, sozinha; OVD e Ovsky ficam para a próxima. Corrigidos G (outoforderwatches.com) e I (Vêneto, não Turim; fundação 2013). Pendências dos posts: Airain/Aision já estavam aplicadas (v1146/v1148); item 101 Aion: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos, nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
