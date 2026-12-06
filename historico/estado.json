@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1536,
-  "ultima_versao": 1136,
+  "proxima_linha_marcas": 1541,
+  "ultima_versao": 1138,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21969,6 +21969,68 @@
         ],
         "Ondrej Berkus": []
       }
+    },
+    {
+      "versao": 1137,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "linhas_relogios": "160222-160269",
+      "marcas_modelos": {
+        "OOSIK Tactical Timepieces": {
+          "relogios": 25,
+          "fontes": 39,
+          "vermelho": false,
+          "so_site_oficial": true
+        },
+        "Ophion": {
+          "relogios": 20,
+          "fontes": 37,
+          "vermelho": false
+        },
+        "OraOrea": {
+          "relogios": 3,
+          "fontes": 17,
+          "vermelho": false
+        }
+      },
+      "lacunas": {
+        "OOSIK Tactical Timepieces": [
+          "H",
+          "I",
+          "K"
+        ],
+        "Ophion": [
+          "K"
+        ],
+        "OraOrea": [
+          "K"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1137.json",
+      "obs": "sites oficiais diretos deram PROVENANCE_REQUIRED; OOSIK aberto pelo link da busca (www); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; pendências AIM Watches já estavam aplicadas (v1135)"
+    },
+    {
+      "versao": 1138,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orator": {
+          "linha_marcas": 1540,
+          "relogios": 25,
+          "linhas_relogios": "160270-160294",
+          "fontes": 29,
+          "vermelho": false,
+          "site_bloqueado": true
+        }
+      },
+      "adiadas": [
+        "Orbita (não faz relógios: watch winders)"
+      ],
+      "dados": {
+        "Orator": "C",
+        "Orbita": "só M"
+      },
+      "obs": "Orfina (linha 1542) tratada como grande: fica sozinha na próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
