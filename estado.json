@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1548,
-  "ultima_versao": 1144,
+  "proxima_linha_marcas": 1549,
+  "ultima_versao": 1145,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22186,6 +22186,36 @@
       },
       "vermelho": false,
       "lote": "historico/passada_unica/lote_1144.json"
+    },
+    {
+      "versao": 1145,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Oris": {
+          "linha_marcas": 1549,
+          "relogios": 369,
+          "linhas_relogios": "161309-161677",
+          "fontes": 199,
+          "passadas": {
+            "1": [
+              155,
+              291
+            ],
+            "2": [
+              44,
+              79
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial",
+          "link_em_vez_de_foto": 131
+        }
+      },
+      "dados": {},
+      "obs": "Oris: K (logo) não achado. Aion Watch item 101 tentado de novo, só anotado em M (site sem fotos legíveis).",
+      "lote": "historico/passada_unica/lote_1145.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22294,31 +22324,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T17:42:12Z",
-  "ultimo_sinal": "2026-12-06T18:07:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Oris"
-    ],
-    "linha_marcas": 1549,
-    "grande": true,
-    "relogios": "historico/parcial_Oris_relogios.txt",
-    "fontes": "historico/parcial_Oris_fontes.txt",
-    "notas": "historico/notas_Oris.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Item 101 Aion: site sem fotos legíveis; anotar em M no lote. | Pesquisa feita, gravando v1145 (dados_Oris.txt e marca_Oris.json em historico/)."
-  }
+  "adiadas_obs": {}
 }
