@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1543,
-  "ultima_versao": 1140,
+  "proxima_linha_marcas": 1544,
+  "ultima_versao": 1141,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22083,6 +22083,43 @@
         "Orient": "só M (nada vazio)"
       },
       "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas (v1135); Firecrawl com créditos no início (≈20 usados: products.json da Orient USA e coleções oficiais), depois esgotou; orientwatch.com PROVENANCE_REQUIRED; relógios RE- (Orient Star) da loja dos EUA guardados em historico/orient_us_watches.json para a próxima marca; Orient Star e Original Grain ficam para a próxima execução"
+    },
+    {
+      "versao": 1141,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Orient Star": {
+          "linha_marcas": 1544,
+          "relogios": 302,
+          "linhas_relogios": "160702-161003",
+          "fontes": 123,
+          "passadas": {
+            "1": [
+              93,
+              279
+            ],
+            "2": [
+              16,
+              23
+            ],
+            "3": [
+              14,
+              41
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial"
+        }
+      },
+      "correcoes": {
+        "Orient Star": {
+          "H": "@orientstar_official -> @orientstar_global"
+        }
+      },
+      "dados": {},
+      "obs": "pendências AIM Watches (itens 93–97) já estavam aplicadas na v1135; Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22191,34 +22228,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T14:43:28Z",
-  "ultimo_sinal": "2026-12-06T15:06:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Orient Star"
-    ],
-    "linha_marcas": 1544,
-    "grande": true,
-    "relogios": "historico/parcial_Orient Star_relogios.txt",
-    "fontes": "historico/parcial_Orient Star_fontes.txt",
-    "notas": "historico/notas_Orient Star.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
