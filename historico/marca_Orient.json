@@ -1,0 +1,437 @@
+{
+ "marca": "Orient",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 06/12/2026: 370 modelos de 85 fontes, em 3 passadas (marca grande e vermelha). Base: a loja oficial Orient USA (shop.orientwatchusa.com, products.json lido pelo Firecrawl: ~225 relógios com foto e preço) e o site global oficial orient-watch.com (coleções Sports e Revival, página dos 75 anos com os marcos históricos e os modelos comemorativos). Somados: modelos japoneses (códigos RN-), linhas descontinuadas (Mako I/II/XL/USA II, Ray, Defender, Symphony, Capital, Esteem, Monarch, Sun and Moon das 1ª a 3ª gerações) e vintage (New Orient 1950, Olympia Calendar Diver, Grand Prix 100, Flash, Weekly Auto King Diver ref. 19410, Fineness, World Diver, King Diver 1000, Chrono Ace, TouchTron etc.). Vermelha porque há muito mais: centenas de referências antigas (anos 1960–2010) e variações de pulseira/mercado sem foto. Não lidas: as subcoleções Classic e Contemporary do site oficial (PROVENANCE_REQUIRED; Firecrawl ficou sem créditos no meio) e WatchCharts (erro). Códigos que só diferem nos 3 últimos caracteres (pulseira) e as versões japonesas RN- de um mesmo RA- entraram uma vez só. Os relógios RE-… da loja dos EUA são Orient Star e ficaram para a marca Orient Star (lista em historico/orient_us_watches.json). G a conferir: o site global oficial é orient-watch.com (o logo da coluna K já vem desse domínio); orientwatch.com não abriu (PROVENANCE_REQUIRED). Várias fotos de modelos antigos/japoneses são miniaturas de lojas (Sakura Watches) ou de resenhas; linhas sem foto têm o link da página na coluna C.",
+ "fontes": [
+  {
+   "url": "https://shop.orientwatchusa.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 200
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/products.json?limit=250&page=2",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/holiday-rush-all",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/orient-challenge-2023",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/orient-watch-usa-final-challenge-2024",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/spring-favorites",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/night-out",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/valentines-style-all",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/orient-challenge-022",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Classic/ORIENT%3A-Mechanical-Classic-Watch/p/RA-AC0M12L",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Classic/ORIENT%3A-Mechanical-Classic-Watch/p/RA-AC0M09E",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Sports/ORIENT%3A-Mechanical-Sports-Watch/p/RA-AC0L06B",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Sports/ORIENT:-Mechanical-Sports-Watch/p/RA-AC0L08Y",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orient-watch.com/Collections/ORIENT/Sports/ORIENT%3A-Mechanical-Sports-Watch/p/RA-AC0L01B",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/Classic/ORIENT:-Mechanical-Classic-Watch/p/RA-AC0P01E",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.orient-watch.com/Collections/ORIENT/Sports/ORIENT%3A-Mechanical-Sports-Watch/p/RA-AC0L05G",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/collections/orient-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-mako.oembed",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/orient-m-force",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=11544",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2026/02/new-orient-watches-for-2026.html?m=0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-orient-bambino-flaunts-new-dial-colours-and-limited-editions-for-its-75th-anniversary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2024/9/orient-bambino-38-uk-exclusive-release-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/Collections/ORIENT/h/o2",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/special/75th-anniversary/milestone/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/classic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/contemporary/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/revival/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/diver-design-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/diver-design/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/diver-design-40/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/diver-design-choronograph-solar-powered/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/m-force/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/neo-classic-sports/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/sports/others/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/collection/revival/world-map/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://orientplace.blogspot.com/2020/06/orients-early-dive-watches.html",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.fratellowatches.com/weekly-auto-orient-king-diver-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vintagewatchinc.com/orient/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://sovietwatchstore.com/product/vintage-orient-chronoace-king-diver-depth-gauge-blue-dial-day-date-automatic-from-the-1970s/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://orient-watch.com/KingDiver",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/inspiration/70-years-of-mechanical-orient-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/tbt-full-auto-orient-king-diver/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/376973666201",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/373705866369",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/17044287512",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/28054291327",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/orient-ray.oembed",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/fr-fr/collections/orient-sun-moon.oembed",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/orient-neo-70s.oembed",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://conteenium.com/product/orient-sun-and-moon-3-fak00002s0-ak00002s/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/blog/orient-sun-moon/",
+   "passada": 2,
+   "novos": 9
+  },
+  {
+   "url": "https://www.watchnation.com/collections/summer-time-sale-orient.oembed",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/orient-sports.oembed",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ippojapanwatch.com/products/orient-mens-sports-diver-style-mechanical-stainless-steel-watch-rn-aa0001b",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ippojapanwatch.com/products/orient-mens-classic-bambino-mechanical-stainless-steel-watch-rn-ac0001s",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://japan-select.com/collections/sale/products/orient-sports-neo-classic-sports-rn-aa0e07b-limited-edition-made-in-japan-jdm",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.sakurawatches.com/orient-revival-king-diver-70th-anniversary-limited-model-rn-aa0d12r",
+   "passada": 2,
+   "novos": 6
+  },
+  {
+   "url": "https://orient-watch.com/en/orient/special/75th-anniversary/model/",
+   "passada": 2,
+   "novos": 10
+  },
+  {
+   "url": "https://www.fratellowatches.com/hot-take-orient-king-diver-70th-anniversary/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://strapcode.com/blogs/the-latest-watches-news/re-issue-orient-king-diver-ra-aa0d01b1hb-70th-anniversary",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sakurawatches.com/orient-rn-ac0001s",
+   "passada": 2,
+   "novos": 10
+  },
+  {
+   "url": "https://www.fratellowatches.com/introducing-the-orient-flusso-collection/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://orient-watch.com/en/news_en_file/file/en-114.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/orient-flusso-launch/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.orientwatch.co.uk/or/en_GB/brands/orient/orient-retro-future-camera/p/RA-AR0201B",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.orientwatchusa.com/collections/2025-challenge-tournament-collection",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.timepiece.com/orient-defender-watch-fet0n001b0.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/tag/orient-defender/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreviewblog.com/brand/orient",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://orientwatchusa.com/blog/the-twenty-year-history-of-this-beloved-diver",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/orient-mako-xl-automatic-diver-watch-with-daydate-fem75001b.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.longislandwatch.com/Orient_EM75001M_Watch_p/em75001m.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/introducing-orient-mako-usa-ii",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://ablogtowatch.com/orient-mako-cem65001m-automatic-diver-watch-review",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://millenarywatches.com/?p=22748",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://watch.co.uk/orient-esteem-ll-black-automatic-gents-watch-fag02004b0.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://psbwatches.com/en/blogs/infos/orient-bambino-le-guide-ultime-de-tous-les-modeles",
+   "passada": 3,
+   "novos": 10
+  },
+  {
+   "url": "https://millenarywatches.com/orient-2nd-generation-bambino-fac00009n0-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.orientwatchusa.com/products/fac00002w0",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://conteenium.com/product/orient-symphony-fer2700cw0-er2700cw/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://conteenium.com/product/orient-symphony-fer27002b0-er27002b/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.skywatches.com.sg/en-au/products/orient-symphony-mens-classic-automatic-dress-watch-er27009b-fer27009b0",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orientwatchusa.com/collections/orient-legacy",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
