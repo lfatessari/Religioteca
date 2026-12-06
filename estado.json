@@ -22230,5 +22230,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T15:43:17Z",
-  "ultimo_sinal": "2026-12-06T15:43:17Z"
+  "ultimo_sinal": "2026-12-06T15:44:22Z",
+  "em_andamento": {
+    "marcas": [
+      "Original Grain"
+    ],
+    "linha_marcas": 1545,
+    "grande": true,
+    "relogios": "historico/parcial_Original_Grain_relogios.txt",
+    "fontes": "historico/parcial_Original_Grain_fontes.txt",
+    "notas": "historico/notas_Original_Grain.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "passada única: Original Grain grande (sozinha); Origin Watch Co. e Orion ficam para a próxima; sites oficiais PROVENANCE_REQUIRED pelo web-fetch; Firecrawl sem créditos"
+  }
 }
