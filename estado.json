@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1530,
-  "ultima_versao": 1131,
+  "proxima_linha_marcas": 1531,
+  "ultima_versao": 1132,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21862,6 +21862,31 @@
       "site_bloqueado": true,
       "lote": "historico/passada_unica/lote_1131.json",
       "obs": "C=Hong Kong; J corrigido; olto8.com bloqueado; Firecrawl sem créditos; Omega (grande) é a próxima"
+    },
+    {
+      "versao": 1132,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Omega"
+      ],
+      "relogios": {
+        "Omega": 571
+      },
+      "fontes": {
+        "Omega": 100
+      },
+      "passadas": {
+        "1": 74,
+        "2": 15,
+        "3": 11
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "linhas_relogios": "159540-160110",
+      "lote": "historico/passada_unica/lote_1132.json",
+      "obs": "K (logo) preenchido; pendências ÁIGI 89-92 já estavam aplicadas na v1128; Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21970,35 +21995,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T06:43:30Z",
-  "ultimo_sinal": "2026-12-06T07:13:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Omega"
-    ],
-    "linha_marcas": 1531,
-    "grande": true,
-    "relogios": "historico/parcial_Omega_relogios.json",
-    "fontes": "historico/parcial_Omega_fontes.txt",
-    "notas": "historico/notas_Omega.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 3,
-    "obs": "WebFetch só pelo ajudante web-fetch; Firecrawl sem créditos; omegawatches.com home recusada (PROVENANCE_REQUIRED), mas páginas de catálogo que vieram em busca/links abriram | pesquisa concluída; dados_Omega.txt e marca_Omega.json prontos em historico/; falta só gravar"
-  }
+  "adiadas_obs": {}
 }
