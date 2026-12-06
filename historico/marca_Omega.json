@@ -1,0 +1,512 @@
+{
+ "marca": "Omega",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – omegawatches.com: página inicial e /watches recusadas pela leitura automática (PROVENANCE_REQUIRED); catálogos por coleção abriram, mas só as primeiras 24 peças de cada (o resto carrega com 'Load next page'); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Passada única em 06/12/2026 (v1132): 571 relógios gravados em 3 passadas (74 + 15 + 11 fontes). Marca pintada de vermelho: a Omega tem milhares de referências (o WatchBase lista 952 só no Constellation e 273 no Diver 300M; o EveryWatch tem 54 mil anúncios), então a lista cobre o catálogo atual do site oficial (só as primeiras 24 peças de cada página de coleção, porque o resto carrega com 'Load next page'), as principais peças históricas (trilogia de 1957, Speedmaster pré-Lua e Moonwatch, Ploprof, Bullhead, Flightmaster, Constellation Pie-Pan, Megaquartz), os relógios de James Bond e as principais edições limitadas. Site oficial: a página inicial e /watches foram recusadas pela ferramenta de leitura, mas as páginas de catálogo por coleção abriram. Ficam de fora (complemento futuro, de preferência com navegador): páginas 2+ de Diver 300M (67), Aqua Terra (101), Constellation (111), De Ville Prestige (82), Trésor (32) e Two Counters (35); o arquivo de referências antigas do WatchBase (sem fotos na leitura automática); Seamaster 1000, 120 'Big Blue', Black Tulip, Polaris, Marine de 1932, Ladymatic de 1955, Chronostop, Dynamic, Genève, Memomatic, Speedmaster Mark III/IV/V. Parte das peças (lojas The Watch Company e Wristler e algumas edições limitadas citadas só em matérias) entrou com o link da página no lugar da foto, como diz a coluna E. A MoonSwatch (Omega × Swatch) não entrou: é relógio da marca Swatch. Firecrawl sem créditos nesta execução.",
+ "fontes": [
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/constellation/constellation/",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.omegawatches.com/watches/constellation/constellation/small-seconds/catalog",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://omegawatches.com/en-au/watches/speedmaster/heritage-models/anniversary-series/catalog",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.omegawatches.com/suggestions/omega-novelties",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://watchbase.com/omega/seamaster-diver-300m",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/omega/constellation",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/seamaster/diver-300-m/catalog",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/seamaster/planet-ocean/catalog",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/seamaster/heritage-models/catalog",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/seamaster/instruments/catalog",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/seamaster/aqua-terra-150m/catalog",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/speedmaster/moonwatch-professional/catalog",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/speedmaster/heritage-models/catalog",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/speedmaster/dark-side-of-the-moon/catalog",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/speedmaster/two-counters/catalog",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/speedmaster/speedmaster-38-mm/catalog",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/de-ville/ladymatic/catalog",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/de-ville/tresor/catalog",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/de-ville/prestige/catalog",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/de-ville/tourbillon/catalog",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/constellation/observatory/catalog",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/suggestions/omega-womens-watches",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Omega_SA",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://5dwatches.com/blog/omega-nicknames-explained",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/omega-speedmaster-references/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/buying-guide-the-best-omega-watches-from-the-1970s/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://speedybase.pages.dev/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/omega-speedmaster-history-part-1-early-pre-moons/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/omega/speedmaster/ck2915-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/omega/speedmaster/ck2915-2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/omega-seamaster-300-2913-165024-166077-history/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/06/the-omega-1957-trilogy-which-one.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.phillips.com/article/37066803/omega-the-broad-arrow-family",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/resources/omega-seamaster-history.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/retrospective-defenitive-guide-omega-watches-worn-in-james-bond-007-movies-including-2021-no-time-to-die",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchfinder.com/articles/feature-every-omega-watch-worn-by-james-bond-in-the-007-films",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/revolutions-top-21-omega-speedmasters-references/",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://monochrome-watches.com/omega-speedmaster-history-part-1-1970s-editions/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timeandtidewatches.com/best-omega-speedmaster-limited-edition/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/omega-snoopy/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/featured/six-decades-of-omega-speedmaster-part-5-2000-2010/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/products/omega-speedmaster-mark-ii-racing-dial-as12944",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bobswatches.com/omega/vintage-omega-flightmaster-chronograph-stainless-steel.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristler.eu/watches/251071-omega-flightmaster",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegawatches.com/en-us/chronicle/omega-watchmaking-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.omegawatches.com/chronicle/1974-the-most-accurate-wristwatch-ever",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegawatches.com/stories/the-seamaster-at-70",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/history-of-the-omega-constellation-in-depth/",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.swisswatchexpo.com/TheWatchClub/2017/05/07/the-history-of-the-omega-de-ville/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.fratellowatches.com/finding-the-best-omega-watch-designs-from-the-1970s/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://asset.everywatch.com/omega?model=1187",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/omega/seamaster-bullhead/st-146-011",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/omega/seamaster-bullhead",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchpool24.com/en/30734421/omega-seamaster-146-011-bullhead",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.collectorsquare.com/en/watches/omega/seamaster-bullhead/omega-seamaster-bullhead-watch-in-stainless-steel-ref-146011-circa-1969-358627.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/featured/six-decades-of-omega-speedmaster-part-4-the-1990s/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.watchtime.com/brands/chronographs/six-decades-of-omega-speedmaster-part-6-2011-2017",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.bucherer.com/us/en/bucherer-world/highlights/the-evolution-omega-speedmaster",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a35519444/omega-speedmaster-watch-ultimate-guide/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://omegawatches.com/watches/seamaster/planet-ocean/chronograph/catalog",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegawatches.com/watches/seamaster/planet-ocean/the-collection/product",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegawatches.com/watches/seamaster/planet-ocean-600m/the-collection/product",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.omegawatches.com/21563402013001?L=4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://dmr.co.uk/collections/all-omega-collections.oembed?page=5",
+   "passada": 1,
+   "novos": 33
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/omega-watches-men.oembed?page=14",
+   "passada": 1,
+   "novos": 47
+  },
+  {
+   "url": "https://cdpeacock.com/collections/omega?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jaztime.com/other-brands/omega?p=32",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/omega-watch-lineup/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.omegawatches.com/chronicle/1948-creation-of-the-seamaster",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/index.php/brands/omega-seamaster/omega-seamaster-evolution-decades-by-decade",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/luxury-watches/omega-watch-history-milestones",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/editorial/in-depth/video-the-origins-of-the-omega-seamaster-part-2-the-early-references/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/omega/145022/watch-9344586",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristler.eu/watches/240883-omega-speedmaster",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/suggestions/omega-mens-watches",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/suggestions/omega-bestsellers",
+   "passada": 2,
+   "novos": 9
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/gifts/for-him",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/gifts/for-her",
+   "passada": 2,
+   "novos": 12
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/gifts/james-bond",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/gifts/autumn",
+   "passada": 2,
+   "novos": 7
+  },
+  {
+   "url": "https://www.omegawatches.com/en-us/watches/constellation/constellation/ladies-collection/product",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/omega/CH080224/93",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/omega/HK080125/8050",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/omega/HK080424/8103",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/omega/CH080322/202",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catawiki.com/en/a/914211-vintage-omega-watches-auction",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/a/868549-vintage-omega-watches-auction",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/omega-ref-146-011-69-seamaster-bullhead-lot-377-112",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2020/watches-3/omega-three-60th-anniversary-limited-edition",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/omega-watches-men.oembed?page=9",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://dmr.co.uk/collections/omega.oembed?page=8",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://www.sissyslogcabin.com/collections/omega-watches.oembed?page=2",
+   "passada": 3,
+   "novos": 7
+  },
+  {
+   "url": "https://www.keanes.ie/collections/omega/category-mens-watches.oembed",
+   "passada": 3,
+   "novos": 19
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/omega-watches?page=4",
+   "passada": 3,
+   "novos": 5
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/en-int/collections/omega?page=11",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/omega-watches.html?page=8",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.bobswatches.com/omega/mens?page=4",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchcompany.com/omega/de-ville/?p=7",
+   "passada": 3,
+   "novos": 14
+  },
+  {
+   "url": "https://www.thewatchcompany.com/omega/?p=4",
+   "passada": 3,
+   "novos": 21
+  },
+  {
+   "url": "https://europeanwatch.com/brand/omega/constellation",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
