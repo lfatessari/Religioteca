@@ -1,0 +1,577 @@
+{
+ "marca": "Omologato",
+ "usa_codigos": false,
+ "logo": "https://consumersiteimages.trustpilot.net/business-units/64cff0abcb034a35ace19156-198x149-1x.jpg",
+ "site_bloqueado": "Parcial – omologatowatches.com: a home deu PROVENANCE_REQUIRED e as páginas de coleção (all-watches, ctimer, americas, road-racing) deram client_error na leitura automática; só a página lemanscentenaire abriu (Firecrawl sem créditos); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 06/12/2026 (64 linhas, marca pintada de vermelho: a Omologato faz dezenas de edições limitadas para circuitos, equipes e eventos – SVRA, 24H Series, Dakar, Trans Am, IndyCar – e o catálogo oficial não abriu, então certamente há modelos e cores de fora). Fontes principais: loja Classic Motor Hub (revendedora britânica), Oracle of Time, Motor Sport, Silodrome, RACER e outras revistas. Muitos modelos sem foto confirmada (C = link da página). K: logo tirado do perfil da empresa no Trustpilot (imagem enviada pela própria empresa). H não achado: nenhuma fonte aberta mostrou o perfil oficial da marca; a Silodrome liga para instagram.com/mromologato como perfil do fundador Shami Kalra (não é o da marca, não gravado). Só anotado: fundada em 2015 (site no ar em 05/06/2015, entrevista do fundador à Adrian Flux) por Shami Kalra; endereço Unit 59, 24-28 St Leonards Road, Windsor SL4 3BB (Trustpilot), o que confirma a cidade em C. Citados só em avaliações de clientes e não gravados: Toprak 54, Tifosi Can-Am, Tifosi X LMR, 250GT, Laguna Seca 1957.",
+ "fontes": [
+  {
+   "url": "https://classicmotorhub.com/product-category/omologato-watches",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://oracleoftime.com/tag/omologato/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/omologato-watches-motorsport/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/in-focus-omologato-watchmaking-with-petrol-in-its-veins/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-chronographs/omologato-official-monza-chronograph-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.motorsportmagazine.com/archive/article/january-2024/42/mechanical-movement-powers-ode-to-ferrari-omolagatos-new-classic-timer-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/omologato-laguna-seca/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://silodrome.com/can-am-chronograph-omologato/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.historicracingnews.com/Article/Memorabilia-Two-New-Omologato-Watches-Honour-Classic-GP-Circuits/2141",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://carwitter.com/omologato-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dsf.my/2017/07/meet-the-james-hunt-chronograph-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thegentlemanracer.com/2019/08/omologato-maranello-1961/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.adrianflux.co.uk/influx/culture/omologato-oro/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.t3.com/luxury/watches/this-british-watch-is-perfect-for-a-summer-of-motorsport",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.motorsportmagazine.com/archive/article/december-2022/84/omologato/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fifthwrist.com/tag/omologato",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.evoindia.com/article/the-dakar-watch-you-always-wanted-is-here",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://svra.com/?p=19768",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/tag/ferarri/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://zigwheels.com/autogasm/omologato-watches-for-the-motoring-nerd-in-you/24587",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.motorsportmagazine.com/archive/article/december-2021/75/omologato-imola-acque-minerali-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/omologato-classic-timer-ecosse-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/omologato-classic-timer-automatic-722-mille-miglia/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-watches/omologato-classic-timer-reims/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegentlemanracer.com/2018/07/omologato-monza.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.24hseries.com/news/omologato-named-official-timing-partner-of-the-24h-series-in-multi-year-deal",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gotransam.com/news/Omologato-Named-Official-Timepiece-of-the-Trans-Am-Series-/71201",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/omologato",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.autoevolution.com/newstag/Omologato/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://racer.com/2020/12/01/omolagato-launches-new-panamericana-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/omologato-zandvoort-automatic-wristwatch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.motoringresearch.com/america-news/alex-palou-indycar-omologato-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://autos.yahoo.com/omologato-commemorating-lm24-run-special-094542858.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2020/03/03/omologato-releases-limited-edition-arrow-mclaren-sp-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2020/06/04/omologato-named-official-watch-of-watkins-glen/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://journal.classiccars.com/2019/01/13/watches-honor-zandvoort-kyalami-racing-circuits/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-watches/omologato-classic-timer-the-swimming-pool",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1865",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1783",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1867",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1907",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-chronographs/omologato-british-racing-green-watch-classic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegentlemanracer.com/2016/08/omologato-can-am-chronograph.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegentlemanracer.com/2018/08/gulf-racing-inspired-watches.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://autoevolution.com/news/omologato-launches-limited-edition-watch-dedicated-to-porsche-s-weissach-dept-117718.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.torque.com.sg/21182/omologato-unveils-new-timepiece-called-tifosi/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://carguychronicles.com/omologato-chrono-john-surtees-cbe-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://racer.com/2023/05/09/omologato-commemorating-lm24-run-with-special-edition-centenaire-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=9730",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1275",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://angliacarauctions.co.uk/auctions/2662-31-Aug-2024/7179~9-omologato,-&",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://angliacarauctions.co.uk/auctions/2735-06-Dec-2025/12717~3-omologato-brg",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.autoaddicts.co.uk/?p=12443",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.omologatowatches.com/lemanscentenaire",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/every-british-watchmakers-day-limited-edition-for-2025/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/brand/omologato/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=100557",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/MasMinas/posts/yo-or-no-to-omologato-35115",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/omologato-panamericana-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.trustpilot.com/review/omologatowatches.com?page=6",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.racecar.com/news/90136/modus-vivendi/two-new-omologato-watches-honour-classic-gp-circuits",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.carsession.com/car-news/omologato-weissach-watch-is-dedicated-to-porsche-track",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1276",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=9724",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=9785",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=92375",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://motorsportmagazine.com/archive/article/december-2020/73/precision-winter-2020-omologato-dakar-chronograph",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.motorsportmagazine.com/archive/article/november-2018/54/precision-november-2018-november-2018/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mansworldindia.com/currentedition/from-the-magazine/racing-time-meet-shami-kalra-founder-omologato-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2019/03/07/official-watch-partner-of-arrow-schmidt-peterson-motorsports/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thegentlemanracer.com/?p=5613",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/?p=198034",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-watches/omologato-bathurst-1963-road-racing/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1277",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2024/01/10/omologato-launches-long-beach-timepiece/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thruxtonracing.co.uk/news/thruxton-1968-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://speedcafe.com/unique-mount-panorama-watches-for-bathurst-12-hour-pro-am-winners/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/tag/gran%20turismo%20omologato",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.derekbell.com/derek-bell-500-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.historicracingnews.com/Article/Memorabilia-Omologato-Honour-Derek-Bell-s-First-Le-Mans-Win/796",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.autoaddicts.co.uk/?p=8078",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.inkl.com/news/this-british-watch-is-perfect-for-a-summer-of-motorsport",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-chronographs/omologato-berlinetta-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.autoaddicts.co.uk/?p=8354",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.topspeed.com/cars/car-news/omologato-launches-two-watches-inspired-by-the-24-hours-of-le-mans-ar173499.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://racer.com/tag/limited-edition%20watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://teamspeed.com/articles/legendary-racing-circuits-zandvoort-and-kyalami-honored-via-new-watches/2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=161118",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/?p=163151",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2020/12/18/omologato-becomes-official-timepiece-of-svra/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/2020/06/20/omologato-creates-limited-edition-f4-u-s-and-fr-americas-timepieces/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.carsifu.my/news/omologato-watches-celebrates-le-mans-with-limited-edition-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-chronographs/omologato-british-racing-green-2020-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-watches/omologato-le-mans-racing-watch-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/?p=76118",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://aacdi.blogspot.com/2016/06/omologato-celebrates-greatest-endurance.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://radicalmotorsport.com/news/new-omologato-radical-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oracleoftime.com/23-of-the-coolest-watches-inspired-by-iconic-cars/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://aacdi.blogspot.com/2016/06/omologato-announces-new-hesketh-racing.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://racer.com/tag/sven%20thompson",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.conceptcarz.com/a41831/omologato-pirelli-ferrari-formula-classic-grid.aspx",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/shop/omologato-chronographs/omologato-evolution-of-quadrifoglio-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://virnow.com/?p=9856",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.piston.my/?p=5589",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://classicmotorhub.com/?p=1868",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Sniper27/posts/decisions-decisions-64-1120704",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://journal.classiccars.com/?p=186484",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpro.com/?p=37155",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://racer.com/tag/omologato%20watches/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://svra.com/news/omologato-becomes-svras-official-timepiece/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.trustpilot.com/review/omologatowatches.com",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://stickeredup4lemans.com/collections/omogolato",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.omologatowatches.com/all-watches",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
