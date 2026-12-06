@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1522,
-  "ultima_versao": 1126,
+  "proxima_linha_marcas": 1525,
+  "ultima_versao": 1127,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21779,6 +21779,23 @@
       "so_dados": 0,
       "obs": "Firecrawl sem créditos; ofteq.co é JavaScript. Pendências Agelocer já estavam aplicadas (v1123). Oisa 1937 e Okepo ficam para a próxima.",
       "lote": "historico/passada_unica/lote_1126.json"
+    },
+    {
+      "versao": 1127,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Oligo"
+      ],
+      "relogios": 6,
+      "fontes": 17,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "adiadas": [
+        "Oisa 1937",
+        "Okepo"
+      ],
+      "lote": "historico/passada_unica/lote_1127.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -21887,23 +21904,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T02:41:05Z",
-  "ultimo_sinal": "2026-12-06T02:46:53Z",
-  "em_andamento": {
-    "marcas": [
-      "Oisa 1937",
-      "Okepo",
-      "Oligo"
-    ],
-    "linha_marcas": 1523,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
