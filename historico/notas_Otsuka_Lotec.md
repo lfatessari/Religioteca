@@ -1,0 +1,4 @@
+# Otsuka Lotec — notas
+Fundador Jiro Katayama; fundação 2008 (Hypebeast, Exquisite) ou 2012 (webChronos); oficina no bairro Ōtsuka, Toshima, Tóquio. Site otsuka-lotec.com (logo .../assets/images/logo.svg); loja otsukalotec.base.shop; rodapé do site liga a instagram.com/jiro.katayama (pessoal) e twitter o2klotec. Fabricação/garantia: Precision Watch Tokyo.
+Modelos: No.1–No.4 protótipos 2008–2012 (não vendidos); No.5 (2012–2022); No.5 KAI (=No.5 Modified, 2025, horas satélite, 40,5 mm); No.6 (2015–2022, original); No.6 P06 (2024, 42,6 mm, Miyota 9015 + módulo, GPHG Challenge 2024); No.7 (2020, jumping hour, acrílico, até 2022); No.7.5 (2021) e No.7.5 atualizado (2023, Miyota 82S5, 40 mm); No.8 (2026, Miyota 90S5 + módulo, 31x47,8 mm); No.9 (2025, Cal. SSGT, tourbillon, repetição de horas, 48x30 mm, JPY 17,6 mi).
+Seções: 1,2(site só ?p=642),3,5,8,9 feitas. Falta: fotos No.6 original, No.7, No.5 KAI; página /models.

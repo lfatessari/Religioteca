@@ -22410,7 +22410,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T20:42:33Z",
-  "ultimo_sinal": "2026-12-06T20:43:48Z",
+  "ultimo_sinal": "2026-12-06T20:56:26Z",
   "em_andamento": {
     "marcas": [
       "Otsuka Lotec",
@@ -22422,7 +22422,19 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b"
+    ],
     "passada": 1,
     "obs": "Pendências dos posts: Airain e Aision já aplicadas (v1146, v1148); Aion Watch: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos."
   }
