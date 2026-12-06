@@ -22434,5 +22434,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T21:42:34Z",
-  "ultimo_sinal": "2026-12-06T21:42:34Z"
+  "ultimo_sinal": "2026-12-06T21:43:37Z",
+  "em_andamento": {
+    "marcas": [
+      "Out Of Order",
+      "OVD",
+      "Ovsky Watches"
+    ],
+    "linha_marcas": 1557,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Pendências: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos."
+  }
 }
