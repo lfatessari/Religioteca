@@ -22039,7 +22039,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-06T09:43:16Z",
-  "ultimo_sinal": "2026-12-06T09:45:13Z",
+  "ultimo_sinal": "2026-12-06T09:50:34Z",
   "em_andamento": {
     "marcas": [
       "Ondrej Berkus",
@@ -22050,8 +22050,14 @@
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "notas": "historico/notas_bateria_v1136.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "9"
+    ],
     "passada": 1,
     "obs": "pendências AIM Watches (itens 93-97) sendo gravadas como v1135 em /home/claude/trab"
   }
