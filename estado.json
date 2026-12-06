@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1536,
-  "ultima_versao": 1136,
+  "proxima_linha_marcas": 1539,
+  "ultima_versao": 1137,
   "historico": [
     {
       "data": "2026-10-16",
@@ -21969,6 +21969,45 @@
         ],
         "Ondrej Berkus": []
       }
+    },
+    {
+      "versao": 1137,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "linhas_relogios": "160222-160269",
+      "marcas_modelos": {
+        "OOSIK Tactical Timepieces": {
+          "relogios": 25,
+          "fontes": 39,
+          "vermelho": false,
+          "so_site_oficial": true
+        },
+        "Ophion": {
+          "relogios": 20,
+          "fontes": 37,
+          "vermelho": false
+        },
+        "OraOrea": {
+          "relogios": 3,
+          "fontes": 17,
+          "vermelho": false
+        }
+      },
+      "lacunas": {
+        "OOSIK Tactical Timepieces": [
+          "H",
+          "I",
+          "K"
+        ],
+        "Ophion": [
+          "K"
+        ],
+        "OraOrea": [
+          "K"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1137.json",
+      "obs": "sites oficiais diretos deram PROVENANCE_REQUIRED; OOSIK aberto pelo link da busca (www); Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; pendências AIM Watches já estavam aplicadas (v1135)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22077,32 +22116,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T10:43:06Z",
-  "ultimo_sinal": "2026-12-06T10:54:09Z",
-  "em_andamento": {
-    "marcas": [
-      "OOSIK Tactical Timepieces",
-      "Ophion",
-      "OraOrea"
-    ],
-    "linha_marcas": 1537,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
