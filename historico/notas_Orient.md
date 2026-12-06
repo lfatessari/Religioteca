@@ -4,3 +4,8 @@
 - us_watches.json salvo (historico/orient_us_watches.json).
 - Dedupe por código base (RA-XXXXXXXX sem os 3 últimos = pulseira/variante); bundles -UM/-UL = mesmo relógio com outra pulseira, fora.
 - Falta: WatchBase, Chrono24, imprensa, usados; 2ª passada (vermelha): vintage (King Diver, Grand Prix, Chrono Ace, Royal Orient...), linha japonesa RN-.
+- Firecrawl: ~20 créditos usados (products.json p1-p3, home o2, milestone, 4 coleções, 7 subcoleções Sports/Revival); depois acabou (renova 07/12 13:43 UTC).
+- Imagem oficial: https://orient-watch.com/en/orient/product_en_file/file/<COD>_main.webp (confirmada para RA-BB01xx/02xx, RA-BC000x, RA-AA0824-27).
+- Subcoleções Classic/Contemporary e SK/Retro Future Camera: PROVENANCE_REQUIRED no web-fetch, Firecrawl sem créditos → não lidas.
+- Vintage: orientplace (early divers), vintagewatchinc, fratello x2, sovietwatchstore, eBay x4, milestone oficial.
+- WatchCharts e ebay.de deram client_error.
