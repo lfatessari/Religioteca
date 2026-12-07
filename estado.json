@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1564,
-  "ultima_versao": 1154,
+  "proxima_linha_marcas": 1565,
+  "ultima_versao": 1155,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22405,6 +22405,22 @@
       ],
       "lote": "historico/passada_unica/lote_1154.json",
       "obs": "Pacific Watch Co adiada (pacificwatch.co PROVENANCE_REQUIRED, Firecrawl sem créditos, só 5 fontes de fora sem fotos); só M gravada. Pagani Design (grande) fica sozinha para a próxima execução. Pendências dos posts: itens 102–107 (Airain, Aision) já estavam aplicados; item 101 (fotos Aion Watch): aionwatch.com deu PROVENANCE_REQUIRED de novo, nada mudou."
+    },
+    {
+      "versao": 1155,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pagani Design"
+      ],
+      "relogios": 158,
+      "fontes": 53,
+      "linhas_relogios": "162505-162662",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "adiadas": [],
+      "obs": "Uma linha por produto do site oficial (cores no E). H corrigido para @pagani_design_official. 2ª passada: 13 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22513,33 +22529,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T01:42:29Z",
-  "ultimo_sinal": "2026-12-07T01:56:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Pagani Design"
-    ],
-    "linha_marcas": 1565,
-    "grande": true,
-    "relogios": "historico/parcial_Pagani_Design_relogios.txt",
-    "fontes": "historico/parcial_Pagani_Design_fontes.txt",
-    "notas": "historico/notas_Pagani_Design.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }

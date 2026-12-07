@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1557,
-  "ultima_versao": 1151,
+  "proxima_linha_marcas": 1565,
+  "ultima_versao": 1155,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22355,6 +22355,72 @@
       },
       "dados": {},
       "obs": "Out Of Order grande, sozinha; OVD e Ovsky ficam para a próxima. Corrigidos G (outoforderwatches.com) e I (Vêneto, não Turim; fundação 2013). Pendências dos posts: Airain/Aision já estavam aplicadas (v1146/v1148); item 101 Aion: site recusou de novo (PROVENANCE_REQUIRED), Firecrawl sem créditos, nada mudou."
+    },
+    {
+      "versao": 1152,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "OVD"
+      ],
+      "relogios": 42,
+      "fontes": 30,
+      "linhas_relogios": "162451-162492",
+      "vermelho": false,
+      "site_bloqueado": true,
+      "adiadas": [
+        "Ovsky Watches",
+        "OWC"
+      ],
+      "lote": "historico/passada_unica/lote_1152.json",
+      "obs": "Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (Firecrawl sem créditos, já retentado antes)."
+    },
+    {
+      "versao": 1153,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "OX"
+      ],
+      "relogios": 12,
+      "fontes": 23,
+      "linhas_relogios": "162493-162504",
+      "vermelho": false,
+      "adiadas": [
+        "Pacardt",
+        "Paceracer Watch Company"
+      ],
+      "lote": "historico/passada_unica/lote_1153.json",
+      "obs": "OX = antiga OX Oceanix (oxwatches.com); corrigidos H, D, I, J; G e K preenchidos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion não refeito (Firecrawl sem créditos; site já recusou na v1151)."
+    },
+    {
+      "versao": 1154,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [],
+      "relogios": 0,
+      "fontes": 5,
+      "adiadas": [
+        "Pacific Watch Co"
+      ],
+      "lote": "historico/passada_unica/lote_1154.json",
+      "obs": "Pacific Watch Co adiada (pacificwatch.co PROVENANCE_REQUIRED, Firecrawl sem créditos, só 5 fontes de fora sem fotos); só M gravada. Pagani Design (grande) fica sozinha para a próxima execução. Pendências dos posts: itens 102–107 (Airain, Aision) já estavam aplicados; item 101 (fotos Aion Watch): aionwatch.com deu PROVENANCE_REQUIRED de novo, nada mudou."
+    },
+    {
+      "versao": 1155,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pagani Design"
+      ],
+      "relogios": 158,
+      "fontes": 53,
+      "linhas_relogios": "162505-162662",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "adiadas": [],
+      "obs": "Uma linha por produto do site oficial (cores no E). H corrigido para @pagani_design_official. 2ª passada: 13 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -9,3 +9,12 @@
 - mercadolibre.cl/.com.co: robots. pd-1841: client error.
 - Fontes de fora abertas (watchpatrol, fifthwrist, reviews, eBay): só PD-1705, PD-1739, PG5140 novos (eBay).
 - 1ª passada encerrada com 40 fontes (5 últimas sem novidade). Vermelha: eBay 2.363 anúncios, códigos antigos só em anúncio (PD1617, 1705, 1739, PG5140), páginas 2-4 das coleções não abriram. 2ª passada: modelos antigos/descontinuados.
+## 10b auto-auditoria
+1. Blog: 6 artigos na pág. 1 (só o dos 5 mais vendidos e o do PD-1888 citam modelos; todos já na lista). Pág. 2 do blog não abriu (paginação bloqueada).
+2. Produtos escondidos: buscas por handles acharam pd-1732, pd-1733, pd-1772, pd-1791, pd-1753 (todos entraram).
+3. Lojas: Walmart, eBay (vários), Ubuy, shop.app, Lazada (captcha), Mercado Livre (robots).
+4. Primeiro modelo: não achado (marca de 2012; o mais antigo visto é PD-1617 Aquaracer, eBay).
+5. J ("homenagens a mergulhadores, cronógrafos e esportivos de luxo") coberto.
+6. Edição limitada: PD-1888 (1.000 peças) na B. Sem peças únicas.
+7. Fontes: 1ª passada 40, 2ª passada 13 (53).
+Chrono24: busca site:chrono24.com não trouxe nenhuma página da Chrono24. Catálogos PDF: nenhum achado.
