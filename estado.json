@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1584,
-  "ultima_versao": 1167,
+  "proxima_linha_marcas": 1587,
+  "ultima_versao": 1168,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22677,6 +22677,29 @@
       "site_bloqueado": false,
       "dados": "G, K + correções C e J",
       "obs": "Peacock grande sozinha; Pebble Smartwatches e Pedral ficam para a próxima. Firecrawl usado como leitor (WebFetch direta indisponível)."
+    },
+    {
+      "versao": 1168,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pebble Smartwatches",
+        "Pedral",
+        "Pégoud"
+      ],
+      "relogios": 90,
+      "fontes": 68,
+      "linhas_relogios": "165298-165387",
+      "vermelho": [],
+      "lacunas": {
+        "Pebble Smartwatches": "K",
+        "Pedral": "nada (K não achado)",
+        "Pégoud": "DEFIJK"
+      },
+      "correcoes": {
+        "Pedral": "DJ"
+      },
+      "obs": "Firecrawl usado nas páginas de pedral.eu até acabarem os créditos diários; resto pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas (v1146/v1148/v1166)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22785,24 +22808,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T14:43:34Z",
-  "ultimo_sinal": "2026-12-07T14:54:24Z",
-  "em_andamento": {
-    "marcas": [
-      "Pebble Smartwatches",
-      "Pedral",
-      "Pégoud"
-    ],
-    "linha_marcas": 1585,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravando v1168"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
