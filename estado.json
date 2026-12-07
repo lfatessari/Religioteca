@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1598,
-  "ultima_versao": 1173,
+  "proxima_linha_marcas": 1601,
+  "ultima_versao": 1174,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22847,6 +22847,39 @@
       },
       "lote": "historico/passada_unica/lote_1173.json",
       "obs": "Sites oficiais de Peter Roberts e Petermann Bédat não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos."
+    },
+    {
+      "versao": 1174,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Phantoms",
+        "Phenomen"
+      ],
+      "adiadas": [
+        "Phantasos"
+      ],
+      "relogios": {
+        "Phantoms": 74,
+        "Phenomen": 5
+      },
+      "fontes": {
+        "Phantoms": 22,
+        "Phenomen": 19,
+        "Phantasos": 13
+      },
+      "linhas_relogios": "166136-166214",
+      "vermelho": [],
+      "lacunas": {
+        "Phantoms": "BCGK",
+        "Phenomen": "K",
+        "Phantasos": "nada (B, C, G, K não achados)"
+      },
+      "correcoes": {
+        "Phantoms": "H @phantomswatches -> @phantomslab",
+        "Phenomen": "B Suíça -> França"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; phenomen.fr deu PROVENANCE_REQUIRED (L parcial)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22955,25 +22988,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T20:45:30Z",
-  "ultimo_sinal": "2026-12-07T20:55:09Z",
-  "em_andamento": {
-    "marcas": [
-      "Phantasos",
-      "Phantoms",
-      "Phenomen"
-    ],
-    "linha_marcas": 1599,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1174.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravando v1174"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
-  }
+  "adiadas_obs": {}
 }
