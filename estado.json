@@ -22741,5 +22741,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T12:43:07Z",
-  "ultimo_sinal": "2026-12-07T12:43:07Z"
+  "ultimo_sinal": "2026-12-07T12:43:47Z",
+  "em_andamento": {
+    "marcas": [
+      "Paulin"
+    ],
+    "linha_marcas": 1583,
+    "grande": false,
+    "relogios": "historico/parcial_Paulin_relogios.txt",
+    "fontes": "historico/parcial_Paulin_fontes.txt",
+    "notas": "historico/notas_Paulin.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Peacock (2ª do plano) tratada como grande (fábrica estatal com linha vintage extensa): fica para a próxima execução, sozinha; Pebble depois dela."
+  }
 }
