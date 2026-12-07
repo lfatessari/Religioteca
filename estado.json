@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1587,
-  "ultima_versao": 1168,
+  "proxima_linha_marcas": 1591,
+  "ultima_versao": 1169,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22700,6 +22700,31 @@
         "Pedral": "DJ"
       },
       "obs": "Firecrawl usado nas páginas de pedral.eu até acabarem os créditos diários; resto pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas (v1146/v1148/v1166)."
+    },
+    {
+      "versao": 1169,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pellikaan",
+        "Pelton",
+        "Peren"
+      ],
+      "relogios": 32,
+      "fontes": 66,
+      "linhas_relogios": "165388-165419",
+      "vermelho": [],
+      "lacunas": {
+        "Pellikaan": "nada (K não achado)",
+        "Pelton": "nada (K não achado)",
+        "Peren": "nada (C e K não achados)"
+      },
+      "correcoes": {
+        "Pellikaan": "DIJ",
+        "Pelton": "G",
+        "Peren": "GDIJ"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch direta ausente: páginas pelo ajudante web-fetch. Sites oficiais deram PROVENANCE_REQUIRED. Pendências dos posts já aplicadas antes (v1146/v1148/v1166)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22808,25 +22833,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T15:43:13Z",
-  "ultimo_sinal": "2026-12-07T15:51:44Z",
-  "em_andamento": {
-    "marcas": [
-      "Pellikaan",
-      "Pelton",
-      "Peren"
-    ],
-    "linha_marcas": 1588,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch"
-  }
+  "adiadas_obs": {}
 }
