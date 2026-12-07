@@ -22810,7 +22810,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T15:43:13Z",
-  "ultimo_sinal": "2026-12-07T15:43:38Z",
+  "ultimo_sinal": "2026-12-07T15:51:44Z",
   "em_andamento": {
     "marcas": [
       "Pellikaan",
@@ -22822,7 +22822,10 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa completa",
+      "gravando"
+    ],
     "passada": 1,
     "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch"
   }
