@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1578,
-  "ultima_versao": 1163,
+  "proxima_linha_marcas": 1581,
+  "ultima_versao": 1164,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22607,6 +22607,30 @@
       },
       "adiadas": [],
       "obs": "Grande, sozinha; Patria e Patton ficam para a próxima. ~340 linhas com link de página/artigo em vez de foto. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com recusado várias vezes)."
+    },
+    {
+      "versao": 1164,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Patria",
+        "Patton"
+      ],
+      "adiadas": [
+        "Paul Bowman"
+      ],
+      "relogios": 9,
+      "fontes": 32,
+      "linhas_relogios": "165140-165148",
+      "vermelho": [],
+      "lacunas": {
+        "Patria": "CG"
+      },
+      "correcoes": {
+        "Patria": "DIJ",
+        "Patton": "IJ"
+      },
+      "obs": "Firecrawl sem créditos; sites oficiais patriawatch.co e bowmanlondon.com recusados (PROVENANCE_REQUIRED). Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com recusado várias vezes)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22715,23 +22739,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T11:42:32Z",
-  "ultimo_sinal": "2026-12-07T12:01:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Patria",
-      "Patton",
-      "Paul Bowman"
-    ],
-    "linha_marcas": 1579,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
