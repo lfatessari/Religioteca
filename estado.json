@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1593,
-  "ultima_versao": 1170,
+  "proxima_linha_marcas": 1594,
+  "ultima_versao": 1171,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22748,6 +22748,41 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1170.json",
       "obs": "Perrelet (grande) fica sozinha para a próxima execução. Pendências dos posts 101–107 já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. 20 linhas com link de página em vez de foto."
+    },
+    {
+      "versao": 1171,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perrelet"
+      ],
+      "relogios": 385,
+      "fontes": 114,
+      "linhas_relogios": "165465-165849",
+      "passadas": {
+        "1": [
+          76,
+          366
+        ],
+        "2": [
+          22,
+          11
+        ],
+        "3": [
+          16,
+          5
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": false,
+      "lacunas": {
+        "Perrelet": [
+          "K"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1171.json",
+      "obs": "Perseo e Perun ficaram para a próxima (Perrelet grande, sozinha). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22856,35 +22891,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T17:43:04Z",
-  "ultimo_sinal": "2026-12-07T18:01:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Perrelet"
-    ],
-    "linha_marcas": 1594,
-    "grande": true,
-    "relogios": "historico/parcial_Perrelet_db.json",
-    "fontes": "historico/parcial_Perrelet_fontes.txt",
-    "notas": "historico/notas_Perrelet.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "p2",
-      "p3"
-    ],
-    "passada": 3,
-    "obs": "Pesquisa terminada (114 fontes, 385 relógios); gravando v1171. Perseo e Perun ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
