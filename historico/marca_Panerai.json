@@ -1,0 +1,677 @@
+{
+ "marca": "Panerai",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – panerai.com: a home e as páginas de coleção não abriram direto (PROVENANCE_REQUIRED); só páginas que vieram de busca. As fichas do panerai.watchlounge.com (fonte das fotos) também não abriram; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 07/12/2026 (v1157): 1.145 linhas (uma por referência PAM; inclui Panerai for Ferrari FER, pré-Vendôme 5218 e vintage 3646/6152/6154). Base: banco de dados de referências Panerai Watchlounge (panerai.watchlounge.com, não oficial; listas Luminor, Luminor 1950, Radiomir, Radiomir 1940, Submersible, Luminor Due, Mare Nostrum, Ferrari, pré-Vendôme e vintage), site oficial panerai.com (páginas de produto e de coleção que vieram de busca, arquivo de edições especiais 2006–2014), lojas (Berry's, European Watch, SwissWatchExpo, Watches of Switzerland, 1stDibs, Wristler), imprensa (Luxury Bazaar, WatchTime, WorldTempus, Revolution, webChronos, Gear Patrol) e leilões (Phillips, Sotheby's). Pintada de vermelho: a Panerai tem milhares de variações e edições especiais/boutique; parte da lista Luminor 1950 do Watchlounge só veio resumida (61 linhas com link da lista, ficha não conferida, e pode haver referências faltando entre PAM00924 e PAM01783); a página de edições especiais do Watchlounge (291 mil caracteres) não foi listada à parte. FOTOS: cerca de 900 linhas ficaram com o link da ficha do Watchlounge na coluna C, sem a foto (as fichas não abriram na leitura automática, PROVENANCE_REQUIRED); revisitar com navegador para trocar pelas fotos. Tiragens de edições limitadas vindas da Phillips, do site oficial e da imprensa. Nada corrigido na aba Marcas.",
+ "fontes": [
+  {
+   "url": "https://panerai.com/gb/en/collections/watch-collection.html",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.panerai.com/en/collections.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/gb/en/home/ecomm-exclusives.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/luminor/",
+   "passada": 1,
+   "novos": 312
+  },
+  {
+   "url": "https://panerai.watchlounge.com/luminor-1950/",
+   "passada": 1,
+   "novos": 258
+  },
+  {
+   "url": "https://panerai.watchlounge.com/radiomir/",
+   "passada": 1,
+   "novos": 215
+  },
+  {
+   "url": "https://panerai.watchlounge.com/radiomir-1940/",
+   "passada": 1,
+   "novos": 61
+  },
+  {
+   "url": "https://panerai.watchlounge.com/submersible/",
+   "passada": 1,
+   "novos": 136
+  },
+  {
+   "url": "https://panerai.watchlounge.com/luminor-due/",
+   "passada": 1,
+   "novos": 67
+  },
+  {
+   "url": "https://panerai.watchlounge.com/mare-nostrum/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://panerai.watchlounge.com/ferrari/",
+   "passada": 1,
+   "novos": 31
+  },
+  {
+   "url": "https://panerai.watchlounge.com/pre-vendome/",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://panerai.watchlounge.com/vintage/",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://panerai.watchlounge.com/set/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/special-limited-boutique-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/all-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00914-luminor-base-8-giorni/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00001-1-luminor-marina/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00001-2-luminor-marina-firenze-boutique-001/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00002-luminor-base/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00003-luminor-marina/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00004-luminor-marina-pvd/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00005-luminor-marina-logo/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00009-luminor-base-pvd/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00010-luminor-base/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00022-luminor-marina-destro/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00023-luminor-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00026-1-luminor-marina-destro-pvd/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00026-2-luminor-marina-destro-pvd-re-run/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00027-luminor-power-reserve/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00028-1-luminor-power-reserve-pvd/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00028-2-luminor-power-reserve-pvd-re-run/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00029-1-luminor-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00029-2-luminor-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00030-luminor-diamont-set-steel-polished/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00031-luminor-diamont-set-steel-polished/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00032-luminor-diamont-set-steel-polished/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00033-luminor-diamont-set-steel-polishes/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00036-luminor-marina-militare/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00037-luminor-marina/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00040-luminor-marina-titanium/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00041-luminor-base-with-diamonds/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00045-luminor-chrono-2000/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00048-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00049-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00050-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00051-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00052-luminor-chrono/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00055-luminor-base/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00056-luminor-marina-destro-titanium/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00057-luminor-power-reserve-titanium/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00060-luminor-chrono-flyback/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00061-luminor-marina-titanium/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00063-luminor-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00069-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00070-luminor-marina-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00071-luminor-marina-with-diamonds/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00072-luminor-chrono/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00074-luminor-chrono/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00076-luminor-blackseal/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00081-luminor-automatic-monte-carlo-2000/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00082-luminor-marina-militare/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00095-luminor-diamond-set/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00096-luminor-diamond-set/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00105-luminor-chrono-automatic-white-gold-amg/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00107-luminor-marina-regatta/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00108-luminor-chrono-automatic-titanium-steel-amg/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00109-luminor-marina-power-reserve/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00110-luminor-marina-gmt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.watchlounge.com/watches/pam00000-luminor-base-logo/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/gb/en/collections/watch-collection/luminor/pam01314-luminor-marina.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/luminor/pam01085-luminor-logo.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/au/en/collections/watch-collection/luminor/pam01087-luminor-base-logo.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/collections/watch-collection/luminor/pam01628-luminor.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01287-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam02070-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01595-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01596-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01289-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/submersible/pam01232-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/collections/watch-collection/submersible/pam01590-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01518-submersible-navy-seals.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam01288-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam02068-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/us/en/collections/watch-collection/submersible/pam02305-submersible-titanio.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/submersible/pam01323-submersible-gmt-navy-seals.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/submersible/pam02164-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/gb/en/collections/watch-collection/submersible/pam02973-submersible.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/submersible/pam01466-submersible-quarantaquattro-luna-rossa-ti-ceramitech.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/radiomir/pam01570-radiomir-quaranta.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/pt/en/collections/watch-collection/radiomir/pam01571-radiomir-quaranta.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/radiomir/pam01384-radiomir-officine.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/focus/radiomir-quaranta-steel-pam01386.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01508-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01329-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01280-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01429-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01336-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01672-luminor-due.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01250-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01550-luminor-due.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.panerai.com/en/collections/watch-collection/luminor-due/pam01309-luminor-due.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panerai.com/en/collections/watch-collection/radiomir.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panerai.com/ae/en/collections/watch-collection/radiomir.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.preprod2.panerai.com/gb/en/collections/watch-collection/luminor.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.preprod2.panerai.com/us/en/collections/watch-collection/luminor.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.panerai.com/ae/en/collections/watch-collection/luminor/pam01628-luminor-tre-giorni.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a566952/the-complete-panerai-buying-guide",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/panerai/watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/panerai-pam",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.webchronos.net/features/136005/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.collectorsquare.com/en/watches/panerai/luminor-base/lpi",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.berrysjewellers.co.uk/collections/panerai.oembed?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mappinandwebb.com/c/Brands/Panerai",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristler.eu/watches/panerai?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harrods.com/en-gb/p/panerai-stainless-steel-luminor-due-luna-watch-38mm-000000000007885221",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-de/mens/designer/panerai/luxury-watches/diving-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/collections/special-editions-archive/2000.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/collections/special-editions-archive/2001.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/us/en/collections/special-editions-archive/2006.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/us/en/collections/special-editions-archive/2007.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/au/en/collections/special-editions-archive/2008.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/us/en/collections/special-editions-archive/2009.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/be/en/collections/special-editions-archive/2012.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/ch/en/collections/special-editions-archive/2013.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/be/en/collections/special-editions-archive/2014.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/panerai-2025-releases/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/panerai-watches-wonders-2025",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panerai.com/en/focus/watches-and-wonders/ecom-exclusive-pam01565.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/artist/13097/Panerai",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/panerai/102237",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2011/important-watches-ge1101/lot.19.html",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
