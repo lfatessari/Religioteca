@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1565,
-  "ultima_versao": 1155,
+  "proxima_linha_marcas": 1567,
+  "ultima_versao": 1157,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22421,6 +22421,38 @@
       "site_bloqueado": "parcial",
       "adiadas": [],
       "obs": "Uma linha por produto do site oficial (cores no E). H corrigido para @pagani_design_official. 2ª passada: 13 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1156,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "PALMOS"
+      ],
+      "relogios": 4,
+      "fontes": 15,
+      "linhas_relogios": "162663-162666",
+      "vermelho": false,
+      "catalogo_fechado": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1156.json",
+      "obs": "PALMOS One em 4 cores; H e K preenchidos pelo site oficial. Panerai (grande) fica sozinha para a próxima execução. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo e Firecrawl sem créditos, nada mudou."
+    },
+    {
+      "versao": 1157,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Panerai"
+      ],
+      "relogios": 1145,
+      "fontes": 133,
+      "linhas_relogios": "162667-163811",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "adiadas": [],
+      "obs": "Base: banco de dados Panerai Watchlounge + site oficial (páginas de busca, arquivo de edições especiais) + lojas/imprensa/leilões. ~900 linhas com link da ficha do Watchlounge em vez de foto (fichas deram PROVENANCE_REQUIRED). 2ª passada 16 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos. Panzera e Papar Watch Company ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
