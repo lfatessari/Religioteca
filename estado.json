@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1601,
- "ultima_versao": 1174,
+ "proxima_linha_marcas": 1602,
+ "ultima_versao": 1175,
  "historico": [
   {
    "data": "2026-10-16",
@@ -22880,6 +22880,34 @@
     "Phenomen": "B Suíça -> França"
    },
    "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; phenomen.fr deu PROVENANCE_REQUIRED (L parcial)"
+  },
+  {
+   "versao": 1175,
+   "data": "2026-12-07",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Philip Stein"
+   ],
+   "relogios": 454,
+   "fontes": 96,
+   "linhas_relogios": "166215-166668",
+   "passadas": {
+    "1": [
+     83,
+     470
+    ],
+    "2": [
+     13,
+     4
+    ]
+   },
+   "vermelho": true,
+   "grande": true,
+   "site_bloqueado": "parcial (www e paginação ?page=N: PROVENANCE_REQUIRED)",
+   "lacunas": {
+    "Philip Stein": "K (logo do site oficial, pelo marca.json)"
+   },
+   "obs": "Philip Watch e Philipp Plein ficam para a próxima (Philip Stein grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts 101–107 já estavam aplicadas (v1166)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -22988,34 +23016,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-07T21:42:45Z",
- "ultimo_sinal": "2026-12-07T22:02:22Z",
- "em_andamento": {
-  "marcas": [
-   "Philip Stein"
-  ],
-  "linha_marcas": 1602,
-  "grande": true,
-  "relogios": "historico/parcial_Philip_Stein_db.json",
-  "fontes": "historico/parcial_Philip_Stein_fontes.txt",
-  "notas": "historico/notas_Philip_Stein.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "2a passada"
-  ],
-  "passada": 1,
-  "obs": "Philip Watch e Philipp Plein ficam para depois (Philip Stein grande, sozinha). Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos. Site oficial abre sem www (philipstein.com/collections/<x> pelo menu de /collections/limitless); paginação ?page=N dá PROVENANCE. 403 relógios na loja."
- }
+ "adiadas_obs": {}
 }

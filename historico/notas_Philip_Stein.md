@@ -1,0 +1,5 @@
+# Philip Stein (v1175, 07/12/2026)
+- Grande e vermelha: loja oficial philipstein.com (Shopify) com 403 relógios (704 produtos). www.philipstein.com e ?page=N dão PROVENANCE; sem www as coleções abrem pelo menu de /collections/limitless (que veio de busca). Só a 1ª página (48) de cada coleção foi lida: watches, signature-collection (233), mens (275), womens (401), classic (95), colors (68), prestige (15), speed (15), evolution (16), infinity (11), tubbataha, journey (32), traveler (3), new-arrivals (94), weekly-deals, all (704/534 relógios).
+- Lucerne Luxe (Filipinas, shop.lucerneluxe.com/collections/philip-stein-all-products, 8 páginas, 111 relógios) usa códigos regionais (ex.: 85RGP-FMOPRG-RBXEDRG = oficial 85RGP-FMOPRG-NRBD): deduplicados pelo começo do código/nome da foto.
+- Faltam: páginas 2–9 das coleções oficiais (Signature/Classic/Colors com combinações de pulseira), linhas antigas Teslar/Signature dos anos 2000 (códigos 1-, 2-, 3-, 7-, 9-, 13-, 43-…), Harmonic, Peace/Love, Sport Bracelet. Refazer com navegador ou Firecrawl (collections/watches?page=2..9, products.json).
+- Firecrawl sem créditos nesta execução.
