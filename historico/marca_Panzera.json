@@ -1,0 +1,510 @@
+{
+ "marca": "Panzera",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios: uma linha por produto do site oficial e por combinação de caixa e mostrador (as pulseiras, que mudam o sufixo do código da loja — L1, R13, M2 etc. —, ficam de fora); modelos antigos (Flieger 47, Breuer, Aquamarine 45 de 1ª geração, Flight Master, Time Master 42/45C) vieram do blog oficial, de revendedores e da imprensa. Vermelha: a marca existe desde 2009 e teve muitas versões antigas do Flieger 47, do Breuer e do Aquamarine 45 com nomes de cor (Aegean Blue, Atlantic Dusk, Atlantic Abyss, Porto…) que não têm lista pública; 3 passadas. Sem foto (link da página): Classivo 43-01B/01S/01K, Longreach 43G-01B/01W/03/03W e Aquamarine 45N-01LB (as fichas deram PROVENANCE_REQUIRED; só as listas das coleções abriram), além de alguns modelos antigos vistos só em anúncios. As fotos do Aquamarine 45N são as de ambiente da página da coleção. Corrigido: G panzera.com → panzerawatches.com (o site oficial da marca, de onde vem até o logo de K; panzera.com não abriu); H @panzerawatches → @panzera.watches (link do Instagram no próprio site oficial). Só anotado: J cita 'Bree' e 'Reginald', que não apareceram em nenhuma fonte (site, blog, lojas, imprensa) — talvez modelos antigos; os principais hoje são Aquamarine 45/45G/45N/45D, Flieger 45G/46C, Classivo 43, Longreach 43G e Time Master 43. Fundada em 2009 em Sydney por Andrew Herman e Roger Cooper (site oficial; Inside Retail; Yanko Design); primeiro modelo Flieger 47 (2009/2010).",
+ "correcoes": {
+  "G": "panzerawatches.com",
+  "H": "@panzera.watches"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://panzerawatches.com/pages/about-us",
+   "https://panzerawatches.com/products/aquamarine-45"
+  ],
+  "H": [
+   "https://panzerawatches.com/pages/about-us"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://panzerawatches.com/products/aquamarine-45",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://panzerawatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch-wiki.net/doku.php?id=panzera",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/de-gb/collections/all-watches-1/products/mecha-43-de-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/marine/products/aquamarine-45d",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/products/aquamarine-40",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/products/aquamarine-45c",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/collections/all-watches-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-45q",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-36",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/mecha-45c",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-45c-03",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-40-03",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-45g",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://panzerawatches.com/collections/bf-sale-collection/products/aquamarine-45d-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/products/flieger-45g",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://panzerawatches.com/products/classiva-27",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://panzerawatches.com/products/classivo-43-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/collections/classivo-43-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panzerawatches.com/products/classivo-43c",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://panzerawatches.com/products/timemaster-43",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/products/longreach-43-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/collections/longreach-43g-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/products/flieger-46c",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.panzerawatches.com/products/flieger-46",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://panzerawatches.com/it/products/tc-aquamarine-tc-45d-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/it/products/tc-aquamarine-tc-45d-2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.marcgebauer.com/en/products/panzera-aquamarine-pro-diver-infinity-yellow-a45d-01r3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/meet-the-longreach-43-gmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/the-a45-quartz-chronograph-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/panzera-flieger-47-date-series-watch-review/2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.notebookcheck.net/Panzera-Flieger-45G-Aggressor-New-GMT-Pilot-watch-with-Aggressor-Squadron-branding-launches.1060544.0.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ibtimes.com/panzera-flieger-46-hands-review-gentlemans-timekeeping-equipment-3246397",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/panzera/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/panzera-breuer-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/panzera-breuer-b44-01-celtic-watch-review/2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/panzera-breuer-44-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/watch-review-panzera-breuer-47/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mydeal.com.au/panzera-aegean-blue-command-watch-6972188",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/es/products/longreach-43g-03",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/it/products/tc-classivo-tc-43c-16",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/products/aquamarine-45d-01b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/introducing-the-new-aquamarine-45-gmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/de/blogs/latest-news/the-aquamarine-quartz-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/57027855",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2013/10/30/panzera-flieger-47-pilot-watch-collection-automatic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/panzera-flieger-f47-02d-wulf-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/flying-high-with-panzera-flieger-47-mechanica",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/panzera-aquamarine-watch-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpro.com/?p=33655",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/panzera-aquamarine-45c-chronograph-a45c-01bm2-pre-owned-pre2095",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://keepthetime.com/product/panzera-aquamarine-45",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/60019993",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/a45-pro-diver-steel-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cinciwatches.com/my-reviews-and-articles/1855959_an-extension-of-the-panzera-watch-review-flieger-45g-gmt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/aquamarine-45n-collection",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://panzerawatches.com/collections/aquamarine-dive-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/classic",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://panzerawatches.com/collections/pilot",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://panzerawatches.com/collections/swiss",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/womens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/collections/aquamarine-45d-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://m.reach.dog/shop/swrdz/products/classivo-43-01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://keepthetime.com/?p=1009",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.sn/products/54657609",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpaper.com/?p=3468",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpaper.com/?p=3329",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://stuffandnonsense.co.uk/blog/panzera-flieger-47/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/panzera-breuer-44-arctic",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.massdrop.com/buy/panzera-breur-watch/talk/394189",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/panzeras-15-year-journey",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://insideretail.us/how-australian-watch-brand-panzera-landed-an-endorsement-from-the-us-air-force/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.prweb.com/releases/PANZERA_Timed_to_Become_Global_Watch_Industry_Leader_Despite_ongoing_Pandemic/prweb18269471.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=36695",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/panzera-flieger-2017-collection-automatic-watch/talk/2708525",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/2025/09/05/panzeras-classivo-43-uses-mechanical-precision-to-finally-solve-modern-watch-accessibility/amp/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panzerawatches.com/products/timemaster-45c",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://panzerawatches.com/en-gb/collections/motorsport/products/timemaster-45c",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/the-new-mecha-45c",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/a45c-anniversary-edition",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://panzerawatches.com/blogs/latest-news/the-history-of-motorsport-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/?p=569080",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/flieger-45g",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchcharts.com/articles/p/2573/panzera-aquamarine-45-review-bold-australian-style",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://righttime.com/rt/pre-owned/panzera_fm-02a5_a.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/panzera-flieger-47",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/panzera-2014-flieger-47",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/panzera-2023-flieger-47",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/de/eintrag/1680329",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/pre-owned-archive/products/panzera-flieger-45g-black-f45g-01r16-pre-owned",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/panzera-breuer-42-automatic-watch/talk?sort=votes",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/panzera-breur-watch/talk/394183",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Toddable72/posts/panzera-watches-690223",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/panzera-flieger-watch/talk/372982",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/197430484413",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/226779166491",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ibtimes.com.au/panzera-flieger-46-hands-review-gentlemans-timekeeping-equipment-1732456",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
