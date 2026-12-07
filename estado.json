@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1583,
-  "ultima_versao": 1166,
+  "proxima_linha_marcas": 1584,
+  "ultima_versao": 1167,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22661,6 +22661,22 @@
         "Aion Watch"
       ],
       "obs": "Item 101 (fotos da Aion Watch): foto da 1ª geração (Kickstarter) + 4 linhas da Luce (Blu, Verde, Black, Bianco) + 1 linha Mark 3 Notte Turchese, pelo Firecrawl. Itens 102–107 (Airain, Aision) já estavam aplicados na planilha (v1145–v1165)."
+    },
+    {
+      "versao": 1167,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Peacock"
+      ],
+      "linha_marcas": 1584,
+      "relogios": 102,
+      "fontes": 30,
+      "grande": true,
+      "vermelho": false,
+      "site_bloqueado": false,
+      "dados": "G, K + correções C e J",
+      "obs": "Peacock grande sozinha; Pebble Smartwatches e Pedral ficam para a próxima. Firecrawl usado como leitor (WebFetch direta indisponível)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22769,33 +22785,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T13:43:06Z",
-  "ultimo_sinal": "2026-12-07T14:11:05Z",
-  "em_andamento": {
-    "marcas": [
-      "Peacock"
-    ],
-    "linha_marcas": 1584,
-    "grande": true,
-    "relogios": "historico/parcial_Peacock_relogios.txt",
-    "fontes": "historico/parcial_Peacock_fontes.txt",
-    "notas": "historico/notas_Peacock.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pendência Aion Watch (item 101) gravando como v1166; Peacock vai como v1167. Pebble Smartwatches e Pedral ficaram para a próxima (Peacock é grande)."
-  }
+  "adiadas_obs": {}
 }
