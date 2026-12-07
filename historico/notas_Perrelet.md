@@ -10,3 +10,4 @@ Fontes abertas (passada 1):
 - ethos turbine (0), jura lab peripheral (10), jura 44mm (27), jura ladies (11), jura releases 42 (3)
 - issuu catálogo 2013 (73 refs), issuu catálogo 2012 (71 refs)
 Seções feitas: 1, 2 (parcial), 3 (parcial), 4, 5 (parcial), 7 (parcial)
+Passada 1 encerrada 17:58 (últimas fontes sem novidade). Marca VERMELHA: dezenas de linhas 1995-2009 e variantes sem referência publicada (Lady Coeur, Tempest, Dipteros...), anúncios sem ref. Passada 2: Sung Kang, Diaa Allam, Only Watch Hope, Dial Artist, Sand Dunes, seconde/seconde, Pilot/Yacht variantes, modelos 1995-2009.
