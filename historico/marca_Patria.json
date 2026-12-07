@@ -1,0 +1,127 @@
+{
+ "marca": "Patria",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – patriawatch.co PROVENANCE_REQUIRED (07/12/2026); revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (passada única 07/12/2026): 4 modelos. Site oficial patriawatch.co não abriu (PROVENANCE_REQUIRED pelo ajudante web-fetch) e Firecrawl sem créditos; catálogo montado por imprensa (GPHG, Quill & Pad, Monochrome, SJX, Deployant, WristReview, aBlogtoWatch, Time Transformed, Wikipedia). P16BR0303S aparece só no nome de um arquivo de imagem da Time Transformed, sem descrição: ficou fora. Corrigido: D, I e J — o texto antigo ligava a Patria à casa DuBois e a La Chaux-de-Fonds, o que nenhuma fonte confirma; a Patria é a marca da família Brandt (Omega), registrada em Bienne em 1892 e relançada em 2019 (Wikipedia; Quill & Pad 2019; Time Transformed 2020; Masterhorologer; Monochrome 2023; GPHG 2019). D antigo: 'Marca suíça histórica ligada à casa DuBois (herança de La Chaux-de-Fonds)'; J antigo: 'Dress watches suíços clássicos (vintage)'. Ainda a verificar: venda do nome à Sada Montres SA (só Quill & Pad 2019), ficou fora da I. E/F (3; R$ 6.000) parecem baixos para os preços atuais (CHF 4.320 a 18.000): só anotado.",
+ "correcoes": {
+  "D": "Marca suíça de 1892 da família Brandt (a mesma da Omega), relançada em 2019 com cronógrafos e turbilhão de inspiração militar",
+  "I": "A Patria nasceu como marca registrada em 10 de outubro de 1892, em Bienne, na Suíça, pela Louis Brandt & Fils, dos irmãos Louis-Paul e César Brandt — a mesma família que fundou a Omega. Na Primeira Guerra Mundial, a marca fez relógios de trincheira usados por soldados; a partir de 1917 muitos dos relógios de pulso entregues às tropas britânicas eram Patria, com caixa de 36 mm, mostrador de porcelana e numerais de rádio. Depois a marca saiu de cena e o nome ficou décadas sem uso.\n\nEm 2019 o nome foi relançado pelo designer britânico Jolyon Lambert, com Adam Stansfield como sócio, e os relógios passaram a ser montados e regulados num ateliê em Bienne. O primeiro modelo foi o Brigadier Chrono, um cronógrafo flyback automático de 42 mm com o calibre PA-16 (base Eterna 3916A, com roda de colunas), feito em 92 peças com mostrador branco ou preto e inscrito no GPHG de 2019. Em 2023 veio o Brigadier Tourbillon Subscription Edition, de 40 peças, com turbilhão manual PA-130 criado por Olivier Mory, mostrador de esmalte branco e preço de 18 mil francos suíços.",
+  "J": "Brigadier Chrono — cronógrafo flyback automático de 42 mm (PA-16, base Eterna 3916A), 92 peças em mostrador branco ou preto; CHF 4.320 a 5.640\n\nBrigadier Tourbillon Subscription Edition — turbilhão manual PA-130 com mostrador de esmalte, 40 peças; CHF 18.000\n\nRelógio de trincheira 13''' — relógio militar da Primeira Guerra Mundial (vintage)"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://en.wikipedia.org/wiki/Patria_(watchmaker)",
+   "https://quillandpad.com/2019/05/29/patria-historical-name-vintage-look-new-technology-and-column-wheel-chronograph/",
+   "https://timetransformed.com/2020/01/13/patria-brigadier-chrono-a-new-military-style-chronograph/",
+   "https://monochrome-watches.com/patria-brigadier-tourbillon-subscription-edition-military-inspired-trench-watch-enamel-dial-hands-on-review-specs-price"
+  ],
+  "I": [
+   "https://en.wikipedia.org/wiki/Patria_(watchmaker)",
+   "https://quillandpad.com/2019/05/29/patria-historical-name-vintage-look-new-technology-and-column-wheel-chronograph/",
+   "https://timetransformed.com/2020/01/13/patria-brigadier-chrono-a-new-military-style-chronograph/",
+   "https://masterhorologer.com/patria-watches/",
+   "https://monochrome-watches.com/patria-brigadier-tourbillon-subscription-edition-military-inspired-trench-watch-enamel-dial-hands-on-review-specs-price",
+   "https://deployant.com/?p=72508",
+   "https://gphg.org/en/watches/brigadier-chrono",
+   "https://watchesbysjx.com/?p=66500"
+  ],
+  "J": [
+   "https://gphg.org/en/watches/brigadier-chrono",
+   "https://quillandpad.com/2022/02/03/patria-brigadier-flyback-chrono-run-dont-walk-its-the-best-value-swiss-made-automatic-chronograph-of-the-year/",
+   "https://monochrome-watches.com/patria-brigadier-tourbillon-subscription-edition-military-inspired-trench-watch-enamel-dial-hands-on-review-specs-price",
+   "https://deployant.com/?p=72508",
+   "https://en.wikipedia.org/wiki/Patria_(watchmaker)"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://masterhorologer.com/patria-watches/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://gphg.org/en/watches/brigadier-chrono",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2019/05/29/patria-historical-name-vintage-look-new-technology-and-column-wheel-chronograph/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/patria-brigadier-tourbillon-subscription-edition-military-inspired-trench-watch-enamel-dial-hands-on-review-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2022/02/03/patria-brigadier-flyback-chrono-run-dont-walk-its-the-best-value-swiss-made-automatic-chronograph-of-the-year/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/?p=66500",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/?p=72508",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/?p=57279",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2024/01/06/patria-brigadier-tourbillon-subscription-edition-a-beautifully-hand-finished-swiss-made-tourbillon-for-18000-swiss-francs-is-the-bargain-of-the-year-perhaps-the-decade-reprise-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/patria-honors-its-early-military-history-with-the-brigadier-tourbillon-subscription-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timetransformed.com/2020/01/13/patria-brigadier-chrono-a-new-military-style-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2023/02/06/patria-brigadier-flyback-chronograph-run-dont-walk-its-the-best-value-swiss-made-automatic-chronograph-available-today-reprise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/?p=106623",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Patria_(watchmaker)",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/325523480865",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://finn.no/400958091",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/patria-watch-co",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
