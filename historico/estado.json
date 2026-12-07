@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1574,
-  "ultima_versao": 1161,
+  "proxima_linha_marcas": 1577,
+  "ultima_versao": 1162,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22556,6 +22556,24 @@
       "adiadas": "[]",
       "lote": "",
       "obs": "Sem lacunas na aba Marcas. ~150 linhas com link de página/lista em vez de foto. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com já recusado várias vezes)."
+    },
+    {
+      "versao": 1162,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pascal Coyon"
+      ],
+      "adiadas": [
+        "PAROS",
+        "Parterra"
+      ],
+      "relogios": 8,
+      "vermelho": [
+        "Pascal Coyon"
+      ],
+      "fontes": 40,
+      "obs": "pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); Aion Watch item 101: site recusado de novo, nada mudou"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

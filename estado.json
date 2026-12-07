@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1574,
-  "ultima_versao": 1161,
+  "proxima_linha_marcas": 1577,
+  "ultima_versao": 1162,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22556,6 +22556,24 @@
       "adiadas": "[]",
       "lote": "",
       "obs": "Sem lacunas na aba Marcas. ~150 linhas com link de página/lista em vez de foto. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com já recusado várias vezes)."
+    },
+    {
+      "versao": 1162,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pascal Coyon"
+      ],
+      "adiadas": [
+        "PAROS",
+        "Parterra"
+      ],
+      "relogios": 8,
+      "vermelho": [
+        "Pascal Coyon"
+      ],
+      "fontes": 40,
+      "obs": "pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); Aion Watch item 101: site recusado de novo, nada mudou"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22664,31 +22682,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T08:42:31Z",
-  "ultimo_sinal": "2026-12-07T08:50:49Z",
-  "em_andamento": {
-    "marcas": [
-      "PAROS",
-      "Parterra",
-      "Pascal Coyon"
-    ],
-    "linha_marcas": 1575,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 1,
-    "tipo": "passada_unica",
-    "obs": "PAROS e Parterra a adiar (sites oficiais recusados, poucas fontes); Pascal Coyon 28 fontes na 1ª passada"
-  }
+  "adiadas_obs": {}
 }
