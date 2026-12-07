@@ -1,0 +1,597 @@
+{
+ "marca": "Parmigiani Fleurier",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 07/12/2026: 409 linhas (Tonda PF, Tonda PF Sport, Toric atual e antigos, Tonda 1950/Métropolitaine/Metrographe/Hémisphères/Centum/Quator/GT/Tondagraph GT, Kalpa/Kalpagraphe/Kalparisma, Pershing, Bugatti, Ovale, Transforma, peças únicas e Objets d'Art de pulso). Base: site oficial parmigiani.com (catálogo atual, catálogos 2024/2025 e revista 2022 em PDF), WatchBase (família Tonda), Essential Watches, My Watch Site, lojas Shopify (Watches of Switzerland, Exquisite, Topper, Elcol), imprensa e leilões (Phillips, Sotheby's, Christie's, Antiquorum, Monaco Legend). Vermelha: a marca tem centenas de variações antigas (Kalpa, Toric, Tonda 1950, Pershing, Ovale) e peças únicas que não foram todas listadas; cerca de 150 linhas têm só o link da página/lista (sem foto). Referências tiradas só do resumo não verificado da revista 2022 ficaram de fora (Tonda Sélène, Métropolitaine Galaxy etc.).",
+ "fontes": [
+  {
+   "url": "https://www.parmigiani.com/en/watches/",
+   "passada": 1,
+   "novos": 51
+  },
+  {
+   "url": "https://www.parmigiani.com/en/collections/tonda-pf/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.parmigiani.com/en/tonda-pf-sport/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parmigiani.com/en/collections/toric-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parmigiani.com/wp-content/uploads/2024/12/DIGITAL_Parmigiani_CATALOGUE_COLLECTION_2024_LD.pdf",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.parmigiani.com/en/watches-and-wonders/digital-catalogue-2026",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parmigiani.com/wp-content/uploads/2024/04/RETAILERS_CATALOGUE_NOVELTIES_2024-compressed.pdf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/parmigiani-fleurier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/parmigiani-fleurier/watches/?paging=12",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/parmigiani-fleurier/watches/?paging=14",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/parmigiani-fleurier/watches/?paging=15",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/parmigiani-allwatches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/parmigiani-fleurier?page=1",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/fleurier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cdpeacock.com/collections/parmigiani-fleurier?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/p/parmigiani-fleurier-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/parmigiani-1.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/parmigiani-fleurier",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.luxurybazaar.com/brands/parmigiani-fleurier/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Parmigiani_Fleurier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thejewelleryeditor.com/brands/parmigiani/products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/parmigiani-fleurier/tonda",
+   "passada": 1,
+   "novos": 66
+  },
+  {
+   "url": "https://my-watchsite.com/163-parmigiani-fleurier",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://my-watchsite.com/bugatti/1561-bugatti-super-sport.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/parmigiani-fleurier-tonda-pf.oembed?page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/parmigiani-fleurier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/en-int/collections/parmigiani-fleurier-tonda-pf?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/toric/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/kalpagraph/5050514/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchcompany.com/parmigiani-fleurier/kalpa",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://watchcharts.com/watches/brand/parmigiani+fleurier/kalpa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Ovale",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Pershing",
+   "passada": 1,
+   "novos": 31
+  },
+  {
+   "url": "https://www.my-watchsite.com/pershing/435-pershing-chronographe-002-asteria.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Kalpa",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Limited-Edition/Kalpa",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Bugatti",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Bugatti/Type-370",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://europeanwatch.com/brand/parmigiani/bugatti",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fratellowatches.com/parmigiani-fleurier-tonda-pf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/08/parmigiani-tonda-pf-collection.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/platinum-editions-of-the-parmigiani-tonda-pf-gmt-rattrapante-minute-rattrapante-and-chronographe-mysterieux-introducing-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/parmigiani-fleurier-tonda-chronor-anniversaire-rattrapante-hands-on-price/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/parmigiani-fleurier-parmigiani-tonda-chronor-anniversaire-22769.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/?p=28084",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/parmigiani-kalpagraphe-chronometre-kalpa-chronor-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/tonda/tonda-pfh282-1002500-ha1441",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/tonda/4972857",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/tonda/5050520/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/tonda/5051675/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/parmigiani-fleurier/fleurier/5001357",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/07/parmigiani-tonda-gt-tondagraph-gt.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/06/parmigiani-tondagraph-gt-panda.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://gphg.org/en/watches/tondagraph-gt-steel-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/editorial/general/parmigiani-fleurier-a-bugatti-triptych-worth-over-a-million/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/parmigiani-and-bugatti-celebrate-a-decade-together-sihh-2015/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/parmigiani-fleurier-bugatti-type-370-mythe-10th-anniversary-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/parmigiani-bugatti-mythe-piece-unique-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/brand/parmigiani",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://europeanwatch.com/brand/parmigiani/toric",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2018/06/hands-on-with-the-parmigiani-bugatti-type-390-chiron-sport.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/parmigiani-fleurier-bugatti-type-390-hands-on-review-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/parmigiani-fleurier-bugatti-aerolithe-performance-23276.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/parmigiani-fleurier-bugatti-super-sport/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/06/a-detailed-look-at-the-parmigiani-toric-chronometre-brilliantly-made-and-sparsely-sold.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani/183588",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani/233431",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/parmigiani-fleurier/products/toric-memory-time-platinum",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cortinawatch.com/en/brand/toric/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cortinawatch.com/en/parmigiani-fleurier/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://elcol.com/collections/parmigiani-fleurier.oembed",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://topperjewelers.com/collections/brand_parmigiani-fleurier.oembed?page=3",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://professionalwatches.com/parmigiani-fleurier/page/2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://professionalwatches.com/parmigiani-fleurier/page/3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Tonda/Series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://parmigiani.com/wp-content/uploads/2023/03/Parmigiani_magazine_digital_vdef_2023-1.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parmigiani.com/wp-content/uploads/2025/03/BD_DIGITAL_PARMIGIANI_CATALOGUE_2025_.pdf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://parmigiani.com/wp-content/uploads/2022/Parmigiani_magazine_watches_2022.pdf",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/parmigiani-fleurier?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/parmigiani-fleurier-men?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.parmigiani.com/wp-content/uploads/2025/03/BD_SS_EMBARGO_PARMIGIANI_CATALOGUE_NOVELTIES_2025_global_def-1.pdf",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.worldtempus.com/watch-brand/parmigiani-fleurier-113",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/brand-index/1004083281-parmigiani.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/parmigiani-fleurier?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.goldsmiths.co.uk/c/Brands/Parmigiani-Fleurier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://beaverbrooks.co.uk/watches/parmigiani-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chisholmhunter.co.uk/watches/swiss-watches/parmigiani-fleurier.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Transforma-Chronograph",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://essential-watches.com/Parmigiani/Kalpa/Tourbillon",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://royaljewelers.com/products/parmigiani-transforma-rivages-chronograph-model-pfc228-3200101",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.my-watchsite.com/women/kalparisma/651-kalparisma-nova.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2021/important-watches/parmigiani-fleurier-toric-westminster-grande-date",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2023/important-watches-part-ii/kalpa-tonda-42-hemispheres-reference-pf600215-01-a",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/watches-online-new-york-edit/parmigiani-fleurier-ref-pf000481-toric-very-fine-piece-unique-18k-274/172380",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lot-art.com/auction-lots/Parmigiani-Fleurier-Toric-GMT-Tourbillon-Westminster-Minute-Repeater-c-2005/36-parmigiani_fleurier-10.4.24-futuregrail",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://onlineonly.christies.com.cn/s/watches-online-dubai-edit/parmigiani-fleurier-rare-gold-semi-skeletonised-westminster-carillon-14/195833",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://veryimportantlot.com/en/auction-wiki/brand/brand-parmigiani-fleurier",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/parmigiani-ref-pfc-231-1002400-kapla-tonda-42-hemispheres-rg-lot-351-297",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/parmigiani-ref-pf-012506-lot-295-185",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://veryimportantlot.com/en/lot/view/parmigiani-unique-platinum-white-gold-and-enamel-967722",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.parmigiani.com/en/watches/tourbillon-carillon-white-gold-anniversaire/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/kalpa-tourbillon-galaxy",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/parmigiani-fleurier-toric-tecnica-ombre-noire/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani-fleurier/215320",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani-fleurier/181858",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani/171503",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani/146905",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/parmigiani/HK080220/902",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/parmigiani/HK080220/1032",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monacolegendauctions.com/auction/exclusive-timepieces-28/lot-245",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.monacolegendauctions.com/auction/exclusive-timepieces-32/lot-121",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wwtest.bonhams.com/auction/27445/lot/9/parmigiani-fleurier-an-unusual-18k-rose-gold-dual-time-wristwatch-with-daynight-indication-tonda-hemispheres-ref-pfc231-1001200-purchased-30th-august-2014",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://jewelry.ha.com/itm/timepieces/wristwatch/parmigiani-fleurier-tonda-hemispheres-reference-pfc231-1001200-xa1241-rose-gold-watch-with-papers/a/21183-12002.s",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/parmigiani-fleurier/tonda-hemispheres/watch-9533886",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/parmigiani-fleurier/watch-14286207",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/parmigiani-fleurier/tonda/pfc914-1020001-100182/watch-14390465",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1571,
-  "ultima_versao": 1159,
+  "proxima_linha_marcas": 1574,
+  "ultima_versao": 1161,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22501,6 +22501,61 @@
         "Paradisi Watches": "K"
       },
       "obs": "Papar 4 relógios/16 fontes; Paradigm 5/16; Paradisi 8/19. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas antes; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou."
+    },
+    {
+      "versao": 1160,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Parea",
+        "Parivas"
+      ],
+      "relogios": {
+        "Parea": 5,
+        "Parivas": 1
+      },
+      "fontes": {
+        "Parea": 13,
+        "Parivas": 11
+      },
+      "catalogo_fechado": true,
+      "vermelho": false,
+      "lacunas": {
+        "Parea": "H, K",
+        "Parivas": "K"
+      },
+      "obs": "Parmigiani Fleurier (grande) fica sozinha para a próxima. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: aionwatch.com/shop PROVENANCE_REQUIRED de novo (web-fetch), Firecrawl sem créditos, nada mudou."
+    },
+    {
+      "versao": "1161",
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Parmigiani Fleurier"
+      ],
+      "relogios": "409",
+      "fontes": "117",
+      "linhas_relogios": "163941-164349",
+      "passadas": {
+        "1": [
+          88,
+          354
+        ],
+        "2": [
+          18,
+          20
+        ],
+        "3": [
+          11,
+          3
+        ]
+      },
+      "vermelho": "True",
+      "grande": "True",
+      "site_bloqueado": "",
+      "adiadas": "[]",
+      "lote": "",
+      "obs": "Sem lacunas na aba Marcas. ~150 linhas com link de página/lista em vez de foto. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com já recusado várias vezes)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
