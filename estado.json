@@ -22928,7 +22928,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T19:42:58Z",
-  "ultimo_sinal": "2026-12-07T19:48:59Z",
+  "ultimo_sinal": "2026-12-07T19:52:20Z",
   "em_andamento": {
     "marcas": [
       "Perun",
@@ -22941,7 +22941,7 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "Perun: completa (16 fontes, 7 relógios)"
+      "pesquisa completa das 3 marcas; gravando v1173"
     ],
     "passada": 1
   }
