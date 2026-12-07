@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1567,
-  "ultima_versao": 1157,
+  "proxima_linha_marcas": 1571,
+  "ultima_versao": 1159,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22453,6 +22453,54 @@
       "site_bloqueado": "parcial",
       "adiadas": [],
       "obs": "Base: banco de dados Panerai Watchlounge + site oficial (páginas de busca, arquivo de edições especiais) + lojas/imprensa/leilões. ~900 linhas com link da ficha do Watchlounge em vez de foto (fichas deram PROVENANCE_REQUIRED). 2ª passada 16 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos. Panzera e Papar Watch Company ficam para a próxima."
+    },
+    {
+      "versao": 1158,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Panzera"
+      ],
+      "relogios": 106,
+      "fontes": 97,
+      "linhas_relogios": "163812-163917",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "",
+      "adiadas": [],
+      "correcoes": {
+        "G": "panzera.com -> panzerawatches.com",
+        "H": "@panzerawatches -> @panzera.watches"
+      },
+      "obs": "Uma linha por produto e combinação caixa/mostrador (pulseiras fora). 3 passadas (63/21/13 fontes; 97/6/3 relógios). 13 linhas sem foto (fichas PROVENANCE_REQUIRED ou só anúncio). Pendências dos posts: Airain/Aision já aplicadas antes; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, Firecrawl sem créditos, nada mudou. Papar Watch Company e Paradigm Horology ficam para a próxima."
+    },
+    {
+      "versao": 1159,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Papar Watch Company",
+        "Paradigm Horology",
+        "Paradisi Watches"
+      ],
+      "relogios": 17,
+      "fontes": 51,
+      "linhas_relogios": "163918-163934",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": "Papar e Paradisi (PROVENANCE_REQUIRED)",
+      "adiadas": [],
+      "correcoes": {
+        "Papar Watch Company": {
+          "D": "genérica -> Anillo GMT/Cenote",
+          "J": "genérica -> Anillo GMT e Cenote"
+        }
+      },
+      "lacunas": {
+        "Paradigm Horology": "I, K",
+        "Paradisi Watches": "K"
+      },
+      "obs": "Papar 4 relógios/16 fontes; Paradigm 5/16; Paradisi 8/19. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas antes; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
