@@ -22502,5 +22502,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T00:41:04Z",
-  "ultimo_sinal": "2026-12-07T00:41:04Z"
+  "ultimo_sinal": "2026-12-07T00:42:11Z",
+  "em_andamento": {
+    "marcas": [
+      "Pacific Watch Co"
+    ],
+    "linha_marcas": 1564,
+    "grande": false,
+    "relogios": "historico/parcial_Pacific Watch Co_relogios.txt",
+    "fontes": "historico/parcial_Pacific Watch Co_fontes.txt",
+    "notas": "historico/notas_Pacific Watch Co.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Pagani Design (grande) fica para a próxima execução"
+  }
 }
