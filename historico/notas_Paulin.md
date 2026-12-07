@@ -1,0 +1,5 @@
+# Paulin (linha 1583) — notas
+Site oficial paulinwatches.com: PROVENANCE_REQUIRED (web-fetch), não repetido. Firecrawl: não testado ainda.
+Linhas achadas: Commuter (quartzo, 1ª linha 2014), Commuter Numerical (2017, tipo Geo), Geo Mini 28mm (2017: rose gold PVD, preto, aço), Commuter Automatic (2017, Miyota 9015, 37mm), Neo (2020, anOrdain, NH35A; cores prata/preto, amarelo, azul, vermelho, laranja/cobre), Neo GMT B verde/C fúcsia-roxo (2024; NH34A), Modul A/B/C quartzo e mecânico (2023; amarelo/marrom/rosa), Modul D/E (2024; 39 auto G101, 35 manual ETA7001, quartzo), Mara (2025, mergulho, preto/azul, G101), Paulin x OH no quartzo e automático (vermelho/azul/branco), Zapata Modul Day/Night (2025, colab Crystal Zapata).
+História: 2013 (ou 2014) Glasgow, irmãs Elizabeth, Charlotte, Eleanor Paulin; bisnetas do escultor George Henry Paulin; comprada pela anOrdain em ago/2023 (Lewis Heath casado com Charlotte); direção criativa Imogen Ayres.
+Conflito: aba Marcas I fala "irmãs Charlotte e Holly" (Holly errado; fontes: Elizabeth, Charlotte, Eleanor). J cita "Type 3" — não encontrado.
