@@ -22762,5 +22762,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T13:43:06Z",
-  "ultimo_sinal": "2026-12-07T13:43:06Z"
+  "ultimo_sinal": "2026-12-07T13:45:53Z",
+  "em_andamento": {
+    "marcas": [
+      "Peacock"
+    ],
+    "linha_marcas": 1584,
+    "grande": true,
+    "relogios": "historico/parcial_Peacock_relogios.txt",
+    "fontes": "historico/parcial_Peacock_fontes.txt",
+    "notas": "historico/notas_Peacock.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "Pendência Aion Watch (item 101) gravando como v1166; Peacock vai como v1167. Pebble Smartwatches e Pedral ficaram para a próxima (Peacock é grande)."
+  }
 }
