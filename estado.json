@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1602,
-  "ultima_versao": 1175,
+  "proxima_linha_marcas": 1603,
+  "ultima_versao": 1176,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22908,6 +22908,41 @@
         "Philip Stein": "K (logo do site oficial, pelo marca.json)"
       },
       "obs": "Philip Watch e Philipp Plein ficam para a próxima (Philip Stein grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts 101–107 já estavam aplicadas (v1166)."
+    },
+    {
+      "versao": 1176,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Philip Watch"
+      ],
+      "relogios": 349,
+      "fontes": 123,
+      "linhas_relogios": "166669-167017",
+      "passadas": {
+        "1": [
+          97,
+          334
+        ],
+        "2": [
+          15,
+          13
+        ],
+        "3": [
+          11,
+          9
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (philipwatch.it e partes de philipwatch.net: PROVENANCE_REQUIRED)",
+      "lacunas": {
+        "Philip Watch": "nada (sem célula vazia)"
+      },
+      "correcoes": {
+        "Philip Watch": "I (fundação em Nápoles por François Philippe e Filippo Giardiello; Philippe Watch até 1947; Morellato desde 2006)"
+      },
+      "obs": "Philipp Plein e Philippe Dufour ficam para a próxima (Philip Watch grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts 101–107 já estavam aplicadas (v1166). 77 linhas com link da página da fonte no lugar da foto."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23016,34 +23051,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T22:42:40Z",
-  "ultimo_sinal": "2026-12-07T23:07:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Philip Watch"
-    ],
-    "linha_marcas": 1603,
-    "grande": true,
-    "relogios": "historico/parcial_Philip_Watch_relogios.txt",
-    "fontes": "historico/parcial_Philip_Watch_fontes.txt",
-    "notas": "historico/notas_Philip_Watch.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 3,
-    "oficial": "historico/parcial_Philip_Watch_of1.txt",
-    "obs": "pesquisa concluída; gravando v1176 (dados e marca.json em historico/)"
-  }
+  "adiadas_obs": {}
 }
