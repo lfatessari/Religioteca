@@ -22635,5 +22635,17 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T07:42:19Z",
-  "ultimo_sinal": "2026-12-07T07:42:19Z"
+  "ultimo_sinal": "2026-12-07T07:43:11Z",
+  "em_andamento": {
+    "marcas": [
+      "Parmigiani Fleurier"
+    ],
+    "linha_marcas": 1574,
+    "grande": true,
+    "relogios": "historico/parcial_Parmigiani_relogios.txt",
+    "fontes": "historico/parcial_Parmigiani_fontes.txt",
+    "notas": "historico/notas_Parmigiani.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
