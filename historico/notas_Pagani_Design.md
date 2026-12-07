@@ -8,3 +8,4 @@
 - PD-1888 "Dweller": edição limitada de 1.000 peças numeradas, GMT automático 40 mm (página oficial).
 - mercadolibre.cl/.com.co: robots. pd-1841: client error.
 - Fontes de fora abertas (watchpatrol, fifthwrist, reviews, eBay): só PD-1705, PD-1739, PG5140 novos (eBay).
+- 1ª passada encerrada com 40 fontes (5 últimas sem novidade). Vermelha: eBay 2.363 anúncios, códigos antigos só em anúncio (PD1617, 1705, 1739, PG5140), páginas 2-4 das coleções não abriram. 2ª passada: modelos antigos/descontinuados.
