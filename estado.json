@@ -22858,7 +22858,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T17:43:04Z",
-  "ultimo_sinal": "2026-12-07T17:58:22Z",
+  "ultimo_sinal": "2026-12-07T18:01:18Z",
   "em_andamento": {
     "marcas": [
       "Perrelet"
@@ -22879,9 +22879,12 @@
       "7",
       "8",
       "9",
-      "10"
+      "10",
+      "10b",
+      "p2",
+      "p3"
     ],
-    "passada": 2,
-    "obs": "Perseo e Perun ficam para a próxima (Perrelet grande, sozinha)"
+    "passada": 3,
+    "obs": "Pesquisa terminada (114 fontes, 385 relógios); gravando v1171. Perseo e Perun ficam para a próxima."
   }
 }
