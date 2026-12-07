@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1583,
-  "ultima_versao": 1165,
+  "proxima_linha_marcas": 1593,
+  "ultima_versao": 1170,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22652,6 +22652,102 @@
       },
       "site_bloqueado": "paulinwatches.com",
       "obs": "Peacock tratada como grande (fábrica estatal com linha vintage extensa): fica sozinha para a próxima execução; Pebble Smartwatches depois. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: aionwatch.com recusado de novo (PROVENANCE_REQUIRED), nada mudou."
+    },
+    {
+      "versao": 1166,
+      "data": "2026-12-07",
+      "tipo": "posts",
+      "marcas": [
+        "Aion Watch"
+      ],
+      "obs": "Item 101 (fotos da Aion Watch): foto da 1ª geração (Kickstarter) + 4 linhas da Luce (Blu, Verde, Black, Bianco) + 1 linha Mark 3 Notte Turchese, pelo Firecrawl. Itens 102–107 (Airain, Aision) já estavam aplicados na planilha (v1145–v1165)."
+    },
+    {
+      "versao": 1167,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Peacock"
+      ],
+      "linha_marcas": 1584,
+      "relogios": 102,
+      "fontes": 30,
+      "grande": true,
+      "vermelho": false,
+      "site_bloqueado": false,
+      "dados": "G, K + correções C e J",
+      "obs": "Peacock grande sozinha; Pebble Smartwatches e Pedral ficam para a próxima. Firecrawl usado como leitor (WebFetch direta indisponível)."
+    },
+    {
+      "versao": 1168,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pebble Smartwatches",
+        "Pedral",
+        "Pégoud"
+      ],
+      "relogios": 90,
+      "fontes": 68,
+      "linhas_relogios": "165298-165387",
+      "vermelho": [],
+      "lacunas": {
+        "Pebble Smartwatches": "K",
+        "Pedral": "nada (K não achado)",
+        "Pégoud": "DEFIJK"
+      },
+      "correcoes": {
+        "Pedral": "DJ"
+      },
+      "obs": "Firecrawl usado nas páginas de pedral.eu até acabarem os créditos diários; resto pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas (v1146/v1148/v1166)."
+    },
+    {
+      "versao": 1169,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pellikaan",
+        "Pelton",
+        "Peren"
+      ],
+      "relogios": 32,
+      "fontes": 66,
+      "linhas_relogios": "165388-165419",
+      "vermelho": [],
+      "lacunas": {
+        "Pellikaan": "nada (K não achado)",
+        "Pelton": "nada (K não achado)",
+        "Peren": "nada (C e K não achados)"
+      },
+      "correcoes": {
+        "Pellikaan": "DIJ",
+        "Pelton": "G",
+        "Peren": "GDIJ"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch direta ausente: páginas pelo ajudante web-fetch. Sites oficiais deram PROVENANCE_REQUIRED. Pendências dos posts já aplicadas antes (v1146/v1148/v1166)."
+    },
+    {
+      "versao": 1170,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perpetual Watch Company"
+      ],
+      "relogios": 45,
+      "fontes": 30,
+      "linhas_relogios": "165420-165464",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": "parcial (PROVENANCE_REQUIRED no acesso direto; fotos 'vbid')",
+      "lacunas": {
+        "Perpetual Watch Company": "K (H não achado)"
+      },
+      "correcoes": {
+        "Perpetual Watch Company": "IJ"
+      },
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1170.json",
+      "obs": "Perrelet (grande) fica sozinha para a próxima execução. Pendências dos posts 101–107 já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. 20 linhas com link de página em vez de foto."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

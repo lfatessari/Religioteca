@@ -1,0 +1,179 @@
+{
+ "marca": "Perpetual Watch Company",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – perpetual-watch.com: acesso direto recusado (PROVENANCE_REQUIRED) e fotos do site novo em links 'vbid' que não abrem; páginas abertas pela busca; revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 07/12/2026 (45 modelos, 30 fontes). O site oficial não abriu direto (PROVENANCE_REQUIRED), mas 21 páginas dele vieram pela busca, inclusive versões antigas (SC.html, PR.html, collection.html, Tourbillon2.html, tourbillon3.html) com fotos em perpetual-watch.com/images/. O site novo mostra as fotos por links 'vbid' que não abrem para leitura automática: 20 modelos ficaram com o link da página na coluna C. Corrigido: I — tirado o aviso '[⚠️ a confirmar: fundação em 2005, fundador Alex Lee e ~20 por mês]': a página inicial do site oficial (home.html) diz 'workshop … opened in 2005' e '20 watches are offered every month', e Alex Lee aparece no The Time Bum e no Microbrand Atlas; acrescentado que os relógios são vendidos só pelo site. J — a linha 'Tourbillon (RT-01) — ST8230; cerca de US$ 2.500' estava trocada: no site oficial o RT (Regulator Tourbillon) usa o ST8006 (US$ 1.200 a 1.800) e o ST8230 é do Coaxial Tourbillon CT-01 a CT-04 (US$ 1.600 a 2.500); as duas linhas entraram certas. Ainda a verificar: códigos que não apareceram em nenhuma fonte aberta (C-02, C-04, C-09 a C-18, T-02, T-06, R-03, R-04) — podem ser modelos antigos ou números não usados; SC-01, R-05, R-06, BD-01, T-05 e T-07 entraram vistos só na galeria de clientes do site ou em títulos do fórum WatchUSeek (o fórum não abre para leitura automática). O e-mail do site é info@perpetual-watch.com.",
+ "correcoes": {
+  "I": "A Perpetual Watch Company (que assina os relógios como PerpetuaL) é uma pequena relojoaria de Hong Kong que monta relógios mecânicos com movimentos chineses, como os da Sea-Gull. Foi fundada em 2005 por Alex Lee, que veio da indústria relojoeira suíça e ainda desenha os relógios, encomenda as peças e monta e regula cada um, em cerca de 20 unidades por mês. A marca não tem loja online: os relógios são vendidos só pelo próprio site, com pedidos por formulário ou e-mail, e os relógios são só para exportação.",
+  "J": "Simple Classic (SC-03) — ST1701; cerca de US$ 240\n\nPointer Moonphase (PM-01) — ST2108; cerca de US$ 350\n\nRegulator Tourbillon (RT-01 a RT-04) — ST8006; US$ 1.200 a 1.800\n\nCoaxial Tourbillon (CT-01 a CT-04) — ST8230; US$ 1.600 a 2.500\n\nRegulator — ST1711; cerca de US$ 250"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.perpetual-watch.com/home.html",
+   "https://www.thetimebum.com/?p=15302",
+   "https://microbrandatlas.com/brand/perpetual-watch-company"
+  ],
+  "J": [
+   "https://www.perpetual-watch.com/Tourbillon2.html",
+   "https://www.perpetual-watch.com/tourbillon3.html",
+   "https://www.perpetual-watch.com/tourbillon-3.html",
+   "https://perpetual-watch.com/tourbillon-4.html"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.perpetual-watch.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/faq.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://perpetual-watch.com/PM.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.perpetual-watch.com/sc.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.perpetual-watch.com/tourbillon-3.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/tourbillon3.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.perpetual-watch.com/Tourbillon2.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://perpetual-watch.com/tourbillon-4.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/regulator.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.perpetual-watch.com/chronograph.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.perpetual-watch.com/chronograph2.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://perpetual-watch.com/pr.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://perpetual-watch.com/tourbillon.html",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.perpetual-watch.com/home.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/assignment.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/perpetual-r-01-regulator-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://microbrandatlas.com/brand/perpetual-watch-company",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=15302",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/perpetual-watch-c-08-mechanical-chronograph-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/perpetual-watch-chronograph-c-05-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/perpetual-watch-sc-03-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/perpetual-pr-02-power-reserve-watch-review/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://relozo.com/perpetual-seagull-tourbillon-quick-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/index.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/showcase.html",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.perpetual-watch.com/SC.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.perpetual-watch.com/PR.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.perpetual-watch.com/collection.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.perpetual-watch.com/contact.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/RuneRider/posts/something-new-and-surprisingly-beautiful-568863",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
