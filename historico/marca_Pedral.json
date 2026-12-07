@@ -1,0 +1,153 @@
+{
+ "marca": "Pedral",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Corrigido pelo site oficial pedral.eu (07/12/2026): D era \"Relógios de desenho arquitetônico com Sellita SW200-1.\"; J era \"Maestro — Sellita SW200-1 b; cerca de US$ 1.487\" (agora lista as 6 coleções atuais). Coleções Artefact, Okapi (2018) e Okapi GMT estão no arquivo de esgotados do site. Skulptur citada só na entrevista da Watch Is This (2025).",
+ "correcoes": {
+  "D": "Relógios de vestir de Estocolmo no formato de \"quadrado arredondado\", com no máximo 20 peças por mostrador e sem reedições",
+  "J": "Contour — 35 mm com bracelete integrada, quartzo Ronda 1062 ou corda manual ETA 7001, mostradores de pedra e madrepérola; a partir de € 895\n\nMaestro — tonneau de 37 mm, automático Sellita SW200-1b ou SW260 (Petite Seconde); a partir de € 1.450\n\nTriomphe — 38 mm e 8,8 mm, corda manual Sellita SW210-1B, guilloché ou pedra, 20 peças por mostrador; € 1.750\n\nSilhouette — 39 mm com bracelete integrada Nyoka; a partir de € 1.500\n\nÉtiquette — retangular de 27 × 43,7 mm, corda manual; a partir de € 1.100\n\nOkapi Classique — almofadado de 37 mm, ETA 7001, 20 peças; € 2.800"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://pedral.eu",
+   "https://www.pedral.eu/collections/triomphe"
+  ],
+  "J": [
+   "https://www.pedral.eu/collections",
+   "https://www.pedral.eu/collections/contour",
+   "https://www.pedral.eu/collections/maestro",
+   "https://www.pedral.eu/collections/etiquette"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://pedral.eu",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pedral.eu/collections",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.pedral.eu/archive",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.pedral.eu/collections/contour",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.pedral.eu/collections/maestro",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.pedral.eu/collections/triomphe",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.pedral.eu/collections/etiquette",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.pedral.eu/collections/silhouette",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pedral.eu/collections/okapi",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pedral.eu/archive/artefact",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.pedral.eu/archive/okapi-gmt",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.pedral.eu/journal/maestro-boris-pjanic-collab",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pedral.eu/archive/okapi",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://12and60.com/hands-on-with-the-unconventional-pedral-artefact/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mainspring.watch/review/pedral-maestro-royal-purple-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://first-backer.com/collections/frontpage/products/maestrowatch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/pedral",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://prnewswire.co.uk/news-releases/pedral-watches-launches-watches--art-the-best-of-both-worlds-302431547.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/carochacs/posts/an-unconventional-artefact-384318",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thegadgetflow.com/product/contemporary-swedish-automatic-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mb.cision.com/Main/23725/4137717/3397288.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchisthis.com/interview-kevin-pedral-founder-of-pedral-watches/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://reach.dog/shop/first-backer/products/maestrowatch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/pedral-watches-launches-watches--art-the-best-of-both-worlds-302431541.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://manilatimes.net/2025/04/17/tmt-newswire/pr-newswire/pedral-watches-launches-watches-art-the-best-of-both-worlds/2094611",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
