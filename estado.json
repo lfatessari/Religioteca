@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1595,
-  "ultima_versao": 1172,
+  "proxima_linha_marcas": 1598,
+  "ultima_versao": 1173,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22818,6 +22818,35 @@
         "Perseo": "HI"
       },
       "obs": "Perun e Peter Roberts ficam para a próxima (Perseo grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. ~170 linhas com link do catálogo PDF oficial (página na coluna E) no lugar da foto. Pendências dos posts 101–107 já aplicadas antes."
+    },
+    {
+      "versao": 1173,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perun",
+        "Peter Roberts",
+        "Petermann Bédat"
+      ],
+      "relogios": {
+        "Perun": 7,
+        "Peter Roberts": 4,
+        "Petermann Bédat": 9
+      },
+      "fontes": {
+        "Perun": 16,
+        "Peter Roberts": 17,
+        "Petermann Bédat": 32
+      },
+      "linhas_relogios": "166116-166135",
+      "vermelho": false,
+      "lacunas": {
+        "Perun": "H,K",
+        "Petermann Bédat": "K",
+        "Peter Roberts": "C,H,K não achados"
+      },
+      "lote": "historico/passada_unica/lote_1173.json",
+      "obs": "Sites oficiais de Peter Roberts e Petermann Bédat não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22926,23 +22955,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T19:42:58Z",
-  "ultimo_sinal": "2026-12-07T19:52:20Z",
-  "em_andamento": {
-    "marcas": [
-      "Perun",
-      "Peter Roberts",
-      "Petermann Bédat"
-    ],
-    "linha_marcas": 1596,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa das 3 marcas; gravando v1173"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

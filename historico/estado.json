@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1593,
-  "ultima_versao": 1170,
+  "proxima_linha_marcas": 1598,
+  "ultima_versao": 1173,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22748,6 +22748,105 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1170.json",
       "obs": "Perrelet (grande) fica sozinha para a próxima execução. Pendências dos posts 101–107 já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. 20 linhas com link de página em vez de foto."
+    },
+    {
+      "versao": 1171,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perrelet"
+      ],
+      "relogios": 385,
+      "fontes": 114,
+      "linhas_relogios": "165465-165849",
+      "passadas": {
+        "1": [
+          76,
+          366
+        ],
+        "2": [
+          22,
+          11
+        ],
+        "3": [
+          16,
+          5
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": false,
+      "lacunas": {
+        "Perrelet": [
+          "K"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1171.json",
+      "obs": "Perseo e Perun ficaram para a próxima (Perrelet grande, sozinha). Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1172,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perseo"
+      ],
+      "relogios": 266,
+      "fontes": 93,
+      "linhas_relogios": "165850-166115",
+      "passadas": {
+        "1": [
+          65,
+          248
+        ],
+        "2": [
+          17,
+          5
+        ],
+        "3": [
+          11,
+          2
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (home e fichas de produto: PROVENANCE_REQUIRED)",
+      "lacunas": {
+        "Perseo": "nada (sem célula vazia)"
+      },
+      "correcoes": {
+        "Perseo": "HI"
+      },
+      "obs": "Perun e Peter Roberts ficam para a próxima (Perseo grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. ~170 linhas com link do catálogo PDF oficial (página na coluna E) no lugar da foto. Pendências dos posts 101–107 já aplicadas antes."
+    },
+    {
+      "versao": 1173,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Perun",
+        "Peter Roberts",
+        "Petermann Bédat"
+      ],
+      "relogios": {
+        "Perun": 7,
+        "Peter Roberts": 4,
+        "Petermann Bédat": 9
+      },
+      "fontes": {
+        "Perun": 16,
+        "Peter Roberts": 17,
+        "Petermann Bédat": 32
+      },
+      "linhas_relogios": "166116-166135",
+      "vermelho": false,
+      "lacunas": {
+        "Perun": "H,K",
+        "Petermann Bédat": "K",
+        "Peter Roberts": "C,H,K não achados"
+      },
+      "lote": "historico/passada_unica/lote_1173.json",
+      "obs": "Sites oficiais de Peter Roberts e Petermann Bédat não abriram (PROVENANCE_REQUIRED); Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
