@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1581,
-  "ultima_versao": 1164,
+  "proxima_linha_marcas": 1583,
+  "ultima_versao": 1165,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22631,6 +22631,27 @@
         "Patton": "IJ"
       },
       "obs": "Firecrawl sem créditos; sites oficiais patriawatch.co e bowmanlondon.com recusados (PROVENANCE_REQUIRED). Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com recusado várias vezes)."
+    },
+    {
+      "versao": 1165,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Paulin"
+      ],
+      "adiadas": [],
+      "relogios": 42,
+      "fontes": 55,
+      "linhas_relogios": "165149-165190",
+      "vermelho": [],
+      "lacunas": {
+        "Paulin": "nada (K não achado)"
+      },
+      "correcoes": {
+        "Paulin": "I"
+      },
+      "site_bloqueado": "paulinwatches.com",
+      "obs": "Peacock tratada como grande (fábrica estatal com linha vintage extensa): fica sozinha para a próxima execução; Pebble Smartwatches depois. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: aionwatch.com recusado de novo (PROVENANCE_REQUIRED), nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22739,34 +22760,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T12:43:07Z",
-  "ultimo_sinal": "2026-12-07T12:51:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Paulin"
-    ],
-    "linha_marcas": 1583,
-    "grande": false,
-    "relogios": "historico/parcial_Paulin_relogios.txt",
-    "fontes": "historico/parcial_Paulin_fontes.txt",
-    "notas": "historico/notas_Paulin.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Peacock (2ª do plano) tratada como grande (fábrica estatal com linha vintage extensa): fica para a próxima execução, sozinha; Pebble depois dela."
-  }
+  "adiadas_obs": {}
 }

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1577,
-  "ultima_versao": 1162,
+  "proxima_linha_marcas": 1583,
+  "ultima_versao": 1165,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22574,6 +22574,84 @@
       ],
       "fontes": 40,
       "obs": "pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); Aion Watch item 101: site recusado de novo, nada mudou"
+    },
+    {
+      "versao": 1163,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Patek Philippe"
+      ],
+      "relogios": 782,
+      "fontes": 127,
+      "linhas_relogios": "164358-165139",
+      "passadas": {
+        "1": [
+          92,
+          716
+        ],
+        "2": [
+          21,
+          61
+        ],
+        "3": [
+          14,
+          25
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (listas all-watches em JavaScript)",
+      "lacunas": {
+        "Patek Philippe": "K"
+      },
+      "adiadas": [],
+      "obs": "Grande, sozinha; Patria e Patton ficam para a próxima. ~340 linhas com link de página/artigo em vez de foto. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com recusado várias vezes)."
+    },
+    {
+      "versao": 1164,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Patria",
+        "Patton"
+      ],
+      "adiadas": [
+        "Paul Bowman"
+      ],
+      "relogios": 9,
+      "fontes": 32,
+      "linhas_relogios": "165140-165148",
+      "vermelho": [],
+      "lacunas": {
+        "Patria": "CG"
+      },
+      "correcoes": {
+        "Patria": "DIJ",
+        "Patton": "IJ"
+      },
+      "obs": "Firecrawl sem créditos; sites oficiais patriawatch.co e bowmanlondon.com recusados (PROVENANCE_REQUIRED). Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (aionwatch.com recusado várias vezes)."
+    },
+    {
+      "versao": 1165,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Paulin"
+      ],
+      "adiadas": [],
+      "relogios": 42,
+      "fontes": 55,
+      "linhas_relogios": "165149-165190",
+      "vermelho": [],
+      "lacunas": {
+        "Paulin": "nada (K não achado)"
+      },
+      "correcoes": {
+        "Paulin": "I"
+      },
+      "site_bloqueado": "paulinwatches.com",
+      "obs": "Peacock tratada como grande (fábrica estatal com linha vintage extensa): fica sozinha para a próxima execução; Pebble Smartwatches depois. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: aionwatch.com recusado de novo (PROVENANCE_REQUIRED), nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
