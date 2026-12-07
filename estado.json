@@ -22547,7 +22547,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T03:42:49Z",
-  "ultimo_sinal": "2026-12-07T03:55:29Z",
+  "ultimo_sinal": "2026-12-07T04:05:53Z",
   "em_andamento": {
     "marcas": [
       "Panerai"
@@ -22558,7 +22558,13 @@
     "fontes": "historico/parcial_Panerai_fontes.txt",
     "notas": "historico/notas_Panerai.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "9"
     ],
     "passada": 1
   }
