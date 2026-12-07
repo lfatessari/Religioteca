@@ -22893,7 +22893,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-07T18:42:26Z",
- "ultimo_sinal": "2026-12-07T18:52:54Z",
+ "ultimo_sinal": "2026-12-07T18:58:54Z",
  "em_andamento": {
   "marcas": [
    "Perseo"
@@ -22910,9 +22910,15 @@
    "3",
    "4",
    "5",
+   "6",
    "7",
-   "8"
+   "8",
+   "9",
+   "10",
+   "10b",
+   "passada2",
+   "passada3"
   ],
-  "passada": 1
+  "passada": 3
  }
 }
