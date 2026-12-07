@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1571,
-  "ultima_versao": 1159,
+  "proxima_linha_marcas": 1573,
+  "ultima_versao": 1160,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22501,6 +22501,30 @@
         "Paradisi Watches": "K"
       },
       "obs": "Papar 4 relógios/16 fontes; Paradigm 5/16; Paradisi 8/19. Firecrawl sem créditos. Pendências dos posts: Airain/Aision já aplicadas antes; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou."
+    },
+    {
+      "versao": 1160,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Parea",
+        "Parivas"
+      ],
+      "relogios": {
+        "Parea": 5,
+        "Parivas": 1
+      },
+      "fontes": {
+        "Parea": 13,
+        "Parivas": 11
+      },
+      "catalogo_fechado": true,
+      "vermelho": false,
+      "lacunas": {
+        "Parea": "H, K",
+        "Parivas": "K"
+      },
+      "obs": "Parmigiani Fleurier (grande) fica sozinha para a próxima. Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion: aionwatch.com/shop PROVENANCE_REQUIRED de novo (web-fetch), Firecrawl sem créditos, nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22609,21 +22633,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T06:43:49Z",
-  "ultimo_sinal": "2026-12-07T06:44:46Z",
-  "em_andamento": {
-    "marcas": [
-      "Parea",
-      "Parivas"
-    ],
-    "linha_marcas": 1572,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Pendências posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com/shop PROVENANCE_REQUIRED de novo (web-fetch), Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
