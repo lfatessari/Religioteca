@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1560,
-  "ultima_versao": 1152,
+  "proxima_linha_marcas": 1563,
+  "ultima_versao": 1153,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22374,6 +22374,24 @@
       ],
       "lote": "historico/passada_unica/lote_1152.json",
       "obs": "Pendências dos posts: Airain/Aision já aplicadas (v1146/v1148); item 101 Aion não refeito (Firecrawl sem créditos, já retentado antes)."
+    },
+    {
+      "versao": 1153,
+      "data": "2026-12-06",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "OX"
+      ],
+      "relogios": 12,
+      "fontes": 23,
+      "linhas_relogios": "162493-162504",
+      "vermelho": false,
+      "adiadas": [
+        "Pacardt",
+        "Paceracer Watch Company"
+      ],
+      "lote": "historico/passada_unica/lote_1153.json",
+      "obs": "OX = antiga OX Oceanix (oxwatches.com); corrigidos H, D, I, J; G e K preenchidos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion não refeito (Firecrawl sem créditos; site já recusou na v1151)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22482,25 +22500,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-06T23:42:25Z",
-  "ultimo_sinal": "2026-12-06T23:45:08Z",
-  "em_andamento": {
-    "marcas": [
-      "OX",
-      "Pacardt",
-      "Paceracer Watch Company"
-    ],
-    "linha_marcas": 1561,
-    "grande": false,
-    "relogios": "historico/parcial_OX_relogios.txt",
-    "fontes": "historico/parcial_OX_fontes.txt",
-    "notas": "historico/notas_OX.md",
-    "secoes_feitas": [
-      "1",
-      "3"
-    ],
-    "passada": 1,
-    "obs": "Pacardt e Paceracer sem fontes suficientes (Paceracer: site PROVENANCE_REQUIRED) -> provável ADIADAS"
-  }
+  "adiadas_obs": {}
 }
