@@ -1,0 +1,638 @@
+{
+ "marca": "Philip Watch",
+ "usa_codigos": true,
+ "logo": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "site_bloqueado": "Parcial – philipwatch.it: PROVENANCE_REQUIRED (não abre para leitura automática); loja oficial philipwatch.net abre, mas a página 2 da lista masculina, as coleções Philip Watch J/LG/WI e algumas fichas também dão PROVENANCE_REQUIRED; revisitar com navegador",
+ "observacoes": "Relógios gravados em 07/12/2026 (v1176): 349 linhas, marca vermelha (há centenas de referências antigas fora da loja). Fotos do site oficial: miniaturas (/i/small/) das listagens de philipwatch.net; 77 linhas sem foto têm o link da página da fonte na coluna C. Corrigido em I: fundação em Nápoles por François Philippe e Filippo Giardiello (antes 'a família Philip'), nome Philippe Watch até 1947 (acordo com a Patek Philippe) e compra pelo Morellato em 2006 (fontes: philipwatch.net/en/heritage.html, Il Sole 24 Ore 2020, Coronet/Montres Publiques 2020, Panorama 2013). Ainda a verificar: G (philipwatch.it não abriu; a loja oficial é philipwatch.net) e C (o site cita o arquivo histórico na sede de Milão; a empresa do rodapé fica em Fratte di Santa Giustina in Colle, PD).",
+ "correcoes": {
+  "I": "Com raízes que remontam a 1858, quando o relojoeiro suíço François Philippe e o empresário Filippo Giardiello fundaram a casa em Nápoles, a Philip Watch tornou-se uma das mais tradicionais e conhecidas marcas de relógios da Itália, com forte herança ítalo-suíça. Chamou-se Philippe Watch até 1947, quando tirou o \"e\" final por um acordo com a Patek Philippe. Ao longo do século XX, consolidou-se como um nome popular e respeitado no mercado italiano.\n\nA marca produziu relógios clássicos e esportivos de boa qualidade, com forte presença no varejo italiano e europeu. A coleção Caribbean (um mergulhador com herança dos anos 1960) é uma de suas linhas mais emblemáticas, ao lado de dress watches e cronógrafos elegantes. Desde 2006 a Philip Watch faz parte do Grupo Morellato — a potência italiana de relógios e acessórios —, que mantém a marca no segmento acessível-médio, com relógios de design italiano, movimentos suíços e japoneses, e forte apelo à sua herança histórica.\n\nHoje a Philip Watch ocupa o segmento de relógios italianos acessíveis com herança tradicional, dirigindo-se a quem valoriza a longa história da marca e o estilo italiano a preços acessíveis. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.philipwatch.net/en/heritage.html",
+   "https://en.ilsole24ore.com/art/philip-watch-celebra-l-eleganza-classica-ADlmrg1",
+   "https://www.coronet.org/1minute-reads/philip-not-philippe-the-history-of-philip-watches",
+   "https://www.panorama.it/attualita/il-tempo-piu-bello-e-quello-da-vivere-con-philip-watch"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-sunray-watch-r8253180001-P52291.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/watches-male-C1G1.htm",
+   "passada": 1,
+   "novos": 90
+  },
+  {
+   "url": "https://www.philipwatch.net/en/watches-female-C1G2.htm",
+   "passada": 1,
+   "novos": 67
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-museum-B39N4378.htm",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.philipwatch.net/en/collections-A4.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/the-origin-of-excellence.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-B39N1400.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-blaze-B39N1397.htm",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-anniversary-B39N2692.htm",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-sunray-B39N1415.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-sport-B39N4376.htm",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-urban-B39N4375.htm",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-audrey-B39N4372.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-capsulette-B39N1399.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-urban-mini-B39N4380.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/chronograph-C2.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/automatico-C78.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-truman-B39N1420.htm?surMm=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-sealion-watch-r8223209001-P55270.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/heritage.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/windsurf-collection.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/grand-reef-collection.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gioielleriapacelli.it/en/collections/philip-watch?page=1",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://eldoradojewels.com/en-rs/collections/philip-watch",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.pandolfini.it/uk/auction-1383/philip-watch-caribbean-2000-chrono-stainless-steel-wristwatch-n-71311x-12025009388",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lacasadellorologio.it/en/prod/philip-watch-caribbean-2000-1000-metri-referenza-713-raro-cronografo-subacqueo-anni-70-eccezionali-condizioni-di-conservazione-con-scatola-e-garanzia",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://lacasadellorologio.it/en/prod/48210",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/who-else-loves-vintage-philip-watches.159243/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.coronet.org/1minute-reads/philip-not-philippe-the-history-of-philip-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-amalfi-watch-r8223218003-P55547.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-amalfi-watch-r8273618005-P55667.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597056-P55600.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-watches-caribe-r8253597045-P55467.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597025-P52389.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597042-P55393.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597637-P55744.htm",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-watches-caribe-r8253597044-P55466.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-watches-caribe-r8253597545-P55471.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597505-P52397.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.elliejules.com/zh-hk/collections/philip-watch.oembed",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-only-time-man-philip-watch-truman-r8251595006-P118822.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-mechanical-woman-philip-watch-marilyn-r8221596501-P118818.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ececile.it/products/philip-watch-mod-amalfi-chrono-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-urban.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/lady.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.drezzy.it/gioielli-e-orologi/orologi?marca=philip+watch",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.drezzy.it/gioielli-e-orologi/orologi/p/2?marca=philip+watch",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.drezzy.it/gioielli-e-orologi/orologi/p/3?marca=philip+watch",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.drezzy.it/gioielli-e-orologi/orologi/p/4?marca=philip+watch",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.damante.it/philip-watch-B39.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-only-time-man-philip-watch-blaze-r8253165002-P64663.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.damante.it/en/philip-watch-watch-sunray-r8253180002-P61441.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harveynorman.com.au/philip-watch-3-1cm-caribe-swiss-made-black-dial.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.com.au/products/philip-caribe-black-stainless-steel-watch",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/_caribbean-triple-safe-a-stainless-steel-automatic-wristwatch-with-date-0d4f",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lacasadellorologio.it/en/prod/philip-watch-caribbean-2000-hi-swing-reference-709-50mm-steel-case-blue-dial-and-bezel-1970s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lacasadellorologio.it/en/prod/english-philip-watch-caribbean-1500-rara-referenza-715-1-subacqueo-a-1000m-rara-versione-con-ghiera-e-quadrante-arancio-ottime-condizioni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldoftime.de/Watches/philip-watch/caribbean-professional-2000-35174?app=true",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thevintageur.com/shop/phillip-watch-caribbean-1000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/90s.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/20781571-philip-watch-caribbean-1500-hi-swing-ref-715-men-1960-1969",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.eldoradojewels.com/en/blogs/eldorado-jewels/philip-watch-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.orologioblog.net/en/il-museo-philip-watch-le-origini-delleccellenza/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://morellatogroup.com/en/philip-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.drezzy.it/community/modalab/news/museo-ritrovato-philip-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.corsovinci.com/en/collections/philip-watch/collection-blaze",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.quotidianomotori.com/lifestyle/philip-watch-uomo-2020/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.quotidianomotori.com/lifestyle/philip-watch-orologi-uomo-2021/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.tuttosport.com/news/sport-e-style/orologi/2023/10/31-115893472/philip_watch_-_caribe_sport",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.ilsole24ore.com/art/philip-watch-celebra-l-eleganza-classica-ADlmrg1",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://top-yachtdesign.com/philip-watch-its-time-for-elegance-and-sportiness/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.panorama.it/attualita/il-tempo-piu-bello-e-quello-da-vivere-con-philip-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.drezzy.it/community/modalab/news/philip-watch-orologi-foto/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/100089546-philip-watch-corley-sp-10-no-reserve-price-men-1980",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/100055291-philip-watch-aq-2000-chronograph-men-1990-1999",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-anniversary-chronograph-stainless-steel-blue-dial-quartz-r8273650004-100m-mens-watch-25735.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-caribe-sport-stainless-steel-blue-sunray-dial-quartz-r8253597090-100m-mens-watch-25714.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-caribe-urban-stainless-steel-turquoise-dial-quartz-r8253597642-100m-mens-watch-25725.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-caribe-urban-stainless-steel-blue-dial-quartz-r8253597077-100m-mens-watch-25712.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-audrey-crystal-accents-mother-of-pearl-dial-quartz-r8253150512-womens-watch-25703.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-anniversary-stainless-steel-blue-dial-quartz-r8253150010-100m-mens-watch-25699.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/philip-watch-701/philip-watch-swiss-made-audrey-stainless-steel-white-dial-quartz-r8253150510-womens-watch-25701.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/286441211021",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/226936288445",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/165990367071",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/itm/267485325869",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/146210312705",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/357785394404",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/236103884876",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orologioblog.net/en/philip-watch-seahorse-gmt/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.quotidianomotori.com/lifestyle/philip-watch-caribe-diving-limited-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.damante.it/en/philip-watch-caribe-watch-r8243607006-P75964.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orologioblog.net/en/al-mare-con-philip-watch/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8253597636-P55743.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-caribe-watch-r8223597036-P55783.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catawiki.com/en/l/91842355-philip-watch-caribe-urban-automatic-swiss-made-39-mm-men-2020",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catawiki.com/en/l/85616279-philip-watch-caribe-diving-helium-valve-300-m-swiss-made-men-2020",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-kent-watch-r8253178001-P52279.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-kent-watch-r8253178002-P52280.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-kent-watch-r8253178509-P52290.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-kent-watch-r8253178505-P52287.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://lacasadellorologio.it/en/prod/philip-watch-chaux-de-fons-cronografo-oro-rosa-anni-50-calibro-valjoux-23-eccezionali-condizioni-conservazioen",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pandolfini.it/it/asta-1162/philip-watch-cronografo-12022006640",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/oversized-solid-gold-chronograph-philip-watch-valjoux-22.128595/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/collections/0-inventory/products/philippe-watch-anti-magnetic-art-deco-chronograph-as11318",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catawiki.com/da/l/93217373-philip-watch-chronograph-8041948021-maend-2000-2010",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-sea-horse-watch-r8251196004-P52149.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ececile.it/products/philip-watch-mod-marilyn-petit-second-special-price",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-classic.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-anniversary-B39N2692.htm?surMm=1",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ebay.com/p/1753225170",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://syncee.com/product/509348_78271_1551414/philip-watch-mod-s82avw03",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-cruiser-watch-r8271694025-P52465.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-sunray-watch-r8271908001-P52475.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-blaze-watch-r8271995225-P52496.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-blaze-watch-r8271665009-P55516.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-yeros-watch-r8271924095-P52485.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-kent-watch-r8271678003-P52458.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-chronograph-man-philip-watch-truman-r8271695002-P118970.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-chronograph-man-philip-watch-truman-r8273695001-P118831.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gioiapura.com/watch-chronograph-man-philip-watch-truman-r8273695003-P118833.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philipwatch.net/en/philip-watch-roma-watch-r8273217002-P55776.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.philipwatch.net/en/sport.html",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

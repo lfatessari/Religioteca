@@ -23018,7 +23018,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-07T22:42:40Z",
-  "ultimo_sinal": "2026-12-07T23:04:59Z",
+  "ultimo_sinal": "2026-12-07T23:07:18Z",
   "em_andamento": {
     "marcas": [
       "Philip Watch"
@@ -23042,7 +23042,8 @@
       "10",
       "10b"
     ],
-    "passada": 2,
-    "oficial": "historico/parcial_Philip_Watch_of1.txt"
+    "passada": 3,
+    "oficial": "historico/parcial_Philip_Watch_of1.txt",
+    "obs": "pesquisa concluída; gravando v1176 (dados e marca.json em historico/)"
   }
 }
