@@ -1,0 +1,647 @@
+{
+ "marca": "Patek Philippe",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – patek.com: listas completas por família ('all-watches') e watch-finder carregam por JavaScript; patek.com/en/collection/all-models deu PROVENANCE_REQUIRED; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 07/12/2026: 782 linhas (coleção atual do site oficial — Grand Complications, Complications, Calatrava, Gondolo, Golden Ellipse, Cubitus, Nautilus, Aquanaut, Twenty~4, Rare Handcrafts e Nautilus 50 anos — mais referências antigas e descontinuadas: cronógrafos vintage 130/530/1463/1579, calendários perpétuos 1518/2499/2497/3448/3970/5970, World Time 1415/2523, Calatravas desde o 96, Golden Ellipse desde 1968, Gilbert Albert, Advanced Research, Only Watch, edições de Tóquio 2023 e Milão 2026, Rare Handcrafts 2023–2026 e novidades 2025–2026). Base: site oficial patek.com (páginas de família; as listas 'all-watches' só abrem com navegador), lojas (Analog Shift, Watches of Switzerland, The 1916 Company, Luxury Bazaar, Avi & Co., Pragnell), guias e imprensa (Monochrome, WatchProSite, Sotheby's, Phillips, SJX, Quill & Pad) e lotes de leilão. Vermelha: a marca tem milhares de variações (sufixos de mostrador -001/-010…, metais, joalheria feminina, Rare Handcrafts anuais, peças vintage); WatchBase (926 relógios) e Chrono24 não abriram e o Firecrawl estava sem créditos. Cerca de um terço das linhas tem o link da página/artigo em vez de foto. Peças de bolso: só Henry Graves, Calibre 89 e Star Caliber 2000. Só anotado: I termina com '[⚠️ verificar dados atuais]'; o recorde citado (Grandmaster Chime 6300A, US$ 31 milhões, Only Watch 2019) confere com as fontes abertas.",
+ "fontes": [
+  {
+   "url": "https://www.patek.com/llms.txt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.patek.com/collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://patek.com/en/collection/watch-finder",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.patek.com/en/collection/grand-complications",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.patek.com/en/collection/complications",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.patek.com/en/collection/calatrava",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.patek.com/en/collection/gondolo",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.patek.com/en/collection/golden-ellipse",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.patek.com/en/collection/golden-ellipse/all-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.patek.com/en/collection/cubitus",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.patek.com/en/collection/cubitus/all-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.patek.com/en/collection/nautilus",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.patek.com/en/collection/aquanaut",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.patek.com/en/collection/twenty4",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.patek.com/en/collection/rare-handcrafts",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.patek.com/en/collection/nautilus-50th-anniversary",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.aviandco.com/pages/patek-philippe-nautilus-reference-guide",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe-calatrava-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.watchguys.com/collections/patek-philippe-watches?page=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/patek-philippe/",
+   "passada": 1,
+   "novos": 42
+  },
+  {
+   "url": "https://www.bobswatches.com/patek-philippe/nautilus-mens",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://skyjems.ca/pages/encyclopedia-patek-philippe",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxurybazaar.com/brands/patek-philippe/watches/",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://bqwatches.com/product-category/patek-philippe",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://precisionwatches.com/pre-owned/patek-philippe/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/patek-philippe-all-models-ever-made",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchcharts.com/watches/brand_index/patek+philippe/complications",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/brands/patek-philippe",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aviandco.com/patek-philippe",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.aviandco.com/patek-philippe-watches?p=7",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.bucherer.com/us/en/patek-philippe",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesofswitzerland.com/c/Brands/Patek-Philippe",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/patek-philippe.oembed?page=3",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/patek-philippe?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/en-int/collections/patek-philippe",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/en-int/collections/patek-philippe-womens-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe.oembed?page=3",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe.oembed?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe-complications.oembed?page=2",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe-sold-1.oembed?page=9",
+   "passada": 1,
+   "novos": 47
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe-sold-1.oembed?page=10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/patek-philippe-sold-1.oembed?page=16",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.analogshift.com/collections/featured-patek-philippe.oembed?page=9",
+   "passada": 1,
+   "novos": 34
+  },
+  {
+   "url": "https://monochrome-watches.com/history-of-the-patek-philippe-perpetual-calendar-chronograph-1518-2499-3970-5020-5970-5270-in-depth-guide",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/mastering-time-a-comprehensive-guide-to-patek-philippe-perpetual-calendars",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.phillips.com/article/146201573/patek-philippe-5970-guide-perpetual-calendar-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-world-time-references-guide/",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://phillips.com/article/60176722/a-quick-guide-to-modern-patek-philippe-world-timers",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.the1916company.com/blog/patek-philippe-world-timers.html",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.patek.com/en/collection/grand-complications/6002r-001",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2013/05/introducing-the-patek-philippe-sky-moon-tourbillon-ref-6002g-a-grander-grand-complication.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/blog/patek-philippe-5002p-sky-moon-tourbillon-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aviandco.com/pages/watch-guides/patek-philippe-aquanaut-reference-guide",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://monochrome-watches.com/patek-philippe-aquanaut-history-part-1-in-depth/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://monochrome-watches.com/patek-philippe-aquanaut-history-part-2-in-depth/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://phillips.com/article/58869563/auction-preview-important-and-rare-patek-philippe-aquanaut-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-advanced-research-collection-overview/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/patek-philippe-minute-repeaters-the-references-every-collector-should-know",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-minute-repeaters-complications-guide/",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://quillandpad.com/2016/09/23/extraordinary-largest-grouping-patek-philippe-minute-repeaters-one-place/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/patek-philippe-gondolo-a-tribute-to-art-deco-elegance",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchguys.com/pages/patek-philippe-gondolo-guide",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/the-complete-guide-to-the-patek-philippe-nautilus",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/buyers-guide-patek-philippe-geneve-watches",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://monochrome-watches.com/history-patek-philippe-calatrava/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/history-patek-philippe-calatrava-part-2-important-models/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://monochrome-watches.com/history-patek-philippe-calatrava-part-3-present-day/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.europeanwatch.com/blog/patek-calatrava-reference-buyers-guide",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-mechanical-chronographs-overview/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://thekeystone.com/blogs/passingtime/vintage-patek-philippe-chronographs",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://revolutionwatch.com/the-complete-guide-to-patek-philippe-vintage-chronographs/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.phillips.com/article/166779965/patek-philippe-annual-calendar-history-5035-5960-5250-5450-5135-5150-5235-5396-5205",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/in-depth-history-patek-philippe-annual-calendar-collection-overview-technical-perspective",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.europeanwatch.com/blog/patek-philippe-annual-calendar-reference-buyers-guide",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.watchguys.com/pages/patek-philippe-complications-guide",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://brandfetch.io/patek.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-golden-ellipse-guide/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/patek-philippe-golden-ellipse/",
+   "passada": 1,
+   "novos": 37
+  },
+  {
+   "url": "https://quillandpad.com/2021/03/11/patek-philippe-twenty4-complete-overview-of-two-decades-of-timeless-elegance/",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://www.europeanwatch.com/blog/buyers-guide-patek-philippe-perpetual-calendar-references",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://phillips.com/article/122914813/understanding-the-patek-philippe-celestial-series",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watchguys.com/pages/patek-philippe-grand-complications-guide",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/g-o-a-t-patek-philippe-perpetual-calendars",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/04/patek-philippe-rare-handcrafts-exhibition-2025.html",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://watchesbysjx.com/2026/04/patek-philippe-rare-handcrafts-2026-geneva-salon.html",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://watchesbysjx.com/2026/10/patek-philippe-rare-handcrafts-milan-2026.html",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://hypebeast.com/2023/6/patek-philippe-watch-art-grand-exhibition-tokyo-special-releases",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-split-seconds-chronograph-guide/",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://watchesbysjx.com/2015/06/introducing-the-patek-philippe-ref-5016a-010-grand-complication-in-steel-for-only-watch-2015.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://thehourglass.com/en-AU/story/patek-philippe-hands-on-the-world-with-world-timers",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/patek-philippe/complications/ref-5130/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://aviandco.com/patek-philippe-world-time",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/patek.philippe_lw_timeline_1.3.pdf",
+   "passada": 2,
+   "novos": 14
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-calatrava-4897-7122-ladies-review/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://thejewelleryeditor.com/watches/article/definitive-guide-to-patek-philippe-womens-watches-2015",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.swisswatchexpo.com/thewatchclub/2026/04/10/beyond-the-diamond-bezel-the-collectors-guide-to-womens-patek-philippe/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.pragnell.co.uk/watches/patek-philippe/ladies",
+   "passada": 2,
+   "novos": 14
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/03/patek-philippe-rare-handcrafts-2023-exhibition-geneva.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2024/03/patek-philippe-rare-handcrafts-2024-exhibition.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2024/04/patek-philippe-rare-handcrafts-2024-geneva-salon.html",
+   "passada": 2,
+   "novos": 14
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/06/patek-philippe-rare-handcrafts-tokyo-2023.html",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/122946",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/PATEK-PHILIPPE/NY080118/80",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/CH080424/110",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/patek-philippe/160474",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/detail/patek-philippe/CH080217/231",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/PATEK-PHILIPPE/CH080117/171",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/111019",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/CH080224/133",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/141618",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/97497",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2008/important-watches-ge0804/lot.215.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2019/important-watches-n10082/lot.60.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/2026-patek-philippe-releases/",
+   "passada": 3,
+   "novos": 9
+  },
+  {
+   "url": "https://monochrome-watches.com/all-the-new-patek-philippe-presented-at-watches-and-wonders-2026/",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://revolutionwatch.com/patek-philippe-watches-and-wonders-2025-new-full-list",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/patek-philippe-watches-and-wonders-2025-collection-list/",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/patek-philippe-gilbert-albert-vintage-collection/",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/237891",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/183256",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/PATEK-PHILIPPE/CH080216/96",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/detail/PATEK-PHILIPPE/CH080119/200",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/126469",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/191553",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/99706",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/patek-philippe/222990",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/patek-philippe-ref-ref-3424-lot-51-20",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
