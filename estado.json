@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1565,
-  "ultima_versao": 1155,
+  "proxima_linha_marcas": 1566,
+  "ultima_versao": 1156,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22421,6 +22421,22 @@
       "site_bloqueado": "parcial",
       "adiadas": [],
       "obs": "Uma linha por produto do site oficial (cores no E). H corrigido para @pagani_design_official. 2ª passada: 13 fontes, 4 novos. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo, nada mudou. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1156,
+      "data": "2026-12-07",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "PALMOS"
+      ],
+      "relogios": 4,
+      "fontes": 15,
+      "linhas_relogios": "162663-162666",
+      "vermelho": false,
+      "catalogo_fechado": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1156.json",
+      "obs": "PALMOS One em 4 cores; H e K preenchidos pelo site oficial. Panerai (grande) fica sozinha para a próxima execução. Pendências dos posts: Airain/Aision já aplicadas; item 101 Aion: aionwatch.com PROVENANCE_REQUIRED de novo e Firecrawl sem créditos, nada mudou."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -22529,7 +22545,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T02:42:45Z",
-  "ultimo_sinal": "2026-12-07T02:42:45Z"
+  "adiadas_obs": {}
 }
