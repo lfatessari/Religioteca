@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1603,
-  "ultima_versao": 1176,
+  "proxima_linha_marcas": 1604,
+  "ultima_versao": 1177,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22943,6 +22943,26 @@
         "Philip Watch": "I (fundação em Nápoles por François Philippe e Filippo Giardiello; Philippe Watch até 1947; Morellato desde 2006)"
       },
       "obs": "Philipp Plein e Philippe Dufour ficam para a próxima (Philip Watch grande, sozinha). Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts 101–107 já estavam aplicadas (v1166). 77 linhas com link da página da fonte no lugar da foto."
+    },
+    {
+      "versao": 1177,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Philipp Plein"
+      ],
+      "linha": 1604,
+      "relogios": 315,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "fontes": 90,
+      "passadas": {
+        "1": 63,
+        "2": 15,
+        "3": 12
+      },
+      "obs": "Firecrawl sem créditos; pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23051,25 +23071,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-07T23:42:09Z",
-  "ultimo_sinal": "2026-12-07T23:55:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Philipp Plein"
-    ],
-    "linha_marcas": 1604,
-    "grande": true,
-    "relogios": "historico/parcial_Philipp_Plein_relogios.txt",
-    "fontes": "historico/parcial_Philipp_Plein_fontes.txt",
-    "notas": "historico/notas_Philipp_Plein.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
