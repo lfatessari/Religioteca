@@ -1,0 +1,92 @@
+{
+ "marca": "pOrtahl",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Passada única em 08/12/2026 (v1192): 4 relógios pelo site oficial portahl.com (loja, blog e lookbook, abertos pelo Firecrawl) e confirmados no Kickstarter, Indiegogo, Domus, Trend Hunter e fóruns: Peacemaker (2022, Indiegogo), Zenmaster (2025, Kickstarter), Zenmaster Founders Edition (só das campanhas, sem a inscrição 'Automatic') e Zenmaster 'Aizuri-e' (25 peças). Os códigos P1BLKTI e Z2SLVST são os SKUs da loja oficial. Só anotado: o Indiegogo dá como fundadores Alain e Jordi (sobrenomes não publicados); a cidade Utrecht (C) não apareceu nas fontes abertas.",
+ "fontes": [
+  {
+   "url": "https://portahl.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://portahl.com/en-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://portahl.com/en-us/blogs/news/the-story-behind-the-zenmaster-limited-edition-aizuri-e",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://portahl.com/products/zenmaster-limited-edition-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://portahl.com/pages/blogs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://portahl.com/en-us/blogs/news/behind-the-design-how-we-created-the-zenmaster-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://portahl.com/en-us/collections/frontpage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://portahl.com/pages/zenmaster-lookbook",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/portahl/portahl-zenmaster-a-watch-as-unique-as-your-fingerprint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://indiegogo.com/projects/the-watch-you-are-missing-peacemaker-by-portahl",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.domusweb.it/en/news/gallery/2025/05/15/watch-tile-truchet-design-algorithm-portahl.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/portahl-peacemaker",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchintyme.com/index.php?threads/portahl-zenmaster-review.800130/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sisooboo.com/portahl-watch-review-world-shipping/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.backerkit.com/projects/portahl/portahl-zenmaster-a-watch-as-unique-as-your-fingerprint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.prelaunch.com/projects/zenmaster-a-watch-as-unique-as-your-fingerprint-zenmaster-a-watch-as-unique-as-your-fingerprint",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

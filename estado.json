@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1626,
-  "ultima_versao": 1191,
+  "proxima_linha_marcas": 1628,
+  "ultima_versao": 1192,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23368,6 +23368,22 @@
       "vermelho": false,
       "lote": "historico/passada_unica/lote_1191.json",
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1192,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "pOrtahl"
+      ],
+      "relogios": 4,
+      "linhas": "169472-169475",
+      "fontes": 16,
+      "vermelho": false,
+      "dados_marcas": {
+        "pOrtahl": "GHK"
+      },
+      "obs": "Praesidus (linha 1629) é grande (178 produtos na loja oficial, ~120 relógios): fica sozinha na próxima execução; lista da loja em historico/praesidus_loja_oficial_2026-12-08.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23476,21 +23492,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T14:42:22Z",
-  "ultimo_sinal": "2026-12-08T14:45:39Z",
-  "em_andamento": {
-    "marcas": [
-      "pOrtahl",
-      "Praesidus",
-      "Praesto"
-    ],
-    "linha_marcas": 1628,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
