@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1623,
-  "ultima_versao": 1190,
+  "proxima_linha_marcas": 1642,
+  "ultima_versao": 1199,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23340,6 +23340,268 @@
       "grande": true,
       "fontes": 77,
       "obs": "Poljot sozinha (grande). Passadas: 54/53, 12/11, 11/5. K = logo da Wikipedia; G e H sem site/Instagram oficial. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1191,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "POLPORA",
+        "Pompeak",
+        "Pook Watches"
+      ],
+      "linhas_marcas": [
+        1624,
+        1625,
+        1626
+      ],
+      "relogios": {
+        "POLPORA": 57,
+        "Pompeak": 11,
+        "Pook Watches": 25
+      },
+      "fontes": {
+        "POLPORA": 37,
+        "Pompeak": 25,
+        "Pook Watches": 29
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1191.json",
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1192,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "pOrtahl"
+      ],
+      "relogios": 4,
+      "linhas": "169472-169475",
+      "fontes": 16,
+      "vermelho": false,
+      "dados_marcas": {
+        "pOrtahl": "GHK"
+      },
+      "obs": "Praesidus (linha 1629) é grande (178 produtos na loja oficial, ~120 relógios): fica sozinha na próxima execução; lista da loja em historico/praesidus_loja_oficial_2026-12-08.json"
+    },
+    {
+      "versao": 1193,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Praesidus"
+      ],
+      "linha_marcas": 1629,
+      "relogios": 160,
+      "linhas_relogios": "169476-169635",
+      "fontes": 74,
+      "passadas": {
+        "1": [
+          59,
+          158
+        ],
+        "2": [
+          15,
+          2
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (home praesidus.com PROVENANCE_REQUIRED)",
+      "correcoes_marcas": [
+        "H",
+        "I"
+      ],
+      "lacunas": {
+        "Praesidus": []
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl com créditos (~45 usados). Vermelha por encomendas de unidades confidenciais. Praesto e Pragma ficam para a próxima execução."
+    },
+    {
+      "versao": 1194,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Praesto",
+        "Pragma",
+        "Pramzius"
+      ],
+      "linha_marcas": "1630-1632",
+      "relogios": 30,
+      "linhas_relogios": "169636-169665",
+      "fontes": {
+        "Praesto": 19,
+        "Pragma": 18,
+        "Pramzius": 34
+      },
+      "vermelho": false,
+      "correcoes_marcas": {
+        "Praesto": [
+          "D",
+          "J"
+        ],
+        "Pramzius": [
+          "B",
+          "D",
+          "J"
+        ]
+      },
+      "dados_marcas": {
+        "Praesto": "BCK"
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl: créditos acabaram no fim da pesquisa (~25 usados). Pramzius é americana (Connecticut), não lituana: B corrigido."
+    },
+    {
+      "versao": 1195,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Precista",
+        "Prevail"
+      ],
+      "adiadas": [
+        "Preisig Schaffhausen"
+      ],
+      "linha_marcas": "1633-1635",
+      "relogios": 34,
+      "linhas_relogios": "169666-169699",
+      "fontes": {
+        "Precista": 35,
+        "Prevail": 20,
+        "Preisig Schaffhausen": 3
+      },
+      "vermelho": false,
+      "correcoes_marcas": {
+        "Precista": [
+          "H"
+        ],
+        "Prevail": [
+          "D"
+        ]
+      },
+      "dados_marcas": {},
+      "obs": "Pendências dos posts já estavam aplicadas. Firecrawl: 2 páginas (timefactors.com) antes de acabarem os créditos. Logos (K) não achados."
+    },
+    {
+      "versao": 1196,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Prim"
+      ],
+      "linha_marcas": 1636,
+      "relogios": 329,
+      "linhas_relogios": "169700-170028",
+      "fontes": 102,
+      "passadas": {
+        "1": [
+          64,
+          301
+        ],
+        "2": [
+          18,
+          17
+        ],
+        "3": [
+          20,
+          12
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (páginas 2+ da loja por robots; fichas de produto)",
+      "dados_marcas": {
+        "Prim": "K não achado (só M)"
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas na planilha; nada a gravar. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1197,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Primitive Haus": {
+          "relogios": 11,
+          "fontes": 17,
+          "vermelho": false
+        },
+        "Pro-Hunter": {
+          "relogios": 52,
+          "fontes": 109,
+          "vermelho": true,
+          "passadas": 3
+        },
+        "Project X": {
+          "relogios": 18,
+          "fontes": 49,
+          "vermelho": true,
+          "passadas": 2
+        }
+      },
+      "so_dados": 0,
+      "site_bloqueado": [
+        "primitivehaus.com",
+        "discoverprohunter.com",
+        "projectxdesigns.com"
+      ],
+      "obs": "H e K das três não achados; sites oficiais recusados pela leitura automática; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1198,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Projects": {
+          "relogios": 73,
+          "fontes": 103,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              78,
+              61
+            ],
+            "2": [
+              25,
+              12
+            ]
+          },
+          "linhas_relogios": "170110-170182"
+        }
+      },
+      "so_dados": 0,
+      "dados_marcas": {
+        "Projects": "K (logo) preenchido; L site bloqueado; M com observações"
+      },
+      "site_bloqueado": [
+        "projectswatches.com"
+      ],
+      "obs": "Projects tratada como grande e feita sozinha; Prometheus e ProTek ficam para a próxima (notas prévias em historico/notas_Prometheus_previas.md e notas_ProTek_previas.md, fontes já abertas em historico/parcial_*_fontes.txt). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1199,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Prometheus": {
+          "linha": 1641,
+          "relogios": 24,
+          "fontes": 37,
+          "vermelho": false,
+          "site_bloqueado": true
+        },
+        "ProTek": {
+          "linha": 1642,
+          "relogios": 56,
+          "fontes": 55,
+          "vermelho": false,
+          "site_bloqueado": true,
+          "lacunas": "C, K"
+        }
+      },
+      "obs": "Proxima (linha 1643) dimensionada como grande e deixada para a próxima execução; notas em historico/notas_Proxima_previas.md",
+      "fim": "2026-12-08T22:08:59Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

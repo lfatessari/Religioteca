@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1640,
-  "ultima_versao": 1198,
+  "proxima_linha_marcas": 1642,
+  "ultima_versao": 1199,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23578,6 +23578,30 @@
         "projectswatches.com"
       ],
       "obs": "Projects tratada como grande e feita sozinha; Prometheus e ProTek ficam para a próxima (notas prévias em historico/notas_Prometheus_previas.md e notas_ProTek_previas.md, fontes já abertas em historico/parcial_*_fontes.txt). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1199,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Prometheus": {
+          "linha": 1641,
+          "relogios": 24,
+          "fontes": 37,
+          "vermelho": false,
+          "site_bloqueado": true
+        },
+        "ProTek": {
+          "linha": 1642,
+          "relogios": 56,
+          "fontes": 55,
+          "vermelho": false,
+          "site_bloqueado": true,
+          "lacunas": "C, K"
+        }
+      },
+      "obs": "Proxima (linha 1643) dimensionada como grande e deixada para a próxima execução; notas em historico/notas_Proxima_previas.md",
+      "fim": "2026-12-08T22:08:59Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23686,24 +23710,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T21:43:14Z",
-  "ultimo_sinal": "2026-12-08T21:55:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Prometheus",
-      "ProTek"
-    ],
-    "linha_marcas": 1641,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída"
-    ],
-    "passada": 1,
-    "inicio": "2026-12-08T21:43:38Z",
-    "obs": "Proxima adiada para a próxima execução (grande); gravando v1199"
-  }
+  "adiadas_obs": {}
 }
