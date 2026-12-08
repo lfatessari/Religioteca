@@ -1,0 +1,6 @@
+# Pierre Lannier — notas (v1184)
+- GRANDE (site oficial: 203–221 relógios masculinos; women.html até p=26; Histoire d'Or 257 produtos). Sozinha.
+- Site oficial pierre-lannier.com (Magento; a grade de produtos vem por JavaScript e não aparece na leitura). Home pierre-lannier.fr deu PROVENANCE_REQUIRED. Firecrawl sem créditos.
+- História (our-story/the-brand/1977): fundada em 1977 por Béatrice e Jean-Paul Burgun, começou na sala de jantar; 1ª coleção apresentada em Estrasburgo; anos 80 oficina no jardim, 12 pessoas; Ernolsheim-lès-Saverne (Bas-Rhin, Alsácia); 2ª oficina em Antananarivo (Madagascar); 1993 Miluna (meia-lua) gold dial award; 1998 Watch of the Year cronógrafo Cédric Pioline; Pierre Burgun (filho) diretor-geral; campanha "Who is this Pierre"; relojoeiro oficial FFBB; 1977 = 45 anos, 500 peças numeradas, 1.977 €, PL1977 (Pequignet), Origine France Garantie, mostrador Cadratec. Coleções citadas: Essential, Candide, Ariane, Automatic, Baron, Eolia, Paddock, Mélodie, Evidence, Miluna, Hector, Les Interchangeables, Alsace.
+- Ocarat: 97 refs com foto (4 páginas). Histoire d'Or: sem refs (só nomes/cores) -> só conferência.
+- Falta: refs de Paddock, Skeletom, Arcadius, Automatique 42/35, Copilote 34, Evidence, Hector, Baron, Candide, Miluna, Eolia, Mélodie, Alsace, 1977 (ref), interchangeables; agregadores; imprensa; lojas DE/NL.
