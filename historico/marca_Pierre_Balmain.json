@@ -1,0 +1,478 @@
+{
+ "marca": "Pierre Balmain",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "D": "Relógios suíços da maison de alta-costura Balmain, feitos pelo Swatch Group (dono da marca de relógios desde 1995)",
+  "I": "Herdeira do nome de uma das grandes casas de alta-costura de Paris — fundada pelo estilista Pierre Balmain em 1945 —, a linha de relógios Balmain traduz a elegância e o refinamento da moda francesa para o pulso. Os relógios começaram em 1987, feitos sob licença exclusiva pelo Swatch Group; em dezembro de 1995 o grupo comprou os direitos mundiais de fabricação, venda e distribuição. A empresa relojoeira, Montres Pierre Balmain, fica em Saint-Imier, no Jura bernês (Suíça).\n\nOs relógios Balmain caracterizam-se por design elegante e clássico, com forte apelo feminino e sofisticado, muitas vezes com detalhes joalheiros, formas graciosas e mostradores refinados, usando movimentos suíços de quartzo e automáticos. Beneficiando-se da estrutura do Swatch Group, a marca entrega qualidade suíça genuína com a estética da maison parisiense, posicionando-se no segmento de luxo acessível.\n\n[⚠️ verificar os demais dados do texto antes de publicar]",
+  "J": "Madrigal, Classic R, Ophrys, Beleganza, Balmainia, Be Balmain, Balmain de Balmain, Haute Elegance, Eirini, Taffetas, Flamea e Sedirea; linhas antigas: Elysées, Arcade, Laelia, Maestria, Orithia e Éria"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://www.swatchgroup.com/en/companies-brands/watches-jewelry/balmain",
+   "https://www.balmainwatches.com/en/learning-tool-experience-history"
+  ],
+  "I": [
+   "https://www.swatchgroup.com/en/companies-brands/watches-jewelry/balmain",
+   "https://www.balmainwatches.com/en/learning-tool-experience-history"
+  ],
+  "J": [
+   "https://www.balmainwatches.com/en/collections",
+   "https://www.balmainwatches.com/en/learning-tool-collections",
+   "https://www.luxoia.com/en/balmain/",
+   "https://www.ashford.com/en-at/products/balmain-b59713322"
+  ]
+ },
+ "observacoes": "Relógios pesquisados em 08/12/2026 (v1182): 427 relógios, 89 fontes em 3 passadas; marca pintada de vermelho porque há centenas de referências antigas (a Luxoia lista 428 produtos, 370 esgotados; a Ocarat 185; a Uhrenschmuck24 ~20 páginas) que não deu para abrir todas. Corrigido: D (era 'Relógios da maison de alta-costura francesa Balmain (licenciados, Swatch Group)'): desde dez/1995 o Swatch Group é dono dos direitos (swatchgroup.com); I: trecho 'ligada ao Swatch Group, que detém a licença' trocado por 1987 (licença) e 1995 (compra), sede em Saint-Imier, e o aviso ⚠️ reescrito; J (era 'Coleções elegantes femininas e clássicas'): coleções atuais do site oficial e linhas antigas vistas em lojas. Só anotado: a empresa relojoeira (Montres Pierre Balmain) fica em Saint-Imier, Suíça (swatchgroup.com); B/C mantidos como França/Paris (origem da maison). Logo alternativo do cabeçalho: balmainwatches.com/static/version1792480462/.../logo.svg (o número de versão muda). Não alcançado: páginas 2 a 9 da lista 'femme' do site oficial, Ocarat páginas 2 a 5, Luxoia páginas 2 a 11 e Vestiaire página 2 (pediram permissão); Firecrawl sem créditos. Várias linhas antigas entraram só com o link da página (sem foto).",
+ "fontes": [
+  {
+   "url": "https://www.balmainwatches.com/en/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/man",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/chronograph-watches",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/diamond-watches",
+   "passada": 1,
+   "novos": 29
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/man?p=2",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/diamond-watches?p=2",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/diamond-watches?p=3",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/silver-tone-watches",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/rose-golden-tone-watches",
+   "passada": 1,
+   "novos": 35
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/learning-tool-collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/media/pdfs/novelties_Balmain_Watches.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://balmainwatches.prezly.com/balmain-watches-2025-ophrys-gent-new-variations-same-high-standards-amplified-style",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/learning-tool-experience-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.swatchgroup.com/en/companies-brands/watches-jewelry/balmain",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/femme",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/homme",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/femme/mineral-stone-dial-watches",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/femme/arabesque-dial-watches",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/collections/woman/bi-color-watches",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://balmainwatches.com/en/sedirea-b42923984.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://balmainwatches.com/en/sedirea-b42913364.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://balmainwatches.com/en/sedirea-b42913385.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://balmainwatches.com/en/madrigal-chrono-gent-b74813394.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/balmain-haute-elegance-oval-woman-swiss-quartz-watch-26x31-70mm-sapphire-b81193362.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/taffetas-page-new-time-new-shape-new-vibe-2025",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/balmain-color-watches-4",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/balmain-gents-cross-collection-2026-english-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/classic-r-2025-novelties-elegant-timepieces-balmain",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/balmain",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watch.co.uk/balmain/?page=3",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=20",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.luxoia.com/en/balmain/",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://www.mightywatches.com/brands/balmain.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/balmain-watch/",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.maty.com/en/montre-balmain.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-b4439-51-82.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/laelia-gent-watch-b44213326-balmain-125837.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/the-watch-guide/top-10-balmain-watches/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/be-balmain-woman-swiss-quartz-watch-33mm-sapphire-b45903332.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://editorialist.com/shop/balmain-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/balmain-balmainia-elegant-swiss-made-quartz-watch-with-logo-dial-b4250-33-27.htm",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.ashford.com/en-at/products/balmain-b59713322",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-re/products/balmain-b57493264",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-sk/products/balmain-b59515222",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-re/products/balmain-b17313314",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-lv/products/balmain-b52112214",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-gf/products/balmain-b53813366",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.vestiairecollective.com/women-accessories/watches/balmain/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.therealreal.com/products/details/watches/balmain-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ashford.com/en-bb/products/balmain-b50613326",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-bm/products/balmain-b25713264",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-gb/products/balmain-b55415254",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-gb/products/balmain-b14553284",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/en-je/products/balmain-b14553264",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-b1325-52-66.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://theluxurycloset.com/us-en/men/balmain-grey-stainless-steel-arcade-5741-mens-wristwatch-38-mm-p603014",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balmainwatches.com/en/balmain-iconic-watches-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=1",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=3",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://uhrenschmuck24.ch/en/marken/balmain.html?p=4",
+   "passada": 2,
+   "novos": 12
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=5",
+   "passada": 2,
+   "novos": 16
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=10",
+   "passada": 2,
+   "novos": 12
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=17",
+   "passada": 2,
+   "novos": 19
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/balmain-miss-balmain-ii-b1811-33-16.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/balmain-classic-r-lady-o-34mm-b4319-32-62.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/balmain-eria-automatic-b1871-32-26.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/balmain-dream-chrono-lady-b6891-33-12.html",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/balmain.html?p=18",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ashford.com/en-om/products/balmain-b68513366",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ashford.com/products/balmain-b56113283",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-b5991-72-22.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/balmain-beleganza-lady-m-watch-ref1-balmain-126282.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/balmain-beleganza-lady-m-watch-ref1-balmain-126281.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/balmain-beleganza-lady-m-watch-ref1-balmain-126279.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/historical-b1321-32-62.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-b1020-30-12.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-b1951-35-86.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-b1950-32-12.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-b1300-97-12.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/ja/rekishi-b4752-39-86.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.yodobashi.com/category/18457/m0000008876/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/pierre-balmain/watch-12959441",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.collectorsquare.com/en/luxprice-index-watches/balmain-autres-horlogerie-prices.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/b/Balmain-Uhren/31387/bn_7005305836",
+   "passada": 3,
+   "novos": 5
+  },
+  {
+   "url": "https://www.gazette-drouot.com/en/lots/19036506-pierre-balmain",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gazette-drouot.com/en/lots/19596571-pierre-balmain",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/pierre-balmain-watch-vintage/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/balmain-haute-elegance-oval-b8111-33-16.html",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
