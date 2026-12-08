@@ -23436,7 +23436,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T12:42:27Z",
-  "ultimo_sinal": "2026-12-08T12:43:13Z",
+  "ultimo_sinal": "2026-12-08T12:45:38Z",
   "em_andamento": {
     "marcas": [
       "Poljot"
@@ -23446,7 +23446,12 @@
     "relogios": "historico/parcial_Poljot_relogios.txt",
     "fontes": "historico/parcial_Poljot_fontes.txt",
     "notas": "historico/notas_Poljot.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "3",
+      "5",
+      "9"
+    ],
     "passada": 1,
     "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1145–v1166). Lote: Poljot (grande, sozinha); POLPORA e Pompeak ficam para a próxima."
   }

@@ -1,0 +1,1 @@
+# Poljot notas — 15 fontes da 1ª rodada; vintagewatchinc (31659 guia 8 variantes; artigo geral 12 modelos). Faltam: lojas/usados (sovietwatchstore, eBay, poljot24 collectibles), imprensa (Fratello dating profiles, W&W).
