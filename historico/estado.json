@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1610,
-  "ultima_versao": 1182,
+  "proxima_linha_marcas": 1613,
+  "ultima_versao": 1184,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23098,6 +23098,57 @@
         "J"
       ],
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Pierre Kunz e Pierre Lannier ficam para a próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1183,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Pierre Kunz"
+      ],
+      "relogios": 49,
+      "fontes": 66,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "lacunas": {
+        "Pierre Kunz": [
+          "G"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas; Pierre Lannier (grande) fica para a próxima execução."
+    },
+    {
+      "versao": 1184,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Pierre Lannier"
+      ],
+      "linha_marcas": 1613,
+      "relogios": 247,
+      "fontes": 114,
+      "passadas": {
+        "1": 90,
+        "2": 12,
+        "3": 12
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "lacunas": {
+        "Pierre Lannier": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts já aplicadas antes. H (Instagram) não achado. Firecrawl sem créditos. Pierre Paulin e Pilo & C ficam para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
