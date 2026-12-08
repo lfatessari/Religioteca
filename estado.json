@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1628,
- "ultima_versao": 1192,
+ "proxima_linha_marcas": 1629,
+ "ultima_versao": 1193,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23384,6 +23384,39 @@
     "pOrtahl": "GHK"
    },
    "obs": "Praesidus (linha 1629) é grande (178 produtos na loja oficial, ~120 relógios): fica sozinha na próxima execução; lista da loja em historico/praesidus_loja_oficial_2026-12-08.json"
+  },
+  {
+   "versao": 1193,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Praesidus"
+   ],
+   "linha_marcas": 1629,
+   "relogios": 160,
+   "linhas_relogios": "169476-169635",
+   "fontes": 74,
+   "passadas": {
+    "1": [
+     59,
+     158
+    ],
+    "2": [
+     15,
+     2
+    ]
+   },
+   "vermelho": true,
+   "grande": true,
+   "site_bloqueado": "parcial (home praesidus.com PROVENANCE_REQUIRED)",
+   "correcoes_marcas": [
+    "H",
+    "I"
+   ],
+   "lacunas": {
+    "Praesidus": []
+   },
+   "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl com créditos (~45 usados). Vermelha por encomendas de unidades confidenciais. Praesto e Pragma ficam para a próxima execução."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23492,33 +23525,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T15:43:21Z",
- "ultimo_sinal": "2026-12-08T15:53:44Z",
- "em_andamento": {
-  "marcas": [
-   "Praesidus"
-  ],
-  "linha_marcas": 1629,
-  "grande": true,
-  "relogios": "historico/parcial_Praesidus_relogios.txt",
-  "fontes": "historico/parcial_Praesidus_fontes.txt",
-  "notas": "historico/notas_Praesidus.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "2a passada"
-  ],
-  "passada": 2
- }
+ "adiadas_obs": {}
 }

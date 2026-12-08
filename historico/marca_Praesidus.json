@@ -1,0 +1,396 @@
+{
+ "marca": "Praesidus",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – praesidus.com (página inicial) PROVENANCE_REQUIRED na leitura automática; subpáginas abriram; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "H": "@praesidus.watch",
+  "I": "Fundada em 2019 por Remi e Oscar Chabrat, pai e filho (Remi é aviador e paraquedista veterano da Força Aérea francesa), a Praesidus monta seus relógios na sede em Phoenix, no Arizona. O primeiro foi uma réplica quase exata do A-11 que o veterano Tom Rice, paraquedista do Dia D, perdeu no mar na Normandia. Com uma missão de preservar a memória dos veteranos, a marca dedica-se a reedições de relógios militares americanos históricos, com forte apelo à herança da Segunda Guerra Mundial e ao respeito por quem serviu. A marca combina relojoaria acessível e propósito comemorativo.\n\nSeu foco recai sobre os lendários relógios de campo militares americanos — em especial o A-11, o \"relógio que venceu a guerra\", usado massivamente pelas tropas aliadas na Segunda Guerra. A Praesidus recria esses clássicos com fidelidade histórica, muitas vezes homenageando veteranos e unidades específicas, usando movimentos automáticos japoneses e mecaquartz, a preços acessíveis. A marca envolve histórias reais de veteranos em seu marketing e edições, criando forte vínculo emocional e narrativo.\n\nHoje a Praesidus ocupa o nicho das reedições militares americanas com propósito comemorativo, dirigindo-se a entusiastas de relógios militares e a quem valoriza história e homenagem. Mais que estilo, entrega memória e respeito. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://praesidus.com/pages/about-us",
+   "https://watchdna.com/blogs/history/praesidus"
+  ],
+  "I": [
+   "https://praesidus.com/pages/about-us",
+   "https://watchdna.com/blogs/history/praesidus"
+  ]
+ },
+ "observacoes": "Relógios pesquisados em 08/12/2026 (v1193): 160 linhas (128 produtos de relógio da loja oficial + encomendas de unidades militares e modelos antigos). Corrigido: H @praesidus → @praesidus.watch (link da página About Us do site oficial e WatchDNA); I: acrescentada a fundação em 2019 por Remi e Oscar Chabrat, a sede em Phoenix e o primeiro relógio (réplica do A-11 de Tom Rice), pelo site oficial e WatchDNA; resto do texto mantido. Vermelha: o programa de encomendas de unidades (Unit Heritage Program) diz ter 20 projetos concluídos, muitos confidenciais e sem página pública. Só anotado: F (R$ 1.500, faixa 2) parece baixo para os preços da loja oficial, de US$ 129 a US$ 1.000 (maioria entre US$ 275 e US$ 595).",
+ "fontes": [
+  {
+   "url": "https://praesidus.com/products.json",
+   "passada": 1,
+   "novos": 128
+  },
+  {
+   "url": "https://praesidus.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/praesidus/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/collections/praesidus-watch-co",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/praesidus/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/hands-on-debut-praesidus-dd-45-dirty-dozen-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-the-praesidus-dd-45-patina",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/praesidus-a-11-lmuv-willys-mb/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/praesidus-montar-ana-digi/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fratellowatches.com/hands-on-praesidus-a-5-udt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-with-the-new-and-surprisingly-detailed-praesidus-rec-spec-macv-sog/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-two-praesidus-victory-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://taskandpurpose.com/gear/praesidus-a-11-marston-mat-field-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://taskandpurpose.com/reviews/praesidus-vince-speranza-a-11-field-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/praesidus-x-the-watch-observer-a-11-type-44-limited-edition-accessible-pilot-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/praesidus-a11-dd-45-dirty-dozen-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wearethemighty.com/tactical/praesidus-is-reviving-vintage-military-watches-from-wars-past/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/praesidus-watch-co-a-11-c-47-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/praesidus/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/products/178th-a-11-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://praesidus.com/pages/The-Rec-Spec-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/pages/discover-tom-rice",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/pages/the-a-2-bud-diz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/collections/non-discountable-products.oembed",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://praesidus.com/pages/tom-rice-hand-painted",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/products/a-11-psy-war",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/praesidus-a-5-udt-og-107-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/products/praesidus-a-11-origin",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/praesidus-a-11-psywar-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/praesidus-vince-speranza-collector-s-box-edition-p024",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/products/rec-spec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1744764",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/406037112057",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2023/09/praesidus-rec-spec.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.everestbands.com/blogs/bezel-barrel/the-unusual-praesidus-rec-spec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/discovering-the-praesidus-a-11-tom-rice-edition-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-praesidus-a-11-marston-mat-limited-edition-wwii-inspired-military-watch-value-proposition-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/praesidus-c-47-a-11-d-day-and-praesidus-type-44-sand-dial-tribute-to-the-80th-anniversary-of-the-normandy-landings-value-proposition-hands-on-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/now-funding-praesidus-a-11-vince-speranza",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/up-for-pre-order-soon-the-praesidus-a-2-bud-diz-special-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/pages/collaborations-completed-collaborations",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://praesidus.com/pages/custom-unit-projects",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watches.com/products/praesidus-spec-2-ameriquartz-forest-green-limited",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchgecko.com/en-au/blogs/magazine/praesidus-pac-76-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-praesidus-type-h-75-chronograph-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-with-the-meca-quartz-praesidus-type-h-75-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2023/12/03/praesidus-pac-76/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=9508",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreviewblog.com/?p=11830",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=964281",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/de/eintrag/3758619/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://pass-the-torch.praesidus.com/built-for-the-unit-unit-collaborations-by-praesidus/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdna.com/blogs/history/praesidus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://praesidus.com/products/a-11-riverine-squadron-1.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://projects.praesidus.com/marston-mat-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2022/02/19/praesidus-a-11-vince-speranza-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://loadoutroom.com/praesidus-44-a-11-the-1940s-nostalgia-with-modern-craftsmanship/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-the-praesidus-a-11-marston-mat-d-day-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/praesidus-a-2-diz-laird-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://professionalwatches.com/the-mil-spec-praesidus-a-11/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://professionalwatches.com/?p=54228",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sofrep.com/news/the-praesidus-a-11-commemorative-watches-recreating-wwii-history/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sofrep.com/news/for-military-history-buffs-this-watch-puts-a-piece-of-d-day-on-your-wrist/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-the-praesidus-a-11-type-44/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/en-au/blogs/magazine/an-authentic-ww2-a-11-watch-rebuilt",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/tag/a-11/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beyondthedial.com/post/hands-on-review-praesidus-38mm-mechanical-type-a11-a-very-vibey-wwi-era-field-watch-tribute/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2022/04/06/off-the-cuff-praesidus-tom-rice-a-11/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearhungry.com/?p=160335",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/?p=36804",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wearethemighty.com/featured/a-veteran-inspired-watchmaker-brought-back-the-iconic-watch-that-won-world-war-ii/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004115494-introducing-the-a-11-type-44-praesidus-x-the.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2022/03/praesidus-a-11-tom-rice.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/chrono24?page=6",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
