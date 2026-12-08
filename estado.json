@@ -23091,7 +23091,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T01:42:40Z",
-  "ultimo_sinal": "2026-12-08T01:43:06Z",
+  "ultimo_sinal": "2026-12-08T01:48:22Z",
   "em_andamento": {
     "marcas": [
       "Phoibos"
@@ -23101,7 +23101,12 @@
     "relogios": "historico/parcial_Phoibos_relogios.txt",
     "fontes": "historico/parcial_Phoibos_fontes.txt",
     "notas": "historico/notas_Phoibos.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2(parcial)",
+      "3(parcial)",
+      "7(LIW)"
+    ],
     "passada": 1,
     "obs": "Firecrawl sem créditos"
   }
