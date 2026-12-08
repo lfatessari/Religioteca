@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1636,
-  "ultima_versao": 1196,
+  "proxima_linha_marcas": 1639,
+  "ultima_versao": 1197,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23515,6 +23515,37 @@
         "Prim": "K não achado (só M)"
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas na planilha; nada a gravar. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1197,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Primitive Haus": {
+          "relogios": 11,
+          "fontes": 17,
+          "vermelho": false
+        },
+        "Pro-Hunter": {
+          "relogios": 52,
+          "fontes": 109,
+          "vermelho": true,
+          "passadas": 3
+        },
+        "Project X": {
+          "relogios": 18,
+          "fontes": 49,
+          "vermelho": true,
+          "passadas": 2
+        }
+      },
+      "so_dados": 0,
+      "site_bloqueado": [
+        "primitivehaus.com",
+        "discoverprohunter.com",
+        "projectxdesigns.com"
+      ],
+      "obs": "H e K das três não achados; sites oficiais recusados pela leitura automática; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23623,28 +23654,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T19:43:06Z",
-  "ultimo_sinal": "2026-12-08T19:58:41Z",
-  "em_andamento": {
-    "marcas": [
-      "Primitive Haus",
-      "Pro-Hunter",
-      "Project X"
-    ],
-    "linha_marcas": 1637,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1197.md",
-    "secoes_feitas": [
-      "1",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "pesquisa concluída; gravando v1197 (arquivos em historico/)"
-  }
+  "adiadas_obs": {}
 }
