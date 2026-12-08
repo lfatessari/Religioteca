@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1613,
-  "ultima_versao": 1184,
+  "proxima_linha_marcas": 1615,
+  "ultima_versao": 1185,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23149,6 +23149,52 @@
         ]
       },
       "obs": "Pendências dos posts já aplicadas antes. H (Instagram) não achado. Firecrawl sem créditos. Pierre Paulin e Pilo & C ficam para a próxima execução."
+    },
+    {
+      "versao": 1185,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Pierre Paulin",
+        "Pilo & C"
+      ],
+      "linha_marcas": 1615,
+      "relogios": {
+        "Pierre Paulin": 15,
+        "Pilo & C": 32
+      },
+      "fontes": {
+        "Pierre Paulin": 25,
+        "Pilo & C": 60
+      },
+      "passadas": {
+        "Pilo & C": {
+          "1": 38,
+          "2": 12,
+          "3": 10
+        }
+      },
+      "vermelho": {
+        "Pilo & C": true
+      },
+      "grande": {
+        "Pilo & C": true
+      },
+      "site_bloqueado": {
+        "Pilo & C": "piloandco.com PROVENANCE_REQUIRED"
+      },
+      "correcoes_marcas": {
+        "Pierre Paulin": [
+          "B",
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Pierre Paulin": [],
+        "Pilo & C": []
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Pininfarina (grande) fica para a próxima execução. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23257,24 +23303,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T07:42:24Z",
-  "ultimo_sinal": "2026-12-08T07:52:37Z",
-  "em_andamento": {
-    "marcas": [
-      "Pierre Paulin",
-      "Pilo & C"
-    ],
-    "linha_marcas": 1614,
-    "grande": true,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "Pierre Paulin: concluída",
-      "Pilo & C: 3 passadas concluídas, gravando"
-    ],
-    "passada": 1,
-    "obs": "Pininfarina (grande) fica para a próxima; Pilo & C revelou-se grande (140 modelos em 2012)."
-  }
+  "adiadas_obs": {}
 }
