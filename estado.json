@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1606,
- "ultima_versao": 1179,
+ "proxima_linha_marcas": 1608,
+ "ultima_versao": 1180,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23008,6 +23008,38 @@
     "I"
    ],
    "obs": "K = logo de polvo do blog oficial. 25 linhas sem foto com link da página. Pendências 101–107 dos posts já aplicadas antes. Firecrawl sem créditos."
+  },
+  {
+   "versao": 1180,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Phorcydes",
+    "Phosphor"
+   ],
+   "linha_marcas": 1608,
+   "relogios": {
+    "Phorcydes": 33,
+    "Phosphor": 36
+   },
+   "linhas_relogios": "167598-167666",
+   "fontes": {
+    "Phorcydes": 44,
+    "Phosphor": 40
+   },
+   "vermelho": [],
+   "grande": false,
+   "catalogo_fechado": false,
+   "site_bloqueado": {
+    "Phorcydes": "parcial (home direta PROVENANCE_REQUIRED; coleções e fichas abertas pela busca)",
+    "Phosphor": "sim (phosphorwatches.com fora de alcance)"
+   },
+   "lacunas": {
+    "Phorcydes": "K (logo do site, pelo marca.json); H não achado",
+    "Phosphor": "nada (C divergente, K não achado)"
+   },
+   "lote": "historico/passada_unica/lote_1180.json",
+   "obs": "Piaget (grande) fica sozinha na próxima execução. Pendências 101–107 dos posts já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23116,22 +23148,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T02:42:44Z",
- "ultimo_sinal": "2026-12-08T02:49:56Z",
- "em_andamento": {
-  "marcas": [
-   "Phorcydes",
-   "Phosphor"
-  ],
-  "linha_marcas": 1607,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "Phorcydes completa (dados/marca prontos)"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
