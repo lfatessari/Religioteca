@@ -251,6 +251,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rg
 const DADOS = /*__DADOS__*/null;
 const TERRA = /*__TERRA__*/null;
 const BLOCOS10 = new Set(/*__BLOCOS10__*/[]);
+/* endereço de cada pacote de fotos da prévia (assets do Artifact); sem a lista, p/NNN.avif */
+const PACOTES_URL = /*__PACOTES__*/null;
 const FAIXAS = DADOS.faixas;
 /* [id, marca, pais, cidade, faixa, nRelogios, lote, verificada, carac, busca, logo, logoClaro, lat, lon] */
 const MARCAS = DADOS.marcas.map(a=>({id:a[0],marca:a[1],pais:a[2],cidade:a[3],faixa:a[4],n:a[5],lote:a[6],ok:!!a[7],carac:a[8],busca:a[9],logo:a[10]||"",claro:!!a[11],lat:a[12],lon:a[13]}));
@@ -293,7 +295,7 @@ function mostrador(m, tam){
 /* prévia: fotos guardadas em pacotes (p/NNN.avif); cada foto é um pedaço do pacote */
 const PACOTES = {}, URLS = {};
 function pacote(n){
-  if(!PACOTES[n]) PACOTES[n] = fetch(`p/${String(n).padStart(3,"0")}.avif`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+  if(!PACOTES[n]) PACOTES[n] = fetch(PACOTES_URL ? PACOTES_URL[n] : `p/${String(n).padStart(3,"0")}.zip`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
     .catch(e=>{ delete PACOTES[n]; throw e; });
   return PACOTES[n];
 }

@@ -275,8 +275,8 @@ def logo_claro(caminho):
     return 1 if lum > 190 else 0
 
 
-PACOTE_MAX = 750_000   # bytes por pacote de fotos
-PREVIA_LADO, PREVIA_QUALIDADE = 300, 50
+PACOTE_MAX = 1_600_000   # bytes por pacote de fotos (guardados como "assets" do Artifact)
+PREVIA_LADO, PREVIA_QUALIDADE = 300, 48
 
 
 def _converter(args):
@@ -285,7 +285,7 @@ def _converter(args):
     im = Image.open(origem)
     im.thumbnail((PREVIA_LADO, PREVIA_LADO))
     tmp = destino + ".tmp"
-    im.save(tmp, "AVIF", quality=PREVIA_QUALIDADE)
+    im.save(tmp, "AVIF", quality=PREVIA_QUALIDADE, speed=10)
     os.replace(tmp, destino)
     return destino
 
@@ -318,16 +318,33 @@ def empacotar(marcas, pasta_fotos, saida):
     os.makedirs(pasta_p, exist_ok=True)
     for f in os.listdir(pasta_p):
         os.remove(os.path.join(pasta_p, f))
-    buf, n, total = bytearray(), 0, 0
-    ja = {}   # mesma foto usada por mais de um modelo: guarda uma vez só
+    # Pacotes .zip sem compressão: o Artifact só aceita como "asset" tipos que ele consegue
+    # conferir (AVIF solto é recusado; dentro de um .zip passa). A página lê cada foto
+    # direto pelos bytes do pacote, com o início e o tamanho anotados aqui.
+    import zipfile
+    membros, tam, n, total = [], 0, 0, 0
+    ja, ref = {}, {}   # foto -> chave provisória; chave -> "#pacote,início,tamanho"
 
     def fecha():
-        nonlocal buf, n
-        if buf:
-            with open(os.path.join(pasta_p, f"{n:03d}.avif"), "wb") as fh:  # extensão aceita pelo Artifact
-                fh.write(buf)
-            n += 1
-            buf = bytearray()
+        nonlocal membros, tam, n
+        if not membros:
+            return
+        caminho = os.path.join(pasta_p, f"{n:03d}.zip")
+        with zipfile.ZipFile(caminho, "w", zipfile.ZIP_STORED) as z:
+            for k, (chave_f, b) in enumerate(membros):
+                z.writestr(zipfile.ZipInfo(f"{k:04d}.avif", (2026, 1, 1, 0, 0, 0)), b)
+        with open(caminho, "rb") as fh:
+            dados_zip = fh.read()
+        with zipfile.ZipFile(caminho) as z:
+            for info, (chave_f, b) in zip(z.infolist(), membros):
+                o = info.header_offset
+                nl = int.from_bytes(dados_zip[o + 26:o + 28], "little")
+                el = int.from_bytes(dados_zip[o + 28:o + 30], "little")
+                ini = o + 30 + nl + el
+                assert dados_zip[ini:ini + len(b)] == b
+                ref[chave_f] = f"#{n},{ini},{len(b)}"
+        n += 1
+        membros, tam = [], 0
 
     logos = [[None, m["logo"], m] for m in marcas if m["logo"]]
     for m in [None] + marcas:
@@ -340,16 +357,21 @@ def empacotar(marcas, pasta_fotos, saida):
                 continue
             with open(os.path.join(cache, rel[:-5] + ".avif"), "rb") as fh:
                 b = fh.read()
-            if len(buf) + len(b) > PACOTE_MAX:
+            if tam + len(b) > PACOTE_MAX:
                 fecha()
-            r[1] = ja[rel] = f"#{n},{len(buf)},{len(b)}"
-            buf += b
+            r[1] = ja[rel] = "@" + rel
+            membros.append((r[1], b))
+            tam += len(b) + 80
             total += len(b)
         if m is None:
-            for r in logos:
-                r[2]["logo"] = r[1]
             fecha()   # logos ficam em pacotes só deles (a Home carrega todos de uma vez)
     fecha()
+    for r in logos:
+        r[2]["logo"] = ref[r[1]]
+    for m in marcas:
+        for r in m["relogios"]:
+            if r[1] and r[1].startswith("@"):
+                r[1] = ref[r[1]]
     print(f"prévia: {n} pacotes, {total / 1e6:.0f} MB de fotos")
 
 
