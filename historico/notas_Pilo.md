@@ -1,0 +1,4 @@
+# Pilo & C (Pilo & Co Genève) — GRANDE (140 modelos em 11 coleções em 2012)
+- Amarildo Pilo, 2001, Genebra (Saint-Gervais); loja desde 2000; 11 chemin du Faubourg de Cruseilles; marca irmã David Van Heim. piloandco.com PROVENANCE_REQUIRED. Site antigo pilo-watches.com.
+Modelos: Montecristo Monopulsante P0361CHQS (2026, 320); Montecristo (2019, 8 modelos, 41/44); Epoca 20 anos (50 pç); Diatto Competizione (111, 2017); Pièce d'Exception PW01 P0604HAS; Allegra; Galatasaray centenário (4×100, 2005); Capone 2ª ger (2012); Corleone (2011); P1001, P1005 (2015 esmalte); Tempo P0525HAGR, P0520HAS, P0521HAS; Limited P0517HAB; Invidia P0032DQGR; Tempo skeleton; Corleone Evoluzione Superleggera; Extraneō (2023)
+Fontes: piloandco.com FALHOU; masterhorologer x3 FALHOU; europastar 25 anos, montecristo, 20 anos; worldtempus capone, corleone; watchonista; gphg tempo, pieces, invidia; hktdc x3 + supplier; reach.dog x3

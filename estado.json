@@ -23259,19 +23259,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T07:42:24Z",
-  "ultimo_sinal": "2026-12-08T07:42:56Z",
+  "ultimo_sinal": "2026-12-08T07:46:20Z",
   "em_andamento": {
     "marcas": [
       "Pierre Paulin",
-      "Pilo & C",
-      "Pininfarina"
+      "Pilo & C"
     ],
     "linha_marcas": 1614,
-    "grande": false,
+    "grande": true,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "Pierre Paulin: pesquisa concluída"
+    ],
+    "passada": 1,
+    "obs": "Pininfarina (grande) fica para a próxima; Pilo & C revelou-se grande (140 modelos em 2012)."
   }
 }
