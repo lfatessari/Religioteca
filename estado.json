@@ -23494,7 +23494,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-08T15:43:21Z",
- "ultimo_sinal": "2026-12-08T15:43:21Z",
+ "ultimo_sinal": "2026-12-08T15:48:45Z",
  "em_andamento": {
   "marcas": [
    "Praesidus"
@@ -23504,7 +23504,13 @@
   "relogios": "historico/parcial_Praesidus_relogios.txt",
   "fontes": "historico/parcial_Praesidus_fontes.txt",
   "notas": "historico/notas_Praesidus.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "2c",
+   "3",
+   "9"
+  ],
   "passada": 1
  }
 }
