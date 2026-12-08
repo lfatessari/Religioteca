@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1629,
- "ultima_versao": 1193,
+ "proxima_linha_marcas": 1632,
+ "ultima_versao": 1194,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23417,6 +23417,40 @@
     "Praesidus": []
    },
    "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl com créditos (~45 usados). Vermelha por encomendas de unidades confidenciais. Praesto e Pragma ficam para a próxima execução."
+  },
+  {
+   "versao": 1194,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Praesto",
+    "Pragma",
+    "Pramzius"
+   ],
+   "linha_marcas": "1630-1632",
+   "relogios": 30,
+   "linhas_relogios": "169636-169665",
+   "fontes": {
+    "Praesto": 19,
+    "Pragma": 18,
+    "Pramzius": 34
+   },
+   "vermelho": false,
+   "correcoes_marcas": {
+    "Praesto": [
+     "D",
+     "J"
+    ],
+    "Pramzius": [
+     "B",
+     "D",
+     "J"
+    ]
+   },
+   "dados_marcas": {
+    "Praesto": "BCK"
+   },
+   "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl: créditos acabaram no fim da pesquisa (~25 usados). Pramzius é americana (Connecticut), não lituana: B corrigido."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23525,33 +23559,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T16:42:50Z",
- "ultimo_sinal": "2026-12-08T16:57:29Z",
- "em_andamento": {
-  "marcas": [
-   "Praesto",
-   "Pragma",
-   "Pramzius"
-  ],
-  "linha_marcas": 1630,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_bateria_v1194.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "pesquisa concluída; gravação v1194 em andamento"
- }
+ "adiadas_obs": {}
 }
