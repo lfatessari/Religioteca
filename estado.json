@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1622,
-  "ultima_versao": 1189,
+  "proxima_linha_marcas": 1623,
+  "ultima_versao": 1190,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23326,6 +23326,20 @@
         ]
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos. 242 linhas com link de página/lista na coluna C (sem foto avulsa). Poljot e POLPORA ficam para a próxima (Police grande, sozinha)."
+    },
+    {
+      "versao": 1190,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Poljot"
+      ],
+      "linha_marcas": 1623,
+      "relogios": 64,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 77,
+      "obs": "Poljot sozinha (grande). Passadas: 54/53, 12/11, 11/5. K = logo da Wikipedia; G e H sem site/Instagram oficial. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23434,35 +23448,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T12:42:27Z",
-  "ultimo_sinal": "2026-12-08T13:05:43Z",
-  "em_andamento": {
-    "marcas": [
-      "Poljot"
-    ],
-    "linha_marcas": 1623,
-    "grande": true,
-    "relogios": "historico/parcial_Poljot_relogios.txt",
-    "fontes": "historico/parcial_Poljot_fontes.txt",
-    "notas": "historico/notas_Poljot.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 2,
-    "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1145–v1166). Lote: Poljot (grande, sozinha); POLPORA e Pompeak ficam para a próxima. Gravando v1190."
-  }
+  "adiadas_obs": {}
 }
