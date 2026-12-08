@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1616,
- "ultima_versao": 1186,
+ "proxima_linha_marcas": 1619,
+ "ultima_versao": 1187,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23225,6 +23225,52 @@
     ]
    },
    "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. Pinion e Pirro ficam para a próxima execução (Pininfarina grande, sozinha)."
+  },
+  {
+   "versao": 1187,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Pinion",
+    "Pirro",
+    "Pita"
+   ],
+   "linha_marcas": 1619,
+   "relogios": {
+    "Pinion": 25,
+    "Pirro": 2,
+    "Pita": 14
+   },
+   "linhas_relogios": "168973-169013",
+   "fontes": {
+    "Pinion": 54,
+    "Pirro": 25,
+    "Pita": 30
+   },
+   "vermelho": false,
+   "grande": false,
+   "site_bloqueado": {
+    "Pinion": "pinionwatches.com PROVENANCE_REQUIRED",
+    "Pirro": "parcial (pirro.al/en)",
+    "Pita": "pita.barcelona PROVENANCE_REQUIRED"
+   },
+   "correcoes_marcas": {
+    "Pirro": [
+     "D",
+     "J"
+    ]
+   },
+   "lacunas": {
+    "Pirro": [
+     "B",
+     "C",
+     "G",
+     "K"
+    ],
+    "Pinion": [],
+    "Pita": []
+   },
+   "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos. Logos (K) de Pinion e Pita não achados."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23333,21 +23379,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T09:43:05Z",
- "ultimo_sinal": "2026-12-08T09:54:49Z",
- "em_andamento": {
-  "marcas": [
-   "Pinion",
-   "Pirro",
-   "Pita"
-  ],
-  "linha_marcas": 1617,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
