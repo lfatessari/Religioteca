@@ -23208,5 +23208,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T05:42:23Z",
-  "ultimo_sinal": "2026-12-08T05:42:23Z"
+  "ultimo_sinal": "2026-12-08T05:43:21Z",
+  "em_andamento": {
+    "marcas": [
+      "Pierre Kunz"
+    ],
+    "linha_marcas": 1612,
+    "grande": false,
+    "relogios": "historico/parcial_Pierre Kunz_relogios.txt",
+    "fontes": "historico/parcial_Pierre Kunz_fontes.txt",
+    "notas": "historico/notas_Pierre Kunz.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Pierre Lannier (2ª da lista) é grande: fica para a próxima execução, sozinha."
+  }
 }
