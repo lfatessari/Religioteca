@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1613,
-  "ultima_versao": 1184,
+  "proxima_linha_marcas": 1621,
+  "ultima_versao": 1188,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23149,6 +23149,148 @@
         ]
       },
       "obs": "Pendências dos posts já aplicadas antes. H (Instagram) não achado. Firecrawl sem créditos. Pierre Paulin e Pilo & C ficam para a próxima execução."
+    },
+    {
+      "versao": 1185,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Pierre Paulin",
+        "Pilo & C"
+      ],
+      "linha_marcas": 1615,
+      "relogios": {
+        "Pierre Paulin": 15,
+        "Pilo & C": 32
+      },
+      "fontes": {
+        "Pierre Paulin": 25,
+        "Pilo & C": 60
+      },
+      "passadas": {
+        "Pilo & C": {
+          "1": 38,
+          "2": 12,
+          "3": 10
+        }
+      },
+      "vermelho": {
+        "Pilo & C": true
+      },
+      "grande": {
+        "Pilo & C": true
+      },
+      "site_bloqueado": {
+        "Pilo & C": "piloandco.com PROVENANCE_REQUIRED"
+      },
+      "correcoes_marcas": {
+        "Pierre Paulin": [
+          "B",
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Pierre Paulin": [],
+        "Pilo & C": []
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Pininfarina (grande) fica para a próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1186,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pininfarina"
+      ],
+      "linha_marcas": 1616,
+      "relogios": 48,
+      "linhas_relogios": "168925-168972",
+      "fontes": 102,
+      "passadas": {
+        "1": [
+          102,
+          48
+        ]
+      },
+      "vermelho": false,
+      "grande": true,
+      "site_bloqueado": "parcial (pininfarina.it home PROVENANCE_REQUIRED)",
+      "correcoes_marcas": [
+        "J"
+      ],
+      "lacunas": {
+        "Pininfarina": [
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. Pinion e Pirro ficam para a próxima execução (Pininfarina grande, sozinha)."
+    },
+    {
+      "versao": 1187,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pinion",
+        "Pirro",
+        "Pita"
+      ],
+      "linha_marcas": 1619,
+      "relogios": {
+        "Pinion": 25,
+        "Pirro": 2,
+        "Pita": 14
+      },
+      "linhas_relogios": "168973-169013",
+      "fontes": {
+        "Pinion": 54,
+        "Pirro": 25,
+        "Pita": 30
+      },
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": {
+        "Pinion": "pinionwatches.com PROVENANCE_REQUIRED",
+        "Pirro": "parcial (pirro.al/en)",
+        "Pita": "pita.barcelona PROVENANCE_REQUIRED"
+      },
+      "correcoes_marcas": {
+        "Pirro": [
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Pirro": [
+          "B",
+          "C",
+          "G",
+          "K"
+        ],
+        "Pinion": [],
+        "Pita": []
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos. Logos (K) de Pinion e Pita não achados."
+    },
+    {
+      "versao": 1188,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pitzmann Watches",
+        "PÖHLMANN-BRESAN"
+      ],
+      "relogios": {
+        "Pitzmann Watches": 7,
+        "PÖHLMANN-BRESAN": 3
+      },
+      "fontes": {
+        "Pitzmann Watches": 33,
+        "PÖHLMANN-BRESAN": 19
+      },
+      "vermelho": false,
+      "site_bloqueado": true,
+      "obs": "Police (1622, grande) fica para a próxima; sites oficiais e Firecrawl indisponíveis"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

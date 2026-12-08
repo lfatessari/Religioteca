@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1619,
-  "ultima_versao": 1187,
+  "proxima_linha_marcas": 1621,
+  "ultima_versao": 1188,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23271,6 +23271,26 @@
         "Pita": []
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos. Logos (K) de Pinion e Pita não achados."
+    },
+    {
+      "versao": 1188,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pitzmann Watches",
+        "PÖHLMANN-BRESAN"
+      ],
+      "relogios": {
+        "Pitzmann Watches": 7,
+        "PÖHLMANN-BRESAN": 3
+      },
+      "fontes": {
+        "Pitzmann Watches": 33,
+        "PÖHLMANN-BRESAN": 19
+      },
+      "vermelho": false,
+      "site_bloqueado": true,
+      "obs": "Police (1622, grande) fica para a próxima; sites oficiais e Firecrawl indisponíveis"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23379,23 +23399,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T10:42:18Z",
-  "ultimo_sinal": "2026-12-08T10:49:47Z",
-  "em_andamento": {
-    "marcas": [
-      "Pitzmann Watches",
-      "PÖHLMANN-BRESAN"
-    ],
-    "linha_marcas": 1620,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "Police (1622) é grande: fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
