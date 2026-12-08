@@ -1,0 +1,6 @@
+# Prometheus — notas prévias (v1198, 08/12/2026) — para a próxima execução
+Não feita nesta execução. Site prometheuswatch.com recusado (PROVENANCE_REQUIRED) e quase sem páginas indexadas; uma ficha oficial apareceu na busca: https://www.prometheuswatch.com/products/prometheus-jamanta-yellow-date-miyota-9015 (abrir por ela).
+Fontes já abertas (6) em historico/parcial_Prometheus_fontes.txt. masterhorologer.com deu erro.
+Modelos citados: Ocean Diver (e Chronograph, GMT Limited Edition), Sailfish 300m, Signatura Day/Date, Piranha, Jellyfish, Eagle Ray (17 versões: aro azul/cinza/preto; mostrador branco/azul/cinza/preto/meteorito; GMT ou não; data ou não), Baiji (branco, preto, laranja, PVD), Zenobia (colaboração Divers Watches Facebook Group, 2019), Manta Ray, Poseidon 3500m (aço/bronze, preto/azul), Jamanta.
+Fatos: fundada em 2008 (watchpaper, wornandwound); Carlos Carvalho à frente (ablogtowatch).
+A abrir: windupwatchshop.com/en-gb/collections/prometheus, metro-ruddy.vercel.app (sailfish 300m, poseidon 3500m), gearpatrol manta ray, watchreport (poseidon, manta ray), wristwatchreview poseidon, ablogtowatch (sailfish, ocean diver, manta ray), relojes-especiales, watchpatrol listing 3137190, thetimebum, watchcrunch jamanta, fratellowatches.com/watchbrands/prometheus/.

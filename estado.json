@@ -23656,7 +23656,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T20:42:37Z",
-  "ultimo_sinal": "2026-12-08T20:50:54Z",
+  "ultimo_sinal": "2026-12-08T20:56:15Z",
   "em_andamento": {
     "marcas": [
       "Projects"
@@ -23668,10 +23668,17 @@
     "notas": "historico/notas_Projects.md",
     "secoes_feitas": [
       "1",
+      "2b",
       "3",
-      "9 (parcial)"
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b",
+      "2ª passada",
+      "3ª passada"
     ],
     "passada": 1,
-    "obs": "sites oficiais recusados pela leitura automática (PROVENANCE_REQUIRED); Firecrawl sem créditos; Projects tratada como grande (marca de design com dezenas de designers e códigos 72xx/73xx em várias cores) -> sozinha; Prometheus e ProTek ficam para a próxima (notas iniciais da ProTek e Prometheus salvas em historico/)"
+    "obs": "sites oficiais recusados pela leitura automática (PROVENANCE_REQUIRED); Firecrawl sem créditos; Projects tratada como grande (marca de design com dezenas de designers e códigos 72xx/73xx em várias cores) -> sozinha; Prometheus e ProTek ficam para a próxima (notas iniciais da ProTek e Prometheus salvas em historico/); pesquisa concluída, gravando v1198"
   }
 }
