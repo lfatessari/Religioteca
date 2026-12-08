@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1639,
-  "ultima_versao": 1197,
+  "proxima_linha_marcas": 1640,
+  "ultima_versao": 1198,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23546,6 +23546,38 @@
         "projectxdesigns.com"
       ],
       "obs": "H e K das três não achados; sites oficiais recusados pela leitura automática; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1198,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Projects": {
+          "relogios": 73,
+          "fontes": 103,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              78,
+              61
+            ],
+            "2": [
+              25,
+              12
+            ]
+          },
+          "linhas_relogios": "170110-170182"
+        }
+      },
+      "so_dados": 0,
+      "dados_marcas": {
+        "Projects": "K (logo) preenchido; L site bloqueado; M com observações"
+      },
+      "site_bloqueado": [
+        "projectswatches.com"
+      ],
+      "obs": "Projects tratada como grande e feita sozinha; Prometheus e ProTek ficam para a próxima (notas prévias em historico/notas_Prometheus_previas.md e notas_ProTek_previas.md, fontes já abertas em historico/parcial_*_fontes.txt). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23654,31 +23686,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T20:42:37Z",
-  "ultimo_sinal": "2026-12-08T20:56:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Projects"
-    ],
-    "linha_marcas": 1640,
-    "grande": true,
-    "relogios": "historico/parcial_Projects_relogios.txt",
-    "fontes": "historico/parcial_Projects_fontes.txt",
-    "notas": "historico/notas_Projects.md",
-    "secoes_feitas": [
-      "1",
-      "2b",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "2ª passada",
-      "3ª passada"
-    ],
-    "passada": 1,
-    "obs": "sites oficiais recusados pela leitura automática (PROVENANCE_REQUIRED); Firecrawl sem créditos; Projects tratada como grande (marca de design com dezenas de designers e códigos 72xx/73xx em várias cores) -> sozinha; Prometheus e ProTek ficam para a próxima (notas iniciais da ProTek e Prometheus salvas em historico/); pesquisa concluída, gravando v1198"
-  }
+  "adiadas_obs": {}
 }
