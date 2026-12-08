@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1610,
-  "ultima_versao": 1182,
+  "proxima_linha_marcas": 1612,
+  "ultima_versao": 1183,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23098,6 +23098,24 @@
         "J"
       ],
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Pierre Kunz e Pierre Lannier ficam para a próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1183,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Pierre Kunz"
+      ],
+      "relogios": 49,
+      "fontes": 66,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "lacunas": {
+        "Pierre Kunz": [
+          "G"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas; Pierre Lannier (grande) fica para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23206,32 +23224,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T05:42:23Z",
-  "ultimo_sinal": "2026-12-08T05:49:23Z",
-  "em_andamento": {
-    "marcas": [
-      "Pierre Kunz"
-    ],
-    "linha_marcas": 1612,
-    "grande": false,
-    "relogios": "historico/parcial_Pierre Kunz_relogios.txt",
-    "fontes": "historico/parcial_Pierre Kunz_fontes.txt",
-    "notas": "historico/notas_Pierre Kunz.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pierre Lannier (2ª da lista) é grande: fica para a próxima execução, sozinha."
-  }
+  "adiadas_obs": {}
 }
