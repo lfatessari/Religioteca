@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1642,
- "ultima_versao": 1199,
+ "proxima_linha_marcas": 1643,
+ "ultima_versao": 1200,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23602,6 +23602,41 @@
    },
    "obs": "Proxima (linha 1643) dimensionada como grande e deixada para a próxima execução; notas em historico/notas_Proxima_previas.md",
    "fim": "2026-12-08T22:08:59Z"
+  },
+  {
+   "versao": 1200,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Proxima": {
+     "linha": 1643,
+     "relogios": 176,
+     "linhas_relogios": "170263-170438",
+     "fontes": 230,
+     "passadas": {
+      "1": [
+       208,
+       165
+      ],
+      "2": [
+       12,
+       7
+      ],
+      "3": [
+       10,
+       1
+      ]
+     },
+     "vermelho": true,
+     "grande": true,
+     "site_bloqueado": "parcial (proximawatches.com: abertura direta recusada; alcançado pelos links de busca)",
+     "correcoes": [
+      "I"
+     ],
+     "lacunas": "G, H (C e K não achados)"
+    }
+   },
+   "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146/v1148/v1166). Firecrawl sem créditos. 16 linhas com link de página em vez de foto. Próxima: Pryngeps, PS Horology, Pulsar."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23710,35 +23745,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T22:42:08Z",
- "ultimo_sinal": "2026-12-08T23:03:53Z",
- "em_andamento": {
-  "marcas": [
-   "Proxima"
-  ],
-  "linha_marcas": 1643,
-  "grande": true,
-  "relogios": "historico/parcial_Proxima_relogios.txt",
-  "fontes": "historico/parcial_Proxima_fontes.txt",
-  "notas": "historico/notas_Proxima.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "11",
-   "11b"
-  ],
-  "passada": 3,
-  "obs": "pesquisa concluída (3 passadas); gravando v1200"
- }
+ "adiadas_obs": {}
 }
