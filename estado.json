@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1608,
-  "ultima_versao": 1180,
+  "proxima_linha_marcas": 1609,
+  "ultima_versao": 1181,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23040,6 +23040,39 @@
       },
       "lote": "historico/passada_unica/lote_1180.json",
       "obs": "Piaget (grande) fica sozinha na próxima execução. Pendências 101–107 dos posts já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1181,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Piaget"
+      ],
+      "linha_marcas": 1609,
+      "relogios": 488,
+      "linhas_relogios": "167667-168154",
+      "fontes": 283,
+      "passadas": {
+        "1": [
+          232,
+          354
+        ],
+        "2": [
+          30,
+          21
+        ],
+        "3": [
+          21,
+          24
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (home e páginas de coleção us-en: PROVENANCE_REQUIRED)",
+      "lacunas": {
+        "Piaget": "nada (sem célula vazia)"
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; WatchBase e WatchCharts com client_error; páginas pelo ajudante web-fetch. ~210 linhas com link da página no lugar da foto."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23148,34 +23181,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T03:40:39Z",
-  "ultimo_sinal": "2026-12-08T04:14:53Z",
-  "em_andamento": {
-    "marcas": [
-      "Piaget"
-    ],
-    "linha_marcas": 1609,
-    "grande": true,
-    "relogios": "historico/parcial_Piaget_relogios.txt",
-    "fontes": "historico/parcial_Piaget_fontes.txt",
-    "notas": "historico/notas_Piaget.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "p2",
-      "p3"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
