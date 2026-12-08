@@ -1,0 +1,195 @@
+{
+ "marca": "Precista",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "H": "@timefactors"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.timefactors.com/"
+  ]
+ },
+ "observacoes": "Passada única em 08/12/2026 (v1195): 24 relógios, da loja oficial timefactors.com (coleção Precista: PRS-10, Italian PRS-46 em 4 versões, Royal Navy Diver PRS-82, Aerotimer PRS-45 e Bronze PRS-30, preços de £ 225 a £ 755) e das páginas antigas do mesmo site (mail.timefactors.com: PRS-3, PRS-5, PRS-14, PRS-17/17Q/17C, PRS-18, PRS-20/20C/20 FL, PRS-50, PRS-53), mais Watcharama, WatchGecko e anúncios do WatchPatrol. Corrigido: H '@timefactorswatches' → '@timefactors' (link do rodapé do site oficial). Só anotado: J cita 'Jellyfish Diver', que não apareceu em nenhuma fonte (o 'Broad Arrow' é o nome antigo dos primeiros PRS-3/PRS-10, antes da disputa pelo nome); E=2/F=3000 batem com os preços atuais (£ 225–755). As páginas antigas vieram só em texto: 12 modelos esgotados ficaram com o link da página no lugar da foto.",
+ "fontes": [
+  {
+   "url": "https://www.timefactors.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timefactors.com/collections/precista/products.json?limit=250",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs5.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs10.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs14.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs17.htm",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs17c.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs18cosc.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs3le.htm",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs50.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs50ltded.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs53.htm",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/brand/precista/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/hands-on-with-the-precista-prs-56",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watcharama.com/?p=707",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watcharama.com/?p=658",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timefactors.com/blogs/news/the-elusive-precista-royal-navy-diver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fifthwrist.com/brands/timefactors/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaitalianprs20ltd.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaitalianprs20fl.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mail.timefactors.com/precistaprs20c.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watcharama.com/?p=769",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/smiths/smiths-precista-italian-prs-46---limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/timefactors/timefactors-precista-prs-45-aerotimer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1659609/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1522248/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1757320",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2035799",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1810596",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1912606",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1571042/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1670320",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2009552",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2141119",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36193147",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
