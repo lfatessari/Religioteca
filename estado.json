@@ -23747,7 +23747,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T23:42:47Z",
-  "ultimo_sinal": "2026-12-08T23:43:06Z",
+  "ultimo_sinal": "2026-12-08T23:50:21Z",
   "em_andamento": {
     "marcas": [
       "Pryngeps",
@@ -23758,7 +23758,10 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "PS Horology: 1-11 (catálogo pequeno)",
+      "Pryngeps: 1-8 (1ª passada)"
+    ],
     "passada": 1,
     "obs": "Pulsar (1646) é grande: fica para a próxima execução sozinha."
   }
