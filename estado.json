@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1632,
- "ultima_versao": 1194,
+ "proxima_linha_marcas": 1635,
+ "ultima_versao": 1195,
  "historico": [
   {
    "data": "2026-10-16",
@@ -23451,6 +23451,37 @@
     "Praesto": "BCK"
    },
    "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl: créditos acabaram no fim da pesquisa (~25 usados). Pramzius é americana (Connecticut), não lituana: B corrigido."
+  },
+  {
+   "versao": 1195,
+   "data": "2026-12-08",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Precista",
+    "Prevail"
+   ],
+   "adiadas": [
+    "Preisig Schaffhausen"
+   ],
+   "linha_marcas": "1633-1635",
+   "relogios": 34,
+   "linhas_relogios": "169666-169699",
+   "fontes": {
+    "Precista": 35,
+    "Prevail": 20,
+    "Preisig Schaffhausen": 3
+   },
+   "vermelho": false,
+   "correcoes_marcas": {
+    "Precista": [
+     "H"
+    ],
+    "Prevail": [
+     "D"
+    ]
+   },
+   "dados_marcas": {},
+   "obs": "Pendências dos posts já estavam aplicadas. Firecrawl: 2 páginas (timefactors.com) antes de acabarem os créditos. Logos (K) não achados."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -23559,23 +23590,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-08T17:42:58Z",
- "ultimo_sinal": "2026-12-08T17:51:12Z",
- "em_andamento": {
-  "marcas": [
-   "Precista",
-   "Preisig Schaffhausen",
-   "Prevail"
-  ],
-  "linha_marcas": 1633,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "pesquisa concluída; gravando"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
