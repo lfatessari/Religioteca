@@ -23401,17 +23401,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-08T11:42:31Z",
-  "ultimo_sinal": "2026-12-08T11:42:31Z",
+  "ultimo_sinal": "2026-12-08T11:51:19Z",
   "em_andamento": {
     "marcas": [
       "Police"
     ],
     "linha_marcas": 1622,
     "grande": true,
-    "relogios": "historico/parcial_Police_relogios.txt",
+    "relogios": "historico/parcial_Police_base.py",
     "fontes": "historico/parcial_Police_fontes.txt",
     "notas": "historico/notas_Police.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
     "passada": 1
   }
 }
