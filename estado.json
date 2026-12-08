@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1623,
-  "ultima_versao": 1190,
+  "proxima_linha_marcas": 1626,
+  "ultima_versao": 1191,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23340,6 +23340,34 @@
       "grande": true,
       "fontes": 77,
       "obs": "Poljot sozinha (grande). Passadas: 54/53, 12/11, 11/5. K = logo da Wikipedia; G e H sem site/Instagram oficial. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1191,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas": [
+        "POLPORA",
+        "Pompeak",
+        "Pook Watches"
+      ],
+      "linhas_marcas": [
+        1624,
+        1625,
+        1626
+      ],
+      "relogios": {
+        "POLPORA": 57,
+        "Pompeak": 11,
+        "Pook Watches": 25
+      },
+      "fontes": {
+        "POLPORA": 37,
+        "Pompeak": 25,
+        "Pook Watches": 29
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1191.json",
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas; Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23448,31 +23476,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T13:40:57Z",
-  "ultimo_sinal": "2026-12-08T14:02:33Z",
-  "em_andamento": {
-    "marcas": [
-      "POLPORA",
-      "Pompeak",
-      "Pook Watches"
-    ],
-    "linha_marcas": 1624,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
