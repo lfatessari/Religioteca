@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1605,
-  "ultima_versao": 1178,
+  "proxima_linha_marcas": 1606,
+  "ultima_versao": 1179,
   "historico": [
     {
       "data": "2026-10-16",
@@ -22981,6 +22981,33 @@
       "site_bloqueado": "parcial (home direta PROVENANCE_REQUIRED; páginas abertas pela busca)",
       "lote": "historico/passada_unica/lote_1178.json",
       "obs": "H (Instagram) não achado. Phoibos (grande) e Phorcydes ficam para a próxima execução. Pendências 101–107 dos posts já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1179,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Phoibos"
+      ],
+      "linha_marcas": 1606,
+      "relogios": 247,
+      "linhas_relogios": "167351-167597",
+      "fontes": 257,
+      "passadas": {
+        "1": 228,
+        "2": 18,
+        "3": 11
+      },
+      "vermelho": true,
+      "grande": true,
+      "catalogo_fechado": false,
+      "site_bloqueado": "parcial (home, /collections/all e paginação PROVENANCE_REQUIRED)",
+      "correcoes": [
+        "B",
+        "D",
+        "I"
+      ],
+      "obs": "K = logo de polvo do blog oficial. 25 linhas sem foto com link da página. Pendências 101–107 dos posts já aplicadas antes. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23089,36 +23116,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T01:42:40Z",
-  "ultimo_sinal": "2026-12-08T02:06:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Phoibos"
-    ],
-    "linha_marcas": 1606,
-    "grande": true,
-    "relogios": "historico/parcial_Phoibos_relogios.txt",
-    "fontes": "historico/parcial_Phoibos_fontes.txt",
-    "notas": "historico/notas_Phoibos.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; dados/marca prontos em historico/dados_Phoibos.txt e marca_Phoibos.json; só falta gravar"
-  }
+  "adiadas_obs": {}
 }
