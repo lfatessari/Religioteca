@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1621,
-  "ultima_versao": 1188,
+  "proxima_linha_marcas": 1622,
+  "ultima_versao": 1189,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23291,6 +23291,41 @@
       "vermelho": false,
       "site_bloqueado": true,
       "obs": "Police (1622, grande) fica para a próxima; sites oficiais e Firecrawl indisponíveis"
+    },
+    {
+      "versao": 1189,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Police"
+      ],
+      "linha_marcas": 1622,
+      "relogios": 291,
+      "linhas_relogios": "169024-169314",
+      "fontes": 136,
+      "passadas": {
+        "1": [
+          89,
+          263
+        ],
+        "2": [
+          25,
+          15
+        ],
+        "3": [
+          22,
+          13
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "police.eu PROVENANCE_REQUIRED",
+      "lacunas": {
+        "Police": [
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos. 242 linhas com link de página/lista na coluna C (sem foto avulsa). Poljot e POLPORA ficam para a próxima (Police grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23399,32 +23434,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T11:42:31Z",
-  "ultimo_sinal": "2026-12-08T11:58:14Z",
-  "em_andamento": {
-    "marcas": [
-      "Police"
-    ],
-    "linha_marcas": 1622,
-    "grande": true,
-    "relogios": "historico/parcial_Police_base.py",
-    "fontes": "historico/parcial_Police_fontes.txt",
-    "notas": "historico/notas_Police.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11b"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }

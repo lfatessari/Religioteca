@@ -232,3 +232,126 @@ SPEC_FIX = {
  'PEWGD0022601':'45 mm, caixa com PVD preto, mostrador carvão com o Bat-sinal e luz de fundo verde, pulseira de couro preta texturizada, quartzo, 50 m',
 }
 NAME_FIX = {'PEWGM0075301':'Gotham – edição limitada de 5.000 peças (Batman)'}
+R += """
+12921JS/02|Patrol MF||Aço polido, mostrador preto quadrado com cronógrafo e data, quartzo, pulseira de couro preta|shadestation
+PL13895JS/04|Commander||46 mm, aço polido, mostrador preto e prateado com data, quartzo, 50 m, pulseira de couro preta texturizada. Relógio oficial do filme 'O Exterminador do Futuro: A Salvação' (2009)|shadestation
+12677JS/04|Pilot||Aço polido, mostrador prateado escovado, cronógrafo com data, quartzo, 100 m, pulseira de couro preta|shadestation
+PL13669JS/04M|Miami||44 mm, aço com aro superior de alumínio preto, mostrador prateado raiado, quartzo, 100 m, pulseira de aço|shadestation
+PL13935JS/04M|Victory||48 mm, aço polido, mostrador prateado e cinza com data, quartzo, 50 m, pulseira de aço|shadestation
+13092JS/04|Raptor||Aço polido, mostrador branco e prateado, cronógrafo com data, quartzo, 100 m, pulseira de borracha preta|shadestation
+PL14215JSRB/02|Raptor||45 mm, aço com banho dourado-rosé, mostrador preto, cronógrafo com data, quartzo, 100 m, pulseira de borracha preta com desenho de pneu|shadestation
+12696JSB/02|Marshall||Aço com revestimento de carbono, mostrador preto com detalhes prateados e data, quartzo, pulseira de couro preta|shadestation
+1217JS/02M|Attire||46 mm, aço polido, mostrador preto texturizado com data, quartzo, 100 m, pulseira de aço|shadestation
+12176JS/02C|Vector||Aço polido, mostrador octogonal preto com data, quartzo, 100 m, pulseira de couro preta com costura laranja|shadestation
+12176JS/04|Vector||45 mm, aço polido, mostrador prateado texturizado com data, quartzo, 50 m, pulseira de couro preta|shadestation
+12699JSB/02|Enforce||Aço com revestimento de carbono, mostrador prateado e gunmetal, cronógrafo com data, quartzo, pulseira de couro preta|shadestation
+12547JS/61M|Sincere||44 mm, aço escovado, mostrador branco com data, quartzo, 100 m, pulseira de aço. Unissex|shadestation
+PL.14378JSB/11|Armor||50 mm, 13 mm, aço com fundo parafusado, caixa preta, mostrador marrom, quartzo Seiko VX9J, 5 bar, pulseira de couro marrom. Coleção primavera-verão 2015|watch.co.uk
+PL.14378JSU/13P|Armor||50 mm, 13 mm, aço, mostrador cinza com data, quartzo Seiko VX9J, 10 bar, pulseira de silicone azul. Coleção outono-inverno 2020|mastersintime
+PL.14200JS/04|Dayton||43 mm, 12 mm, aço, caixa e mostrador prateados, quartzo Seiko AL32, 5 bar, data, pulseira de couro cinza. Coleção primavera-verão 2014|watch.co.uk
+PEWJG0005004|Raho||44 mm, 12 mm, aço, mostrador azul guilhochado, quartzo Miyota 2035, 5 bar, pulseira de malha milanesa. Coleção primavera-verão 2023|watch.co.uk
+PEWJG0005001|Raho|https://media.superdrug.com//medias/prd-front-mp-00424114-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8OTE3ODd8aW1hZ2UvanBlZ3xhR05oTDJnM09DOHhNelEwT0RZd01UVTJOekkyTWk5d2NtUXRabkp2Ym5RdGJYQXRNREEwTWpReE1UUmZOakF3ZURZd01BfDgzZTZlMGMwMDBhMjk0NDI5MDlkNGE0OGI2YjVjYmU5NzAxYjg0MWMxMjRhZjgxODE1MTI3Y2U1YWE3YTc0ZDA|Preto, mostrador guilhochado, pulseira de aço|superdrug
+|Batman v Superman – Batman – edição limitada||Lançado em março de 2016 com o filme Batman vs Superman (2.400 peças no total da coleção). Aço preto com detalhes bronze, data, dupla hora, 50 m|fashionbeans
+PEWGQ0056803|Tough Gear|https://media.superdrug.com//medias/prd-front-mp-00424124-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NjY2NTF8aW1hZ2UvanBlZ3xhRGczTDJneVpDOHhNelEwT0RZd05UazFPREUzTkM5d2NtUXRabkp2Ym5RdGJYQXRNREEwTWpReE1qUmZOakF3ZURZd01BfGIwNGM3MWZjZWI3MGZiYjYxYzdjNDNjMWIxODJhNjVhZTY3YjMxNjFlOTAyNzFiMjlmM2U4MDNhNTNjYmQyMTg|Preto, pulseira de silicone, caixa de aço|superdrug
+PEWGK0039205M|Reactor|https://media.superdrug.com//medias/prd-front-mp-00488788-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NjkzNDF8aW1hZ2UvanBlZ3xhR0kyTDJobFppOHhOREExT0RVeU5ETTNOekV4T0M5d2NtUXRabkp2Ym5RdGJYQXRNREEwT0RnM09EaGZOakF3ZURZd01BfGJlNjY2N2IwYTE0ZjllOGM1YzE3NjVmNGUyNmI4OTU0OTU3OTI4OTNmZDAyNzcxNDQxMWY4MTVjYjMxNjBkMDM|Azul, pulseira de aço|superdrug
+PEWJA2204501|Urban|https://media.superdrug.com//medias/prd-front-mp-00189960-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NTc1MDZ8aW1hZ2UvanBlZ3xhR1ZtTDJnNE1DOHhNakk0TmpRek1UazROVFk1TkM5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RrNU5qQmZOakF3ZURZd01BfDVmNDU1ZjhlMGRiMmM3ZDdlNmU1YjBhZjE3OTUzNmQ2Y2M4NmJkYTI5YzY5OGY1MjBkYjM5YjA3MmMzYzE1MjI|Azul, pulseira de couro|superdrug
+PEWJA2108203|Urban|https://media.superdrug.com//medias/prd-front-mp-00188653-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NzEyNzF8aW1hZ2UvanBlZ3xhRGMxTDJnME1TOHhORGN5TmpRNU1qTXlNemczTUM5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RnMk5UTmZOakF3ZURZd01BfDkyMjIzNGFkYmQwZmY4NDU2NGViMjE2YWM4YzM4YTE0ZjVlYzlkYzA1YTQxZTc1ODEzMjE1NzcwMGE1ODRlMWM|Preto, pulseira de couro|superdrug
+PEWJG0018401|Urban||44 mm, quartzo|lyst
+PEWJF2227811|Urban||45 mm, quartzo, verde|lyst
+PEWGK0040301|Urban||44 mm, quartzo, preto|lyst
+PEWGF0039202|Rebel||44 mm, quartzo, azul|lyst
+PEWGQ2203608|Daintree||Quartzo, preto|lyst
+PEWJK0006403|Knotty||42 mm, quartzo|lyst
+PEWGF0093602|Jet Urban||Quartzo, azul|lyst
+PEWGK0000801|Gifford||48 mm, quartzo|lyst
+PEWGK0000803|Gifford||48 mm, quartzo, verde|lyst
+PEWJA2204503|Urban||45 mm, quartzo, preto|lyst
+PL.16031MS/04MM|Feminino 36 mm||36 mm, quartzo, pulseira de aço|lyst
+PL.16031MSR/32MM|Feminino 36 mm||36 mm, quartzo, pulseira de aço dourado-rosé|lyst
+PEWJK2227809|Defender||45 mm, quartzo|lyst
+PEWGM0071802|Boa||48 mm, quartzo, preto|lyst
+PL.15714JSB/02A|Urban||44 mm, quartzo, preto|lyst
+PEWJR0005906|Extreme Automatic||42 mm, automático, verde|lyst
+PEWJK2204203|Menelik||46 mm, quartzo, azul|lyst
+PEWGA0001002|Doolin||42 mm, quartzo, verde|lyst
+PEWJF2203305|Urban||48 mm, quartzo, verde|lyst
+PEWJA0006002|Rebel||39 mm, quartzo, preto|lyst
+PEWGO0000501|Meidan||Quartzo|lyst
+15662XSTU/03|Bushmaster||Quartzo, azul|lyst
+PEWGI0000303|Belem||Quartzo|lyst
+PEWGO0001603|Juneau||44 mm, quartzo, preto|lyst
+PEWJA2204305|Kaweka||46 mm, quartzo, preto|lyst
+PEWGK0053902|Soul||44 mm, quartzo, preto|lyst
+"""
+R2 = """
+PEWLG2109501|Pahia|https://watchard.com/media/catalog/product/z/e/zegarek-damski-police-pahia-pl-pewlg2109501.jpg|Feminino. 36 mm, aço, mostrador prateado, quartzo, 30 m, pulseira de aço|watchard
+PEWLG2109502|Pahia|https://watchard.com/media/catalog/product/z/e/f/0/zegarek-damski-police-pahia-pl-pewlg2109502_1.jpg|Feminino. 36 mm, aço, mostrador preto, quartzo, 30 m, pulseira de aço dourada|watchard
+PEWLG2202540|Yeni|https://watchard.com/media/catalog/product/z/e/zegarek-damski-police-yeni-pl-pewlg2202540.jpg|Feminino. 32 mm, aço, mostrador roxo, quartzo, 50 m, pulseira de aço prateada e dourada|watchard
+PEWLG2202502|Yeni|https://watchard.com/media/catalog/product/z/e/zegarek-damski-police-yeni-pl-pewlg2202502.jpg|Feminino. 32 mm, aço, mostrador verde, quartzo, 50 m, pulseira de aço dourada|watchard
+PEWLG2107901|Marietas|https://watchard.com/media/catalog/product/z/e/c/4/zegarek-damski-police-marietas-pl-pewlg2107901_1.jpg|Feminino. 34 mm, aço, mostrador preto, quartzo, 50 m, pulseira de aço|watchard
+PEWLG2202203|Camii|https://watchard.com/media/catalog/product/z/e/zegarek-damski-police-camii-pl-pewlg2202203.jpg|Feminino. 34 mm, aço, mostrador verde, quartzo, 50 m, pulseira de aço dourada|watchard
+PEWJH0030301-SET|The Anniversary Collection Set – edição limitada de 1983 peças||Conjunto dos 40 anos da Police (2023) com carteira de couro. 43 mm, aço com IP dourado e preto, mostrador preto, quartzo japonês, 5 ATM, pulseira de aço|solartime
+PL.16067MSR/02M|Feminino esqueleto||Feminino. 36 mm, aço e dourado-rosé, mostrador esqueleto rosa e preto, quartzo, 50 m, pulseira de couro e aço|ebay
+PEWLG2202204|Camii|https://media.superdrug.com//medias/prd-front-mp-00189005-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NTgxNjF8aW1hZ2UvanBlZ3xhRGM1TDJnNU1pOHhORGN5TmpRNU5ETTFOVFE0Tmk5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0Rrd01EVmZOakF3ZURZd01BfDgxNDIxZGI3NDQ3NjUwOWEwNWFjNjgwYWI0Y2E1ZTcyNmVlY2U1YjYyYmJhYWRjYzFmMGJiNGQxNDQ2YzM5MGY|Feminino, preto, pulseira de aço|superdrug
+PEWLG2202241|Camii|https://media.superdrug.com//medias/prd-front-mp-00188555-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NTQ2MTR8aW1hZ2UvanBlZ3xhRGc1TDJnMllpOHhNakV3TlRrMk5qSTFOakUxT0M5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RnMU5UVmZOakF3ZURZd01BfDRhODRjZmU4NDQ3MDg3NzBkMTgzZTVmMWExMmIzZjQwMzY0ZDI1Mjg2MmUzZmYxMjFlZmNlZTY0NWUxOWZlZjI|Feminino, prateado, pulseira de aço|superdrug
+PL16067MSG/02M|Feminino esqueleto|https://media.superdrug.com//medias/prd-front-mp-00188729-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NzQ2MTJ8aW1hZ2UvanBlZ3xhREl6TDJneU5TOHhORGN5TmpRNU16STBNVE0zTkM5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RnM01qbGZOakF3ZURZd01BfGNmMDM2MzIzY2M2NTQ4MzBmMDViN2Y0NzM1ZmZkZDdiNjhmODU2YWE2ZTU1YmUwNWNmNDg4ZWI1ZTZjZjFkMGM|Feminino, preto, pulseira de aço|superdrug
+PL16073BSG/01|Feminino|https://media.superdrug.com//medias/prd-front-mp-00188503-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NTU0OTF8aW1hZ2UvanBlZ3xhRGhpTDJneVl5OHhNak14T0Rnd01qZ3dORGMyTmk5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RnMU1ETmZOakF3ZURZd01BfGEyMjgxYjc3Mjg2MDk5Yzc0NjFmZjkxNTc0YzQ2N2IwNWI2MDU3N2UyMGM2YTI0N2NlODRlY2U1ODY5OTkyYTE|Feminino, dourado, pulseira de couro|superdrug
+PL16029MSTR/03|Feminino|https://media.superdrug.com//medias/prd-front-mp-00189348-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NjYyMTd8aW1hZ2UvanBlZ3xhR1EwTDJobVpDOHhNall5TURNM05qTXdPVGM1TUM5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0Rrek5EaGZOakF3ZURZd01BfDcyYTA3ZWU1ZjAwMjc1N2YwZWYzMWI5MGE2ODJiYTM2ODU2OTI0MjM5NDBiNTA1ODk0Y2UyZDI5OTk3NGNlMDU|Feminino, azul, pulseira de couro|superdrug
+PL16071MSG/22M|Feminino|https://media.superdrug.com//medias/prd-front-mp-00188579-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NjYwOTB8aW1hZ2UvanBlZ3xhR001TDJneVlpOHhNak14T0Rnd01qZzNNRE13TWk5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0RnMU56bGZOakF3ZURZd01BfDk0MDQzY2NhMDA1M2IyNDUyYTY3ZmE4ZTc4YmQwN2E1OTZmMzI0YzFhOGUyNGJlNjUyMWJjOTE4MTE5YjI4Yzk|Feminino, dourado, pulseira de aço|superdrug
+PL16068BSR/32|Feminino|https://media.superdrug.com//medias/prd-front-mp-00189089-600x600?context=bWFzdGVyfHByZC1pbWFnZXN8NzMxNTJ8aW1hZ2UvanBlZ3xhR0kxTDJnd015OHhNakV3TmpBMU9EYzJNREl5TWk5d2NtUXRabkp2Ym5RdGJYQXRNREF4T0Rrd09EbGZOakF3ZURZd01BfGQzZWNjMzY3YWFmODk0NjRhNjI2NGU4NThkODlkZWIyMjYzNGUwMWY2ZTQ4ODk4MWIyMmM2MDNhM2YwZjcyNTY|Feminino, cinza, pulseira de couro|superdrug
+"""
+R3 = """
+94383AE/03|Driver Crono||46 mm, aço, mostrador azul, cronógrafo de quartzo, 30 m, pulseira de couro azul|ebay
+PL14383J|Driver||54 mm, 15 mm, aço, mostrador branco, prateado e azul, quartzo, 50 m|ebay
+PL.15532JSBNS/04|Cheltenham|https://i.ebayimg.com/images/g/gBQAAeSwIiFqHqNj/s-l1600.jpg|46 mm, aço, mostrador azul, quartzo, 50 m, pulseira de couro bicolor|ebay
+PL.15968JS/39|Urban|https://i.ebayimg.com/images/g/ktYAAeSwiPdpwqaL/s-l1600.jpg|43 mm, aço prateado, mostrador cinza, quartzo, 30 m, pulseira de couro preta|ebay
+PL15048JSU/04|Compass|https://i.ebayimg.com/images/g/~d8AAOSwrqVjUeZY/s-l1600.jpg|53 mm, caixa preta com luneta de bússola, mostrador branco, quartzo, pulseira de couro marrom|ebay
+PEWJF2204206|Urban||46 mm, caixa e luneta pretas, mostrador cinza e azul, quartzo|ebay
+PEWJF0004301|Urban|https://i.ebayimg.com/images/g/T7gAAeSwKnRrErXe/s-l1600.jpg|44 mm, aço cinza, mostrador prateado, quartzo, 5 bar|ebay
+PEWJA2207801|Mensor||44 mm, aço polido, mostrador prateado, quartzo, 30 m, pulseira preta|ebay
+15995JSBR/61P|Kediri|https://i.ebayimg.com/images/g/R-oAAOSwvlJjej4-/s-l1600.jpg|46 mm, 12 mm, aço, mostrador cinza multicolorido, quartzo, 50 m, pulseira de silicone marrom|ebay
+PEIUN0000101|My.Avatar|https://www.mastersintime.com/pictures/police-peiun0000101-16239683.jpg|Smartwatch de 45 mm, 12,5 mm, tela AMOLED, pulseira de silicone preta, Bluetooth, frequência cardíaca e SpO2|mastersintime
+PEIUN0000103|My.Avatar||Smartwatch de 45 mm, tela AMOLED, 5 bar, pulseira azul|joyeriapato
+PEIUN0000105|My.Avatar||Smartwatch de 45 mm, aço, pulseira de silicone preta, 50 m|centrepoint
+14536JS/SET|Justice League Heroes Box – edição limitada de 500 conjuntos|https://bleedingcool.com/wp-content/uploads/2017/10/WatchJ.jpg|Conjunto de 2017 (filme Liga da Justiça) com 6 cronógrafos de 50 mm: o principal numerado e os de Aquaman, Batman, Cyborg, Flash e Superman, quartzo, 50 m, com carteira, chaveiro e seis bonecos. Vendido só no Reino Unido|shadestation
+"""
+IMG_FIX.update({
+ 'PEWGN0075401':'https://www.watch.co.uk/pictures/police-pewgn0075401-dark-side-18310796.jpg',
+ 'PEWGA0075502':'https://www.watch.co.uk/pictures/police-pewga0075502-the-bat-18311492.jpg',
+ 'PEWJF0030401':'https://f.nooncdn.com/p/pzsku/ZD7A084A51222918B82CFZ/45/_/1795433682/8dadff1f-3ee4-4727-b820-ba6cc0114ce1.jpg?format=webp&width=800',
+ 'PEWJA2204501':'https://i.ebayimg.com/images/g/J1wAAeSwqpJrBpAO/s-l1600.jpg',
+})
+SPEC_FIX.update({
+ 'PEWGN0075401':'Conjunto edição limitada Batman × Police. 46 mm, 11 mm, aço cinza, data, quartzo Seiko VJ32, 5 ATM, pulseira de silicone preta',
+ 'PEWGA0075502':'Edição especial outono-inverno 2025. 45 mm, 13 mm, aço, caixa e mostrador pretos, quartzo Miyota 2036, 5 ATM',
+ 'PEWJA2204501':'45 mm, aço cinza, mostrador azul esqueletizado, quartzo, 50 m, pulseira azul',
+})
+EXTRA_URL = {
+ 'PEWJH0030301-SET':'https://www.solartime.com/products/police-the-anniversary-collection-watch-and-wallet-gift-set-limited-edition-popewjh0030301-seta',
+ 'PL.16067MSR/02M':'https://www.ebay.com/itm/365696107087',
+ '94383AE/03':'https://ebay.com/itm/324720071172',
+ 'PL14383J':'https://www.ebay.com/itm/146543137346',
+ 'PEWJF2204206':'https://ebay.com/p/16068696500',
+ 'PEWJA2207801':'https://www.ebay.com/p/21066302401',
+ 'PEIUN0000103':'https://joyeriapato.com/en/police/police-watch-peiun0000103-smartwatch-my-avatar.html',
+ 'PEIUN0000105':'https://www.centrepointstores.com/ae/en/buy-police-mens-my-avatar-45mm-black-smart-watch-with-silicone-strap-peiun0000105/p/168083285',
+ '14536JS/SET':'https://www.shadestation.co.uk/designer-watches/Police/14536JS-SET',
+ 'Batman v Superman':'https://www.fashionbeans.com/2016/feel-heroic-with-these-limited-edition-batman-v-superman-watches/',
+ '12921JS/02':'https://www.shadestation.co.uk/designer-watches/Police/12921JS-02',
+ 'PL13895JS/04':'https://www.shadestation.co.uk/designer-watches/Police/PL13895JS-04',
+ '12677JS/04':'https://www.shadestation.co.uk/designer-watches/Police/12677JS-04',
+ 'PL13669JS/04M':'https://www.shadestation.co.uk/designer-watches/Police/PL13669JS-04M',
+ 'PL13935JS/04M':'https://www.shadestation.co.uk/designer-watches/Police/PL13935JS-04M',
+ '13092JS/04':'https://www.shadestation.co.uk/designer-watches/Police/13092JS-04',
+ '12696JSB/02':'https://www.shadestation.co.uk/designer-watches/Police/12696JSB-02',
+ '1217JS/02M':'https://www.shadestation.co.uk/designer-watches/Police/1217JS-02M',
+ 'PL14215JSRB/02':'https://www.shadestation.co.uk/designer-watches/Police/PL14215JSRB-02',
+ '12176JS/02C':'https://www.shadestation.co.uk/designer-watches/Police/12176JS-02C',
+ '12699JSB/02':'https://www.shadestation.co.uk/designer-watches/Police/12699JSB-02',
+ '12176JS/04':'https://www.shadestation.co.uk/designer-watches/Police/12176JS-04',
+ '12547JS/61M':'https://www.shadestation.co.uk/designer-watches/Police/12547JS-61M',
+ 'PL.14378JSB/11':'https://www.watch.co.uk/police-armor-large-black-brown-chrono-with-screws-14378jsb-11.htm',
+ 'PL.14200JS/04':'https://www.watch.co.uk/police-dayton-silver-gents-cuff-watch-14200js-04.htm',
+ 'PEWJG0005004':'https://watch.co.uk/police-raho-stylish-mens-watch-with-guilloche-dial-and-mesh-bracelet-pewjg0005004.htm',
+ 'PEWJA2204901':None,
+}
