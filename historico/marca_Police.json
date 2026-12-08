@@ -1,0 +1,692 @@
+{
+ "marca": "Police",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – police.eu recusou a leitura automática (PROVENANCE_REQUIRED) em 08/12/2026; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Pesquisa de relógios em 08/12/2026 (v1189): 291 relógios em 3 passadas (136 fontes), mas a marca ficou VERMELHA: a Police tem centenas de referências desde 2003 (coleções Urban, Rebel, Extreme; códigos PL.xxxxx até ~2018 e PEWxxxxxxxxx depois), e cada passada ainda trouxe modelos novos. O site oficial police.eu recusou a leitura automática (PROVENANCE_REQUIRED) e o Firecrawl estava sem créditos, então tudo veio de lojas (Masters in Time, Watch.co.uk, Watchard, First Class Watches, Shade Station, Lyst, Superdrug, Uhrcenter, eBay) e da imprensa. 242 linhas ficaram com o link da página/lista da loja na coluna C, porque as lojas não mostraram a foto avulsa. Confirmado (derigo.com, dona da marca, 'Police turns 40'): relógios desde 2003; licença de relógios e joias com a ILG (moodiedavittreport.com e WatchPro 2022). Ainda a verificar: J cita Vertex e Belmont, que não apareceram em nenhuma das 136 fontes (Raho apareceu).",
+ "fontes": [
+  {
+   "url": "https://www.mastersintime.com/police/",
+   "passada": 1,
+   "novos": 32
+  },
+  {
+   "url": "https://www.mastersintime.com/police/?page=2",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.mastersintime.com/police-rissington-steel-gents-quartz-watch-pewjg2227902.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/police",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.com.au/collections/police",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://watchdirect.com.au/police-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/police-men's-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/police-men%27s-watches/opt/page:6/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/police-men%27s-watches/opt/page:7/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.namshi.com/uae-en/men-accessories-watches/police/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://watchard.com/police-avondale-pl-pewja0022101-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-wing-pl-pewja2117942-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-mensor-pl-pewja0022201-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-watches",
+   "passada": 1,
+   "novos": 62
+  },
+  {
+   "url": "https://watchard.com/watch-reviews-police",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/watch-reviews-police?p=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/police-watches-c-224",
+   "passada": 1,
+   "novos": 44
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/PL13839JSU-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/police-cyber-pl12898jsb-02c.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-mensor-gents-quartz-watch-pewja2207803.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-mensor-modern-gents-quartz-watch-pewja0004802.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/police-fast-lane-gents-quartz-watch-with-date-pewgb0039841.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/police-creed-tonneau-shaped-quartz-chronograph-pewgq0092802.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/police-centurian-stainless-steel-quartz-chronograph-with-24h-dial-pewgq0093201.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-jet-stainless-steel-quartz-watch-with-date-pewgf0093601.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/police-rotorcrom-large-mens-watch-with-mechatronic-chronograph-pewjg0006503.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-rotor-unique-quartz-watch-with-analogue-binary-timekeeping-pewjp2228502.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/police-40th-anniversary-limited-edition-gents-quartz-watch-with-bracelet-pewjf0030401.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-adder-black-silicone-strap-03-pl-14536jsu-bat.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-creed-tonneau-shaped-quartz-chronograph-pewgq0092801.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/Police-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrcenter.de/en/watches/police/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://irisimo.com/police",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdepot.com.au/police-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/The-Batman-PEWJA2204901",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/The-Batman-Vengeance-Edition-PEWJG2205001",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/The-Batman-Gotham-City-Edition-PEWJP2205101",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/The-Batman-Catwoman-Edition-PEWLF2205201",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/police-the-bat-special-edition-quartz-watch-with-batman-logo-pewga0075501.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/police-gotham-limited-edition-batman-themed-skeletonized-quartz-watch-pewgm0075301.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://firstclasswatches.co.uk/police-forever-batman-limited-edition-45mm-charcoal-dial-black-leather-strap-pewgd0022601-p-148486",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/police-underlined-industrial-style-watch-with-day-date-24-hr-dials-pewjf0005704.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-saleve-rectangular-stainless-steel-quartz-watch-with-day-date-and-24h-dial-pewjf2204801.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/police-norwood-dual-time-watch-with-24-hr-indicator-pewjf0021902.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://mastersintime.com/police-norwood-dual-time-watch-with-24-hr-indicator-pewjf0021904.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/police-norwood-black-quartz-chronograph-with-date-pewjf0021903.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-mensor-modern-gents-quartz-watch-pewja0004801.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thejewellershop.com/en/men/taman-multifunction-watch-for-men-in-stainless-steel-leather-pewjf2226641",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrcenter.de/en/product/police-herrenuhr-huntley-dualzeit-pewja0022001/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.iguanasell.com/blogs/news/new-in-police-ss26",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxe.outlookindia.com/watches-jewellery/watches/police-spring-summer-2025-watch-collection-kl-rahul",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=74309",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=63990",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fhinds.co.uk/blog/The-Police-Justice-League-Limited-Edition-Watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://varindia.com/news/police-collaborates-with-batman-to-launch-special-edition-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.shadestation.com/campaign/POLICE-X-THE-BATMAN-WATCH-COLLECTION.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/2015/07/celebrities-and-unique-style-the-history-of-police-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12921JS-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/PL13895JS-04",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12677JS-04",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/PL13669JS-04M",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/PL13935JS-04M",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/13092JS-04",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12696JSB-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/1217JS-02M",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/PL14215JSRB-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12176JS-02C",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12699JSB-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12176JS-04",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/12547JS-61M",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-armor-large-black-brown-chrono-with-screws-14378jsb-11.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-pl-14378jsu-13p.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-dayton-silver-gents-cuff-watch-14200js-04.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchdirect.com.au/products/police-raho-mens-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.com.au/products/police-raho-mens-watch-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.co.uk/police-raho-stylish-mens-watch-with-guilloche-dial-and-mesh-bracelet-pewjg0005004.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-mens-raho-watch/p/mp-00424114",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/2015/05/terminator-genisys-team-up-with-police-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/2016/02/batman-v-superman-limited-edition-police-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bleedingcool.com/collectibles/justice-league-limited-edition-police-watch-set-announced/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fashionbeans.com/2016/feel-heroic-with-these-limited-edition-batman-v-superman-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lyst.co.uk/shop/mens-police-watches/",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.lyst.co.uk/accessories/police-watches-670/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.lyst.co.uk/accessories/police-watches-625/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-mens-tough-gear-watch/p/mp-00424124",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-blue-mens-reactor-watch/p/mp-00488788",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-green-mens-watch/p/mp-00189498",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-blue-mens-watch/p/mp-00189960",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-mens-watch/p/mp-00188653",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-pahia-pl-pewlg2109501-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-pahia-pl-pewlg2109502-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-yeni-pl-pewlg2202540-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-yeni-pl-pewlg2202502-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-marietas-pl-pewlg2107901-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/police-camii-pl-pewlg2202203-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://thejewellershop.com/en/women/quartz-watch-banff-for-ladies-in-stainless-steel-black-pl-16075bsu-30m",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thejewellershop.com/en/women/ladies-watch-marietas-with-shimmering-white-leather-strap-pl-16041msr-01",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.solartime.com/products/police-the-anniversary-collection-watch-and-wallet-gift-set-limited-edition-popewjh0030301-seta",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.namshi.com/uae-en/ZD7A084A51222918B82CFZ/p",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/365696107087",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-ladies-watch/p/mp-00188605",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-ladies-watch/p/mp-00189005",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-silver-ladies-watch/p/mp-00188555",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-black-ladies-watch/p/mp-00188729",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-gold-ladies-watch/p/mp-00188503",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-blue-ladies-watch/p/mp-00189348",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-gold-ladies-watch/p/mp-00188579",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.superdrug.com/jewellery/watches/police-grey-ladies-watch/p/mp-00189089",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.derigo.com/en/news-events/police-turns-40/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.derigo.com/en/news/news/1983-2023-40-years-of-police",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://visionplusmag.com/?p=109762",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tuttosport.com/news/sport-e-style/orologi/2023/11/03-116066618/police_compie_40_anni",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://moodiedavittreport.com/de-rigo-marks-40th-anniversary-of-police-brand-with-refreshed-brand-logo/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://zeezest.com/style-beauty/celebrating-40-years-of-police-men-s-lifestyle-brand-3780",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/324720071172",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/146543137346",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/335719543721",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/itm/235946528616",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/17057166377",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/15062257921",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/9066291830",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/p/16068696500",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/27068704967",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/21066302401",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/21063313663",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/3056641531",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/3054704676",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/police-myavatar-smartwatch-with-amoled-touchscreen-peiun0000102.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://mastersintime.com/police-myavatar-smartwatch-with-amoled-touchscreen-peiun0000101.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://joyeriapato.com/en/police/police-watch-peiun0000103-smartwatch-my-avatar.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.centrepointstores.com/ae/en/buy-police-mens-my-avatar-45mm-black-smart-watch-with-silicone-strap-peiun0000105/p/168083285",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamesmoorejewellers.co.uk/products/police-myavatar-amoled-smartwatch-45mm-digital-dial-black-silicone-strap-peiun0000102-ilg-p-162908",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Police/14536JS-SET",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/police-dark-side-limited-edition-batman-x-police-set-pewgn0075401.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/police-the-bat-all-black-special-edition-watch-pewga0075502.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://logos-world.net/police-logo/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
