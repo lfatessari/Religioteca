@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1615,
-  "ultima_versao": 1185,
+  "proxima_linha_marcas": 1616,
+  "ultima_versao": 1186,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23195,6 +23195,36 @@
         "Pilo & C": []
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Pininfarina (grande) fica para a próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1186,
+      "data": "2026-12-08",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Pininfarina"
+      ],
+      "linha_marcas": 1616,
+      "relogios": 48,
+      "linhas_relogios": "168925-168972",
+      "fontes": 102,
+      "passadas": {
+        "1": [
+          102,
+          48
+        ]
+      },
+      "vermelho": false,
+      "grande": true,
+      "site_bloqueado": "parcial (pininfarina.it home PROVENANCE_REQUIRED)",
+      "correcoes_marcas": [
+        "J"
+      ],
+      "lacunas": {
+        "Pininfarina": [
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos. Pinion e Pirro ficam para a próxima execução (Pininfarina grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23303,30 +23333,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T08:42:06Z",
-  "ultimo_sinal": "2026-12-08T08:54:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Pininfarina"
-    ],
-    "linha_marcas": 1616,
-    "grande": true,
-    "relogios": "historico/parcial_Pininfarina_relogios.txt",
-    "fontes": "historico/parcial_Pininfarina_fontes.txt",
-    "notas": "historico/notas_Pininfarina.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
