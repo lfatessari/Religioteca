@@ -3,3 +3,5 @@ Site oficial: qannati.com WordPress/WooCommerce. Home direta PROVENANCE_REQUIRED
 Fotos: tirar sufixo -247x247 (confirmado na ficha Quantum II Lily: og:image q2-lily-front.png).
 Falta: Quantum III páginas 2–6 (~60 produtos), subcategorias Q3 (hand-painting, loose-pearls, metal-carvings, mother-of-pearl-carvings), special-editions p2, peças Celebration of Time (Al Fallah, Monaco, Space).
 Dados: K = https://qannati.com/wp-content/uploads/2024/07/black_logo.svg (header). Fundada 2018 (about), Mahmood Qannati; showroom Seef, ateliê Nice, estúdio Paris.
+Passada 1: 47 fontes, 66 relógios. Passada 2 (vermelha): 11 fontes novas (home, 7 páginas bespoke, Microbrand Atlas, Durrah 73, Waqt) — 0 relógios novos; nomes oficiais Monaco Race Quantum e Space Conquest Quantum (antes "Ambiance Formule/Space") e fotos oficiais das peças únicas. Parou: 2ª passada sem novidade.
+Auto-auditoria: blog/press lidos (2 artigos próprios listados, não abertos); paginação Quantum III bloqueada (falta ~30 produtos); primeiro modelo = Celebration of Time (2022); J conferido (Quantum II Lily, Quantum I Bahrain, Quantum III Leopard presentes).
