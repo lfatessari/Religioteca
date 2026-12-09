@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": "1652",
-  "ultima_versao": "1207",
+  "proxima_linha_marcas": 1653,
+  "ultima_versao": 1208,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23895,6 +23895,43 @@
       },
       "obs": "QlockTwo feita sozinha (grande): 19 de pulso + 64 de parede/mesa. K não confirmado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quantum, Quasar.",
       "fim": "2026-12-09T06:10:00Z"
+    },
+    {
+      "versao": 1208,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Quantum": {
+          "linha": 1653,
+          "relogios": 422,
+          "linhas_relogios": "171008-171429",
+          "fontes": 69,
+          "passadas": {
+            "1": [
+              43,
+              283
+            ],
+            "2": [
+              15,
+              110
+            ],
+            "3": [
+              11,
+              12
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "quantumwatches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Quantum": [
+          "C"
+        ]
+      },
+      "obs": "Quantum feita sozinha (grande, vermelha: milhares de anúncios nas lojas turcas). 95 linhas com link de página em vez de foto. K não achado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quasar, Quiet Club.",
+      "fim": "2026-12-09T07:30:00Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24003,35 +24040,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T06:42:32Z",
-  "ultimo_sinal": "2026-12-09T06:59:05Z",
-  "em_andamento": {
-    "marcas": [
-      "Quantum"
-    ],
-    "linha_marcas": 1653,
-    "grande": true,
-    "relogios": "historico/parcial_Quantum_relogios.txt",
-    "fontes": "historico/parcial_Quantum_fontes.txt",
-    "notas": "historico/notas_Quantum.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 2,
-    "obs": "Quantum grande (centenas de referências em lojas turcas: akakce com 50+ páginas); Quasar e Quiet Club ficam para a próxima. Pesquisa concluída; dados_Quantum.txt e marca_Quantum.json em historico/; gravando v1208."
-  }
+  "adiadas_obs": {}
 }
