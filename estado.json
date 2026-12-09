@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1647,
-  "ultima_versao": 1203,
+  "proxima_linha_marcas": "1648",
+  "ultima_versao": "1204",
   "historico": [
     {
       "data": "2026-10-16",
@@ -23747,6 +23747,42 @@
         ]
       },
       "obs": "Purnell tratada como grande (Cecil Purnell + Purnell, peças únicas) e feita sozinha; Putnik e Qannati Objet d'Art ficam para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1204,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Putnik": {
+          "linha": 1648,
+          "relogios": 12,
+          "linhas_relogios": "170825-170836",
+          "fontes": 36,
+          "passadas": {
+            "1": [
+              36,
+              12
+            ]
+          },
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "lacunas": {
+        "Putnik": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K"
+        ]
+      },
+      "obs": "Qannati Objet d'Art tratada como grande (configurador, peças únicas sob encomenda e Quantum III com ~32 versões): fica sozinha na próxima execução; Qian Guobiao depois. Notas iniciais das duas em historico/notas_Putnik.md. Firecrawl não usado; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas.",
+      "fim": "2026-12-09T03:05:00Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23855,29 +23891,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T02:42:38Z",
-  "ultimo_sinal": "2026-12-09T02:50:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Putnik"
-    ],
-    "linha_marcas": 1648,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Putnik pesquisada (12 relógios, 36 fontes); gravação v1204 em curso. Qannati tratada como grande (configurador e peças únicas): fica sozinha na próxima; notas em historico/notas_Putnik.md."
-  }
+  "adiadas_obs": {}
 }
