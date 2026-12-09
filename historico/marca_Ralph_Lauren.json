@@ -1,0 +1,537 @@
+{
+ "marca": "Ralph Lauren",
+ "usa_codigos": false,
+ "logo": "https://cdn.watchbase.com/brand/ralph-lauren-9.png",
+ "site_bloqueado": "Parcial – ralphlauren.com pede permissão à WebFetch (PROVENANCE_REQUIRED) e muitas páginas antigas dão 410; aberto pelo Firecrawl e pelas versões regionais (.co.uk, .ie, .eu, .com.au); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 09/12/2026 (passada única): 170 linhas. Marca grande e pintada de vermelho: a The Watch Pages lista 166 relógios Ralph Lauren em 31 páginas, mas só a 1ª página abriu (as páginas de cada relógio deram erro de leitura) e muitas versões antigas do Stirrup, Polo Bear, RL888 e Safari aparecem só com o número de estilo, sem nome nem foto; várias páginas antigas do site oficial deram 'Gone' (410). Site oficial ralphlauren.com: a WebFetch pede permissão (PROVENANCE_REQUIRED); foi aberto pelo Firecrawl até os créditos acabarem e depois pelas versões regionais (.co.uk, .ie, .eu, .com.au), que abriram. O site oficial não usa referências RLR nos nomes (identifica por nome e 'style number'); as referências RLR vieram de WatchBase, GPHG, The Watch Pages, 1stDibs e lojas. Linhas com '(estilo …)' ou '(style …)' no nome trazem o número de estilo da Ralph Lauren só para diferenciar versões sem nome próprio. K: logo tirado do WatchBase (cdn.watchbase.com/brand/ralph-lauren-9.png). Só anotado: D fala em 'manufatura suíça (Richemont)'; a joint venture Ralph Lauren Watch and Jewelry Co. com a Richemont não foi conferida nesta pesquisa.",
+ "fontes": [
+  {
+   "url": "https://www.ralphlauren.ie/en/men/accessories/watches/103011?page=2",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.ralphlauren.ie/en/men/accessories/watches/103011?sz=200",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.ralphlauren.com/women-accessories-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/ralph-lauren",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/r/the-american-western-collection",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/r/the-stirrup-collection",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/r/the-rl888-collection",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/r/the-867-collection",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/r/the-nautical-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.ie/en/men/accessories/watches/103011/r/the-automotive-collection",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/45-mm-skeleton-steel-watch/317413.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/45-mm-chronometer-steel-watch/317415.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/45-mm-steel-skeleton-watch/562159.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/39-mm-steel-watch/359403.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/39-mm-chronometer-steel-watch/317423.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/45-mm-steel-watch/331551.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/42-mm-chronograph-steel-wood-bezel-watch/611995.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/automotive-double-tourbillon-watch/538098.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.com/men-accessories-watches/45-mm-chronometer-steel-watch/253227.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ralph-lauren-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/brands/ralph-lauren",
+   "passada": 1,
+   "novos": 35
+  },
+  {
+   "url": "https://www.thewatchpages.com/ralph-lauren-bears/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/ralph-lauren/sporting",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://en.worldtempus.com/article/ralph-lauren-4-iconic-watch-collections-14420.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.my-watchsite.com/ralph-lauren-slim-classique/2758-slim-classique.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.my-watchsite.com/ralph-lauren-slim-classique/2759-slim-classique.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.my-watchsite.com/women/ralph-lauren-slim-classique/922-slim-classique.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.govbergwatches.com/shop/pre-owned-ralph-lauren-slim-classique-r0114700/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-slim-classique-leather-white-dial-ralph-lauren-prlrlr0132703",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/ralph-lauren-slim-classique",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ralph-lauren-stirrup-small-469836782002",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ralph-lauren-polo-bear-ralph-ricky-38-472920689001",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/ralph-lauren-introduces-three-new-polo-watches-2021/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/09/ralph-lauren-polo-watch-automatic.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/watches/sporting-collection-rl-safari-42mm-77363.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thejewelleryeditor.com/brands/ralph-lauren/products/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/ralph-lauren/safari/rlr0220900",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchbox.com/ch/de/shop/Ralph-Lauren-Sporting-Collection-RLR0236801.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchbox.com/shop/4118691.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/ralph-lauren-x-the-rake-bear-ns21000929827",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/ralph-lauren-watch",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/ralph-lauren-automotive-flying-tourbillon/id-j_6397291",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/01/ralph-lauren-introduces-rl-automotive-double-tourbillon.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/the-ralph-lauren-rl-automotive-timepiece",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/the-ralph-lauren-rl-automotive-timepiece-skeleton",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/chronograph-45-mm-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/chronograph-45-mm-0",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/large-model-0",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/automotive-45-mm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/ralph-lauren-polo-watch-collection-2020-hands-on-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/ralph-lauren-polo-sport-collection-automatic-review-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/2022-ralph-lauren-polo-watch-collection-automatic-hands-on-specs-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/watches/stirrup-chronograph-stainless-steel-white-dial-24908.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/weekend-ralph-lauren-slim-classique-38mm-review-live-pics-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/news/1004088248-the-new-slim-classique-by-ralph-lauren.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.fratellowatches.com/sihh2010-ralph-lauren-slim-classique/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralph-lauren-rl-automotive-tourbillon-and-rl-automotive-double-tourbillon-23486.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/watch-brand/ralph-lauren-122",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralph-lauren-sporting-collection-13649.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralph-lauren-automotive-chronometer-18819.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/ralph-lauren-stirrup-medium-and-large-white-gold-7331.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://timeandtidewatches.com/brand/ralph-lauren/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.crownandcaliber.com/p/ralph-laurens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thejewelleryeditor.com/watches/article/glamorous-world-ralph-lauren-watches/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.ebay.com/itm/225048895407",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://analogshift.com/products/ralph-lauren-sporting-automotive-as02165",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bespokeunit.com/watches/ralph-lauren/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2015/11/ralph-lauren-personal-watch-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hodinkee.jp/articles/the-tourbillon-that-proves-ralph-lauren-is-an-underappreciated-watch-designer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2014/03/hands-on-with-the-ralph-lauren-rl67-safari-chronometer-an-entry-level-cosc-certified-explorers-watch-with-live-photos-and-price.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/small-steel-646247.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/small-steel-amp-diamond-661860.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/petite-steel-stirrup-black-dial-562390.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/petite-steel-stirrup-504149.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-636151.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-572715.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-582661.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-662339.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-253217.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-630528.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/42-mm-bedford-bear-watch-527540.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.eu/cz/en/42-mm-nautical-polo-bear-watch-537893.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2014/09/hands-on-with-the-ralph-lauren-black-safari-flying-tourbillon-with-live-photos-and-price.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/ralph-lauren-rl67-safari-55000-tourbillon-watch-hands-on/2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelleryeditor.com/shop/product/ralph-lauren-safari-45mm-flying-tourbillon-watch-stainless-steel/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thejewelleryeditor.com/shop/product/ralph-lauren-safari-45mm-tourbillon-watch-stainless-steel/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/08/ralph-lauren-introduces-a-minute-repeater-powered-by-la-fabrique-du-temps.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/ralph-lauren-ralph-lauren-minute-repeater-24513.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/ralph-lauren-2017-novelties-event-overview/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://hypebeast.com/2013/11/ralph-lauren-automotive-flying-tourbillon",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-562113.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-630531.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/42-mm-tuxedo-bear-watch-527542.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-611984.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/polo-preppy-bear-watch-478048.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-538145.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.co.uk/en/abc-538088.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.ie/en/mini-rose-gold-watch-526756.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.eu/pt/en/small-rose-gold-stirrup-526757.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.ie/en/large-chronograph-steel-329953.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralphlauren.eu/bg/en/small-steel-amp-diamond-stirrup-541452.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ralphlauren.eu/sk/en/45-mm-safari-chronometer-572714.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ralphlauren.eu/se/en/39-mm-chronometer-steel-284822.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralphlauren.com.au/39-mm-chronometer-steel-253226.html",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

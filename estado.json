@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1667,
-  "ultima_versao": 1215,
+  "proxima_linha_marcas": 1668,
+  "ultima_versao": 1216,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24160,6 +24160,33 @@
         ]
       },
       "obs": "Ralph Lauren (linha 1668) é grande e fica sozinha na próxima execução. Pendências dos posts já estavam aplicadas. Firecrawl com créditos."
+    },
+    {
+      "versao": 1216,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ralph Lauren"
+      ],
+      "linha_marcas": 1668,
+      "relogios": 170,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (ralphlauren.com PROVENANCE_REQUIRED na WebFetch; Firecrawl até acabar o crédito; regionais abriram)",
+      "fontes": 105,
+      "passadas": {
+        "1": 71,
+        "2": 20,
+        "3": 14
+      },
+      "linhas_relogios": "171892-172061",
+      "lacunas": {
+        "Ralph Lauren": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl ficou sem créditos no meio (~14:55 UTC; volta 10/12 13:43 UTC). Pendências dos posts já estavam aplicadas (v1213). Próximas: Rampart Studio (1669) e Rapport (1670).",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24268,32 +24295,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T14:42:52Z",
-  "ultimo_sinal": "2026-12-09T15:17:39Z",
-  "em_andamento": {
-    "marcas": [
-      "Ralph Lauren"
-    ],
-    "linha_marcas": 1668,
-    "grande": true,
-    "relogios": "historico/parcial_Ralph_Lauren_relogios.txt",
-    "fontes": "historico/parcial_Ralph_Lauren_fontes.txt",
-    "notas": "historico/notas_Ralph_Lauren.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "obs": "Firecrawl sem créditos desde ~14:55 UTC; thewatchpages.com páginas individuais dão client_error no web-fetch; ralphlauren.com dá PROVENANCE no web-fetch; pesquisa concluída, gravando v1216"
-  }
+  "adiadas_obs": {}
 }
