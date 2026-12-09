@@ -24270,7 +24270,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-09T14:42:52Z",
-  "ultimo_sinal": "2026-12-09T15:04:16Z",
+  "ultimo_sinal": "2026-12-09T15:17:39Z",
   "em_andamento": {
     "marcas": [
       "Ralph Lauren"
@@ -24293,7 +24293,7 @@
       "9",
       "10"
     ],
-    "passada": 2,
-    "obs": "Firecrawl sem créditos desde ~14:55 UTC; thewatchpages.com páginas individuais dão client_error no web-fetch; ralphlauren.com dá PROVENANCE no web-fetch"
+    "passada": 3,
+    "obs": "Firecrawl sem créditos desde ~14:55 UTC; thewatchpages.com páginas individuais dão client_error no web-fetch; ralphlauren.com dá PROVENANCE no web-fetch; pesquisa concluída, gravando v1216"
   }
 }
