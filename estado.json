@@ -23970,5 +23970,17 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-09T05:42:13Z",
-  "ultimo_sinal": "2026-12-09T05:42:13Z"
+  "ultimo_sinal": "2026-12-09T05:42:42Z",
+  "em_andamento": {
+    "marcas": [
+      "QlockTwo"
+    ],
+    "linha_marcas": 1652,
+    "grande": true,
+    "relogios": "historico/parcial_QlockTwo_relogios.txt",
+    "fontes": "historico/parcial_QlockTwo_fontes.txt",
+    "notas": "historico/notas_QlockTwo.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
