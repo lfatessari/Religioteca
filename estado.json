@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1643,
-  "ultima_versao": 1200,
+  "proxima_linha_marcas": 1645,
+  "ultima_versao": 1201,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23637,6 +23637,47 @@
         }
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146/v1148/v1166). Firecrawl sem créditos. 16 linhas com link de página em vez de foto. Próxima: Pryngeps, PS Horology, Pulsar."
+    },
+    {
+      "versao": 1201,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Pryngeps": {
+          "linha": 1644,
+          "relogios": 97,
+          "fontes": 50,
+          "passadas": {
+            "1": [
+              34,
+              29
+            ],
+            "2": [
+              13,
+              64
+            ],
+            "3": [
+              3,
+              1
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": true,
+          "lacunas": "G (K não achado)"
+        },
+        "PS Horology": {
+          "linha": 1645,
+          "relogios": 5,
+          "fontes": 17,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": true,
+          "lacunas": "K (C não achada)"
+        }
+      },
+      "obs": "Pryngeps revelou-se grande durante a pesquisa; PS Horology já estava pesquisada e entrou junto. Pulsar (1646) é grande: fica sozinha na próxima. Pendências dos posts já aplicadas antes (v1146/v1148/v1166). Firecrawl sem créditos.",
+      "fim": "2026-12-09T00:10:47Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23745,23 +23786,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-08T23:42:47Z",
-  "ultimo_sinal": "2026-12-08T23:55:05Z",
-  "em_andamento": {
-    "marcas": [
-      "Pryngeps",
-      "PS Horology"
-    ],
-    "linha_marcas": 1644,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1201"
-    ],
-    "passada": 1,
-    "obs": "Pulsar (1646) é grande: fica para a próxima execução sozinha."
-  }
+  "adiadas_obs": {}
 }
