@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1653,
-  "ultima_versao": 1208,
+  "proxima_linha_marcas": 1656,
+  "ultima_versao": 1209,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23932,6 +23932,44 @@
       },
       "obs": "Quantum feita sozinha (grande, vermelha: milhares de anúncios nas lojas turcas). 95 linhas com link de página em vez de foto. K não achado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quasar, Quiet Club.",
       "fim": "2026-12-09T07:30:00Z"
+    },
+    {
+      "versao": 1209,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Quiet Club": {
+          "linha": 1655,
+          "relogios": 1,
+          "fontes": 17,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "quietclub.com PROVENANCE_REQUIRED"
+        },
+        "Quinting": {
+          "linha": 1656,
+          "relogios": 32,
+          "linhas_relogios": "171431-171462",
+          "fontes": 58,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "quinting-watches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Quasar"
+      ],
+      "lacunas": {
+        "Quasar": [],
+        "Quiet Club": [
+          "K"
+        ],
+        "Quinting": [
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Os 3 sites oficiais deram PROVENANCE_REQUIRED.",
+      "fim": "2026-12-09T08:40:00Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24040,29 +24078,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T07:43:00Z",
-  "ultimo_sinal": "2026-12-09T08:10:00Z",
-  "em_andamento": {
-    "marcas": [
-      "Quasar",
-      "Quiet Club",
-      "Quinting"
-    ],
-    "linha_marcas": 1654,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "8",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Quiet Club 17 fontes/1 modelo pronta; Quinting ~48 fontes/~27 modelos; Quasar sem fontes (kickstarter bloqueado) -> ADIADA"
-  }
+  "adiadas_obs": {}
 }

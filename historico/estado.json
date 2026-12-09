@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": "1649",
-  "ultima_versao": "1205",
+  "proxima_linha_marcas": 1656,
+  "ultima_versao": 1209,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23812,6 +23812,164 @@
       },
       "obs": "Qannati feita sozinha (grande). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Qian Guobiao, Qin Gan.",
       "fim": "2026-12-09T04:09:06Z"
+    },
+    {
+      "versao": 1206,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Qian Guobiao": {
+          "linha": 1650,
+          "relogios": 13,
+          "linhas_relogios": "170903-170915",
+          "fontes": 24,
+          "passadas": {
+            "1": [
+              24,
+              13
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "qianguobiao.com PROVENANCE_REQUIRED"
+        },
+        "Qin Gan": {
+          "linha": 1651,
+          "relogios": 9,
+          "linhas_relogios": "170916-170924",
+          "fontes": 18,
+          "passadas": {
+            "1": [
+              18,
+              9
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "qinganwatch.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Qian Guobiao": [
+          "G",
+          "K"
+        ],
+        "Qin Gan": [
+          "G"
+        ]
+      },
+      "obs": "QlockTwo tratada como grande (site oficial com relógios de parede/mesa e de pulso em dezenas de variações): fica sozinha na próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas (v1143+).",
+      "fim": "2026-12-09"
+    },
+    {
+      "versao": 1207,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "QlockTwo": {
+          "linha": 1652,
+          "relogios": 83,
+          "linhas_relogios": "170925-171007",
+          "fontes": 89,
+          "passadas": {
+            "1": [
+              60,
+              93
+            ],
+            "2": [
+              14,
+              17
+            ],
+            "3": [
+              15,
+              1
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (qlocktwo.com PROVENANCE_REQUIRED)"
+        }
+      },
+      "lacunas": {
+        "QlockTwo": []
+      },
+      "obs": "QlockTwo feita sozinha (grande): 19 de pulso + 64 de parede/mesa. K não confirmado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quantum, Quasar.",
+      "fim": "2026-12-09T06:10:00Z"
+    },
+    {
+      "versao": 1208,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Quantum": {
+          "linha": 1653,
+          "relogios": 422,
+          "linhas_relogios": "171008-171429",
+          "fontes": 69,
+          "passadas": {
+            "1": [
+              43,
+              283
+            ],
+            "2": [
+              15,
+              110
+            ],
+            "3": [
+              11,
+              12
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "quantumwatches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Quantum": [
+          "C"
+        ]
+      },
+      "obs": "Quantum feita sozinha (grande, vermelha: milhares de anúncios nas lojas turcas). 95 linhas com link de página em vez de foto. K não achado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quasar, Quiet Club.",
+      "fim": "2026-12-09T07:30:00Z"
+    },
+    {
+      "versao": 1209,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Quiet Club": {
+          "linha": 1655,
+          "relogios": 1,
+          "fontes": 17,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "quietclub.com PROVENANCE_REQUIRED"
+        },
+        "Quinting": {
+          "linha": 1656,
+          "relogios": 32,
+          "linhas_relogios": "171431-171462",
+          "fontes": 58,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "quinting-watches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Quasar"
+      ],
+      "lacunas": {
+        "Quasar": [],
+        "Quiet Club": [
+          "K"
+        ],
+        "Quinting": [
+          "K"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Os 3 sites oficiais deram PROVENANCE_REQUIRED.",
+      "fim": "2026-12-09T08:40:00Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
