@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": "1649",
-  "ultima_versao": "1205",
+  "proxima_linha_marcas": "1651",
+  "ultima_versao": "1206",
   "historico": [
     {
       "data": "2026-10-16",
@@ -23812,6 +23812,54 @@
       },
       "obs": "Qannati feita sozinha (grande). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Qian Guobiao, Qin Gan.",
       "fim": "2026-12-09T04:09:06Z"
+    },
+    {
+      "versao": 1206,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Qian Guobiao": {
+          "linha": 1650,
+          "relogios": 13,
+          "linhas_relogios": "170903-170915",
+          "fontes": 24,
+          "passadas": {
+            "1": [
+              24,
+              13
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "qianguobiao.com PROVENANCE_REQUIRED"
+        },
+        "Qin Gan": {
+          "linha": 1651,
+          "relogios": 9,
+          "linhas_relogios": "170916-170924",
+          "fontes": 18,
+          "passadas": {
+            "1": [
+              18,
+              9
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "qinganwatch.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Qian Guobiao": [
+          "G",
+          "K"
+        ],
+        "Qin Gan": [
+          "G"
+        ]
+      },
+      "obs": "QlockTwo tratada como grande (site oficial com relógios de parede/mesa e de pulso em dezenas de variações): fica sozinha na próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas (v1143+).",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23920,29 +23968,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T04:42:06Z",
-  "ultimo_sinal": "2026-12-09T04:47:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Qian Guobiao",
-      "Qin Gan",
-      "QlockTwo"
-    ],
-    "linha_marcas": 1650,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "9",
-      "10"
-    ],
-    "passada": 1,
-    "obs": "Qian Guobiao e Qin Gan prontos para gravar; QlockTwo tratada como grande (fica sozinha)."
-  }
+  "adiadas_obs": {}
 }
