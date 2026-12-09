@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1656,
-  "ultima_versao": 1209,
+  "proxima_linha_marcas": 1662,
+  "ultima_versao": 1212,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23970,6 +23970,106 @@
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Os 3 sites oficiais deram PROVENANCE_REQUIRED.",
       "fim": "2026-12-09T08:40:00Z"
+    },
+    {
+      "versao": 1210,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Radcliffe Watches": {
+          "linha": 1657,
+          "relogios": 18,
+          "linhas_relogios": "171463-171480",
+          "fontes": 26,
+          "passadas": {
+            "1": [
+              26,
+              18
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "radcliffewatches.com PROVENANCE_REQUIRED"
+        },
+        "Radium Instruments": {
+          "linha": 1659,
+          "relogios": 14,
+          "linhas_relogios": "171481-171494",
+          "fontes": 24,
+          "passadas": {
+            "1": [
+              24,
+              14
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "radiuminstruments.no PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Radia"
+      ],
+      "lacunas": {
+        "Radcliffe Watches": [
+          "K"
+        ],
+        "Radium Instruments": [
+          "C"
+        ],
+        "Radia": []
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch; os 3 sites oficiais deram PROVENANCE_REQUIRED. Pendências dos posts já aplicadas antes.",
+      "fim": "2026-12-09"
+    },
+    {
+      "data": "2026-12-09",
+      "versao": 1211,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Rafter Watches"
+      ],
+      "relogios": 1,
+      "fontes": 8,
+      "catalogo_fechado": true,
+      "vermelho": false,
+      "lacunas": {
+        "Rafter Watches": "GK"
+      },
+      "obs": "Raidillon (2ª da lista) é grande (referências C10 até 250+; site oficial PROVENANCE_REQUIRED): fica sozinha na próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "data": "2026-12-09",
+      "versao": 1212,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Raidillon": {
+          "linha": 1662,
+          "relogios": 109,
+          "linhas_relogios": "171496-171604",
+          "fontes": 76,
+          "passadas": {
+            "1": [
+              38,
+              84
+            ],
+            "2": [
+              38,
+              26
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "raidillon.com PROVENANCE_REQUIRED; loja raidillon-watches.com com paginação recusada"
+        }
+      },
+      "lacunas": {
+        "Raidillon": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

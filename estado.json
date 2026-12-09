@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1661,
-  "ultima_versao": 1211,
+  "proxima_linha_marcas": 1662,
+  "ultima_versao": 1212,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24037,6 +24037,39 @@
         "Rafter Watches": "GK"
       },
       "obs": "Raidillon (2ª da lista) é grande (referências C10 até 250+; site oficial PROVENANCE_REQUIRED): fica sozinha na próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "data": "2026-12-09",
+      "versao": 1212,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Raidillon": {
+          "linha": 1662,
+          "relogios": 109,
+          "linhas_relogios": "171496-171604",
+          "fontes": 76,
+          "passadas": {
+            "1": [
+              38,
+              84
+            ],
+            "2": [
+              38,
+              26
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "raidillon.com PROVENANCE_REQUIRED; loja raidillon-watches.com com paginação recusada"
+        }
+      },
+      "lacunas": {
+        "Raidillon": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24145,34 +24178,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T10:42:31Z",
-  "ultimo_sinal": "2026-12-09T10:54:04Z",
-  "em_andamento": {
-    "marcas": [
-      "Raidillon"
-    ],
-    "linha_marcas": 1662,
-    "grande": true,
-    "relogios": "historico/parcial_Raidillon_relogios.txt",
-    "fontes": "historico/parcial_Raidillon_fontes.txt",
-    "notas": "historico/notas_Raidillon.md",
-    "secoes_feitas": [
-      "1",
-      "2b",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 2,
-    "falta": {
-      "Raidillon": [
-        "K"
-      ]
-    },
-    "obs": "Loja oficial achada em raidillon-watches.com (Odoo); paginação dá PROVENANCE_REQUIRED."
-  }
+  "adiadas_obs": {}
 }
