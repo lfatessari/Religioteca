@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": "1651",
-  "ultima_versao": "1206",
+  "proxima_linha_marcas": "1652",
+  "ultima_versao": "1207",
   "historico": [
     {
       "data": "2026-10-16",
@@ -23860,6 +23860,41 @@
       },
       "obs": "QlockTwo tratada como grande (site oficial com relógios de parede/mesa e de pulso em dezenas de variações): fica sozinha na próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas (v1143+).",
       "fim": "2026-12-09"
+    },
+    {
+      "versao": 1207,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "QlockTwo": {
+          "linha": 1652,
+          "relogios": 83,
+          "linhas_relogios": "170925-171007",
+          "fontes": 89,
+          "passadas": {
+            "1": [
+              60,
+              93
+            ],
+            "2": [
+              14,
+              17
+            ],
+            "3": [
+              15,
+              1
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (qlocktwo.com PROVENANCE_REQUIRED)"
+        }
+      },
+      "lacunas": {
+        "QlockTwo": []
+      },
+      "obs": "QlockTwo feita sozinha (grande): 19 de pulso + 64 de parede/mesa. K não confirmado. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Quantum, Quasar.",
+      "fim": "2026-12-09T06:10:00Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23968,33 +24003,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T05:42:13Z",
-  "ultimo_sinal": "2026-12-09T05:53:24Z",
-  "em_andamento": {
-    "marcas": [
-      "QlockTwo"
-    ],
-    "linha_marcas": 1652,
-    "grande": true,
-    "relogios": "historico/parcial_QlockTwo_relogios.txt",
-    "fontes": "historico/parcial_QlockTwo_fontes.txt",
-    "notas": "historico/notas_QlockTwo.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
