@@ -24225,7 +24225,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-09T12:42:45Z",
-  "ultimo_sinal": "2026-12-09T12:54:28Z",
+  "ultimo_sinal": "2026-12-09T13:00:17Z",
   "em_andamento": {
     "marcas": [
       "Raketa"
@@ -24246,8 +24246,11 @@
       "7",
       "8",
       "9",
-      "10"
+      "10",
+      "10b",
+      "11",
+      "11b"
     ],
-    "passada": 2
+    "passada": 3
   }
 }
