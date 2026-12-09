@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1662,
-  "ultima_versao": 1212,
+  "proxima_linha_marcas": 1665,
+  "ultima_versao": 1213,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24070,6 +24070,51 @@
       },
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
       "fim": "2026-12-09"
+    },
+    {
+      "data": "2026-12-09",
+      "versao": 1213,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rainer Brand": {
+          "linha": 1663,
+          "relogios": 21,
+          "fontes": 30,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "rainerbrand.de PROVENANCE_REQUIRED"
+        },
+        "Rainer Nienaber": {
+          "linha": 1664,
+          "relogios": 15,
+          "fontes": 17,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "sem site ativo (oficina fechada em 2023)"
+        },
+        "Raja Watch Co.": {
+          "linha": 1665,
+          "relogios": 18,
+          "fontes": 18,
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "linhas_relogios": "171605-171658",
+      "lacunas": {
+        "Rainer Brand": [
+          "K (via marca.json)",
+          "J corrigido"
+        ],
+        "Rainer Nienaber": [
+          "G"
+        ],
+        "Raja Watch Co.": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24178,25 +24223,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T11:42:17Z",
-  "ultimo_sinal": "2026-12-09T11:51:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Rainer Brand",
-      "Rainer Nienaber",
-      "Raja Watch Co."
-    ],
-    "linha_marcas": 1663,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação em curso"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch"
-  }
+  "adiadas_obs": {}
 }
