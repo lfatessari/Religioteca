@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1665,
-  "ultima_versao": 1213,
+  "proxima_linha_marcas": 1666,
+  "ultima_versao": 1214,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24115,6 +24115,25 @@
       },
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
       "fim": "2026-12-09"
+    },
+    {
+      "versao": 1214,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Raketa"
+      ],
+      "linha_marcas": 1666,
+      "relogios": 93,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "fontes": 129,
+      "passadas": {
+        "1": 91,
+        "2": 16,
+        "3": 22
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24223,34 +24242,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T12:42:45Z",
-  "ultimo_sinal": "2026-12-09T13:00:17Z",
-  "em_andamento": {
-    "marcas": [
-      "Raketa"
-    ],
-    "linha_marcas": 1666,
-    "grande": true,
-    "relogios": "historico/parcial_Raketa_relogios.txt",
-    "fontes": "historico/parcial_Raketa_fontes.txt",
-    "notas": "historico/notas_Raketa.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11",
-      "11b"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }

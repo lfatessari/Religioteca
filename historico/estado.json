@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1662,
-  "ultima_versao": 1212,
+  "proxima_linha_marcas": 1666,
+  "ultima_versao": 1214,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24070,6 +24070,70 @@
       },
       "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
       "fim": "2026-12-09"
+    },
+    {
+      "data": "2026-12-09",
+      "versao": 1213,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rainer Brand": {
+          "linha": 1663,
+          "relogios": 21,
+          "fontes": 30,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "rainerbrand.de PROVENANCE_REQUIRED"
+        },
+        "Rainer Nienaber": {
+          "linha": 1664,
+          "relogios": 15,
+          "fontes": 17,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "sem site ativo (oficina fechada em 2023)"
+        },
+        "Raja Watch Co.": {
+          "linha": 1665,
+          "relogios": 18,
+          "fontes": 18,
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "linhas_relogios": "171605-171658",
+      "lacunas": {
+        "Rainer Brand": [
+          "K (via marca.json)",
+          "J corrigido"
+        ],
+        "Rainer Nienaber": [
+          "G"
+        ],
+        "Raja Watch Co.": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas.",
+      "fim": "2026-12-09"
+    },
+    {
+      "versao": 1214,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Raketa"
+      ],
+      "linha_marcas": 1666,
+      "relogios": 93,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial",
+      "fontes": 129,
+      "passadas": {
+        "1": 91,
+        "2": 16,
+        "3": 22
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
