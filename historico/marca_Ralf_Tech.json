@@ -1,0 +1,282 @@
+{
+ "marca": "Ralf Tech",
+ "usa_codigos": true,
+ "logo": "https://www.ralftech.com/wp-content/themes/bubble/Components/subcomponents_essentials/NavigationMain/assets/logo.svg",
+ "site_bloqueado": "Parcial – ralftech.com pede permissão à WebFetch (PROVENANCE_REQUIRED); aberto pelo Firecrawl",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 09/12/2026 (passada única): 140 linhas. Site oficial ralftech.com: a WebFetch pediu permissão, aberto pelo Firecrawl (loja WooCommerce com 74 relógios atuais e N.O.S.). Marca pintada de vermelho: o EveryWatch mostra 628 anúncios (559 vendidos) e há muitas edições militares e especiais sem nome nem foto públicos (Commando Hubert, GIGN, COS, Brigade Criminelle, 1er GPD, Transat Jacques Vabre). O catálogo japonês Gressive (2018) dá ACY 1101 para o Académie Ranger e ACY 1102 para o Driver, mas o site oficial usa esses códigos para o Diplomate e o Royale; ficou o do site oficial. Datas de fundação divergentes: site oficial e WorldTempus dizem 1996 (WorldTempus também mostra 'Founded in 2008', ano dos relógios); Comme un Camion diz 1998.",
+ "fontes": [
+  {
+   "url": "https://www.ralftech.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/categorie-produit/collections/montres/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/wp-json/wc/store/v1/products?per_page=100",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://www.ralftech.com/wp-json/wc/store/v1/products?per_page=100&page=2",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.ralftech.com/editions-limitees/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/retour-sur-les-origines-de-la-wrx/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/notre-maison/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/notre-maison/notre-showroom/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/montre-ralf-tech/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/montre-ralf-tech/?p=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/nos-collaborations/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/actualites/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/ralf-tech-x-pierre-chomet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/wrx-automatic-carbon-tech-shark/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ralftech.com/wrx-automatic-carbon-tech-blue/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralftech.com/wrv-1977-automatic-eclipse/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralftech.com/nos-collaborations/petrodive/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralftech.com/nos-collaborations/amphibian/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ralftech.com/black-is-back/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/brand/ralf-tech/catalog",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://en.worldtempus.com/watch-brand/ralf-tech-451",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/watches/brand/ralf-tech-38451",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/brands/ralf-tech/watches",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://everywatch.com/ralf-tech",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/wrx-day-explorer/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/watches/wrx-day-explorer-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oceanictime.blogspot.com/search/label/Ralf%20Tech",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-wrv-chronographe-automatique-barracuda-28505.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-wrv-chronographe-automatique-tachymetre-28495.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-ralf-tech-x-lexus-together-in-electric-dreams-32779.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/ralf-tech-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/tag/ralf-tech/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-wrx-automatic-carbon-tech-3-32399.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://madmaxco.com/categoria-prodotto/orologi/ralf-tech/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.chrono24.com/ralftech/index.htm",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://everywatch.com/ralf-tech?pageNumber=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/editorial/general/overview-of-watches-dedicated-to-the-gign-part-ii/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/ralf-tech-wrv-v-automatic-1977-parisienne-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchobserver.ouest-france.fr/actualites-montres/ralf-tech-wrv-automatique-1977-royale-le-doigt-sur-la-couture-1638/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2015/12/ralf-tech-wrv-automatic-1977-parisienne.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2020-10-12/56565-ralf-tech-nouvelle-generation-de-wrx-electric",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-wrx-millenium-lefty-x-peter-gunny-30832.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://drouot.com/en/l/25119901-ralf-tech-electric-series-mens",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://motorsactu.com/a-loccasion-du-lancement-du-lexus-rz-lexus-france-sassocie-a-ralf-tech-pour-creer-une-montre-exclusive/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/ralf-tech-an-all-black-livery-for-the-ralf-tech-wrx-31384.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.frostfratelli.com/ralf-tech",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchdavid.de/marke/ralf-tech/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://martinpulli.com/ralf-tech-wrv/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.commeuncamion.com/2021/09/12/ralf-tech-wrb-la-montre-polyvalente-par-excellence/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.frostfratelli.com/shop/category/watches-by-brand-ralf-tech-nos-224",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36201255",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://oceanictime.blogspot.com/2011/11/ralf-tech-wrx-hybrid-commando-hubert.html?m=1",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://vvanat.fr/blog/montre-ralf-tech-nageur-de-combat/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ralftech.com/mentions-legales/",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}

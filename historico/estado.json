@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1666,
-  "ultima_versao": 1214,
+  "proxima_linha_marcas": 1667,
+  "ultima_versao": 1215,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24134,6 +24134,32 @@
         "2": 16,
         "3": 22
       }
+    },
+    {
+      "versao": 1215,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ralf Tech"
+      ],
+      "linha_marcas": 1667,
+      "relogios": 140,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (WebFetch PROVENANCE_REQUIRED; Firecrawl abriu)",
+      "fontes": 54,
+      "passadas": {
+        "1": 40,
+        "2": 14
+      },
+      "linhas_relogios": "171752-171891",
+      "lacunas": {
+        "Ralf Tech": [
+          "C",
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Ralph Lauren (linha 1668) é grande e fica sozinha na próxima execução. Pendências dos posts já estavam aplicadas. Firecrawl com créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
