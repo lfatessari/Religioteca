@@ -1,0 +1,66 @@
+{
+ "marca": "Rampart Studio",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – rampart.studio: páginas de produto e products.json recusados para leitura automática (PROVENANCE_REQUIRED); home e coleções abriram; revisitar com navegador para as fotos",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "rampart.studio",
+  "motivo": "Buscas 'rampart.studio', 'Rampart Studio Hamilton 921 Blackout', 'Rampart Studio Doug Bloodworth cereal', 'Rampart Studio Fauxgraph/Blasphemy/Trespass ETA 2892', 'rampart.studio products blasphemy' e 'site:rampart.studio products trespass' (9/12/2026) não trouxeram nenhuma loja, matéria, anúncio ou banco de dados de fora com os modelos da marca; só homônimos (Rampart Studios, RampART). A única página de fora ligada à marca é a do Tempest da Bernhardt (colaboração, produto da Bernhardt)."
+ },
+ "observacoes": "Relógios gravados em 09/12/2026 só com o site oficial (exceção do usuário de 23/11/2026): nenhuma fonte de fora traz os modelos (buscas de imprensa, lojas e anúncios só deram homônimos). 24 relógios da loja oficial (rampart.studio/collections/all, com as páginas das coleções Trespass, Blackout, Blasphemy e Fauxgraph); 20 deles com o link da página do produto no lugar da foto, porque as páginas de produto não abriram para leitura automática. O Tempest (Bernhardt × Rampart Studio) é produto da Bernhardt e ficou fora.",
+ "fontes": [
+  {
+   "url": "https://rampart.studio/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://rampart.studio/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/pages/about-rampart-studio",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/products/american-anthem",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/products/blackout-copy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/collections/all",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://rampart.studio/collections/921-blackout",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/collections/trespass",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/collections/blasphemy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rampart.studio/collections/fauxgraph",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

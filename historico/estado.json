@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1667,
-  "ultima_versao": 1215,
+  "proxima_linha_marcas": 1669,
+  "ultima_versao": 1217,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24160,6 +24160,57 @@
         ]
       },
       "obs": "Ralph Lauren (linha 1668) é grande e fica sozinha na próxima execução. Pendências dos posts já estavam aplicadas. Firecrawl com créditos."
+    },
+    {
+      "versao": 1216,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ralph Lauren"
+      ],
+      "linha_marcas": 1668,
+      "relogios": 170,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "parcial (ralphlauren.com PROVENANCE_REQUIRED na WebFetch; Firecrawl até acabar o crédito; regionais abriram)",
+      "fontes": 105,
+      "passadas": {
+        "1": 71,
+        "2": 20,
+        "3": 14
+      },
+      "linhas_relogios": "171892-172061",
+      "lacunas": {
+        "Ralph Lauren": [
+          "K (via marca.json)"
+        ]
+      },
+      "obs": "Firecrawl ficou sem créditos no meio (~14:55 UTC; volta 10/12 13:43 UTC). Pendências dos posts já estavam aplicadas (v1213). Próximas: Rampart Studio (1669) e Rapport (1670).",
+      "fim": "2026-12-09"
+    },
+    {
+      "versao": 1217,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rampart Studio": {
+          "linha": 1669,
+          "relogios": 24,
+          "linhas_relogios": "172062-172085",
+          "fontes": 10,
+          "so_site_oficial": true,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "parcial (páginas de produto PROVENANCE_REQUIRED; 20 linhas com link da página)"
+        }
+      },
+      "lacunas": {
+        "Rampart Studio": [
+          "C não achado (só M)"
+        ]
+      },
+      "obs": "Rapport (1670) tratada como grande (relógios de bolso PW, despertadores de viagem, relógios vintage): fica sozinha para a próxima execução; Ratel (1671) começada e não gravada (notas em historico/notas_Ratel.md; resolve a homonímia: Ratel Genève). Notas da Rapport em historico/notas_Rapport.md. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos (volta 10/12 13:43 UTC).",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
