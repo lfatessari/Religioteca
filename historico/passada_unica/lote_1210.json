@@ -1,0 +1,17 @@
+{
+ "data": "2026-12-09",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Radcliffe Watches": {
+   "K": "https://www.thewatchgallery.fr/cdn/shop/files/RADCLIFFe-logo_156deae2-a568-482d-9933-09618189ff20.png?v=1728494173&width=1406",
+   "M": "K: logo 'RADCLIFFe-logo' da página da marca no revendedor The Watch Gallery (thewatchgallery.fr/en/pages/radcliffe), porque o site oficial radcliffewatches.com não abriu (PROVENANCE_REQUIRED). H não achado: buscas 'radcliffewatches instagram' e 'RADCLIFFe' só trouxeram o Instagram das lojas e blogs; nenhuma das 26 fontes abertas mostra a conta da marca."
+  },
+  "Radium Instruments": {
+   "C": "Oslo",
+   "M": "C: Oslo — a Eker Design (ekerdesign.com/work/radium-instruments) diz que os relógios são montados por Simen Solvold na Ur-tjenesten, em Tveita, Oslo, e dois anúncios do finn.no (453513071 e 429517775) falam do relógio 'helnorsk' montado em Tveita e retirado 'hos produsenten på Tveita 26'. K não achado: o site oficial radiuminstruments.no não abriu (PROVENANCE_REQUIRED) e nenhuma fonte aberta mostra o logo; Firecrawl sem créditos."
+  },
+  "Radia": {
+   "M": "Nada novo achado. C, G e K continuam vazios: radiawatches.com deu PROVENANCE_REQUIRED (home e página do RBMK) e não aparece em busca; o domínio só aparece na The Time Bum (duas resenhas do mesmo site), por isso G não foi gravado; nenhuma fonte diz a cidade. Relógios adiados (ver ADIADAS no proxima_marca.py): só 5 fontes existem (The Time Bum ×2, Dialicious, WatchPatrol ×2), com RBMK e Dosi (coleção Chernobyl, quartzo Miyota) e Trinity amarelo e preto (automático Miyota 9039, edição limitada)."
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1656,
-  "ultima_versao": 1209,
+  "proxima_linha_marcas": 1659,
+  "ultima_versao": 1210,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23970,6 +23970,57 @@
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Os 3 sites oficiais deram PROVENANCE_REQUIRED.",
       "fim": "2026-12-09T08:40:00Z"
+    },
+    {
+      "versao": 1210,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Radcliffe Watches": {
+          "linha": 1657,
+          "relogios": 18,
+          "linhas_relogios": "171463-171480",
+          "fontes": 26,
+          "passadas": {
+            "1": [
+              26,
+              18
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "radcliffewatches.com PROVENANCE_REQUIRED"
+        },
+        "Radium Instruments": {
+          "linha": 1659,
+          "relogios": 14,
+          "linhas_relogios": "171481-171494",
+          "fontes": 24,
+          "passadas": {
+            "1": [
+              24,
+              14
+            ]
+          },
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "radiuminstruments.no PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Radia"
+      ],
+      "lacunas": {
+        "Radcliffe Watches": [
+          "K"
+        ],
+        "Radium Instruments": [
+          "C"
+        ],
+        "Radia": []
+      },
+      "obs": "Firecrawl sem créditos; páginas pelo ajudante web-fetch; os 3 sites oficiais deram PROVENANCE_REQUIRED. Pendências dos posts já aplicadas antes.",
+      "fim": "2026-12-09"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24078,33 +24129,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T08:43:02Z",
-  "ultimo_sinal": "2026-12-09T08:55:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Radcliffe Watches",
-      "Radia",
-      "Radium Instruments"
-    ],
-    "linha_marcas": 1657,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_bateria_v1210_fontes.txt",
-    "notas": "historico/notas_bateria_v1210.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravação v1210 em andamento; dados/marca.json em historico/"
-  }
+  "adiadas_obs": {}
 }
