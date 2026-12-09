@@ -1,0 +1,457 @@
+{
+ "marca": "QlockTwo",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – qlocktwo.com (abertura direta recusada, PROVENANCE_REQUIRED; só páginas regionais vindas da busca); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 09/12/2026 (v1207): 83 linhas, sendo 19 relógios de pulso (W de 2012, W35, W39 de 2018 e a nova W de 38 mm com fase da lua) e 64 relógios de parede/mesa, que são o produto principal da marca (CLASSIC/EARTH 45, LARGE/EARTH 90, TOUCH/EARTH 13.5, EARTH 180 e MOON 90). Os nomes mudaram: CLASSIC virou EARTH 45, LARGE virou EARTH 90 e TOUCH virou EARTH 13.5; as linhas antigas e novas foram mantidas separadas quando o código era diferente. Marca pintada de vermelho: cada relógio de parede/mesa existe em mais de 20 idiomas, com corpo branco ou preto e frentes trocáveis, e várias combinações não foram listadas (ex.: Mappin & Webb tinha 41 itens e só 34 puderam ser lidos). Site oficial qlocktwo.com: abertura direta recusada (PROVENANCE_REQUIRED); lidas só páginas regionais que vieram da busca (en-ca/w, en-nl, en-cr, en-ee/earth/45, moon), com pouco conteúdo. Dados vistos nas fontes, sem mudar a planilha: empresa B & F Manufacture GmbH & Co. KG (hoje QLOCKTWO Manufacture GmbH), em Schwäbisch Gmünd; fundadores Marco Biegert e Andreas Funk; ideia de 2007 e fundação em 2009 (Jura Watches, Red Dot, iF Design).",
+ "fontes": [
+  {
+   "url": "https://www.qlocktwo.com/en-ca/w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://qlocktwo.com/en-nl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-cz/w",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/qlocktwo-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/qlocktwo-watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.goldsmiths.co.uk/c/Brands/QLOCKTWO",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/c/Brands/QLOCKTWO",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/qlocktwo-w39-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2012/03/qlocktwo-launches-a-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.red-dot.org/project/qlocktwo-w-series-87303",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.red-dot.org/project/qlocktwo-w39-23366-23365",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ifdesign.com/en/winner-ranking/project/qlocktwo-w-series/259247",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/blogs/editorial/introducing-qlocktwo-watches-and-clocks",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/qlocktwo-watch-w35-rose-black-leather-qw35en6rglsbl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/qlocktwo-watch-w35-gold-black-leather-qw35en6yglsbl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/qlocktwo-watch-w35-fine-black-steel-milanaise-bracelet-qw35en6blbmbl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/qlocktwo-watch-w39-rose-white-leather-qw39en7rglgwh",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/qlocktwo-watch-w39-fine-steel-leather-w39-fine-steel-leather.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/qlocktwo-classic-lime-juice-wall-clock-45cm-fcenlj",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/blogs/watch-news/the-story-behind-qlocktwo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-W35-Copper-Watch-35mm-QW35EN4RGLSVB/p/18930087",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-W35-Pure-Black-Watch-35mm-QW35EN6BRLSBL/p/18930089",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-W35-Fine-Steel-Watch-35mm-QW35EN3BRBMBR/p/18930083",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-W35-Fine-Steel-Watch-35mm-QW35EN3BRBLSVB/p/18930084",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.goldsmiths.co.uk/QLOCKTWO-39mm-Black-Steel-Wristwatch/p/18930097",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/products/qlocktwo-w35-watch-qw35en7brl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/products/qlocktwo-white-dial-watch-qw35en7brlgren",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/qlocktwo-w-black-steel-watch-in-french-english-or-german-126899.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.theindependentcollective.com/en-mo/products/qlocktwo-w-fine-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ounass.ae/shop-w39-fine-steel-milanaise-strap-english-watch-for-men-212958761_247.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bahrain.ounass.com/shop-qlocktwo-w39-arabic-watch-for-men-213672963_13.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thegivingtreegallery.com/qlocktwo-w39-fine-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://insight-luxury.com/?p=16852",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.webchronos.net/features/147724/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-nl/time_for_something_new-newsletter",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://qlocktwo.com/de-de/ye",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://qlocktwo.com/en-gr/moon/craftsmanship",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://qlocktwo.com/en-ie/moon/90/midnight-platinum",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-Unisex-Watch-W1-+-ENBRL2/p/18930010",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/qlocktwo-w-fine-steel-english-38mm-silver-dial-stainless-steel-bracelet-qw38en3brbmbrn-p-213611/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://whamond.com/en-us/products/qlocktwo-watch-w39-fine-steel-milanaise-bracelet-qw39en3brbmbr.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.wempe.com/en-us/watches/qlocktwo/?p=2",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-cr",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bergodesigns.ca/products/qlocktwo-wall-clock-creators-edition",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/qlocktwo-clocks/subcat-qlocktwo-earth.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-ee/earth/45",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://inversesquarelighting.co.uk/pages/qlocktwo-clocks",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.lumens.com/qlocktwo/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-CLASSIC-Creator-quote.s-Edition-Rust-Wall-Clock-45cm-FCENRT/p/18930071",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.mohd.it/en/qlocktwo-clock-classic-creator-s-edition-raw-iron.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mappinandwebb.com/c/Brands/QLOCKTWO/All",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.watchnation.com/collections/test.oembed?page=4",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.hsjohnson.com/apps/store-md/products/qlocktwo-qw38en6blbmbln-w-black-steel-quartz-watch.md",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thegivingtreegallery.com/qlocktwo-w35-black-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-TOUCH-Lime-Juice-Acrylic-Table-Clock-13.5cm-FTENLJ/p/18930077",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches-of-switzerland.co.uk/QLOCKTWO-TOUCH-Full-Metal-Table-Clock-13.5cm-FTENSS/p/18930080",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-dk/inspirations/luxury-watches-women/_payload.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.betteridge.com/c/Brands/QLOCKTWO",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/qlocktwo/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theindependentcollective.com/collections/sale/products/qlocktwo-watch-time-in-words-for-your-wrist",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wempe.com/en-us/watches/qlocktwo/?p=1",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://qlocktwo.com/en-ag/earth",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.qlocktwo.com/en-gd/inspirations/unique-wall-clocks",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://qlocktwo.com/en-bg/designer-wall-clocks",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-13-5-golden-legend-t4gdegd",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/qlocktwo-180-hazelnut-wall-clock-180cm-q180enhapc",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.homestorys.com/en/products/wanduhr-earth-180-glintscape",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://shop-fr.homestorys.com/en/products/wall-clock-earth-180-silver-gold",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://modernfurnishings.com/products/qlocktwo-180",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/qlocktwo-clocks",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/qlocktwo?page=2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches-of-switzerland.co.uk/QLOCKTWO-Classic-Stainless-Steel-Clock-+-Copper-FCENBRCO/p/18930069",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ocarat.com/en/qlocktwo-classic-creators-edition-gold-qt4eneg-english-biegert-funk-77438.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.berrysjewellers.co.uk/collections/qlocktwo-classic.oembed",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-13-5-deep-black-t4bldessbl",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/silver-gold-touch-t4sdesg",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-13-5-creator-s-edition-vintage-copper-t4sdevico",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wempe.com/en-us/watches/qlocktwo/qlocktwo-earth-13-5-steel-series-t4senss?c=6166",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wempe.com/en-us/watches/qlocktwo/products/qlocktwo-earth-45-creator-s-edition-glintscape-qu4blengs",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-13-5-creator-s-edition-rust-t4bldert",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-13-5-pure-black-tpusenbi",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wempe.com/en-int/watches/qlocktwo/qlocktwo-earth-45-creator-s-edition-vintage-copper-qt4devico",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.archiexpo.com/prod/qlocktwo/product-138201-2263308.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://archiexpo.com/prod/qlocktwo/product-138201-2478369.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchnation.com/product/qlocktwo-touch-metal-table-clock-vintage-copper-ftenvico",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://bergodesigns.ca/pages/qlocktwo",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mappinandwebb.com/QLOCKTWO-Classic-Stainless-Steel-Clock-+-Copper-FCENBRCO/p/18930069",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2012/02/the-clever-qlocktwo-clock.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.manualslib.fr/manual/698811/Qlocktwo-Classic.html?page=29",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
