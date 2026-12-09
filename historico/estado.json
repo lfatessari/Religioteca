@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1645,
-  "ultima_versao": 1201,
+  "proxima_linha_marcas": 1646,
+  "ultima_versao": 1202,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23678,6 +23678,39 @@
       },
       "obs": "Pryngeps revelou-se grande durante a pesquisa; PS Horology já estava pesquisada e entrou junto. Pulsar (1646) é grande: fica sozinha na próxima. Pendências dos posts já aplicadas antes (v1146/v1148/v1166). Firecrawl sem créditos.",
       "fim": "2026-12-09T00:10:47Z"
+    },
+    {
+      "versao": 1202,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Pulsar": {
+          "linha": 1646,
+          "relogios": 212,
+          "linhas_relogios": "170541-170752",
+          "fontes": 189,
+          "passadas": {
+            "1": [
+              146,
+              141
+            ],
+            "2": [
+              20,
+              51
+            ],
+            "3": [
+              23,
+              17
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": true,
+          "lacunas": "K (logo Teddy Baldassarre)"
+        }
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos. 60 linhas com link de página/anúncio em vez de foto. Próxima: Purnell, Putnik.",
+      "fim": "2026-12-09T01:20:47Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
