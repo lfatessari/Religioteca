@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": "1648",
-  "ultima_versao": "1204",
+  "proxima_linha_marcas": "1649",
+  "ultima_versao": "1205",
   "historico": [
     {
       "data": "2026-10-16",
@@ -23783,6 +23783,35 @@
       },
       "obs": "Qannati Objet d'Art tratada como grande (configurador, peças únicas sob encomenda e Quantum III com ~32 versões): fica sozinha na próxima execução; Qian Guobiao depois. Notas iniciais das duas em historico/notas_Putnik.md. Firecrawl não usado; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas.",
       "fim": "2026-12-09T03:05:00Z"
+    },
+    {
+      "versao": 1205,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Qannati Objet d'Art": {
+          "linha": 1649,
+          "relogios": 66,
+          "linhas_relogios": "170837-170902",
+          "fontes": 58,
+          "passadas": {
+            "1": [
+              47,
+              66
+            ],
+            "2": [
+              11,
+              0
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (home direta, páginas 2–6 da loja Quantum III, configuradores)",
+          "lacunas": "K preenchido (logo do site oficial)"
+        }
+      },
+      "obs": "Qannati feita sozinha (grande). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Qian Guobiao, Qin Gan.",
+      "fim": "2026-12-09T04:09:06Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23891,33 +23920,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T03:42:14Z",
-  "ultimo_sinal": "2026-12-09T04:01:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Qannati Objet d'Art"
-    ],
-    "linha_marcas": 1649,
-    "grande": true,
-    "relogios": "historico/parcial_Qannati_relogios.txt",
-    "fontes": "historico/parcial_Qannati_fontes.txt",
-    "notas": "historico/notas_Qannati.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }

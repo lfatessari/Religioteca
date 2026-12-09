@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1646,
-  "ultima_versao": 1202,
+  "proxima_linha_marcas": "1649",
+  "ultima_versao": "1205",
   "historico": [
     {
       "data": "2026-10-16",
@@ -23711,6 +23711,107 @@
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos. 60 linhas com link de página/anúncio em vez de foto. Próxima: Purnell, Putnik.",
       "fim": "2026-12-09T01:20:47Z"
+    },
+    {
+      "versao": 1203,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Purnell": {
+          "linha": 1647,
+          "relogios": 72,
+          "linhas_relogios": "170753-170824",
+          "fontes": 114,
+          "passadas": {
+            "1": [
+              89,
+              62
+            ],
+            "2": [
+              13,
+              7
+            ],
+            "3": [
+              12,
+              3
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (purnellwatches.com home PROVENANCE_REQUIRED)"
+        }
+      },
+      "lacunas": {
+        "Purnell": [
+          "K"
+        ]
+      },
+      "obs": "Purnell tratada como grande (Cecil Purnell + Purnell, peças únicas) e feita sozinha; Putnik e Qannati Objet d'Art ficam para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1204,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Putnik": {
+          "linha": 1648,
+          "relogios": 12,
+          "linhas_relogios": "170825-170836",
+          "fontes": 36,
+          "passadas": {
+            "1": [
+              36,
+              12
+            ]
+          },
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "lacunas": {
+        "Putnik": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I",
+          "J",
+          "K"
+        ]
+      },
+      "obs": "Qannati Objet d'Art tratada como grande (configurador, peças únicas sob encomenda e Quantum III com ~32 versões): fica sozinha na próxima execução; Qian Guobiao depois. Notas iniciais das duas em historico/notas_Putnik.md. Firecrawl não usado; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas.",
+      "fim": "2026-12-09T03:05:00Z"
+    },
+    {
+      "versao": 1205,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Qannati Objet d'Art": {
+          "linha": 1649,
+          "relogios": 66,
+          "linhas_relogios": "170837-170902",
+          "fontes": 58,
+          "passadas": {
+            "1": [
+              47,
+              66
+            ],
+            "2": [
+              11,
+              0
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (home direta, páginas 2–6 da loja Quantum III, configuradores)",
+          "lacunas": "K preenchido (logo do site oficial)"
+        }
+      },
+      "obs": "Qannati feita sozinha (grande). Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Próximas: Qian Guobiao, Qin Gan.",
+      "fim": "2026-12-09T04:09:06Z"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
