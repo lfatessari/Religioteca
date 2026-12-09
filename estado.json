@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1670,
-  "ultima_versao": 1218,
+  "proxima_linha_marcas": 1671,
+  "ultima_versao": 1219,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24254,6 +24254,21 @@
       "lote": "historico/passada_unica/lote_1218.json",
       "obs": "Rapport sozinha (grande). Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1146, v1148, v1166). Firecrawl sem créditos (volta 10/12 13:43 UTC). Próximas: Ratel (1671, notas em historico/notas_Ratel.md) e Ratio (1672).",
       "fim": "2026-12-09"
+    },
+    {
+      "versao": 1219,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ratel"
+      ],
+      "linha_marcas": 1671,
+      "relogios": 51,
+      "vermelho": false,
+      "site_bloqueado": false,
+      "fontes": 41,
+      "lacunas": "Ratel: C, G, K; H corrigido",
+      "obs": "Ratio (próxima) é grande: fica sozinha na próxima execução; Raúl Pagès depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24362,28 +24377,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T17:42:22Z",
-  "ultimo_sinal": "2026-12-09T17:53:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Ratel"
-    ],
-    "linha_marcas": 1671,
-    "grande": false,
-    "relogios": "historico/parcial_Ratel_relogios.txt",
-    "fontes": "historico/parcial_Ratel_fontes.txt",
-    "notas": "historico/notas_Ratel.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Ratio (2ª) é grande: fica sozinha na próxima execução; Raúl Pagès depois."
-  }
+  "adiadas_obs": {}
 }
