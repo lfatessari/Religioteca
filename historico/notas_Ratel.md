@@ -1,0 +1,17 @@
+# Ratel (linha 1671) — notas da v1217 (09/12/2026), pesquisa começada e NÃO gravada
+Motivo: Rapport (1670) foi tratada como grande (relógios de bolso PW.., despertadores de viagem A..., relógios de parede vintage) e fica sozinha; pela regra, parou-se antes dela. Ratel fica depois.
+## Identidade (resolve a homonímia anotada em M)
+- Ratel = Ratel Genève, de Cyril Ratel (nascido em Genebra). Site ratelgeneve.com; rodapé: "RATEL- CRG WATCHES SARL - 33 Chemin Attenville-1218 Geneva Switzerland"; Instagram oficial @ratelgeneve (link do rodapé). Logo: https://ratelgeneve.com/wp-content/uploads/2021/09/Logo.png
+- Timebulletin e IBTimes citam o site www.ratelwatches.com (liga o @ratelwatches/ratelwatches.com à Ratel Genève); zoominfo tem e-mail @ratelwatches.com.
+- Marca de luxo (não "tool watches"): D atual está errada (corrigir pelo site oficial). Lançamento "Q1 of 2018" (post Dark horse); CRG Watches 2004 (Timebulletin, a confirmar).
+## Loja (ratelgeneve.com/shop: 48 produtos — VI Degrees 42 [Elements 9, Open Heart 6, Skeleton 6, Skull 6, XL Calendar 6, Chrono 9], Limited Editions 1, Lady Urban 5)
+Vistos (imagens em https://ratelgeneve.com/wp-content/uploads/):
+WHITE CHRONO $3990 2021/11/WHITE-CHRONO-min-731x1024.jpg | RED CHRONO 2021/11/RED-CHRONO-731x1024.jpg | WHITE CHRONO CB 2021/11/white-cb-732x1024.gif | SILVER CHRONO SC 2021/11/silver-sc-732x1024.jpg | SILVER CHRONO 2021/11/SILVER-CHRONO-1-731x1024.jpg | SILVER BLACK CHRONO 2021/11/SILVER-BLACK-CHRONO-face-731x1024.jpg | BLUE CHRONO BC 2021/11/bluenavy-cs-732x1024.jpg | BLUE CHRONO 2021/11/BLUE-CHRONO-731x1024.jpg | BLACK CHRONO 2021/11/BLACK-CHRONO-face-731x1024.jpg
+WHITE SKELETON $2990 2021/11/WHITE-SKELETON-face-min-731x1024.jpg | BLACK GREEN SKELETON 2021/12/BLACK-GREEN-SKELETON-FACE-1-2-729x1024.jpg | BLACK SKELETON 2021/11/BLACK-SKELETON-face-min-731x1024.jpg
+ROSE BLACK SKULL $1990 2021/12/Rose-black-skull-731x1024.png | WHITE OPEN-HEART DIAMOND $6500 (Limited Editions) 2021/12/WHITE-OH-DIAM-FACE-731x1024.jpg
+BLACK STAR $1190 2021/12/BLACK-STARS-face-731x1024.jpg | BLACK STARS DIAMONDS $4490 2021/12/BLACK-STARS-DIAMONDS-face-731x1024.jpg | GOLD ROCK $1190 2021/12/GOLD-ROCK-face-731x1024.jpg | WHITE DREAM $1090 2021/12/WHITE-DREAM-face-731x1024.jpg | WHITE DREAM DIAMONDS $4490 2021/12/WHITE-DREAM-DIAMONDS-face-731x1024.jpg (estes 6 no menu "Accessories"; provavelmente Lady Urban)
+BLACK MOON XL CALENDAR: https://ratelgeneve.com/product/black-moon-xl-calendar/ (só na busca)
+Aston Martin UAE (fev/2022): peça única inspirada no DB11, 42 mm PVD preto, borracha verde, falcão dos EAU no mostrador, 50 m, cronógrafo suíço, AED 50.000; imagem 2022/02/a5195d29-a2a4-4e6b-95c5-9301bd1a9b53.jpg
+Faltam: Elements (9), Open Heart (6), XL Calendar (6), Skull (5), Lady Urban; páginas de categoria element-series/open-heart-series/xl-calendar-series recusadas (PROVENANCE_REQUIRED) — a busca site:ratelgeneve.com trouxe as URLs xl-calendar-series e open-heart-series e newsite.ratelgeneve.com/product-category/vi-degrees/page/3/?per_page=9 e page/4 (abrir essas na próxima vez).
+## Fontes abertas
+ratelgeneve.com/shop, /vi-degrees/, /product-category/limited-editions/, /about-us/, post Aston Martin, post Dark horse, post 'Emerging as an embodiment…'; timebulletin.com (Cyril Ratel); ibtimes.co.in (Cyril Ratel). Outras achadas: dxbweekly.com/2024/05/elevating-swiss-luxury-ratels-vi.html, westhollywoodweekly.com/2018/04/ratel-geneve-crown-jewel-of-new.html, foxinterviewer.com.
