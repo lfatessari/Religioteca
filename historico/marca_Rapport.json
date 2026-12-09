@@ -1,0 +1,467 @@
+{
+ "marca": "Rapport",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – rapportlondon.com PROVENANCE_REQUIRED (home e products.json, v1217); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios (v1218): 34 relógios de bolso da série PW (Full Hunter, Half Hunter, Double Hunter, Open Face, Oxford, GMT Sun & Moon, fase da lua), 2 sem código publicado e 1 relógio de carruagem antigo (c. 1920). Site oficial rapportlondon.com não abriu; fontes: distribuidor japonês Syohbido, Jura Watches, Ocarat, Greenwich/Pocketwatch.co.uk, Farrar & Tanner, James Porter, Farfetch, Massdrop. Marca vermelha: a numeração PW tem muitos buracos (códigos antigos não achados) e há relógios de mesa/parede e despertadores de viagem antigos (ex.: Bijou A271, Rosette A291) sem lista. Só anotado: no Yahoo! Leilões aparecem relógios de pulso femininos e braceletes 'Rapport' sem código, possivelmente de marca homônima; não entraram. J corrigido: 'Watch winders, caixas, relógios de mesa e parede' → inclui os relógios de bolso PW.",
+ "correcoes": {
+  "J": "Watch winders, caixas e estojos; relógios de bolso da série PW (Full Hunter, Half Hunter, Double Hunter, Open Face, GMT Sun & Moon); relógios de mesa e parede"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://www.syohbido.co.jp/en/products/pw42",
+   "https://ocarat.com/en/rapport-london/",
+   "https://www.jurawatches.co.uk/products/rapport-pocket-watch-mechanical-full-hunter-pw14"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://ocarat.com/en/rapport-london/",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://ocarat.com/en/pw85-pocket-watch-rapport-london-73192.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ocarat.com/en/hunter-double-pw91-pocket-watch-rapport-london-74430.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/rapport-pocket-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/rapport-pocket-watch-open-face-52mm-pw95",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/rapport-pocket-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.james-porter.co.uk/watches/pocket-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://editorialist.com/shop/rapport-london/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-ch/mens/designer/rapport-london/luxury-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.farfetch.com/jo/shopping/men/rapport-48-item-20978583.aspx",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.farfetch.com/bh/shopping/men/rapport-48-item-20980043.aspx",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/rapport-pocket-watch-mechanical-full-hunter-pw14",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/pocket-watches/products/rapport-pocket-watch-full-hunter-48mm-pw54",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/rapport-pocket-watch-full-hunter-gold-plated-pw70",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/rapport-pocket-watch-mechanical-double-hunter-pw61",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/rapport-pocket-watch-slim-open-face-gold-pw32",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/rapport-pocket-watch-mechanical-half-hunter-50mm-pw48",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/rapport-pocket-watch-open-face-52mm-pw94",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://greenwichpocketwatch.co.uk/rapport",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/273539630180",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/www.pocketwatch.co.uk/PW94",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/www.pocketwatch.co.uk/PW56",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.georgianantiques.net/?p=145812",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/www.pocketwatch.co.uk/PW80",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.co.uk/product-reviews/store/farrar-tanner1/PW60",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reviews.co.uk/product-reviews/store/farrar-tanner1/PW61",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.co.uk/product-reviews/store/farrar-tanner1/PW91",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.james-porter.co.uk/rapport-open-face-mechanical-pocket-watch-pw22.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.massdrop.com/buy/rapport-london-mechanical-pocket-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/product/rapport-silver-tone-open-face-mechanical-pocket-watch-4773",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/rapport-open-face-quartz-gold-plated-pocket-watch-p15480",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/product/rapport-silver-tone-double-half-hunter-mechanical-pocket-watch-4775",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/product/rapport-gold-tone-full-hunter-quartz-pocket-watch-4798",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/open-face-quartz-pocket-watch-with-date-window-p4790",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.massdrop.com/buy/rapport-london-oxford-open-heart-pocket-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.massdrop.com/buy/rapport-london-mechanical-pocket-watch/talk",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://airmail.news/shop/products/rapport-quartz-full-hunter-pocket-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://airmail.news/shop/products/rapport-quartz-full-hunter-pocket-watch-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://airmail.news/shop/ify/quartz-full-hunter-pocket-watch-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/full-hunter-pocket-watch-mechanical-17-jewel-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/half-hunter-skeleton-pocket-watch-mechanical-17-jewel-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/mechanical-half-hunter-pocket-watch-gold-plated",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/open-face-pocket-watch-mechanical-17-jewel-gold-plated",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/quartz-half-hunter-pocket-watch-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/gold-plated-mechanical-engraved-half-hunter-pocket-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/silver-plated-mechanical-double-hunter-pocket-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://farrar-tanner.co.uk/double-hunter-skeleton-pocket-watch-mechanical-17-jewel-silver-tone",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jewellerymonthly.co.uk/rapport-launches-new-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jewellerymonthly.co.uk/?p=11143",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cityam.com/?p=2478057",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://logos-world.net/rapport-london-unveils-new-logo-and-brand-identity/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.transformmagazine.net/articles/2024/luxury-watchmaker-rapport-london-undergoes-quintessentially-british-rebrand/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://worldbranddesign.com/rapport-london-brand-design-by-signifly",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/gold-plated-open-face-17-jewel-mechanical-pocket-watch-p4772",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/gold-plated-mechancial-17-jewel-mechanical-open-face-polished-pocket-watch-p4791",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/mechanical-open-face-gold-plated-pocket-watch-p4807",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://editorialist.com/p/rapport-london-mechanical-full-hunter-pocket-watch-silver-44670399/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://loveantiques.com/items/listings/english-brass-carriage-clock-by-rapport-of-london-LA519060",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://2026.antiques.co.uk/antique/english-brass-carriage-clock-by-rapport-of-london",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/226039402511",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/146029389009",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw42",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw40",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw60",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw91",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw49",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw80-pw81",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw54",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw60-pw61",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw85",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw48",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.james-porter.co.uk/rapport-hunter-double-opening-mechanical-pocket-watch-pw40.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw23",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://anamall.ana.co.jp/shop/g/g0124-PW85/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://item.rakuten.co.jp/yuubido/c/0000000542/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.greenwichpocketwatch.co.uk/rapport-gents-gold-plated-double-half-hunter-skeleton-pocket-watch-p4774",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sourcing.hktdc.com/en/Product-Detail/Pocket-Watch-1X1IX2N7",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw55",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://auctions.yahoo.co.jp/brand/8952/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw20",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw43",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw83",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw44-pw45",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw57",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw90",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw45",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw14",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.syohbido.co.jp/en/products/pw44",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/watch/13321685",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
