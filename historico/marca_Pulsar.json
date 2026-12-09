@@ -1,0 +1,957 @@
+{
+ "marca": "Pulsar",
+ "usa_codigos": true,
+ "logo": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "site_bloqueado": "Site bloqueado – pulsarwatches.com: abertura direta recusada (PROVENANCE_REQUIRED) e nenhuma página do domínio aparece nas buscas; revisitar com navegador",
+ "observacoes": "Relógios gravados na v1202 (212 linhas), em 3 passadas: lojas e fichas (Watch.co.uk/Masters in Time, Long Island Watch, Watchard, Watchia, Timeshop24, Digitec, WatchNation, Walmart, T.H. Baker, The Jewel Hut), 1stDibs, eBay, Fril (Japão), WatchPatrol e leilões (Antiquorum, Heritage, EBTH, Cambi, Bukowskis) para os Time Computer de LED dos anos 1970. Vermelha: a Pulsar (Seiko) teve milhares de referências desde 1972 e o site oficial não abre para leitura automática; muitos modelos dos anos 1980–2000 só aparecem com o código da caixa (ex.: Y563-7039). Várias linhas ficaram com o link da página em vez da foto. Os relançamentos PSR de 2020 em diante são da Hamilton e não entraram. Só anotado: a Wikipedia diz que a Seiko comprou a marca em 1978 e que em janeiro de 2023 a Pulsar foi fundida com a ALBA no Japão (fonte única, não conferida); a I termina com '[⚠️ verificar dados atuais]'.",
+ "fontes": [
+  {
+   "url": "https://www.pulsarwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/pulsar-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/pulsar-watches/opt/page:6/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.argos.co.uk/sd/pulsar-watches/opt/page:16/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/pulsar-watches.oembed",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://thewatchpreserve.com/collections/pulsar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Pulsar/mens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hsjewellers.com.au/collections/pulsar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.crazywatches.pl/pulsar-p2-time-computer-led-1972",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.crazywatches.pl/pulsar-p3-time-computer-led-1973",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.crazywatches.pl/pulsar-p4-executive-time-computer-led-1975",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://crazywatches.pl/pulsar-p4-classic-time-computer-led-1975",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-pm2162x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/brands/pulsar.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeshop24.com/watches/pulsar.html",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://timeshop24.com/watches/pulsar/ladies.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.maty.com/en/montre-pulsar.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/pulsar-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.superwatches.com/?p=20205",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timesticking.com/?p=41803",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/producttype/toplist/brand/wristwatches-163/pulsar-4977",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/pulsar-watch",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-men-s-chrono-10-atm-water-resistant-chronograph-pt3a41x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-pt3a78x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-solar-gents-solar-powered-chronograph-pz5091x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-stainless-steel-gents-solar-chronograph-with-date-pz5109x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-solar-blue-gents-quartz-watch-with-date-px3175x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-two-tone-ladies-quartz-watch-py5073x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-ph8470x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-pt3609x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-two-tone-ladies-quartz-watch-ph7553x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-prw020x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-pm3205x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-pm2203x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-stainless-steel-ladies-watch-ph8497x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-pt3a03x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-pt3437x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-px3089x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/be/pulsar-rose-chronograaf-met-datum-pt3a28x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-px5037-solar-chronograph-watch-px5037",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-px5039-solar-chronograph-watch-px5039",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-px5033-solar-chronograph-watch-px5033",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-pz5005-solar-chronograph-watch-pz5005",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/pulsar-chronograph-pt3a95x1-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/pulsar-sports-chronograph-pt3b03x1-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://pricespy.co.uk/fashion-accessories/watches/pulsar-pt3a71x1--p7006338",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://pricespy.co.uk/fashion-accessories/watches/pulsar-ph7556x1--p7134731",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.belk.com/p/pulsar-mens-solar-chronograph-watch/5400423PX5039.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://au.shadestation.com/Pulsar-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://il.shadestation.com/Pulsar-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://au.shadestation.com/designer-watches/Pulsar/mens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/brands/pulsar.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/pulsar-time-computer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/pulsar-mens-watch",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/men-pulsar-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/pulsar-chronograph-100m/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.coolblue.be/en/product/796907/pulsar-pz6003x1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.electronicexpress.com/catalog/75017/Pulsar-PX5057",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchdirect.com.au/products/pulsar-solar-chronograph-mens-watch-pz6033x",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/pulsar-px5011x1-men-s-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://electronicexpress.com/catalog/74961/Pulsar-PXH428",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/pulsar-accelerator-solar-chronograph-pz6033x1-men-s-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/pulsar-px5019x1-men-s-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/pulsar-accelerator-solar-chronograph-pz6029x1-men-s-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/pulsar-accelerator-solar-pz5031x1-men-s-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.hodinky-365.com/blog/pulsar-accelerator-solar-chronograph-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/pulsar-mens-chrono-watch-pt3731x1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/pulsar-mens-watch-px7011x1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.shadestation.com/designer-watches/Pulsar/PX5019X1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://za.shadestation.com/designer-watches/Pulsar/PXDB68X1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.glassesstation.co.uk/designer-watches/Pulsar/PU2082X1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-pz5095x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/products/pulsar-accelerator-leather-watch.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/623368775",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.pawnamerica.com/Product/Pulsar_Chronograph_Solar_Blue_Dial_45mm_Stainless_Steel_Men_s_Wristwatch_23421034196",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://m.catch.com.au/product/pulsar-mens-44mm-pulsar-solar-stainless-steel-watch-silver-blue-green-2181500/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/50420710",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/201815470619",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.ebth.com/items/9371635-circa-1970s-18k-yellow-gold-pulsar-time-computer-p1-digital-wristwatch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-267-561",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-66-315",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-59-123",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/pulsar-lot-274-403?page=0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.archivedauctions.com/s/1727760/pulsar-18kt-gold-time-computer/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/pulsar/watch-13101488",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jewelry.ha.com/itm/timepieces/wristwatch/pulsar-gold-time-computer-wristwatch-with-original-papers-circa-1973/a/5049-60160.s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jewelry.ha.com/itm/timepieces/four-pulsar-time-computer-led-watches-14k-yellow-gold-filled-and-stainless-steel-circa-1970s-total-4-items-/a/5370-54181.s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cambiaste.com/uk/auction-0999/pulsar-time-computer-calculator-in-18k-yellow-gold-with-original-box-a-323957",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bukowskis.com/en/auctions/667/1010-pulsar-time-computer-calculator-ca-1975",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://collectorsweekly.com/wristwatches/led-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pulsar_(watch)",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-pq2003-digital-watch-pq2003",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-pw6009-watch-pw6009",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-pw6001-analog-digital-watch-pw6001",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/p/1737631467",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/ip/270701879",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-ph7187x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/22012056428",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://macys.com/shop/product/pulsar-watch-womens-stainless-steel-bracelet-pph520?ID=357570",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jumia.com.ng/pulsar-ph7410x1-ladies-two-tone-watch-5997558.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-ladies-two-tone-titanium-ladies-watch-with-date-ph7128x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/ip/Women-s-Chrono-Rose-Gold-Tone-S-Steel-White-Polyurethane-Watch-PP6028/614137051",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1100332009",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/pulsar-ladies-rose-gold-plated-attitude-watch-ph8362x1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.tanga.com/deals/c518d38dcefc/pulsar-women-s-pc3272-analog-display-japanese-quartz-two-tone-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/263277303567",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/ip/119242514",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156940654900",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.spotern.com/en/product/11297",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebth.com/items/14061141-pulsar-p3-led-time-computer-3013-steel-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156733416291",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/276958705455",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/shop/pulsar-time-computer",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.walmart.com/ip/39350799",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/pulsar-mens-gold-watch-px3026x1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/pulsar-mens-watch-px3035x1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/browse/jewelry/all-watches/pulsar/gold/3891_3906_1012759/YnJhbmQ6UHVsc2FyfHxjb2xvcjpHb2xk",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://logowik.com/vector-logo/Pulsar.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/2019/04/pulsar-accelerator/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/p/1080610230",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.stewartdawsons.co.nz/watches/mens/pulsar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/pulsar",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchard.com/posts/cat/pulsar-blog-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://teddybaldassarre.com/pages/brand-reviews/pulsar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/DariusII/posts/anybody-else-own-a-pulsar-36800",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hamiltonwatch.com/en-gb/psr-green-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.everand.com/article/597734370/Pulsar-1st-Generation-Chronograph-V657-X063",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2006610",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/11073984103",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/3042694553",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/pulsar-military-g10-6645-99-2004/id-j_22276452",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/177948907428",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchfactory.com.au/products/pg8285x",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchdirect.com.au/products/pulsar-analogue-womens-watch-ph8460x",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://bestbuy.ca/en-ca/product/13042162",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.airpointsstore.co.nz/Product/SEIKO-PT3911X/Pulsar-Mens-Chronograph-Watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cashconverters.com.au/shop/jewellery-fashion/fashion-accessories/watches/watch/040800449072",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cashconverters.com.au/shop/jewellery-fashion/fashion-accessories/watches/watch/016900188747",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jewellermagazine.com/Article/1968/Pulsar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.co.uk/p/2254326478",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/pulsar-rally-analogue-wristwatch-44-mm-wristwatches-12660182",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/pulsar-rally-analogue-wristwatch-45-mm-wristwatches-12660117",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=33826",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-solar-powered-chronograph-with-date-pz6031x1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/pulsar-steel-chronograph-solar-with-tachymeter-pz6003x1.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/stafford/posts/my-pulsar-pokemon-moment-20348",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchplaza.com/us/brands/pulsar",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3155660/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2058024/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3093879/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3273279/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://fril.jp/brand/3617/new",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://www.ebay.com/b/Pulsar-Stainless-Steel-Band-Seiko-Pulsar-Wristwatches/31387/bn_80620435",
+   "passada": 2,
+   "novos": 33
+  },
+  {
+   "url": "https://www.ebay.com/p/694221083",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com.au/itm/257051110366",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/1301478721",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1470580353",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/225966307585",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/135630830927",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/2313295295",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com.au/itm/135432331465",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-psz051p1.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-psz004p3.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-psz279p1.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-psz148p1.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/historical-psz166p1.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/p/1755055172",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1956930775",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/1901841337",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/144412611",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/173903865362",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/itm/153460393558",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/1501497794",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/175773696329",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/175773652289",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.co.uk/p/1220947446",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/100118629-seiko-pulsar-world-time-chronograph-no-reserve-price-men-1990-1999",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/zh-Hant/l/5663903-set-mit-2-pulsar-uhren",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofwatches.co.uk/pulsar-ladies-rose-gold-plated-attitude-watch-ph8362x1",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chriselli.com/ph8386x1-pulsar-ladies-dress-watch.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thbaker.co.uk/pulsar-ladies-dress-watch-ph8340x1",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/pulsar-ladies-dress-bracelet-watch-pj4004x1",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/pulsar-ladies-rose-gold-tone-bracelet-watch-pm2268x1",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/pulsar-lady-watch-ph8213x1.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thbaker.co.uk/pulsar-ladies-two-tone-bracelet-watch-pm2264x1",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thejewelhut.co.uk/pulsar-ladies-cream-leather-strap-watch-ph8418x1",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/pulsar-ladies-quartz-watch-ph8301",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://whatsgoodtodo.com/watches2u-ladies-pulsar-dress-watch-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hsamuel.co.uk/c/5412000000",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
