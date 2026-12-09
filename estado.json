@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1646,
-  "ultima_versao": 1202,
+  "proxima_linha_marcas": 1647,
+  "ultima_versao": 1203,
   "historico": [
     {
       "data": "2026-10-16",
@@ -23711,6 +23711,42 @@
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes. Firecrawl sem créditos. 60 linhas com link de página/anúncio em vez de foto. Próxima: Purnell, Putnik.",
       "fim": "2026-12-09T01:20:47Z"
+    },
+    {
+      "versao": 1203,
+      "data": "2026-12-09",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Purnell": {
+          "linha": 1647,
+          "relogios": 72,
+          "linhas_relogios": "170753-170824",
+          "fontes": 114,
+          "passadas": {
+            "1": [
+              89,
+              62
+            ],
+            "2": [
+              13,
+              7
+            ],
+            "3": [
+              12,
+              3
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "parcial (purnellwatches.com home PROVENANCE_REQUIRED)"
+        }
+      },
+      "lacunas": {
+        "Purnell": [
+          "K"
+        ]
+      },
+      "obs": "Purnell tratada como grande (Cecil Purnell + Purnell, peças únicas) e feita sozinha; Putnik e Qannati Objet d'Art ficam para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -23819,32 +23855,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-09T01:42:36Z",
-  "ultimo_sinal": "2026-12-09T01:56:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Purnell"
-    ],
-    "linha_marcas": 1647,
-    "grande": true,
-    "relogios": "historico/parcial_Purnell_relogios.txt",
-    "fontes": "historico/parcial_Purnell_fontes.txt",
-    "notas": "historico/notas_Purnell.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada (13 fontes)"
-    ],
-    "passada": 3,
-    "obs": "Pesquisa concluída (114 fontes, 72 relógios); gravando v1203"
-  }
+  "adiadas_obs": {}
 }
