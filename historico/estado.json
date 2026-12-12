@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1671,
-  "ultima_versao": 1219,
+  "proxima_linha_marcas": 1675,
+  "ultima_versao": 1221,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24269,6 +24269,48 @@
       "fontes": 41,
       "lacunas": "Ratel: C, G, K; H corrigido",
       "obs": "Ratio (próxima) é grande: fica sozinha na próxima execução; Raúl Pagès depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
+    },
+    {
+      "versao": 1220,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ratio"
+      ],
+      "linhas": 171,
+      "relogios": 171,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 57,
+      "obs": "Ratio grande (~161 produtos no site) feita sozinha; Raúl Pagès e Raúl Tena ficam para a próxima execução."
+    },
+    {
+      "versao": 1221,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Raúl Pagès",
+        "Raúl Tena",
+        "Raven"
+      ],
+      "linha_marcas": 1675,
+      "relogios": {
+        "Raúl Pagès": 9,
+        "Raúl Tena": 2,
+        "Raven": 56
+      },
+      "vermelho": false,
+      "fontes": {
+        "Raúl Pagès": 25,
+        "Raúl Tena": 9,
+        "Raven": 53
+      },
+      "catalogo_fechado": [
+        "Raúl Tena"
+      ],
+      "lacunas": "Pagès K; Tena C, K; Raven K",
+      "correcoes": "Pagès G, H, J, I; Tena H, J; Raven C, H, J, I",
+      "obs": "Sites oficiais lidos pelo Firecrawl (WebFetch recusou). Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
