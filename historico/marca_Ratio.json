@@ -1,0 +1,297 @@
+{
+ "marca": "Ratio",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1220 (171): 161 do catálogo da loja oficial (products.json lido pelo Firecrawl) e 10 de uma série antiga de FreeDiver 200M automáticos que saiu do site (RTA100/102/105/109/114 e RTB200/202/205/209/214, vistos na Newegg, City Watches, Walmart e Creation Watches). RTA114 e RTB200 ficaram sem foto (link da página da loja). Só anotado: a página 'About us' do site oficial diz que a Ratio começou em 2017, em Singapura; o Skysurfer saiu em 2022 e o FreeDiver X em 2023.",
+ "fontes": [
+  {
+   "url": "https://www.ratiowatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 161
+  },
+  {
+   "url": "https://www.ratiowatches.com/sitemap.xml",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ratiowatches.com/sitemap_articles_1.xml",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ratiowatches.com/sitemap_collections_1.xml?from=470870196540&to=526274462012",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ratiowatches.com/blogs/news/ratio-freediver-the-%CF%80-day-upshot",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ratiowatches.com/blogs/news/dive-watches-where-do-they-come-from-part-iii",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/RATIO/BrandStore/ID-225466",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.newegg.com/RATIO/BrandStore/ID-225466?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.newegg.com/RATIO-Watches/BrandSubCat/ID-225466-1015/Page-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/RATIO-Watches/BrandSubCat/ID-225466-1015/Page-3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.citywatches.ie/collections/special-offer-ratio-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://citywatches.ie/shop/ratio/ratio-automatic",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.citywatches.co.nz/shop/ratio/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://zetawatches.com/collections/special-offer-ratio-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.sg/collections/ratio/automatic?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ratiowatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.producthunt.com/@ratiowatches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/str/ratioofficial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/p/20018780835",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.h2hubwatches.com/products/ratio-freediver-professional-sapphire-black-dial-automatic-rtf015-500m-mens-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/276919014711",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bestbuy.com/product/ratio-freediver-helium-safe-1000m-orange-dial-stainless-steel-automatic-1066ke26-33va-org-mens-watch-silver-and-orange/JXY5G3YF6C/sku/10947198",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/Ratio-1068HA90-34VA-BLK-47-mm-FreeDiver-Helium-Safe-1000M-Sapphire-Automatic-Men-Divers-Watch-Black/641078067",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/ratio-free-diver-helium-safe-divers/p/00I-04R6-00009",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://e-catalog.com/RATIO-SKYSURFER-RTS314.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/417976745",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-watches-431/ratio-freediver-white-dial-stainless-steel-automatic-divers-rta109-200m-mens-watch-20990.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-automatic-534/ratio-freediver-green-dial-sapphire-crystal-stainless-steel-automatic-rtb205-200m-mens-watch-20989.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-watches-431/ratio-freediver-white-dial-stainless-steel-automatic-divers-rtb209-200m-mens-watch-20991.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-automatic-534/ratio-freediver-orange-dial-sapphire-crystal-stainless-steel-automatic-rtb214-200m-mens-watch-20993.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-watches-431/ratio-black-dial-stainless-steel-automatic-divers-rtb200-200m-mens-watch-20985.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-automatic-534/ratio-freediver-blue-dial-sapphire-crystal-stainless-steel-automatic-rtb202-200m-mens-watch-20987.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.citywatches.co.uk/?p=111199",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/ratio-freediver-divers/p/00I-04R6-00014",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/ratio-freediver-divers/p/00I-04R6-00013",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/p/00I-04R6-00019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/p/00I-04R6-00022",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/p/00I-04R6-00020",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/14048609519",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.citywatches.ie/?p=93656",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/9065852723",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ratiowatches.com/products/ratio-freediver-version-02-helium-safe-1000m-sapphire-automatic-green-dial-1068ha90-34va-grn-v02-mens-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.creationwatches.com/products/ratio-automatic-534/refurbished-ratio-freediver-stainless-orange-dial-automatic-rta114-200m-mens-watch-24379.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/674046940",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fifthwrist.com/brands/ratio/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harpersbazaar.com.sg/jewels-watches/watches/singapore-watch-brands-that-should-be-on-your-radar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/ratio-skysurfer-rts-307-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wristenthusiast.com/latest/ratio-skysurfer-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fifthwrist.com/ratio-freediver-x-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/ratio-freediver-x-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ratiowatches.com/reviews",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.h2hubwatches.com/collections/diver-watches/products/ratio-free-diver-version-02-black-silicone-strap-mens-watch-1068ha90-34va-grn-v02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ratiowatches.com/products/ratio-freediver-version-02-helium-safe-1000m-sapphire-automatic-green-dial-1068ha90-34va-grn-v02-mens-watch.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/ratio-freediver-divers/p/00I-04R6-00015",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/788375017",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newegg.com/p/00I-04R6-000B2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bestbuy.com/product/ratio-freediver-white-dial-sapphire-crystal-stainless-steel-automatic-rtb209-200m-mens-watch-silver-and-white/JXY5G3YFPC",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
