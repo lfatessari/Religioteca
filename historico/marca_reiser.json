@@ -1,0 +1,105 @@
+{
+ "marca": "Reiser",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (v1229): 9 linhas da loja oficial reiserwatches.com (WooCommerce, lida pelo Firecrawl): ALPEN Date (4 cores), ALPEN Chrono (4) e ALPEN Skeleton (75 peças). Versões com bracelete, couro ou borracha ficaram na coluna E, com os códigos da loja. Corrigido H (era @reiserwatches; o site oficial liga para instagram.com/reiser_watches), D (era 'Microbrand holandesa de tool watches e relógios de aventura') e J (era 'Coleções de tool e aventura') pelo site oficial. Só anotado: fundada em 2019 por Hicham (Hicham Biktat, segundo a Monochrome); empresa Global Watches BV, em Elst (Gelderland); relógios montados por uma oficina familiar em Pforzheim, Alemanha ('Made in Germany' no mostrador).",
+ "correcoes": {
+  "H": "@reiser_watches",
+  "D": "Microbrand holandesa de relógios esportivos octogonais de bracelete integrado, montados em Pforzheim (Alemanha)",
+  "J": "ALPEN Date, ALPEN Chrono e ALPEN Skeleton (edição de 75 peças)"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.reiserwatches.com/"
+  ],
+  "D": [
+   "https://www.reiserwatches.com/",
+   "https://www.reiserwatches.com/alpen-skeleton/"
+  ],
+  "J": [
+   "https://www.reiserwatches.com/",
+   "https://www.reiserwatches.com/wp-json/wc/store/products?per_page=100"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.reiserwatches.com/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.reiserwatches.com/wp-json/wc/store/products?per_page=100",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.reiserwatches.com/alpen-chrono/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reiserwatches.com/alpen-skeleton/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reiserwatches.com/impressum/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reiserwatches.com/our-story/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/hands-on-reiser-alpen-date-collection-value-proposition-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/reiser-alpen-skeleton-value-proposition-review-specs-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/reiser-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/reiser-watches-debuts-with-versatile-alpen-date-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/reiser-alpen-skeleton-is-an-integrated-bracelet-watch-with-a-fresh-twist/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micro-mondays-reiser-alpen-sharp-octagonal-sports-watch-oozes-70s-jet-set-glamour/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/reiser-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/reiser-alpen-date-a-versatile-example-of-cool-design/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegaforums.net/threads/resier-watches.131470/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

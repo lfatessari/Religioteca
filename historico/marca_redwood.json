@@ -1,0 +1,115 @@
+{
+ "marca": "Redwood",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (v1229): 39 linhas — 36 da loja oficial redwoodwatches.com (products.json lido pelo Firecrawl) e 3 fora da loja: Standard Issue Officer e Commando GMT (página despublicada; fotos da Time+Tide, fev/2025) e Field v2 (geração anterior, blog oficial). O Tactical v3 usa as mesmas páginas do antigo Tactical v2 (dito na coluna E). Corrigido D (era 'Microbrand de relógios de design contemporâneo') e J (era 'Coleções de design contemporâneo') pelo site oficial: relógios de inspiração militar. Só anotado: o blog oficial diz que os primeiros relógios saíram em 2015 (Kickstarter) e que a montagem é no Canadá desde o fim de 2020; a empresa se apresenta como 'The Redwood Brothers'.",
+ "correcoes": {
+  "D": "Microbrand canadense de relógios de inspiração militar e vintage, montados no Canadá, com movimentos solares, quartzo e automáticos",
+  "J": "Tactical v3, Field v3, Kilroy, Monsoon, Pilot A-13, Pilot Type B, Recon (cronógrafo), Standard Issue (Typhoon, Kilroy GMT), Marine Engineer, Jetstream GMT e Vulcan"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://www.redwoodwatches.com/",
+   "https://www.redwoodwatches.com/blogs/blog/proudly-north-american"
+  ],
+  "J": [
+   "https://redwoodwatches.com/products.json?limit=250"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://redwoodwatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 36
+  },
+  {
+   "url": "https://www.redwoodwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.redwoodwatches.com/pages/standard-issue-automatic-field-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.redwoodwatches.com/collections/the-standard-issue-field-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/redwood-standard-issue-collection-micro-mondays/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everydaycarry.com/news/redwoods-standard-issue-collection-offers-a-modern-take-on-timeless-military-design",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.redwoodwatches.com/blogs/blog/behind-the-scene-the-field-v2-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.redwoodwatches.com/blogs/blog/proudly-north-american",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.redwoodwatches.com/products/standard-issue-officer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-the-redwood-tactical-v2-divers-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/in-review-the-redwood-v2-tactical-divers-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecoolector.com/5-of-the-best-mens-watches-from-redwood",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://silodrome.com/redwood-tactical-v2-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1634902/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/sporin/posts/new-watch-day-a-canadian-built-field-watch-the-redwood-kilroy-336463",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/redwood-tactical-v2-stealth-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/LumegaudAnar/posts/new-solar-pilot-watch-redwood-pilot-a13-339352",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://brandsearch.co/brands/redwoodwatches.com",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
