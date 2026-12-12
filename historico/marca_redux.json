@@ -1,0 +1,97 @@
+{
+ "marca": "Redux",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (v1228): 25 linhas do site oficial reduxwatch.com (aberto pelo Firecrawl: loja Shopify, comparador de modelos e Special Projects) e de imprensa (Worn & Wound, WristwatchReview, The Time Bum, Gadget Flow, Silodrome) e anúncio no BladeForums. Variações com/sem data e grau 2/grau 5 ficaram na coluna E. O módulo bússola SCOUT-C não entrou (não é relógio). Só anotado: o site diz 'empresa familiar independente fundada em 2012' (Elbert e Grace Chu); C 'Nova York' não foi confirmado por nenhuma fonte aberta (a confirmar). O J cita o VALOR com Miyota 9015 e ~US$ 1.300, mas o site mostra o VALOR Model 11 a US$ 895 e o DLC a US$ 1.100.",
+ "fontes": [
+  {
+   "url": "https://reduxwatch.com/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://reduxwatch.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://reduxwatch.com/pages/find-your-instrument",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://reduxwatch.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://reduxwatch.com/collections/special-projects",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/tag/redux-co/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/redux-co-launches-today-with-the-courg/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/redux-co-courg-flying-gate",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/now-funding-redux-co-titanium-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2015/7/redux-courg-titanium-hybrid-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=585",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://metro-ruddy.vercel.app/brand/redux/redux-courg-a-11-us-navy-special",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/40mm-redux-co-rdx-courg-mens-automatic-wristwatch-nh35a-titanium-grade-5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/redux-co-pilot-diver-mission-watches-named-for-navigation-points-across-globe/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/repost-courg-a-11-titanium-pilot-watch.1444680",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://silodrome.com/redux-courg-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redux.gorgias.help/en-US/where-can-i-buy-authentic-redux-and-co-watches-1242338",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

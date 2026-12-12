@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1682,
-  "ultima_versao": 1227,
+  "proxima_linha_marcas": 1685,
+  "ultima_versao": 1228,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24468,6 +24468,53 @@
         ]
       },
       "obs": "Recta grande (82 produtos na loja oficial recta1897.com) feita sozinha; Red Sea e Red8 na próxima. Firecrawl com créditos (~35 usados); páginas também pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1228,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Red Sea",
+        "Red8",
+        "Redux"
+      ],
+      "linhas": "172993-173057",
+      "marcas_modelos": {
+        "Red Sea": {
+          "linha": 1683,
+          "relogios": 4,
+          "fontes": 11,
+          "catalogo_fechado": true,
+          "vermelho": false,
+          "site_bloqueado": "redseawatches.com fora do ar (DNS); site arquivado no web.archive.org"
+        },
+        "Red8": {
+          "linha": 1684,
+          "relogios": 36,
+          "fontes": 20,
+          "vermelho": false,
+          "site_bloqueado": "red8world.com não abre; red8usa.com arquivado"
+        },
+        "Redux": {
+          "linha": 1685,
+          "relogios": 25,
+          "fontes": 17,
+          "vermelho": false
+        }
+      },
+      "lote": "historico/passada_unica/lote_1228.json",
+      "lacunas": {
+        "Redux": [
+          "H",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Red8": [
+          "J"
+        ]
+      },
+      "obs": "Firecrawl com créditos (~25 usados); páginas também pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes (v1225)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24576,24 +24623,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T16:42:45Z",
-  "ultimo_sinal": "2026-12-12T17:10:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Red Sea",
-      "Red8",
-      "Redux"
-    ],
-    "linha_marcas": 1683,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluida; falta gravar"
-    ],
-    "passada": 1,
-    "obs": "redseawatches.com DNS morto (Cloudflare 1016); red8world.com não abre (WebFetch e Firecrawl); reduxwatch.com aberto pelo Firecrawl (products.json)"
-  }
+  "adiadas_obs": {}
 }
