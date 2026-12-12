@@ -24625,7 +24625,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-12T17:43:04Z",
-  "ultimo_sinal": "2026-12-12T17:43:04Z",
+  "ultimo_sinal": "2026-12-12T17:48:31Z",
   "em_andamento": {
     "marcas": [
       "Redwood",
@@ -24636,8 +24636,16 @@
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "notas": "historico/notas_bateria_v1229.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "Redwood ~40 relógios, RH 17 (archive.org), Reiser 9; faltam 2ª passada RH (bespoke) e gravação"
   }
 }
