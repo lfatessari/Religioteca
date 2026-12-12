@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1692,
-  "ultima_versao": 1231,
+  "proxima_linha_marcas": 1694,
+  "ultima_versao": 1233,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24632,6 +24632,48 @@
       },
       "so_dados": 0,
       "obs": "Reservoir (próxima) tratada como grande: fica sozinha para a próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já aplicadas antes (v1225)."
+    },
+    {
+      "versao": 1232,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Reservoir"
+      ],
+      "linha_marcas": 1693,
+      "relogios": 88,
+      "fontes": 73,
+      "vermelho": false,
+      "grande": true,
+      "correcoes": {
+        "H": "@reservoir_watch -> @reservoirwatch"
+      },
+      "so_dados": 0,
+      "obs": "Reservoir grande, sozinha; Resin Watch Lab e Ressence ficam para a próxima. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1233,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Resin Watch Lab": {
+          "linha": 1694,
+          "relogios": 8,
+          "linhas_relogios": "173334-173341",
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "catalogo_fechado": false,
+          "site_bloqueado": "parcial (resin.watch e videka.resin.watch PROVENANCE_REQUIRED; rwl.watch abriu por links de busca)",
+          "lacunas": "B, C, G; K não existe (cabeçalho em texto)",
+          "correcoes": {
+            "J": "genérico -> 4 modelos do site oficial"
+          }
+        }
+      },
+      "so_dados": 0,
+      "pendencias_posts": "Airain, Aision e Aion Watch já estavam aplicadas na planilha; nada a fazer",
+      "obs": "Ressence (próxima) é grande: fica sozinha na próxima execução. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

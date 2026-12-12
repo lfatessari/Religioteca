@@ -1,0 +1,123 @@
+{
+ "marca": "Resin Watch Lab",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – resin.watch (redireciona para rwl.watch) e videka.resin.watch: PROVENANCE_REQUIRED na leitura direta; demais páginas abriram por links de busca; revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (v1233): 8 linhas, o catálogo inteiro da loja oficial rwl.watch (10 produtos: 8 relógios, mais a pré-venda 'VIDEKA - early access', que é o mesmo VIDEKA, e o t01.0x-viewport, que é um moletom e ficou de fora). A marca não usa códigos: os nomes v01.0x a v05.0x são as gerações. Hoje o site se apresenta como 'research watch lab' (resin.watch redireciona para rwl.watch). Corrigido J (era 'Coleções em resina e materiais alternativos', genérico) pelo site oficial. Só anotado: H (@resinwatchlab) não aparece ligado no site nem nas matérias (não conferido); o preço médio real dos 8 relógios é US$ 1.302,40 × 5,5146 = R$ 7.182 (faixa 3), diferente de E=2/F=3000, que não se mudam.",
+ "correcoes": {
+  "J": "v05.0x-RIMISS — caixa de uretano transparente com safiras integradas e Sellita SW200-1; US$ 777\n\nSUBQ — tonneau de resina transparente com esqueleto de náilon impresso em 3D e automático Seagull ST2130; US$ 528\n\nVIDEKA — hora saltante art déco em resina âmbar, Miyota 9039 modificado; US$ 1.300\n\nsenno — alumínio 7075 anodizado, corda manual ETA 7001 com módulo de cruz de Malta; US$ 4.950"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://rwl.watch/collections/all",
+   "https://rwl.watch/pages/videka",
+   "https://rwl.watch/collections/all/products/senno",
+   "https://rwl.watch/products/rissim"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://ablogtowatch.com/hands-on-resin-watch-lab-v05-0x-rimiss",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-resin-watch-lab-subq",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rwl.watch/collections/all",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://rwl.watch/products/rissim",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/products/v02-0x-oo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/products/v03-0x-dnr",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/pages/resins-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/pages/subq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/pages/videka",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://forged.resin.watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/senno",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/pages/senno",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/subq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/viewport",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/01-main-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/v04-0x-stone",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/collections/all/products/videka",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rwl.watch/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/resin-watch-lab/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

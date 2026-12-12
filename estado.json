@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1693,
-  "ultima_versao": 1232,
+  "proxima_linha_marcas": 1694,
+  "ultima_versao": 1233,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24650,6 +24650,30 @@
       },
       "so_dados": 0,
       "obs": "Reservoir grande, sozinha; Resin Watch Lab e Ressence ficam para a próxima. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1233,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Resin Watch Lab": {
+          "linha": 1694,
+          "relogios": 8,
+          "linhas_relogios": "173334-173341",
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "catalogo_fechado": false,
+          "site_bloqueado": "parcial (resin.watch e videka.resin.watch PROVENANCE_REQUIRED; rwl.watch abriu por links de busca)",
+          "lacunas": "B, C, G; K não existe (cabeçalho em texto)",
+          "correcoes": {
+            "J": "genérico -> 4 modelos do site oficial"
+          }
+        }
+      },
+      "so_dados": 0,
+      "pendencias_posts": "Airain, Aision e Aion Watch já estavam aplicadas na planilha; nada a fazer",
+      "obs": "Ressence (próxima) é grande: fica sozinha na próxima execução. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24758,30 +24782,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T21:43:14Z",
-  "ultimo_sinal": "2026-12-12T22:03:26Z",
-  "em_andamento": {
-    "marcas": [
-      "Resin Watch Lab"
-    ],
-    "linha_marcas": 1694,
-    "grande": false,
-    "relogios": "historico/parcial_Resin_Watch_Lab_relogios.txt",
-    "fontes": "historico/parcial_Resin_Watch_Lab_fontes.txt",
-    "notas": "historico/notas_Resin_Watch_Lab.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c"
-    ],
-    "passada": 1,
-    "falta": [
-      "B",
-      "C",
-      "G",
-      "K"
-    ],
-    "obs": "Ressence (próxima) é grande: fica sozinha na próxima execução"
-  }
+  "adiadas_obs": {}
 }
