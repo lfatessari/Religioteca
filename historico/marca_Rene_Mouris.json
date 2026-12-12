@@ -1,0 +1,445 @@
+{
+ "usa_codigos": true,
+ "site_bloqueado": "",
+ "vermelho": false,
+ "complemento": false,
+ "marca": "René Mouris",
+ "grande": true,
+ "logo": "",
+ "observacoes": "Relógios gravados em 12/12/2026 (v1230): 81 referências (Orion, Cygnus, Corona, Mythique e Mythique GMT, Executive, Noblesse, Trofeo Chronograph, Coeur d'Amour, La Fleur e La Fleur 2nd Generation, Dream I Chronograph, Papillon, Lola), quase todas de lojas de desconto dos EUA (Clothbase, Timepiece.com, World of Watches). O site oficial renemouris.com não abriu (PROVENANCE_REQUIRED) e não aparece em busca; Firecrawl sem créditos. Fotos: as páginas da Timepiece.com de várias referências mostram uma imagem genérica de óculos, por isso nelas a coluna C tem o link da página. Faltam provavelmente outras cores das mesmas séries (ex.: 50102RM1/RM3, 50106RM1/RM4, 70101RM3, 70105RM3), vistas só como produto relacionado ou não achadas. Corrigido B: Holanda → França (Clothbase, WristReview, Inquirer, aBlogtoWatch e Philstar dizem marca francesa). Corrigido J: '(Orion, Prima Facie, Le Papillon)' → coleções achadas; 'Prima Facie' não aparece em nenhuma fonte e a coleção se chama Papillon. Ainda a verificar: cidade (Paris pela WristReview e Inquirer, Brest pela Clothbase, Besançon pelo aBlogtoWatch) e site (Clothbase cita renemouris.fr; G tem renemouris.com). Fundada em 1975 por René Javier Mouris segundo a WristReview (texto patrocinado).",
+ "correcoes": {
+  "B": "França",
+  "J": "Orion, Corona, Cygnus, Mythique, Noblesse, Trofeo, La Fleur, Papillon, Dream I"
+ },
+ "correcoes_fontes": {
+  "B": [
+   "https://www.clothbase.com/brands/rene-mouris",
+   "https://wristreview.com/introducing-the-rene-mouris-mythique-watches/",
+   "https://lifestyle.inquirer.net/247731/watch-collector-brings-work-art/",
+   "https://www.philstar.com/entertainment/2016/12/02/1647236/entertainment"
+  ],
+  "J": [
+   "https://www.clothbase.com/brands/rene-mouris",
+   "https://lifestyle.inquirer.net/247731/watch-collector-brings-work-art/",
+   "https://ablogtowatch.com/rene-mouris-captures-the-distinctive-style-of-paris-in-the-limited-edition-mythique-collection",
+   "https://clothbase.com/items/389d8cf7_rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm1_rene-mouris"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.clothbase.com/brands/rene-mouris",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://ablogtowatch.com/rene-mouris-captures-the-distinctive-style-of-paris-in-the-limited-edition-mythique-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-corona-stainless-steel-white-dial-watch-rene-mouris-70106rm3-y-68461",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/introducing-the-rene-mouris-mythique-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-cygnus-stainless-steel-white-dial-ren-mouris-rms70104rm4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/c7325d74_rene-mouris-executive-black-dial-mens-watch-80102rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-executive-beige-dial-mens-watch-80101rm3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-executive-black-dial-mens-watch-80101rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.philstar.com/entertainment/2016/12/02/1647236/entertainment",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lifestyle.inquirer.net/247731/watch-collector-brings-work-art/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/rene-mouris-orion-white-dial-mens-watch-70102rm1.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/rene-mouris-orion-white-dial-mens-watch-70101rm4.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/749c3f8a_rene-mouris-orion-automatic-black-dial-mens-watch-70101rm2_rene-mouris",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/bd06f857_rene-mouris-orion-automatic-white-dial-mens-watch-70102rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-cygnus-brown-dial-mens-watch-70103rm3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-cygnus-white-dial-mens-watch-70103rm4.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-cygnus-white-dial-mens-watch-70103rm5.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-cygnus-white-dial-mens-watch-70104rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-cygnus-brown-dial-mens-watch-70104rm3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-cygnus-white-dial-mens-watch-70104rm4.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-cygnus-white-dial-mens-watch-70104rm5.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-corona-white-dial-mens-watch-70105rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-corona-black-dial-mens-watch-70105rm2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-corona-chronograph-stainless-steel-white-dial-ren-mouris-rms70105rm4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/rene-mouris-corona-white-dial-mens-watch-70106rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-corona-black-dial-mens-watch-70106rm2.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/54907031_rene-mouris-corona-white-dial-mens-watch-70106rm3_rene-mouris",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/2044931c_rene-mouris-mythique-gmt-black-dial-mens-watch-70108rm2_rene-mouris",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-executive-black-dial-mens-watch-80101rm5.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-executive-beige-dial-mens-watch-80102rm3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-executive-beige-dial-mens-watch-80102rm4.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-noblesse-white-dial-mens-watch-10107rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-noblesse-black-dial-mens-watch-10107rm2.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-noblesse-white-dial-mens-watch-10107rm3.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/389d8cf7_rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/027ead75_rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/e2f3efb4_rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm4_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/cfefb514_rene-mouris-papillon-mother-of-pearl-dial-ladies-watch-50111rm6_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/ad8288e5_rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50104rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/4f91e60e_rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50104rm4_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/6cd48345_rene-mouris-la-fleur-quartz-ladies-watch-50104rm9_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/5562d72b_rene-mouris-la-fleur-quartz-ladies-watch-50104rm12_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50105rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/8ec090f4_rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50105rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/06dcf186_rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50105rm4_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/0cdd7f67_rene-mouris-la-fleur-mother-of-pearl-dial-ladies-watch-50105rm9_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-la-fleur-2nd-generation-mother-of-pearl-dial-ladies-watch-50106rm3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-la-fleur-leather-mother-of-pearl-dial-watch-rene-mouris-y-160431",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lifestylegcc.com/50105rm4.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/7e7f82d6_rene-mouris-trofeo-chronograph-silver-andblack-dial-mens-watch-90119rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-trofeo-chronograph-two-tone-dial-mens-watch-90119rm2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/f173c70a_rene-mouris-trofeo-chronograph-whitw-dial-mens-watch-90119rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/2373f9b4_rene-mouris-trofeo-chronograph-grey-and-black-dial-mens-watch-90119rm4_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-trofeo-chronograph-stainless-steel-two-tone-dial-ren-mouris-rms90120rm1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-trofeo-chronograph-two-tone-dial-mens-watch-90120rm2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/5fc2a57a_rene-mouris-trofeo-chronograph-two-tone-dial-mens-watch-90120rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-trofeo-chronograph-two-tone-dial-mens-watch-90120rm4.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/95c2cfc6_rene-mouris-dream-i-chronograph-champagne-dial-ladies-watch-50108rm6_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/87686c92_rene-mouris-dream-i-chronograph-black-dial-ladies-watch-50108rm9_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/87dda02c_rene-mouris-dream-i-chronograph-beige-dial-ladies-watch-50108rm2_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/adc1725e_rene-mouris-dream-i-chronograph-two-tone-dial-ladies-watch-50108rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/3f748795_rene-mouris-dream-i-chronograph-mother-of-pearl-dial-ladies-watch-50107rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/9df1ef46_rene-mouris-dream-i-chronograph-mother-of-pearl-dial-ladies-watch-50107rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/35c4367a_rene-mouris-lola-white-dial-ladies-watch-50113rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/a66df592_rene-mouris-lola-champagne-dial-ladies-watch-50113rm2_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/52ab575f_rene-mouris-lola-white-dial-ladies-watch-50113rm3_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/8cec7e68_rene-mouris-lola-brown-dial-ladies-watch-50113rm4_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/ren-mouris-la-fleur-2nd-generation-mother-of-pearl-dial-ladies-watch-50106rm8.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-coeur-damour-stainless-steel-mother-of-pearl-dial-ren-mouris-rms50102rm2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/ren-mouris-coeur-damour-mother-of-pearl-dial-ladies-watch-50102rm5.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-coeur-damour-stainless-steel-mother-of-pearl-dial-ren-mouris-rms50102rm7",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/womens-coeur-damour-stainless-steel-mother-of-pearl-dial-ren-mouris-rms50103rm5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/a020a29c_rene-mouris-noblesse-automatic-white-dial-ladies-watch-10106rm1_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/rene-mouris-noblesse-white-dial-mens-watch-10105rm1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-orion-leather-white-dial-watch-rene-mouris-70101rm1-y-135824",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-cygnus-stainless-steel-black-dial-ren-mouris-rms70104rm2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-executive-genuine-leather-beige-dial-ren-mouris-rms80101rm4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-mythique-stainless-steel-black-dial-watch-ren-mouris-y-172135",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/ae8b2388_rene-mouris-orion-automatic-black-dial-mens-watch-70102rm2_rene-mouris",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-corona-stainless-steel-white-dial-watch-rene-mouris-70106rm1-y-68439",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-corona-stainless-steel-black-dial-watch-rene-mouris-70106rm2-y-68851",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/61e681e9_rene-mouris-mythique-gmt-silver-tone-dial-mens-watch-70108rm3_rene-mouris",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
