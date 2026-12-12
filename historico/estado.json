@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1691,
-  "ultima_versao": 1230,
+  "proxima_linha_marcas": 1692,
+  "ultima_versao": 1231,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24607,6 +24607,31 @@
       ],
       "so_dados": 0,
       "obs": "Sites oficiais PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas antes."
+    },
+    {
+      "versao": 1231,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Resco",
+          "linha": 1692,
+          "relogios": 29,
+          "fontes": 44,
+          "vermelho": false,
+          "grande": false,
+          "linhas": "173217-173245",
+          "site_bloqueado": "rescoinstruments.com PROVENANCE_REQUIRED"
+        }
+      ],
+      "lote": "historico/passada_unica/lote_1231.json",
+      "lacunas": {
+        "Resco": [
+          "K"
+        ]
+      },
+      "so_dados": 0,
+      "obs": "Reservoir (próxima) tratada como grande: fica sozinha para a próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já aplicadas antes (v1225)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1691,
-  "ultima_versao": 1230,
+  "proxima_linha_marcas": 1692,
+  "ultima_versao": 1231,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24607,6 +24607,31 @@
       ],
       "so_dados": 0,
       "obs": "Sites oficiais PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas antes."
+    },
+    {
+      "versao": 1231,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Resco",
+          "linha": 1692,
+          "relogios": 29,
+          "fontes": 44,
+          "vermelho": false,
+          "grande": false,
+          "linhas": "173217-173245",
+          "site_bloqueado": "rescoinstruments.com PROVENANCE_REQUIRED"
+        }
+      ],
+      "lote": "historico/passada_unica/lote_1231.json",
+      "lacunas": {
+        "Resco": [
+          "K"
+        ]
+      },
+      "so_dados": 0,
+      "obs": "Reservoir (próxima) tratada como grande: fica sozinha para a próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já aplicadas antes (v1225)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24715,32 +24740,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T19:42:46Z",
-  "ultimo_sinal": "2026-12-12T19:50:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Resco"
-    ],
-    "linha_marcas": 1692,
-    "grande": false,
-    "relogios": "historico/parcial_Resco_relogios.txt",
-    "fontes": "historico/parcial_Resco_fontes.txt",
-    "notas": "historico/notas_Resco.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Reservoir (2ª da lista) tratada como grande: fica para a próxima execução, sozinha; Resin Watch Lab depois dela."
-  }
+  "adiadas_obs": {}
 }
