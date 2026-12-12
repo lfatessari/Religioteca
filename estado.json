@@ -24578,5 +24578,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-12T16:42:45Z",
-  "ultimo_sinal": "2026-12-12T16:42:45Z"
+  "ultimo_sinal": "2026-12-12T16:44:52Z",
+  "em_andamento": {
+    "marcas": [
+      "Red Sea",
+      "Red8",
+      "Redux"
+    ],
+    "linha_marcas": 1683,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "redseawatches.com DNS morto (Cloudflare 1016); red8world.com não abre (WebFetch e Firecrawl); reduxwatch.com aberto pelo Firecrawl (products.json)"
+  }
 }
