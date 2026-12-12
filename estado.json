@@ -24379,19 +24379,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-12T09:11:38Z",
-  "ultimo_sinal": "2026-12-12T09:12:15Z",
+  "ultimo_sinal": "2026-12-12T09:16:24Z",
   "em_andamento": {
     "marcas": [
-      "Ratio",
-      "Raúl Pagès",
-      "Raúl Tena"
+      "Ratio"
     ],
     "linha_marcas": 1672,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_Ratio_relogios.txt",
+    "fontes": "historico/parcial_Ratio_fontes.txt",
+    "notas": "historico/notas_Ratio.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "7"
+    ],
+    "passada": 1,
+    "obs": "Ratio é grande (~161 produtos): Raúl Pagès e Raúl Tena ficam para a próxima execução."
   }
 }
