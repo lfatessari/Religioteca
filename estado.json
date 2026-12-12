@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1680,
-  "ultima_versao": 1225,
+  "proxima_linha_marcas": 1681,
+  "ultima_versao": 1226,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24415,6 +24415,26 @@
         ]
       },
       "obs": "Record (1681) dimensionada grande (vintage suíça): fica sozinha na próxima execução; Recta depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
+    },
+    {
+      "versao": 1226,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Record"
+      ],
+      "linhas": "172842-172890",
+      "relogios": 49,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": 58,
+        "2": 22,
+        "3": 12
+      },
+      "lote": "historico/passada_unica/lote_1226.json",
+      "obs": "Marca grande feita sozinha; Recta e Red Sea na próxima. G/H sem site/Instagram (marca extinta em 1991); K = logo Mikrolisk. Firecrawl com créditos (~6 usados); páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24523,32 +24543,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T14:42:46Z",
-  "ultimo_sinal": "2026-12-12T14:53:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Record"
-    ],
-    "linha_marcas": 1681,
-    "grande": true,
-    "relogios": "historico/parcial_Record_relogios.txt",
-    "fontes": "historico/parcial_Record_fontes.txt",
-    "notas": "historico/notas_Record.md",
-    "secoes_feitas": [
-      "1",
-      "2b",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "2a passada",
-      "3a passada; gravando"
-    ],
-    "passada": 3,
-    "obs": "Record = marca grande (vintage desde 1903, Longines a partir de 1961): feita sozinha; Recta e Red Sea ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
