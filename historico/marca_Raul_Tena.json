@@ -1,0 +1,76 @@
+{
+ "marca": "Raúl Tena",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "catalogo_fechado": {
+  "oficial": "https://raultena.com/collection/",
+  "confirmacoes": [
+   "https://ablogtowatch.com/new-release-raul-tena-custom-watches",
+   "https://watchilove.com/?p=139026"
+  ]
+ },
+ "observacoes": "Relógios gravados na v1221 (passada única) com catálogo fechado: o site oficial (Collection) mostra só a coleção Art to Watch 01, com o Pearl Diver (5 peças, Dubai Watch Week 2025) e peças sob encomenda; o aBlogtoWatch (set/2024) e o Watch I Love (nov/2025) confirmam. Corrigido: H @raultenawatches → @raultena_timepieces (link do site oficial); J 'Peças autorais artesanais' → 'Pearl Diver (Art to Watch 01)'. Só anotado: E=6 e F=45000 parecem baixos — o aBlogtoWatch dá CHF 90.000 (aço) a 120.000 (ouro/platina), ou seja, uns R$ 585.000 a 780.000. A I antiga tem marcador de verificar; o site oficial confirma que ele é ex-engenheiro aeronáutico, nasceu na Espanha e tem ateliê privado em Madri (Calle Ferraz 2), com calibre RT01 da Télôs e caixa da Voutilainen & Cattin.",
+ "correcoes": {
+  "H": "@raultena_timepieces",
+  "J": "Pearl Diver (Art to Watch 01)"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://raultena.com"
+  ],
+  "J": [
+   "https://raultena.com/collection/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://raultena.com/collection/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/new-release-raul-tena-custom-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://raultena.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raultena.com/art-to-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raultena.com/swiss-craftsmanship/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raultena.com/contact/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raultena.com/press-media-center/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchilove.com/?p=139026",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/raul-tena/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

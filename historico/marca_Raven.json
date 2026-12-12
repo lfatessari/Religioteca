@@ -1,0 +1,301 @@
+{
+ "marca": "Raven",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1221 (passada única): 56 relógios — 27 da loja oficial (UTC-Diver, série Custom montada à mão em Kansas City e a série MCTP feita só para o programa MCTP do Exército dos EUA) e 29 antigos ou de colaboração (Vintage 40 e 42, Deep 44, Deep Tech 2014 e 2020, Defender, Trekker 40/LE/39/Bronze/II/2024, Endeavour e Endeavour II, Venture e Venture II, Solitude e Solitude LE, Airfield e as TrailTrekker com a Nodus). Há variações de cor sem foto própria (Trekker 39 em 8 combinações, Venture verde/cinza/preto/laranja, Endeavour Glacier/Caution, Endeavour II em 3 cores): ficaram descritas na coluna E. Não achada a 3ª TrailTrekker (a Carbon de 2026 é chamada de 'quarta'). Fora: 'Grey GMT for Jonathan' (encomenda de um cliente, sem foto), a faca Trail Chopper e o fundo gravado. Corrigido: C 'Ohio' → 'Overland Park (Kansas)' (página About do site oficial; o rodapé dá o endereço em Stilwell, KS); H @ravenwatches → @raven_watches (link do rodapé do site oficial); J 'Trekker, Deep Tech, Airborne, Solitude' → 'Trekker, Deep Tech, Airfield, Solitude, UTC-Diver' (não existe 'Airborne'; o modelo é o Airfield, de 2021); I: 'Airborne' → 'Airfield' e acrescentado o ano de fundação, 2008 (site oficial).",
+ "correcoes": {
+  "C": "Overland Park (Kansas)",
+  "H": "@raven_watches",
+  "J": "Trekker, Deep Tech, Airfield, Solitude, UTC-Diver",
+  "I": "Fundada em 2008 por Steve Laughlin, um entusiasta apaixonado por dive watches, a Raven nasceu nos Estados Unidos com um objetivo claro: criar mergulhadores robustos, superdimensionados em qualidade e com excelente relação custo-benefício. A marca tornou-se querida na comunidade de entusiastas por entregar exatamente o que promete, sem firulas.\n\nOs relógios Raven caracterizam-se por construção extremamente robusta e specs generosas: caixas de aço bem-acabadas, cristal de safira, alta resistência à água, lume abundante e movimentos automáticos suíços e japoneses confiáveis. Modelos como o Trekker, o Deep Tech e o Airfield conquistaram reputação de \"tanques\" duráveis e confiáveis, com forte apelo entre mergulhadores e entusiastas de tool watches que buscam qualidade real por preço justo. Steve é conhecido pela relação próxima e honesta com os clientes.\n\nHoje a Raven ocupa o segmento de dive watches robustos e de bom valor, dirigindo-se a quem valoriza construção séria, durabilidade e honestidade. Mais que hype, entrega substância. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://ravenwatches.com/pages/about"
+  ],
+  "H": [
+   "https://ravenwatches.com"
+  ],
+  "J": [
+   "https://ravenwatches.com",
+   "https://wornandwound.com/review/review-raven-airfield/",
+   "https://watchclicker.com/raven-airfield-review/amp/"
+  ],
+  "I": [
+   "https://ravenwatches.com",
+   "https://ravenwatches.com/pages/utc-diver",
+   "https://wornandwound.com/review/review-raven-airfield/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://ravenwatches.com",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ravenwatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://ravenwatches.com/sitemap_products_1.xml?from=1&to=99999999999",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ravenwatches.com/pages/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ravenwatches.com/pages/custom-dept",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ravenwatches.com/pages/utc-diver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ravenwatches.com/pages/usamctp",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://moneyinc.com/best-raven-watches-of-all-time/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://wornandwound.com/brand/raven-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/collections/raven",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/blogs/chronicle/interview-steve-laughlin-founder-of-raven-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/raven-watches-endeavour/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://keepthetime.com/?p=7416",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/hands-on-with-the-raven-trekker-ii",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/raven-trekker-2024/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/review/review-raven-airfield/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/review-raven-trekker-39mm/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/raven-trekker-40-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/raven-vintage-and-deep-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/raven-deep-tech-review/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/raven-watches-vintage-42mm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/raven-44mm-deep-divers-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/raven-defender-watch-kickstarter",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/raven-defender-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearjunkie.com/technology/raven-endeavor-ii-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/raven-venture-dive-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/raven-trekker-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/raven-custom-trekker-blue-dial-black-bezel-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/products/trekker-le",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/en-ca/products/solitude-le",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/en-au/blogs/chronicle/introducing-the-raven-x-worn-wound-solitude-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2035997",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2041239",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1675579",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bladeforums.com/threads/raven-solitude-dive-watch-black-dial.1885625",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegaforums.net/threads/raven-trekker-40-brushed-finish-white-hands-no-date-warranty-through-3-18.64341/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/raven-airfield-review/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-nodus-x-raven-trailtrekker-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=126671",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/nodus-raven-trailtrekker-basecamp/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/nodus-raven-trailtrekker-carbon/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=161580",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://noduswatches.com/design-lab/p/trailtrekker-clay",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/raven-trekker-review-gloss-grey/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/?p=64049",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-raven-deep-tech-2020/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/a-closer-look-at-raven-and-the-trekker-39",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/raven-has-a-new-diver-for-you",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/blogs/chronicle/introducing-the-worn-wound-x-raven-trekker-le",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/this-is-not-a-misprint-the-raven-deep-tech-is-available-for-pre-order",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/36350334",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wristwatchreview.com/new-raven-vintage-42mm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/simply-put-its-the-raven-venture-review",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
