@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1675,
-  "ultima_versao": 1221,
+  "proxima_linha_marcas": 1677,
+  "ultima_versao": 1222,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24311,6 +24311,22 @@
       "lacunas": "Pagès K; Tena C, K; Raven K",
       "correcoes": "Pagès G, H, J, I; Tena H, J; Raven C, H, J, I",
       "obs": "Sites oficiais lidos pelo Firecrawl (WebFetch recusou). Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1222,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "R. Day Watches"
+      ],
+      "linhas_relogios": "172412-172417",
+      "relogios": 6,
+      "vermelho": false,
+      "fontes": 18,
+      "dados": {
+        "R. Day Watches": "HIK"
+      },
+      "obs": "Reactor (próxima) dimensionada como grande: fica sozinha para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

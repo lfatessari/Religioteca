@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1675,
-  "ultima_versao": 1221,
+  "proxima_linha_marcas": 1677,
+  "ultima_versao": 1222,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24311,6 +24311,22 @@
       "lacunas": "Pagès K; Tena C, K; Raven K",
       "correcoes": "Pagès G, H, J, I; Tena H, J; Raven C, H, J, I",
       "obs": "Sites oficiais lidos pelo Firecrawl (WebFetch recusou). Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1222,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "R. Day Watches"
+      ],
+      "linhas_relogios": "172412-172417",
+      "relogios": 6,
+      "vermelho": false,
+      "fontes": 18,
+      "dados": {
+        "R. Day Watches": "HIK"
+      },
+      "obs": "Reactor (próxima) dimensionada como grande: fica sozinha para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24419,22 +24435,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T10:42:53Z",
-  "ultimo_sinal": "2026-12-12T10:50:39Z",
-  "em_andamento": {
-    "marcas": [
-      "R. Day Watches"
-    ],
-    "linha_marcas": 1677,
-    "grande": false,
-    "relogios": "historico/dados_R. Day Watches.txt",
-    "fontes": "historico/parcial_R. Day Watches_fontes.txt",
-    "notas": "historico/notas_R. Day Watches.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "Reactor (2ª da lista) dimensionada como grande (linha desde 1996, dezenas de referências): fica para a próxima execução, sozinha."
-  }
+  "adiadas_obs": {}
 }
