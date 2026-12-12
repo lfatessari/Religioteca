@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1694,
- "ultima_versao": 1233,
+ "proxima_linha_marcas": 1695,
+ "ultima_versao": 1234,
  "historico": [
   {
    "data": "2026-10-16",
@@ -24674,6 +24674,19 @@
    "so_dados": 0,
    "pendencias_posts": "Airain, Aision e Aion Watch já estavam aplicadas na planilha; nada a fazer",
    "obs": "Ressence (próxima) é grande: fica sozinha na próxima execução. Firecrawl sem créditos."
+  },
+  {
+   "versao": 1234,
+   "data": "2026-12-12",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Ressence"
+   ],
+   "linhas": 79,
+   "vermelho": false,
+   "grande": true,
+   "fontes": 76,
+   "obs": "G e H corrigidos (ressencewatches.com, @ressence_watches); retrovivo e Retter ficam para a próxima (Ressence grande, sozinha)"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -24782,32 +24795,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-12T22:43:28Z",
- "ultimo_sinal": "2026-12-12T22:51:46Z",
- "em_andamento": {
-  "marcas": [
-   "Ressence"
-  ],
-  "linha_marcas": 1695,
-  "grande": true,
-  "relogios": "historico/parcial_Ressence_relogios.txt",
-  "fontes": "historico/parcial_Ressence_fontes.txt",
-  "notas": "historico/notas_Ressence.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }

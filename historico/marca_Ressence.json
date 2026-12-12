@@ -1,0 +1,405 @@
+{
+ "marca": "Ressence",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "G": "ressencewatches.com",
+  "H": "@ressence_watches"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://ressencewatches.com",
+   "https://ressencewatches.com/pages/contact-us"
+  ],
+  "H": [
+   "https://ressencewatches.com"
+  ]
+ },
+ "observacoes": "Relógios gravados em 12/12/2026 (79 linhas, marca grande, 76 fontes). Corrigido: G ressence.eu → ressencewatches.com (site oficial atual; ressence.eu não abriu, PROVENANCE_REQUIRED); H @ressence → @ressence_watches (link do Instagram no site oficial). Endereço no site oficial: Meirbrug 1, Antuérpia (C ok). Ainda a verificar na I: '[⚠️ verificar dados atuais]' continua; a I não cita os Type 2, 7, 8, 9, 10 e 11. Ficaram fora por falta de nome/foto: edição limitada do Type 1 para a Dubai Watch Week 2023 (só título na Worn & Wound), Type 0 (só citado na Mr Porter), Series One 1002 (só Wikipedia), Type 1 Squared v2/1.2 (mesmo que o Type 1²). Bucherer lista também um 'Type 7 - TYPE7B' (1475-494-8) sem detalhes, não gravado.",
+ "fontes": [
+  {
+   "url": "https://ressencewatches.com",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://ressencewatches.com/pages/type-9",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://ressencewatches.com/press",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://ressencewatches.com/pages/contact-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/ressence",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchbase.com/ressence/type-1/type-1w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/ressence-watches.html",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/ressence-watches.html?page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/ressence?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/watch-brands/ressence-watches/novelties.html?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bucherer.com/us/en/watches/ressence",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.bucherer.com/de/en/watches/ressence",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchonista.com/brands/ressence/watches",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ressence",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://phillips.com/article/147310959/ressence-guide-benoit-mintiens",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://masterhorologer.com/2010/06/21/ressence-platform-watch-zero-series/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/ressence-seriesone-type-1001-22992",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/ressence/type-1/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/ressence/type-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/ressence/type-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/ressence/type-1-squared/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/ressence/type-1-round/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/ressence/type-8/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/watches/ressence/type-1/type-1-round-m/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ressencewatches.com/products/type-8-indigo",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ressence-type-1-slim-x/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ressence-type-8-turquoise",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-us/mens/designer/ressence/luxury-watches/exclusives-and-limited-editions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-ru/journal/watches/introducing-ressence-x-mr-porter-watches-365814",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/ressence-type-1-mrp-watch-mr-porter",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/brand/ressence/page/1",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/brand/ressence/page/2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/Ressence",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/ressence/page/2",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004115937-introducing-the-ressence-type-11.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://feldmarwatch.com/product/ressence/type-1-slim/type-1-red/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/all/products/ressence-type-1n-titanium",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/products/ressence-type-1n-grade-5-titanium-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/Ressence-Type-1-Round-Type-1-Round-Night-Blue-56655.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristcheck.com/us/buy/ressence",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/page-c.collection.detail/ressence-type-3-white/ti-1613026/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxurybazaar.com/brands/ressence",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/11/ressence-type-1-dx3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/11/ressence-type-1-slim-dx2.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/04/ressence-type-1-spymaster-sothebys.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/01/ressence-type-1-squared-x.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/10/ressence-type-5x-automobili-amos.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/09/ressence-type-3mc.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/07/ressence-type-1-slim-x.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2020/07/ressence-type-1-slim-ayrton-finlay-sothebys.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/06/ressence-type-9-s75-seddiqi.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2024/11/ressence-type-8-indigo.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/03/ressence-type-7-gmt.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxurybazaar.com/product/ressence-type-1-slim-hod3-limited-edition-hodinkee-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/ressence-type-1-slim-hod",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2017/4/hodinkee-ressence-type-1h",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/ressence-type-1h-hodinkee-type-1h-limited-edition-for-hodinkee-ra-34903",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hairspring.com/products/type-1-slim-hod3-titanium",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hairspring.com/products/type-1-slim-hod-limited-edition-for-hodinkee-titanium",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/ressence/229775",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristcheck.com/buy/ressence/type-1-slim-hod3-limited-edition-for-hodinkee-hod3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ressencewatches.com/watches/type-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lepage.fr/en/2531-montres-homme-ressence",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/ressence-type-1-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/ressence-type-3x-limited-edition.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2019/11/29/ressence-type-1dxb-limited-edition-watch-created-in-collaboration-with-ahmed-seddiqi-sons-uae/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/ressence-type-5-ait-art-in-time",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/ressence-type-5-ait/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-es/journal/watches/ressence-type-1-squared-x-limited-edition-1596384",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ressencewatches.com/pages/type-5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ressencewatches.com/pages/type-8",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ressencewatches.com/products/type-8-de1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/ressence-watches-archives/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/Ressence-Type-5-X-TYPE-5-X/p/18220009",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/Ressence-Type-5-Navy-TYPE-5-N/p/18220019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/Ressence-Type-8-Blue-TYPE-8-C/p/18220029",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
