@@ -24502,5 +24502,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-12T13:43:27Z",
-  "ultimo_sinal": "2026-12-12T13:43:27Z"
+  "ultimo_sinal": "2026-12-12T13:44:56Z",
+  "em_andamento": {
+    "marcas": [
+      "REC Watches"
+    ],
+    "linha_marcas": 1680,
+    "grande": false,
+    "relogios": "historico/parcial_REC_Watches_relogios.txt",
+    "fontes": "historico/parcial_REC_Watches_fontes.txt",
+    "notas": "historico/notas_REC_Watches.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1,
+    "obs": "Record (1681) dimensionada grande: fica sozinha para a próxima execução."
+  }
 }
