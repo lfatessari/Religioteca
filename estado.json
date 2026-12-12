@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1688,
-  "ultima_versao": 1229,
+  "proxima_linha_marcas": 1691,
+  "ultima_versao": 1230,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24576,6 +24576,37 @@
         ]
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1225). Firecrawl com créditos (~45 usados); páginas também pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1230,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Remy Cools",
+          "linha": 1689,
+          "relogios": 4,
+          "fontes": 18,
+          "vermelho": false
+        },
+        {
+          "marca": "Renaud Tixier",
+          "linha": 1690,
+          "relogios": 8,
+          "fontes": 24,
+          "vermelho": false
+        },
+        {
+          "marca": "René Mouris",
+          "linha": 1691,
+          "relogios": 81,
+          "fontes": 83,
+          "vermelho": false,
+          "grande": true
+        }
+      ],
+      "so_dados": 0,
+      "obs": "Sites oficiais PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas antes."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24684,34 +24715,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T18:42:55Z",
-  "ultimo_sinal": "2026-12-12T18:56:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Remy Cools",
-      "Renaud Tixier",
-      "René Mouris"
-    ],
-    "linha_marcas": 1689,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa terminada; gravando v1230"
-  }
+  "adiadas_obs": {}
 }

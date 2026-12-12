@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1678,
-  "ultima_versao": 1223,
+  "proxima_linha_marcas": 1691,
+  "ultima_versao": 1230,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24355,6 +24355,258 @@
         ]
       },
       "dados_marcas": "K (logo); correções H e I"
+    },
+    {
+      "versao": 1224,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rebellion Timepieces": {
+          "linha": 1679,
+          "relogios": 133,
+          "linhas_relogios": "172640-172772",
+          "fontes": 169,
+          "passadas": {
+            "1": [
+              143,
+              128
+            ],
+            "2": [
+              12,
+              3
+            ],
+            "3": [
+              14,
+              2
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "rebellion-timepieces.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Rebellion Timepieces": [
+          "K (via marca.json, logo do Gressive)"
+        ]
+      },
+      "obs": "Rebellion grande, sozinha; REC Watches (1680) e Record (1681) ficam para a próxima. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch; EveryWatch fechado (Premium).",
+      "fim": "2026-12-12"
+    },
+    {
+      "versao": 1225,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "REC Watches": {
+          "linha": 1680,
+          "relogios": 69,
+          "linhas_relogios": "172773-172841",
+          "fontes": 47,
+          "vermelho": false,
+          "grande": false,
+          "catalogo_fechado": false,
+          "site_bloqueado": "recwatches.com PROVENANCE_REQUIRED no leitor normal; aberto pelo Firecrawl"
+        }
+      },
+      "lacunas": {
+        "REC Watches": [
+          "K"
+        ]
+      },
+      "obs": "Record (1681) dimensionada grande (vintage suíça): fica sozinha na próxima execução; Recta depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
+    },
+    {
+      "versao": 1226,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Record"
+      ],
+      "linhas": "172842-172890",
+      "relogios": 49,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": 58,
+        "2": 22,
+        "3": 12
+      },
+      "lote": "historico/passada_unica/lote_1226.json",
+      "obs": "Marca grande feita sozinha; Recta e Red Sea na próxima. G/H sem site/Instagram (marca extinta em 1991); K = logo Mikrolisk. Firecrawl com créditos (~6 usados); páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1227,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Recta"
+      ],
+      "linhas": "172891-172992",
+      "relogios": 102,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 61,
+      "passadas": {
+        "1": 30,
+        "2": 13,
+        "3": 18
+      },
+      "lote": "historico/passada_unica/lote_1227.json",
+      "lacunas": {
+        "Recta": [
+          "B",
+          "C",
+          "G",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Recta": [
+          "J"
+        ]
+      },
+      "obs": "Recta grande (82 produtos na loja oficial recta1897.com) feita sozinha; Red Sea e Red8 na próxima. Firecrawl com créditos (~35 usados); páginas também pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1228,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Red Sea",
+        "Red8",
+        "Redux"
+      ],
+      "linhas": "172993-173057",
+      "marcas_modelos": {
+        "Red Sea": {
+          "linha": 1683,
+          "relogios": 4,
+          "fontes": 11,
+          "catalogo_fechado": true,
+          "vermelho": false,
+          "site_bloqueado": "redseawatches.com fora do ar (DNS); site arquivado no web.archive.org"
+        },
+        "Red8": {
+          "linha": 1684,
+          "relogios": 36,
+          "fontes": 20,
+          "vermelho": false,
+          "site_bloqueado": "red8world.com não abre; red8usa.com arquivado"
+        },
+        "Redux": {
+          "linha": 1685,
+          "relogios": 25,
+          "fontes": 17,
+          "vermelho": false
+        }
+      },
+      "lote": "historico/passada_unica/lote_1228.json",
+      "lacunas": {
+        "Redux": [
+          "H",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Red8": [
+          "J"
+        ]
+      },
+      "obs": "Firecrawl com créditos (~25 usados); páginas também pelo ajudante web-fetch. Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes (v1225)."
+    },
+    {
+      "versao": 1229,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "linhas": "173058-173123",
+      "marcas_modelos": {
+        "Redwood": {
+          "linha": 1686,
+          "relogios": 39,
+          "fontes": 18,
+          "vermelho": false
+        },
+        "Refined Hardware": {
+          "linha": 1687,
+          "relogios": 18,
+          "fontes": 31,
+          "passadas": {
+            "1": 21,
+            "2": 10
+          },
+          "vermelho": true,
+          "site_bloqueado": "refinedhardware.com fora do ar; site arquivado no web.archive.org"
+        },
+        "Reiser": {
+          "linha": 1688,
+          "relogios": 9,
+          "fontes": 15,
+          "vermelho": false
+        }
+      },
+      "lote": "historico/passada_unica/lote_1229.json",
+      "lacunas": {
+        "Redwood": [
+          "C",
+          "K"
+        ],
+        "Refined Hardware": [
+          "K"
+        ],
+        "Reiser": [
+          "C",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Redwood": [
+          "D",
+          "J"
+        ],
+        "Refined Hardware": [
+          "D",
+          "J"
+        ],
+        "Reiser": [
+          "H",
+          "D",
+          "J"
+        ]
+      },
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas (v1225). Firecrawl com créditos (~45 usados); páginas também pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1230,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Remy Cools",
+          "linha": 1689,
+          "relogios": 4,
+          "fontes": 18,
+          "vermelho": false
+        },
+        {
+          "marca": "Renaud Tixier",
+          "linha": 1690,
+          "relogios": 8,
+          "fontes": 24,
+          "vermelho": false
+        },
+        {
+          "marca": "René Mouris",
+          "linha": 1691,
+          "relogios": 81,
+          "fontes": 83,
+          "vermelho": false,
+          "grande": true
+        }
+      ],
+      "so_dados": 0,
+      "obs": "Sites oficiais PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas antes."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
