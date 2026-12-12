@@ -1,0 +1,326 @@
+{
+ "marca": "Recta",
+ "usa_codigos": true,
+ "logo": "https://recta1897.com/cdn/shop/files/Recta-Logo-W_180x.png",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 12/12/2026: 102 modelos. 82 da Recta atual (loja oficial recta1897.com, lançados de 2020 a 2023, quartzo japonês): Cavalier (RT-3001), Altitude (RT-3002), Veymont dual time (RT-3003), Gendarme (RT-3004), Cavalier 3 Hands Date (RT-3005), Altitude 3 Hands Date (RT-3006) e Altitude Retrograde (RT-3007). Mais 20 vintage da Recta histórica (Muller & Vaucher, Biel, 1897; a marca atual se apresenta como herdeira dela, 'Dating back to 1898'): Grand Prix automático (XBC 1/0a), cronógrafos (mono-rattrapante Valjoux 84, Valjoux 72, Waterproof), militares 'DH' e com caixa Borgel, Type G23, Chronometre em ouro 18K e outros, de leilões (Antiquorum), lojas de usados e fóruns. Vermelha: a Recta histórica fez relógios por quase 90 anos e a maioria dos anúncios (EveryWatch: 41) não traz nome de modelo nem referência; nenhum catálogo da fábrica foi achado. Corrigido: J 'Coleções instrumentais e outdoor' → 'Altitude, Altitude Retrograde, Cavalier, Gendarme e Veymont' (coleções do site oficial). Só anotado: H (@rectawatches) não aparece no site oficial (sem link de Instagram) — conferir. E=1 e F=R$ 700 ficam abaixo dos preços da loja oficial (US$ 180 a 290, cerca de R$ 1.000 a 1.700) — conferir. Ainda a verificar: quem relançou a marca (a loja não diz empresa nem cidade; a Recta SA de bússolas é outra empresa) e se a Recta histórica parou de fazer relógios em 1984 (uma fonte diz compra pela Mondaine; outra, que hoje só faz bússolas, com a Suunto).",
+ "correcoes": {
+  "J": "Altitude, Altitude Retrograde, Cavalier, Gendarme e Veymont"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://recta1897.com/",
+   "https://recta1897.com/products.json?limit=250"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://recta1897.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 82
+  },
+  {
+   "url": "https://recta1897.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://recta1897.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://recta1897.com/pages/get-in-touch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/collections/recta-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/recta-altitude-retrograde-dual-time-dusk-rt-3007-05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/recta-altitude-3-hands-date-pine-rt-3006-06",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mainspringboutique.com/products/altitude-retrograde-rt-3007-08",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.classicwatch.com/history-of-recta",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://retrospekt.com/products/recta-xbc-1-0a-grand-prix-automatic-watch-circa-1948",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bachmann-scher.de/en/sold-watches/recta-vintage-chronograph-stainless-steel-black-dial-bj-1945-10606.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://secondhandhorology.com/products/1940s-recta-military-dh-wristwatch-vintage-german-army-wwii-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchpreserve.com/products/vintage-33mm-recta-ww2-german-military-style-mens-mechanical-wristwatch-chrome",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/recta-lot-307-425",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/recta-lot-280-38",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnet.co.jp/en/item/view/866",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://omegaforums.net/threads/recta-valjoux-72-chronograph-reduced.59228/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1649882",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://brucesworldofwatches.blogspot.com/2023/04/recta-always-correct.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/recta-cavalier-3-hands-date-red-rt-3005-88",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mainspringboutique.com/products/cavalier-3-hands-date-rt-3005-55",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dumarko.com/products/rare-vintage-recta-watch-ww2-military-swiss-watch-with-nato-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dumarko.com/products/vintage-steel-recta-oversize-35-mm-rare-ww2-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.etsy.com/listing/4475587579",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.emmywatch.com/db/movement/recta--b_",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.vintagewatchroom.com/product-page/ww2-recta-gents-military-watch-borgel-cased-property-of-h-a-hunter-raf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/nos-recta-chronometre-18k-gold-original-box-tag-strap-buckle.35537/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/fine-vintage-radium-dial-recta-w-full-steel-screw-back-case.126446/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jomashop.com/collections/watches/Recta-Altitude-Watches~bWFudWZhY3R1cmVyflJlY3Rhfn5zZXJpZXN-QWx0aXR1ZGU",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/recta",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnet.co.jp/en/item/view/4811",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnet.co.jp/en/item/view/6657",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://timeanagram.com/products/12893",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-35-351?page=7",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://trademarks.justia.com/owners/recta-s-a-recta-ag-recta-ltd-53915",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.archivedauctions.com/s/974137/recta/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.archivedauctions.com/s/957962/recta",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.interencheres.com/en-US/art-decoration/bijoux-682798/lot-87523961.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-256-291",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-115-294",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-252-310",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-66-42",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_recta_minerva_watch_conversion_a8137/as170a8137",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/recta/watch-34974906",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/recta/watch-34974915",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/recta/watch-33651144",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/recta/watch-33107729",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/recta/watch-15060638",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ihc185.infopop.cc/eve/forums/a/tpc/f/990103944/m/425100906",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://hmvf.co.uk/topic/25618-mystery-wrist-watch/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=68307",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://gearpatrol.com/2019/10/18/found-affordable-vintage-motorsport-watches/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/4554723735",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.etsy.com/listing/4361994045",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shucktheoyster.com/portfolio/recta-vintage-pilots-chronograph/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shucktheoyster.com/portfolio/recta-wristwatch-bronze-dial/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/1883435940/vintage-14k-solid-gold-diamond-recta",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.chrono24.com/all/recta-classic--id48434719.htm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/267780854405",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/au/market/recta_watch",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ranfft.org/caliber/9255-Recta-G6",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
