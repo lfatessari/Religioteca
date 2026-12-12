@@ -1,0 +1,385 @@
+{
+ "marca": "Reservoir",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Bateria v1232 (passada única, 12/12/2026): 88 relógios (catálogo oficial + The Watch Pages, com referências). H corrigido: @reservoir_watch → @reservoirwatch (link do Instagram no site oficial reservoir-watch.com). Só anotado (sem correção): fundação 2016 segundo a WorldTempus (entrevista com o CEO François Moreau, ex-banqueiro do HSBC; cofundadores François Nakkachdji e François-Marie Neycensas segundo a Revolution) e 2015 segundo a WatchGecko; marca de Paris (WatchBase: 138 rue du Faubourg Saint-Honoré), relógios Swiss made; primeira Baselworld em 2017. Ficaram de fora: relógio CryptoPunks (anunciado na página de parcerias, sem produto nem referência); páginas 2 a 5 do watchfinder oficial não abertas; Black Sparrow RSV02.PL/135.BB da Exquisite (pode ser o mesmo que 135.BL). Firecrawl sem créditos nesta execução.",
+ "correcoes": {
+  "H": "@reservoirwatch"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.reservoir-watch.com/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.reservoir-watch.com/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/car/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/aeronautic/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/marine/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.reservoir-watch.com/fr/vintage-watch-collection/music/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/comics-by-reservoir/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/partnership/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.reservoir-watch.com/product-tag/limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/product-tag/novelties/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/watchfinder/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/reservoir",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/reservoir?page=2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/brands/reservoir",
+   "passada": 1,
+   "novos": 46
+  },
+  {
+   "url": "https://www.watchonista.com/brands/reservoir/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/pages/reservoir",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/reservoir/gender-mens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/reservoir",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.WatchesofSwitzerland.com/c/Brands/Reservoir",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chisholmhunter.co.uk/watches/designer-watches/reservoir/all-reservoir-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/reservoir",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/2026-new-reservoir-mark-ii-series-integrated-bracelet-gt-tour-kanister-airfight-jet-jumping-hour-retrograde-minute-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/p/reservoir-announces-the-mark-ii-an",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/sold-out-reservoir.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/reservoir.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/watch-brands/reservoir.html?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/reservoir-x-popeye-golf-limited-edition-rsv04po133gf.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/reservoir-watch-releases",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/reservoir-watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/reservoir-watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/reservoir-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://delraywatch.com/reservoir/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristcheck.com/buy/reservoir",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/profiles/meet-ceo-francois-moreau-reservoir-reservoir-76151.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.revolution.watch/reservoir-the-thrill-of-it-all/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/taking-a-look-at-reservoir-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/?p=2152571",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/olive-oyl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://deployant.com/new-reservoir-popeye-golf/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/reservoir/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/gt-tour/gt-tour-mark-ii/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/aeronautic/airfight/airfight-jet-mark-ii/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/kanister/kanister-mark-ii/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/comics-by-reservoir/the-popeye-family/reservoir-x-popeye-mexico/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/comics-by-reservoir/the-popeye-family/reservoir-x-popeye-bahrain/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/comics-by-reservoir/the-popeye-family/reservoir-olive-oyl/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/partnership/gign/reservoir-gign/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/partnership/greg-lecoeur/hydrosphere-the-greg-lecoeur-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/partnership/maxime-sorel/tiefenmesser-bronze-maxime-sorel/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/partnership/atelier-marceau/tiefenmesser-bronze-feather-strap/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/longbridge/longbridge-palladium-firstgen/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/monza-design/monza-design-315w/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/monza-design/monza-design-315b/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/390-fastback/390-fastback-green/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/390-fastback/390-fastback-blue/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/kanister/kanister-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/kanister/kanister-silver-guilloche/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/aeronautic/black-sparrow/black-sparrow-sand/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/comics-by-reservoir/the-popeye-family/reservoir-x-olive-oyl-diamonds/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/longbridge/longbridge-blue/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collections/car/monza-design/monza-design-325y/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2023/07/12/reservoir-x-telos-watch-only-watch-2023-edition-tiefenmesser-tourbillon/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reservoir-watch.com/?p=2143800",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/a-new-horizon-for-reservoir-the-tiefenmesser-tourbillon-for-only-watch-2023/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://onlywatch.com/reservoir-telos-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/tag/reservoir/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/watches/kanister-76039.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2019/06/04/reservoir-supercharged-sport-red-zone-special-edition-30th-anniversary-coupe-des-alpes/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/reservoir/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/reservoir-supercharged-sport-jumping-hour-retrograde-minute-review-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://reach.dog/shop/chatel-la-passion-horlogere/products/supercharged-coupe-des-alpes-2019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.revolution.watch/diving-deep-reservoir-hydrosphere/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rox.co.uk/reservoir-hydrosphere-blackfin-45mm-watch-78355",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

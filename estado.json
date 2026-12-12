@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1692,
- "ultima_versao": 1231,
+ "proxima_linha_marcas": 1693,
+ "ultima_versao": 1232,
  "historico": [
   {
    "data": "2026-10-16",
@@ -24632,6 +24632,24 @@
    },
    "so_dados": 0,
    "obs": "Reservoir (próxima) tratada como grande: fica sozinha para a próxima execução. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já aplicadas antes (v1225)."
+  },
+  {
+   "versao": 1232,
+   "data": "2026-12-12",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Reservoir"
+   ],
+   "linha_marcas": 1693,
+   "relogios": 88,
+   "fontes": 73,
+   "vermelho": false,
+   "grande": true,
+   "correcoes": {
+    "H": "@reservoir_watch -> @reservoirwatch"
+   },
+   "so_dados": 0,
+   "obs": "Reservoir grande, sozinha; Resin Watch Lab e Ressence ficam para a próxima. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -24740,33 +24758,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-12T20:43:55Z",
- "ultimo_sinal": "2026-12-12T20:51:37Z",
- "em_andamento": {
-  "marcas": [
-   "Reservoir"
-  ],
-  "linha_marcas": 1693,
-  "grande": true,
-  "relogios": "historico/parcial_Reservoir_relogios.txt",
-  "fontes": "historico/parcial_Reservoir_fontes.txt",
-  "notas": "historico/notas_Reservoir.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Passada única v1232: Reservoir grande, sozinha (Resin Watch Lab e Ressence ficam para a próxima)"
- }
+ "adiadas_obs": {}
 }
