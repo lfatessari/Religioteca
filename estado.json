@@ -24465,5 +24465,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-12T12:42:50Z",
-  "ultimo_sinal": "2026-12-12T12:42:50Z"
+  "ultimo_sinal": "2026-12-12T12:42:50Z",
+  "em_andamento": {
+    "marcas": [
+      "Rebellion Timepieces",
+      "REC Watches"
+    ],
+    "linha_marcas": 1679,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Record (1681) dimensionada como grande (marca vintage extensa): fica para a próxima execução."
+  }
 }
