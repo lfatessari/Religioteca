@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1677,
-  "ultima_versao": 1222,
+  "proxima_linha_marcas": 1678,
+  "ultima_versao": 1223,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24327,6 +24327,34 @@
         "R. Day Watches": "HIK"
       },
       "obs": "Reactor (próxima) dimensionada como grande: fica sozinha para a próxima execução."
+    },
+    {
+      "versao": 1223,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Reactor"
+      ],
+      "linha_marcas": 1678,
+      "relogios": 222,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 65,
+      "passadas": {
+        "1": [
+          31,
+          211
+        ],
+        "2": [
+          20,
+          5
+        ],
+        "3": [
+          14,
+          6
+        ]
+      },
+      "dados_marcas": "K (logo); correções H e I"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24435,29 +24463,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T11:42:56Z",
-  "ultimo_sinal": "2026-12-12T11:51:38Z",
-  "em_andamento": {
-    "marcas": [
-      "Reactor"
-    ],
-    "linha_marcas": 1678,
-    "grande": true,
-    "relogios": "historico/parcial_Reactor_relogios.txt",
-    "fontes": "historico/parcial_Reactor_fontes.txt",
-    "notas": "historico/notas_Reactor.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "vermelho": true
-  }
+  "adiadas_obs": {}
 }
