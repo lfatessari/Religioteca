@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1734,
-  "ultima_versao": 1257,
+  "proxima_linha_marcas": 1736,
+  "ultima_versao": 1258,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25312,6 +25312,27 @@
         "Roshan Martin": "só M (G, K não achados)"
       },
       "obs": "Sites oficiais bloqueados/inexistentes, Firecrawl sem créditos; Roskopf (grande) fica para a próxima execução. Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1258,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Rossling"
+      ],
+      "relogios": 42,
+      "fontes": 65,
+      "vermelho": false,
+      "adiadas": [
+        "Roskopf"
+      ],
+      "lacunas": {
+        "Rossling": [
+          "C"
+        ],
+        "Roskopf": []
+      },
+      "obs": "Rotary (grande) fica para a próxima execução; Firecrawl sem créditos; sites oficiais PROVENANCE_REQUIRED"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25420,20 +25441,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T22:42:45Z",
-  "ultimo_sinal": "2026-12-13T22:49:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Roskopf",
-      "Rossling"
-    ],
-    "linha_marcas": 1735,
-    "grande": false,
-    "relogios": "historico/parcial_Roskopf_relogios.txt",
-    "fontes": "historico/parcial_Roskopf_fontes.txt",
-    "notas": "historico/notas_Rossling.md",
-    "secoes_feitas": [],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
