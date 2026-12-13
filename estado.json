@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1719,
-  "ultima_versao": 1249,
+  "proxima_linha_marcas": 1720,
+  "ultima_versao": 1250,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25074,6 +25074,23 @@
         "2": 11
       },
       "obs": "Rodania e Rodolphe ficam para a próxima execução (Rockwell grande, sozinha). H (Instagram) não achado. Firecrawl usado: 8 páginas."
+    },
+    {
+      "versao": 1250,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Rodania"
+      ],
+      "relogios": 237,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 64,
+      "passadas": {
+        "1": 50,
+        "2": 14
+      },
+      "obs": "Rodolphe e Roebuck ficam para a próxima execução (Rodania grande, sozinha). Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl usado: 6 páginas (6 créditos). Corrigidos I e J da Rodania."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25182,34 +25199,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T14:42:52Z",
-  "ultimo_sinal": "2026-12-13T14:50:53Z",
-  "em_andamento": {
-    "marcas": [
-      "Rodania"
-    ],
-    "linha_marcas": 1720,
-    "grande": true,
-    "relogios": "historico/parcial_Rodania_relogios.txt",
-    "fontes": "historico/parcial_Rodania_fontes.txt",
-    "notas": "historico/notas_Rodania.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11b"
-    ],
-    "passada": 2,
-    "obs": "Rodania grande (178 produtos no site): sozinha; Rodolphe e Roebuck ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
