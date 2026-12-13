@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1698,
-  "ultima_versao": 1235,
+  "proxima_linha_marcas": 1699,
+  "ultima_versao": 1236,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24706,6 +24706,38 @@
       "so_dados": 0,
       "lote": "historico/passada_unica/lote_1235.json",
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1236,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Revelation": {
+          "linha": 1699,
+          "relogios": 10,
+          "linhas_relogios": "173436-173445",
+          "fontes": 19,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "site oficial não aberto (marca parece inativa desde 2016)"
+        }
+      },
+      "lacunas": {
+        "Revelation": [
+          "B",
+          "C",
+          "G",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Revelation": [
+          "D",
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1236.json",
+      "obs": "Revelot (1700) dimensionada grande: progresso salvo em em_andamento (26 fontes). Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24815,20 +24847,23 @@
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
-  "em_execucao": "2026-12-13T00:40:54Z",
-  "ultimo_sinal": "2026-12-13T00:54:46Z",
   "em_andamento": {
     "marcas": [
-      "Revelation",
-      "Revelot",
-      "Reverie"
+      "Revelot"
     ],
-    "linha_marcas": 1699,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "linha_marcas": 1700,
+    "grande": true,
+    "relogios": "historico/parcial_Revelot_relogios.txt",
+    "fontes": "historico/parcial_Revelot_fontes.txt",
+    "notas": "historico/notas_Revelot.md",
+    "secoes_feitas": [
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "Revelot dimensionada grande na v1236 depois de 26 fontes abertas; fica sozinha na próxima execução, retomando destas notas. Reverie (1701) vem depois."
   }
 }
