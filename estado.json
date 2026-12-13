@@ -25365,7 +25365,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T20:43:01Z",
-  "ultimo_sinal": "2026-12-13T20:49:33Z",
+  "ultimo_sinal": "2026-12-13T20:55:20Z",
   "em_andamento": {
     "marcas": [
       "Rolf Lang",
@@ -25378,11 +25378,9 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "1",
-      "2",
-      "3"
+      "RG: 1-11 concluído (102 fontes, 92 relógios)"
     ],
     "passada": 1,
-    "obs": "Romain Gauthier: ~60 relógios, ~58 fontes; Rolf Lang poucas fontes; Rönkkö não começado"
+    "obs": "Romain Gauthier pronto para gravar; falta logo. Rolf Lang poucas fontes; Rönkkö a fazer"
   }
 }
