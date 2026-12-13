@@ -25082,7 +25082,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T10:43:09Z",
-  "ultimo_sinal": "2026-12-13T10:46:28Z",
+  "ultimo_sinal": "2026-12-13T10:50:19Z",
   "em_andamento": {
     "marcas": [
       "RJ Watches"
@@ -25095,8 +25095,10 @@
     "secoes_feitas": [
       "1",
       "2",
+      "3",
       "5",
-      "7"
+      "7",
+      "9"
     ],
     "passada": 1
   }
