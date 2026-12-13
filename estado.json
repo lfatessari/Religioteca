@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1720,
- "ultima_versao": 1250,
+ "proxima_linha_marcas": 1722,
+ "ultima_versao": 1251,
  "historico": [
   {
    "data": "2026-10-16",
@@ -25091,6 +25091,52 @@
     "2": 14
    },
    "obs": "Rodolphe e Roebuck ficam para a próxima execução (Rodania grande, sozinha). Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl usado: 6 páginas (6 créditos). Corrigidos I e J da Rodania."
+  },
+  {
+   "versao": 1251,
+   "data": "2026-12-13",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Rodolphe": {
+     "linha": 1721,
+     "relogios": 31,
+     "fontes": 44,
+     "vermelho": false,
+     "grande": false
+    },
+    "Roebuck": {
+     "linha": 1722,
+     "relogios": 12,
+     "fontes": 23,
+     "vermelho": false,
+     "grande": false,
+     "site_bloqueado": "Parcial – roebuckwatchco.com PROVENANCE_REQUIRED; aberto pelo Firecrawl"
+    }
+   },
+   "linhas": "175282-175324",
+   "lote": "historico/passada_unica/lote_1251.json",
+   "lacunas": {
+    "Rodolphe": [
+     "G, H, K não achados (só M)"
+    ],
+    "Roebuck": [
+     "K (via marca.json)"
+    ]
+   },
+   "correcoes": {
+    "Rodolphe": [
+     "I",
+     "J"
+    ],
+    "Roebuck": [
+     "C",
+     "H",
+     "I",
+     "J"
+    ]
+   },
+   "so_dados": 0,
+   "obs": "Roger Dubuis (1723, grande) fica sozinha para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl usado: 6 páginas (6 créditos)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -25199,27 +25245,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-13T15:43:00Z",
- "ultimo_sinal": "2026-12-13T16:05:34Z",
- "em_andamento": {
-  "marcas": [
-   "Rodolphe",
-   "Roebuck"
-  ],
-  "linha_marcas": 1721,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_Rodolphe.md, historico/notas_Roebuck.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "5",
-   "9"
-  ],
-  "passada": 1,
-  "obs": "Roger Dubuis (1723) é grande: fica sozinha para a próxima execução."
- }
+ "adiadas_obs": {}
 }
