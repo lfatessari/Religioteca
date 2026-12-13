@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1713,
-  "ultima_versao": 1245,
+  "proxima_linha_marcas": 1715,
+  "ultima_versao": 1247,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24972,6 +24972,75 @@
       },
       "lacunas": "K não achado (só M)",
       "obs": "RJ Watches e Roamer (grandes) ficam para as próximas execuções; pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas na v1244"
+    },
+    {
+      "versao": 1246,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "RJ Watches": {
+          "linha": 1714,
+          "relogios": 283,
+          "linhas_relogios": "174047-174329",
+          "fontes": 225,
+          "passadas": {
+            "1": [
+              184,
+              271
+            ],
+            "2": [
+              21,
+              6
+            ],
+            "3": [
+              20,
+              4
+            ]
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "rjwatches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "so_dados": 0,
+      "lacunas": {
+        "RJ Watches": [
+          "K (via marca.json, logo da Namu Wiki)",
+          "H não achado"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1246.json",
+      "obs": "RJ Watches grande, sozinha. Roamer (1715, grande) fica para a próxima; depois Robert Lighton. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1247,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Roamer"
+      ],
+      "linha_marcas": 1715,
+      "relogios": 393,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 137,
+      "passadas": {
+        "1": [
+          105,
+          318
+        ],
+        "2": [
+          20,
+          46
+        ],
+        "3": [
+          12,
+          7
+        ]
+      },
+      "site_bloqueado": false,
+      "dados_marcas": "K (logo) preenchido; H corrigido para @roamerofswitzerland",
+      "obs": "Firecrawl sem créditos; WebFetch via ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

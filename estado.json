@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1714,
-  "ultima_versao": 1246,
+  "proxima_linha_marcas": 1715,
+  "ultima_versao": 1247,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25011,6 +25011,36 @@
       },
       "lote": "historico/passada_unica/lote_1246.json",
       "obs": "RJ Watches grande, sozinha. Roamer (1715, grande) fica para a próxima; depois Robert Lighton. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1247,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Roamer"
+      ],
+      "linha_marcas": 1715,
+      "relogios": 393,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 137,
+      "passadas": {
+        "1": [
+          105,
+          318
+        ],
+        "2": [
+          20,
+          46
+        ],
+        "3": [
+          12,
+          7
+        ]
+      },
+      "site_bloqueado": false,
+      "dados_marcas": "K (logo) preenchido; H corrigido para @roamerofswitzerland",
+      "obs": "Firecrawl sem créditos; WebFetch via ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25119,37 +25149,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T11:42:51Z",
-  "ultimo_sinal": "2026-12-13T12:23:57Z",
-  "em_andamento": {
-    "marcas": [
-      "Roamer"
-    ],
-    "linha_marcas": 1715,
-    "grande": true,
-    "relogios": "historico/parcial_Roamer_relogios.txt",
-    "fontes": "historico/parcial_Roamer_fontes.txt",
-    "notas": "historico/notas_Roamer.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "falta": {
-      "Roamer": [
-        "K"
-      ]
-    },
-    "obs": "pesquisa encerrada (3 passadas); gravando"
-  }
+  "adiadas_obs": {}
 }
