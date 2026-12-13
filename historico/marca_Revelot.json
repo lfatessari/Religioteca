@@ -1,0 +1,385 @@
+{
+ "marca": "Revelot",
+ "usa_codigos": false,
+ "logo": "https://www.revelot.com/cdn/shop/files/REVELOT-NEW-LOGO-FA-v2_a21492b5-b885-4198-8ada-ba5a1d9e0d5e_240x.png?v=1700036447",
+ "site_bloqueado": "Parcial – revelot.com: a página inicial deu PROVENANCE_REQUIRED na leitura automática (a página /pages/watch-reviews abriu por busca); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1237 (passada única, 3 passadas, 73 fontes). Vermelha: a marca monta relógios por configuração (códigos como R11-7B4D1B1, R12-16P1B1B2, R20-7A4A1BL, R17-4C8A1B1 = caixa/mostrador/luneta/pulseira), a Terra tem dezenas de mostradores de pedra e lotes, e a loja oficial não abriu; 34 linhas entraram só com o link da página (tabelas do blog Eastern Watch, menu do site oficial e um anúncio), sem foto. Ficaram de fora por falta de fonte própria: Terra V2 Yellow Full Lume, Terra 38 Frost (talvez o mesmo Frost Luminova), Terra Bronze, Mecadromo Le Mans Blue Luminova (a Mecadromo tem 10 versões), Hexmariner V3 43 Fumé Blood Red, Maya Red/Purple Aventurine e Bicolor, as versões Silver-Blue/Silver-White/Green-Silver do R10 têm só foto de ambiente. J corrigido: 'Coleções de dive e tool watches' → lista de coleções do site oficial (revelot.com/pages/watch-reviews). Só anotado: I fala em 'informação pública limitada'; as fontes abertas confirmam fundação em 2017 por Kevin Hor (Kevin HTJ) e Yong Yee Mun em Kuala Lumpur (Roar Point, Vulcan Post, Augustman Malaysia 'started Revelot in 2017'), primeiro relógio R7 Avantgarde em 2018 (Geeky Gadgets) e Kickstarter do Hexmariner em 2021 com US$ 170.552 de 463 apoiadores (BackerKit). O Hiredly lista escritório em Puchong (Selangor), na Grande Kuala Lumpur.",
+ "correcoes": {
+  "J": "Hexmariner (39 e 42, V2 e V3), Terra 38, Admiral GMT, Mecadromo, Lima Flieger, Maya, Gentus, Universal, Veloce R9"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://www.revelot.com/pages/watch-reviews"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.gearpatrol.com/watches/revelot-hexmariner-39-durian/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/es/descubrir/marcas/revelot/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://dialicious.com/en/revelot",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/3339469/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2740275/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2833914/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2583924/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2641104/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2146989/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1965811/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/pre-owned-archive/products/revelot-terra-artic-luminova-steel-pre-owned-pre2071",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/pre-owned-archive/products/revelot-terra-sunset-agate-steel-pre-owned-pre2392",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/new/products/revelot-terrafin-arapaima-limited-edition-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/b-stock/products/revelot-terra-38-casablanca-limited-edition-pre-owned-pre2694",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://behati.my/pages/hexmariner-39-mahjong",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.tatlerasia.com/style/watches/kevin-hor-revelot",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://vulcanpost.com/812597/revelot-affordable-premium-watch-wallet-malaysia",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://hype.my/2024/423027/2-timepieces-from-revelot-unimatic-blend-classic-design-with-modern-engineering",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://hype.my/revelots-limited-edition-durian-watch-is-here-its-bold-spiky-proudly-malaysian",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://easternwatch.blogspot.com/2023/01/revelot-r11-hexmariner-42-arctic-white.html",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://easternwatch.blogspot.com/2023/05/revelot-r12-hexmariner-39-radium-storm.html?m=1",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://easternwatch.blogspot.com/2024/04/revelot-r10-admiral-gmt-army-steel.html",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://monochrome-watches.com/revelot-hexmariner-39-durian-limited-edition-automatic-dive-watch-malaysia-introducing-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2021/10/24/revelot-r11-hexmariner/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.carlthompson.co.uk/further-reading-blogs/2025/3/3/revelot-terra-dirty-dozen-field-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchcrunch.com/partyarty/posts/newbie-here-first-revelot-watch-710647",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/pre-owned-archive/products/revelot-r10-admiral-gmt-arctic-white-pre-owned-pre2207",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/revelot-hexmariner-39-marble-carbon-black-dlc-pre-owned-pre2216",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/revelot-lima-flieger-white-lume-grade-5-titanium-dlc-pre-owned-pre2597",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/revelot-terra-fortuna-red-aventurine-pre-owned",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/revelot-terra-38-nishikigoi-limited-edition-pre-owned-pre2693",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/revelots-warship-inspired-r10-admiral-gmt-watch-comes-ashore",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.backerkit.com/projects/revelotllc/revelot-hexmariner-dress-styled-dive-watches-of-the-stars",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.geeky-gadgets.com/revelot-automatic-watch-04-12-2019/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hunted.space/product/peri-duo-case/launches/revelot-r7-avantgarde",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/revelot-almirante-gmt-pr%C3%B3ximamente-en-kickstarter.561455/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/discover/brands/revelot/terra/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/2118815/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/3510749/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/fr/annonce/3377704/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchcrunch.com/Dadmodswatches/posts/5-days-till-early-launch-opinions-on-the-new-dlc-revelot-r10-367327",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchcrunch.com/revelot/posts/wristcheck-2024-11-20-ldmkirwx-628510",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/pre-owned-archive/products/revelot-terra-fume-black-sand-bronze-pre-owned-pre1712",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2826707/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dialicious.com/en/revelot/r11_hexmariner",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/recommerce/forsale/item/444060581",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thestar.com.my/lifestyle/style/2025/08/11/ode-to-the-durian",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://says.com/my/lifestyle/malaysian-companies-revelot-behati-create-mahjong-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://says.com/my/tech/gadgets-tech/love-durian-this-malaysian-brand-just-dropped-a-limited-edition-durian-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fathommagazine.squarespace.com/articles/wrist-deep-in-durian-revelot-goes-there",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.magzter.com/ar/stories/lifestyle/Augustman-Malaysia/REVELOT-RISING",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/ja/listing/1979175/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/es/listado/2429495/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2834372/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://mikeshouts.com/?p=232420",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://wallpaper.com/watches-jewellery/stone-dial-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.insidehook.com/?p=897633",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/revelot-hexmariner-39.587701/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/revelot-r9-veloce-review",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/you-dont-need-coconut-based-horses-to-get-to-revelot",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/revelot/posts/worlds-first-gradient-aventurine-dial-1369652",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.revelot.com/pages/watch-reviews",
+   "passada": 3,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchcountry.co.uk/tag/revelot",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcountry.co.uk/watch-review-revelot-terra-fortune",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchcountry.co.uk/watch-review-revelot-hexmariner-39",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcountry.co.uk/watch-review-revelot-mecadromo",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcountry.co.uk/watch-review-revelot-hexmariner-v3",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://roar-point.com/local-homegrown-watch-brands-in-malaysia/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/de/eintrag/3375568/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/de/eintrag/3396564/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/de/eintrag/3302439/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/de/eintrag/1959685/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchbert.com/post/revelot-hexmariner-watch-review",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
