@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1699,
-  "ultima_versao": 1236,
+  "proxima_linha_marcas": 1700,
+  "ultima_versao": 1237,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24738,6 +24738,40 @@
       },
       "lote": "historico/passada_unica/lote_1236.json",
       "obs": "Revelot (1700) dimensionada grande: progresso salvo em em_andamento (26 fontes). Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1237,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Revelot": {
+          "linha": 1700,
+          "relogios": 85,
+          "linhas_relogios": "173446-173530",
+          "fontes": 73,
+          "passadas": {
+            "1": 51,
+            "2": 10,
+            "3": 12
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "Parcial – revelot.com (PROVENANCE_REQUIRED na home)"
+        }
+      },
+      "lacunas": {
+        "Revelot": [
+          "C",
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Revelot": [
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1237.json",
+      "obs": "Retomada da Revelot (em_andamento da v1236). Pendências dos posts já aplicadas; ferramenta Projects não disponível. Firecrawl não usado (sem créditos em 13/12)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24846,33 +24880,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_andamento": {
-    "marcas": [
-      "Revelot"
-    ],
-    "linha_marcas": 1700,
-    "grande": true,
-    "relogios": "historico/parcial_Revelot_relogios.txt",
-    "fontes": "historico/parcial_Revelot_fontes.txt",
-    "notas": "historico/notas_Revelot.md",
-    "secoes_feitas": [
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída (73 fontes, 85 relógios); gravando v1237."
-  },
-  "em_execucao": "2026-12-13T01:42:46Z",
-  "ultimo_sinal": "2026-12-13T02:02:23Z"
+  "adiadas_obs": {}
 }
