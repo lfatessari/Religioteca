@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1728,
-  "ultima_versao": 1255,
+  "proxima_linha_marcas": 1732,
+  "ultima_versao": 1256,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25255,6 +25255,42 @@
       },
       "lacunas": "H, I, K",
       "obs": "site oficial rolf-cremer.de (298 variantes) + lojas/eBay; Firecrawl sem créditos; Rolf Lang e Romain Gauthier ficam para a próxima"
+    },
+    {
+      "versao": 1256,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Romain Gauthier",
+        "Rönkkö"
+      ],
+      "adiadas": [
+        "Rolf Lang"
+      ],
+      "relogios": {
+        "Romain Gauthier": 92,
+        "Rönkkö": 9
+      },
+      "fontes": {
+        "Romain Gauthier": 102,
+        "Rönkkö": 20,
+        "Rolf Lang": 9
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Rönkkö": [
+          "C"
+        ]
+      },
+      "correcoes": {
+        "Romain Gauthier": [
+          "H"
+        ],
+        "Rönkkö": [
+          "D",
+          "J"
+        ]
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
