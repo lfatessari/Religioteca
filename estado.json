@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1707,
-  "ultima_versao": 1242,
+  "proxima_linha_marcas": 1711,
+  "ultima_versao": 1243,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24888,6 +24888,33 @@
       "grande": true,
       "fontes": 106,
       "obs": "Site oficial rgmt.co abriu (páginas vindas de busca e menus); paginação das coleções não abriu; Firecrawl sem créditos. Richard Harvey e Ril ficam para a próxima (RGMT grande, sozinha)."
+    },
+    {
+      "versao": 1243,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Riley Watch Co": {
+          "linha": 1711,
+          "relogios": 9,
+          "linhas_relogios": "173978-173986",
+          "fontes": 25,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "rileywatchco.com PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Richard Harvey",
+        "Ril"
+      ],
+      "lacunas": {
+        "Richard Harvey": [
+          "G"
+        ]
+      },
+      "so_dados": 0,
+      "obs": "Firecrawl sem créditos; sites oficiais rileywatchco.com e rhwatchco.com não abriram pelo web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24996,15 +25023,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T07:43:08Z",
-  "ultimo_sinal": "2026-12-13T07:49:17Z",
-  "em_andamento": {
-    "marcas": [
-      "Riley Watch Co"
-    ],
-    "linha_marcas": 1711,
-    "grande": false,
-    "obs": "gravando v1243 (Riley + lote com Ril e Richard Harvey, adiadas)"
-  }
+  "adiadas_obs": {}
 }
