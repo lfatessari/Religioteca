@@ -24998,5 +24998,13 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T07:43:08Z",
-  "ultimo_sinal": "2026-12-13T07:43:08Z"
+  "ultimo_sinal": "2026-12-13T07:49:17Z",
+  "em_andamento": {
+    "marcas": [
+      "Riley Watch Co"
+    ],
+    "linha_marcas": 1711,
+    "grande": false,
+    "obs": "gravando v1243 (Riley + lote com Ril e Richard Harvey, adiadas)"
+  }
 }
