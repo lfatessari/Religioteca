@@ -1,0 +1,287 @@
+{
+ "marca": "Rockwell Time",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados a partir da loja oficial (products.json lido pelo Firecrawl: 537 produtos, dos quais cerca de 236 relógios; o resto são óculos, roupas e acessórios), páginas antigas do site oficial ainda no ar, lojas (Revolution Jewelry, Touch of Modern, Avnu, Triathlete Store, Hyland Cyclery, Knife Country), usados e imprensa (Money Inc 2020, AmmoLand e Realtree 2016, Soldier Systems e SOFREP 2017, Loadout Room 2018). Marca em vermelho: as linhas antigas Admiral, Maverick, Apollo, Commander, Assassin e Iron Rider só aparecem por nome ou por uma foto; as coleções Admiral e Maverick estão vazias na loja e há muitas edições personalizadas sob encomenda. Códigos = SKU do site oficial (ex.: SF-103 do 747, que aparece no nome das fotos). Fundador: Rich Eggett, empresa desde 2007 (Realtree 2016; DP Tribune 2024).",
+ "fontes": [
+  {
+   "url": "https://rockwelltime.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 56
+  },
+  {
+   "url": "https://rockwelltime.com/products.json?limit=250&page=2",
+   "passada": 1,
+   "novos": 160
+  },
+  {
+   "url": "https://rockwelltime.com/products.json?limit=250&page=3",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://rockwelltime.com/products/50mm-silver",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/50mm2-silver-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/50mm2-gold-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/50mm-ricky-james-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/pages/luxury-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/pages/mens-v2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/products/50mm2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/pages/duel-time-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.living.fit/collections/rockwell-time",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.living.fit/collections/rockwell-time?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionjewelry.com/products/50mm-gold-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionjewelry.com/products/the-plymouth.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://touchofmodern.com/products/vanguard-black-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://touchofmodern.com/products/duel-time-silver-white-black-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sellout.woot.com/offers/rockwell-50mm-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/1374627265",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://touchofmodern.com/products/apex-police-edition-black-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://moneyinc.com/best-rockwell-watches-of-all-time/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.ammoland.com/2016/07/realtree-coliseum-camo-watch-rockwell/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://business.realtree.com/node/328",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://business.dptribune.com/dptribune/article/prunderground-2024-5-6-rockwell-time-announces-relaunch-of-their-rook-watch-and-pompeii-sunglasses",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hautetime.com/?p=113529",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://markets.financialcontent.com/clarkebroadcasting.mymotherlode/article/prunderground-2025-12-2-rockwell-time-unveils-pop-up-shops-for-businesses-looking-to-gift-boldly-this-christmas",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/products/apostle-rose-gold-white-leather",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/coliseum-fit-kryptek-typhon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/limited-edition-tank-machine-coliseum-fit-kryptek-typhon-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionjewelry.com/products/commander-elite-tier-1-edition-silver-black-ceramic-watch.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.knifecountryusa.com/store/product/273071.273076/rockwell-102kt-coliseum-watch-kryptek-typhon.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://soldiersystems.net/2017/03/12/rockwell-features-camouflage-patterned-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://soldiersystems.net/tag/rockwell/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sofrep.com/amp/news/rockwell-coliseum-raider-project-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://loadoutroom.com/tag/coliseum/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.outdoorhub.com/?p=356342",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://loadoutroom.com/rockwell-coliseum-fit-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionjewelry.com/products/coliseum-fit-blue-white-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.living.fit/products/coliseum-blue-white-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/pages/custom-watches-for-nhra-drag-racing-championship-the-iron-rider",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/pages/custom-watches-for-utah-100-the-rook",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/products/game-face-hrm-gray-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hylandcyclery.com/product/rockwell-iron-rider-2.0-5232.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.sn/products/14214935",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://mygoodknife.com/es/brand/rockwell/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/pages/analog-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://rockwelltime.com/pages/custom-watches-for-the-art-society-the-coliseum-fit",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.triathletestore.com/products/coliseum-fit-forum-edition-avp-black-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.triathletestore.com/products/coliseum-blue-white-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionjewelry.com/products/coliseum-blue-white-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://shopavnu.com/products/50mm-ricky-james-edition-black-gold-watch.oembed",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/collections/the-admiral",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rockwelltime.com/collections/the-maverick",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
