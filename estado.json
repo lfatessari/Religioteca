@@ -24912,7 +24912,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T03:43:05Z",
-  "ultimo_sinal": "2026-12-13T03:43:25Z",
+  "ultimo_sinal": "2026-12-13T03:46:58Z",
   "em_andamento": {
     "marcas": [
       "Revolution Watch Company"
@@ -24922,7 +24922,10 @@
     "relogios": "historico/parcial_Revolution_relogios.txt",
     "fontes": "historico/parcial_Revolution_fontes.txt",
     "notas": "historico/notas_Revolution.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
     "passada": 1
   }
 }

@@ -1,0 +1,7 @@
+# Revolution Watch Company (linha 1702) — GRANDE
+Marca = edições limitadas da revista Revolution (e The Rake) com marcas parceiras. Não usa códigos próprios (só o do parceiro quando houver, ex.: PAM01708).
+shop.revolutionwatch.com: PROVENANCE_REQUIRED (site direto). Firecrawl sem créditos.
+Fontes abertas (passada 1): revolutionwatch.com/limited (12), category/limited-edition p1, tag/limited-editions p1, tag/limited-edition p1, retrospectiva seven years (23), brands/revolution p1,p2,p4, tag/shop-revolution, shop produto Desert Relic.
+## Pendentes de foto/página (lista de nomes já vistos)
+Retrospectiva 23 (imagens NN-Revo-Version-1.jpg; 6–23 vindas de resumo, conferir), Ralph Lauren Snow Beach Bear, Massena Uni-Racer 1949, De Rijke Miffy, Vulcain Style Moderne, Chopard 1860 Revolution Edition 2024, Nomos Tangente Resilience, Maghnam Ocean Relic, Atelier Wen Perception Xi, FC Monolithic FP(S), Vulcain Salute, Unimatic Arctic Fox, Fam-al Hut Nebula, Zenith Cover Girl Carbon, Nomos Zürich WT Sambal, Grail Watch Arabia x5, Hanhart Copperhead, Tutima M2 Coastline, JB200 Méduse, Parmigiani Serenissima Due, Atelier Wen Cùi, CvdK Prometheus, Isotope Mercury, Sinn 155 S Bright Star?, Angelus Angels' Share, Nivada No Barracuda, Reservoir Maldives, Atelier Wen red Perception, Chopard 1860 Flying T (5), Undone vintage chrono, Naoya Hida Rising Star.
+Category páginas 3–6: PROVENANCE (buscar).
