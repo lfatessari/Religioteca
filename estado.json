@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1722,
-  "ultima_versao": 1251,
+  "proxima_linha_marcas": 1723,
+  "ultima_versao": 1252,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25137,6 +25137,28 @@
       },
       "so_dados": 0,
       "obs": "Roger Dubuis (1723, grande) fica sozinha para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl usado: 6 páginas (6 créditos)."
+    },
+    {
+      "versao": 1252,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Roger Dubuis"
+      ],
+      "linha_marcas": 1723,
+      "relogios": 687,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 120,
+      "passadas": {
+        "1": 94,
+        "2": 12,
+        "3": 14
+      },
+      "so_dados": 0,
+      "lacunas": [
+        "K"
+      ]
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25245,32 +25267,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T16:43:19Z",
-  "ultimo_sinal": "2026-12-13T17:10:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Roger Dubuis"
-    ],
-    "linha_marcas": 1723,
-    "grande": true,
-    "relogios": "historico/parcial_Roger_Dubuis_relogios.txt",
-    "fontes": "historico/parcial_Roger_Dubuis_fontes.txt",
-    "notas": "historico/notas_Roger_Dubuis.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "obs": "pesquisa concluída; gravando v1252"
-  }
+  "adiadas_obs": {}
 }
