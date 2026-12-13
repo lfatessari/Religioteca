@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1732,
-  "ultima_versao": 1256,
+  "proxima_linha_marcas": 1734,
+  "ultima_versao": 1257,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25291,6 +25291,27 @@
           "J"
         ]
       }
+    },
+    {
+      "versao": 1257,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {},
+      "adiadas": [
+        "Rosenbusch",
+        "Roshan Martin"
+      ],
+      "relogios": 0,
+      "fontes": {
+        "Rosenbusch": 10,
+        "Roshan Martin": 8
+      },
+      "so_dados": 0,
+      "lacunas": {
+        "Rosenbusch": "só M (G divergente, K não achado)",
+        "Roshan Martin": "só M (G, K não achados)"
+      },
+      "obs": "Sites oficiais bloqueados/inexistentes, Firecrawl sem créditos; Roskopf (grande) fica para a próxima execução. Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25399,7 +25420,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T21:43:05Z",
-  "ultimo_sinal": "2026-12-13T21:47:33Z"
+  "adiadas_obs": {}
 }
