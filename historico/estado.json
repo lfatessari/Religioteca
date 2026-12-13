@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1715,
-  "ultima_versao": 1247,
+  "proxima_linha_marcas": 1719,
+  "ultima_versao": 1249,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25041,6 +25041,39 @@
       "site_bloqueado": false,
       "dados_marcas": "K (logo) preenchido; H corrigido para @roamerofswitzerland",
       "obs": "Firecrawl sem créditos; WebFetch via ajudante web-fetch"
+    },
+    {
+      "versao": 1248,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Robot"
+      ],
+      "relogios": 55,
+      "fontes": 29,
+      "vermelho": false,
+      "adiadas": [
+        "Robert Lighton",
+        "Robotfigs"
+      ],
+      "lote": "historico/passada_unica/lote_1248.json"
+    },
+    {
+      "versao": 1249,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Rockwell Time"
+      ],
+      "relogios": 267,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 55,
+      "passadas": {
+        "1": 44,
+        "2": 11
+      },
+      "obs": "Rodania e Rodolphe ficam para a próxima execução (Rockwell grande, sozinha). H (Instagram) não achado. Firecrawl usado: 8 páginas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
