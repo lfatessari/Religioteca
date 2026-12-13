@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1706,
-  "ultima_versao": 1241,
+  "proxima_linha_marcas": 1707,
+  "ultima_versao": 1242,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24874,6 +24874,20 @@
       },
       "so_dados": 0,
       "obs": "RGM grande, feita sozinha; RGMT e Richard Harvey ficam para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
+    },
+    {
+      "versao": 1242,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "RGMT"
+      ],
+      "linha_marcas": 1707,
+      "relogios": 144,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 106,
+      "obs": "Site oficial rgmt.co abriu (páginas vindas de busca e menus); paginação das coleções não abriu; Firecrawl sem créditos. Richard Harvey e Ril ficam para a próxima (RGMT grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
