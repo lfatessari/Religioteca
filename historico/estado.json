@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1694,
-  "ultima_versao": 1233,
+  "proxima_linha_marcas": 1698,
+  "ultima_versao": 1235,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24674,6 +24674,38 @@
       "so_dados": 0,
       "pendencias_posts": "Airain, Aision e Aion Watch já estavam aplicadas na planilha; nada a fazer",
       "obs": "Ressence (próxima) é grande: fica sozinha na próxima execução. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1234,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ressence"
+      ],
+      "linhas": 79,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 76,
+      "obs": "G e H corrigidos (ressencewatches.com, @ressence_watches); retrovivo e Retter ficam para a próxima (Ressence grande, sozinha)"
+    },
+    {
+      "versao": 1235,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "retrovivo": 8,
+        "Retter": 5,
+        "Reuben Schoots": 2
+      },
+      "fontes": {
+        "retrovivo": 17,
+        "Retter": 18,
+        "Reuben Schoots": 16
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lote": "historico/passada_unica/lote_1235.json",
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

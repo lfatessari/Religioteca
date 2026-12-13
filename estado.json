@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1695,
-  "ultima_versao": 1234,
+  "proxima_linha_marcas": 1698,
+  "ultima_versao": 1235,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24687,6 +24687,25 @@
       "grande": true,
       "fontes": 76,
       "obs": "G e H corrigidos (ressencewatches.com, @ressence_watches); retrovivo e Retter ficam para a próxima (Ressence grande, sozinha)"
+    },
+    {
+      "versao": 1235,
+      "data": "2026-12-12",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "retrovivo": 8,
+        "Retter": 5,
+        "Reuben Schoots": 2
+      },
+      "fontes": {
+        "retrovivo": 17,
+        "Retter": 18,
+        "Reuben Schoots": 16
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lote": "historico/passada_unica/lote_1235.json",
+      "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24795,7 +24814,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-12T23:43:12Z",
-  "ultimo_sinal": "2026-12-13T00:02:05Z"
+  "adiadas_obs": {}
 }
