@@ -1,0 +1,696 @@
+{
+ "marca": "RGM",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na passada única (v1241): 153 relógios em 3 passadas (88 + 30 + 17 fontes). Marca pintada de vermelho: a RGM faz muitas encomendas personalizadas (galeria Custom do site oficial com cerca de 100 fotos, a maioria sem nome) e várias opções de mostrador sem nome; entraram as encomendas identificáveis, os 32 modelos do Museu do site e as linhas atuais (801, PS-801, 801/40, Caliber 20, Tourbillon, 25, 151, 207, 222/222-RR, 300, 500, 501, 600, Lady, William Penn). A marca não usa um padrão de código separado do nome (o número do modelo faz parte do nome). O endereço raiz rgmwatches.com não abriu para leitura automática (as subpáginas abriram pelos links de busca). Corrigido: H @rgmwatchco → @rgmwatches (o site oficial e a Monochrome ligam instagram.com/rgmwatches). Só anotado: o Caliber 801 aparece como de 2007 (Exquisite Timepieces) e de 2008 (Monochrome); a I diz 2007. A Fratello cita Lancaster (PA) como cidade; o endereço da RGM é 801 West Main Street, Mount Joy (PA), como em C.",
+ "correcoes": {
+  "H": "@rgmwatches"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://monochrome-watches.com/rgm/",
+   "https://rgmwatches.com/rgmblog"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.rgmwatches.com/ps-801-e-ps-801-es-ps-801-s/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://rgmwatches.com/caliber-20",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rgmwatches.com/history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/bio-and-details",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/rgm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://teddybaldassarre.com/en-int/collections/rgm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.swisswatchexpo.com/watches/new-arrivals/rgm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/rgm-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/blog/?p=17664",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/rgm/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchcrunch.com/Finnarm/posts/exploring-rgm-and-american-high-horology-257190",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://rgmwatches.com/801-a-aircraft",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://rgmwatches.com/801-coe",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://rgmwatches.com/ps801-and-801-skeleton",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://rgmwatches.com/801-e-801-s",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://rgmwatches.com/tourbillon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-25/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.rgmwatches.com/museum",
+   "passada": 1,
+   "novos": 32
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-207/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-500gmt/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-151/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2016/2/23/new-151-pr-professional-pilot",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2016/11/21/rgm-151-pilot-watches",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2016/4/25/new-rgm-model-151-coe-corps-of-engineers",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2026/1/15/rgm-x-teddy-collaboration-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2022/1/26/rgm-watch-celebrating-our-30th-anniversary-1992-2022",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2020/8/28/our-rgm-model-25-yosemite-is-competing-in-this-years-gphg",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2025/3/13/recent-press-on-rgm-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-600-chrono/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-600-specs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/press-80140",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://monochrome-watches.com/rgm-801-40-classic-enamel-40mm-compact-case-american-made-watch-introducing-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2021/02/rgm-model-25-kauai.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://quillandpad.com/2016/12/19/rgm-collaborates-two-millionth-martin-guitar-integrated-unique-piece-watch/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://gphg.org/en/watches/801-aircraft-special-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/801-corps-of-engineers",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/rgm-model-25-yosemite",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://europeanwatch.com/watch/RGM-801-COE-RGM-801-COE-Corps-of-Engineers-SS-Limited-28034.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/rgm-151p-us-professional-automatic-pilots-model-151-no-date-13051",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/RGM-151-Copper-Dial-Auto-13232.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/RGM-151-USA-RGM-Corps-of-Engineers-SS-Luminous-Dial-38.5MM-33419.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/rgm_151-usa.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/rgm-professional-model-150-210000032196",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/used-rgm-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2015/watches-n09368/lot.156.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/rgm-watches-archives/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/rgm-watches-new-models/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/rgm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/search/label/rgm-watch-co?amp=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/rgm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/category/watch-brands-horology/rgm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/model-222rr",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-222",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-222rr-marginal-specs",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/lady-rgm/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://rgmwatches.com/300",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://rgmwatches.com/ps801ch-chess-in-enamel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/press-model-25-stone-tiger",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/blog-index",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/05/14/rgm-series-2-300-2-professional-limited-edition-diver/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/06/28/rgm-william-penn-re-edition-watch-in-stainless-steel-or-rose-gold-jaquet-736-swiss-made-manual-wound-movement-solid-argentium-silver-dial-moonphase-and-power-reserve-display/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2017/04/02/rgm-pennsylvania-series-caliber-801-chess-ps-801-ch-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2018/11/10/rgm-artwork-watch-collection-model-25-art-watches-lady-rgm-art-watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2020/10/17/rgm-model-222-rr-railroad-type-ii-montgomery-marginal-minute/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/09/introducing-the-asymmetric-rgm-222-rr-railroad-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-rgm-model-222-rr-classic-montgomery-railroad-vintage-hamilton-american-watch-price",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/lady-rgm-hand-painted-mother-of-pearl",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/RGM-121--William-Penn-Collection-Power-Reserve-18K-YG-23886.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/ps-801-bb-1/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2014/10/03/rgm-pennsylvania-series-801-baseball-in-enamel-limited-edition-watch-stainless-steel-case-white-grand-feu-enamel-dial-manual-winding-movement/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/model-122d-reissue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-121122-moonphase",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/121m-reissue-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2008/03/07/rgm-model-200-hms-victory-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/rgm-160-full-calendar-chronograph-ss-18700",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://analogshift.com/products/rgm-model-455-chronograph-as07075",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/rgm-watch-co/watch-9109961",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/rgm-perpetual-calendar-model-501-pc-american-indie-watchmaker-introducing-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/rgm-victory-rgm-victory-battle-of-traflgar-15673",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/rgm-501-teddy-baldassarre-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sfwatchlover.substack.com/p/re-introducing-rgm-baseball-in-enamel",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://sfwatchlover.substack.com/p/hidden-gems-a-pair-of-exquisite-american",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-with-some-rgm-caliber-801-american-made-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/wristwatch-industry-news/new-from-rgm-watch-company-pro-aviator-and-baseball-in-enamel/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/review-of-the-rgm-151p",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/highlights/1004116247-rgm-watch-company-model-151-snoopy-flying-ace-a.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/rgm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/custom",
+   "passada": 2,
+   "novos": 14
+  },
+  {
+   "url": "https://www.rgmwatches.com/m25-project",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2021/5/14/a-very-special-custom-commission-the-rgm-model-25-kauai",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2016/7/11/bespoke-and-customized-watches-one-of-rgms-strengths",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2015/7/29/intense-engine-turning-on-a-custom-rgm-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2019/7/3/custom-cityscape-rgm-with-lapis-dial",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2017/3/31/custom-bespoke-rgm-with-horse-racing-theme",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2015/8/14/the-latest-bespoke-rgm-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2024/4/9/custom-rgm-model-25-featuring-a-welsh-dragon",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2015/6/19/custom-options-for-many-rgm-models",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2016/5/20/the-rgm-model-140-erisman-the-forgotten-rgm-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/detail/rgm-watch-co/CH080219/214",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/rgm-watch-co/132070",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/artist/18069/rgm-watch-co",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-61-295",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-119-123",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-81-153",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-73-207",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2017/important-watches-n09697/lot.930.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2008/04/07/rgm-automatic-moonphase-chronograph-with-full-calendar-model-160m/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/roland-g-murphy-custom-watch-guide/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/rgm-watch-co/watch-9004793",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2016/3/23/custom-rgm-using-vintage-peseux-260-competition-chronometer-movement",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/custom-",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://rgmwatches.com/custom-rgm-with-patek-movement",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/custom-tourbillon",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/horological-meandering/gorgeous-roland/17.336852.2153852/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/?p=53627",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-the-rgm-model-222-rr-ferguson/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/featured/celebrating-a-classic-rgm-model-600-b/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rgmwatches.com/custom-dive-watch",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2016/1/25/custom-rgm-model-350-with-second-dial-for-second-timezone",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2018/02/09/rgm-model-350-tzbd-timezone-big-date-automatic-stainless-steel-watch-black-dial/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://rgmwatches.com/rgmblog/2020/4/9/rgm-big-date-prototype-available",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2015/12/30/nothing-like-finding-treasure-custom-rgm-with-blackbeards-emblem",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rgmwatches.com/rgmblog/2016/2/2/we-have-added-another-dial-option-for-the-rgm-110-a-gmt-alarm",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/american-based-rgm-watch-company-unveils-25th-anniversary-watches/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rgmwatches.com/model-500gmtrs-press",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebth.com/items/13577628-rgm-pilot-ref-151-titanium-wristwatch",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/page-c.collection.detail/rgm-801a-pilot/ti-1054638/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/page-c.collection.detail/rgm-eot-22-standard/ti-1372391/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/page-c.collection.detail/rgm-222/ti-546111/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-rgm-model-25-30th-anniversary-edition-yellowstone-cloisonne-enamel-specs-price",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1922395",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1713332",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1849620",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1923400",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
