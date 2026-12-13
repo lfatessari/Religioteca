@@ -25184,7 +25184,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T14:42:52Z",
-  "ultimo_sinal": "2026-12-13T14:43:44Z",
+  "ultimo_sinal": "2026-12-13T14:46:37Z",
   "em_andamento": {
     "marcas": [
       "Rodania"
@@ -25195,7 +25195,12 @@
     "fontes": "historico/parcial_Rodania_fontes.txt",
     "notas": "historico/notas_Rodania.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "3",
+      "5",
+      "8",
+      "9"
     ],
     "passada": 1,
     "obs": "Rodania grande (178 produtos no site): sozinha; Rodolphe e Roebuck ficam para a próxima."
