@@ -1,0 +1,612 @@
+{
+ "marca": "Roger Dubuis",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na passada única (v1252): 687 relógios em 3 passadas (94 + 12 + 14 fontes). Catálogo atual do site oficial: 140 referências (Excalibur 73, Excalibur Spider 46, Knights of the Round Table 7, Velvet 14; a página All Watches confirma 140), mais cerca de 37 páginas de produto ocultas do próprio site (sitemap e busca site:), como Quatuor, Gully, Liu Wei, Sorayama, Hommage La Placide e Sukoon Al-Layl. Linhas antigas (Sympathie, Hommage, Much More, Too Much, Golden Square, KingSquare, Follow Me, Easy Diver, AquaMare, La Monégasque, Pulsion) vieram de revendedores e leilões (Essential Watches, European Watch, 1stDibs, CollectorSquare, Sotheby's, Phillips, GPHG). Marca pintada de vermelho: nas linhas antigas cada combinação de metal, mostrador e pedras tem código próprio e há centenas delas; ainda faltam variações que só aparecem em anúncios sem foto ou sem código. Linhas com código parcial (ex.: G34, S37, H40) ficaram de fora. Várias fotos são de anúncios de usados; algumas linhas têm só o link do leilão (indicado em E).",
+ "fontes": [
+  {
+   "url": "https://www.rogerdubuis.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/collections/excalibur",
+   "passada": 1,
+   "novos": 73
+  },
+  {
+   "url": "https://www.rogerdubuis.com/collections/excalibur-spider",
+   "passada": 1,
+   "novos": 46
+  },
+  {
+   "url": "https://www.rogerdubuis.com/collections/knights-of-the-round-table",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.rogerdubuis.com/collections/velvet",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.rogerdubuis.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/our-maison/maison-roger-dubuis/our-heritage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/selection/novelties",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/selection/lamborghini-squadra-corse",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/hommage-la-placide-legacy-reborn-ho0612",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbase.com/roger-dubuis",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://watchbase.com/roger-dubuis/excalibur",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.1stdibs.com/creators/roger-dubuis/jewelry/watches",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://collectorsquare.com/en/watches/roger-dubuis/goldensquare/lpi",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/pre-owned-roger-dubuis-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/roger-dubuis/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.collectorsquare.com/en/watches/roger-dubuis/lpi",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://gphg.org/en/watches/kingsquare-ks-40-02-sq-71-00-s-9000-a",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/kingsquare-chronographe-a-roue-a-colonnes",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/kingsquare-pour-dames",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/pulsion-flying-tourbillon-skeleton-pink-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/pulsion-chronograph-black-titanium",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/easydiver-sed-46-78-51-00-03-a-10-a",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/easydiver-chronographe",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/excalibur-round-table",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-dbpu0004-pulsion-chronograph-titanium-48368",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://prestigetime.com/preowned/Roger-Dubuis-Pulsion-Chronograph-Automatic-44mm-RDDBPU0005-68818",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/roger-dubuis/pulsion/pulsion-dbpu0003",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristcheck.com/us/buy/roger-dubuis/kingsquare-rddbks0016",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://essential-watches.com/watch/Roger-Dubuis-RDDBKS0032-Kingsquare-KS40-Chronograph-in-Rose-Gold-Limited-Edition-88pcs.-On-Black-Leather-Strap-with-Black-Dial/51935",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://essential-watches.com/watch/Roger-Dubuis-KS40-78-51-00-SOR00-B-Kingsquare-Chronograph-Rose-Gold-on-Strap-with-Orange-Dial/25251",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/roger-dubuis-ks40-14-71-00-s9r00-a-kingsquare-210000054264",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://grayandsons.com/w519783-roger-dubuis-follow-me-41mm-f17545/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/roger-dubuis-ref-f16-85-0-fd-follow-me-lot-327-44",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-m34-5739-5-117a-10-much-more-perpetual-calendar-18k-69669",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-s37565-sympathie-s37-18k-rose-gold-chronograph-full-46365",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-sym43-14-9-095371-po-sympathie-automatic-ss-bracelet-35642",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/roger-dubuis-sympathie-sy43-14-5-1c-7ac-210000025759",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-se46-57-9-353-easy-diver-ss-rubber-22728",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristcheck.com/buy/roger-dubuis/easy-diver-46-chronograph-stainless-steel-silver-dial-se46-56-9",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/products/roger-dubuis-h40-5630-056-hommage-bi-retrograde-date-chronograph-ns21000934833",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-h40-5632-5-hommage-h40-18k-rose-gold-perpetual-calen-37301",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/preowned/products/monopoussoir-h40-655-rose-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/roger-dubuis/much-more/much-more-m34",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/sitemap.xml",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/quatuor/pink-gold-48mm-rddbex0367",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/quatuor/black-dlc-titanium-48mm-rddbex0425",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/quatuor/carbon-48mm-rddbex0673",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/minute-repeater/carbon-47mm-rddbex0774",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/diabolus-in-machina/pink-gold-45mm-rddbex0840",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/gully-monotourbillon-dark-grey-dlc-titanium-42mm-rddbex0931",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur-spider/few-off-dtx-47mm-rddbex0957",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/grey-dlc-titanium-42mm-rddbex0960",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/eon-gold-42mm-rddbex0963",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/carbon-smc-45mm-rddbex0967",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/knights-of-the-round-table/chinese-zodiac/pink-gold-45mm-rddbex0973",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/mt-white-gold-42mm-rddbex0983",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/monobalancier-sorayama-titanium-42mm-rddbex1013",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/knights-of-the-round-table/monotourbillon-pink-gold-45mm-rddbex1025",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/liu-wei-monotourbillon-42mm-rddbex1028",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/monobalancier-pink-gold-42mm-rddbex1116",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/excalibur/diabolus-in-machina/minute-repeater-rmt-45mm-rddbex1124",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/watches/hommage/sukoon-al-layl-38mm-rddbho0611",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/pink-gold-42mm-rddbex0423",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/carbon-42mm-rddbex0777",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/hk-en/black-dlc-titanium-42mm-rddbex0796",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/titanium-45mm-rddbex0908",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/feng/pink-gold-36mm-rddbex0902",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/long/pink-gold-45mm-rddbex0901",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/hk-en/excalibur-spider/mb-c-smc-carbon-45mm-rddbex1032",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/white-ceramic-composite-fiber-45mm-rddbex0992",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/pink-gold-39mm-rddbex0979",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/pink-gold-39mm-rddbex0978",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur-spider/black-dlc-titanium-rddbex0481",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/velvet/pink-gold-36mm-rddbve0049",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/al-en/excalibur/white-gold-45mm-rddbex0819",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/excalibur/pink-gold-42mm-rddbex0699",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rogerdubuis.com/mo-en/excalibur/monotourbillon-eon-gold-42mm-rddbex0990",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/?p=26221",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.bucherer.com/watches/roger-dubuis/excalibur/1301-783-1.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://watchesbysjx.com/2018/05/roger-dubuis-introduces-the-excalibur-knights-of-the-round-table-iii.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.com/wristwatch-industry-news/back-to-the-table-roger-dubuis-unveils-excalibur-knights-of-the-round-table-iv/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2023/12/roger-dubuis-knights-of-the-round-table-titanium-damascus.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://swisswatches-magazine.com/in-the-metal-roger-dubuis-knights-of-the-round-table-2022",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.bucherer.com/ch/en/watches/roger-dubuis/excalibur/1406-486-3.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rogerdubuis.com/ch-en/selection/all-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/roger-dubuis/sympathie/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/products/roger-dubuis-sympathie-s37560",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/roger-dubuis-s46-sympathie-s46-18k-rose-gold-black-dial-chronogra-37619",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/preowned/products/roger-dubuis-sympathie-chronograph-s34-56-5-rose-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/page-c.collection.detail/roger-dubuis-rddbex0352/ti-977103/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Roger_Dubuis",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mrporter.com/en-ru/journal/watches/roger-dubuis-switzerlands-maverick-watchmaker-328190",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/10/the-story-of-roger-dubuis-1938-2017.html?amp=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/brand/roger-dubuis",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Golden-Square",
+   "passada": 2,
+   "novos": 71
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/KingSquare",
+   "passada": 2,
+   "novos": 12
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Pulsion-Chronograph",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Easy-Diver",
+   "passada": 2,
+   "novos": 81
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Much-More",
+   "passada": 2,
+   "novos": 63
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Sympathie",
+   "passada": 2,
+   "novos": 33
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Hommage",
+   "passada": 2,
+   "novos": 23
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Excalibur",
+   "passada": 2,
+   "novos": 97
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Velvet",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/Too-Much",
+   "passada": 2,
+   "novos": 36
+  },
+  {
+   "url": "https://essential-watches.com/Roger-Dubuis/La-Monegasque",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chronext.com/roger-dubuis",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wristcheck.com/buy/roger-dubuis",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/pre-owned/roger-dubuis/excalibur/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bucherer.com/ch/en/watches/roger-dubuis/velvet",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yourwatchhub.com/roger-dubuis",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.getbezel.com/watches/roger-dubuis/velvet-36-white-gold-and-diamond-set-diamond-set-silvered-roman-strap/ref-rddbve0007/id-33214",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.getbezel.com/watches/roger-dubuis/velvet-36-white-gold-diamond-set-white-roman-strap/ref-rddbve0034/id-38524",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.getbezel.com/watches/roger-dubuis/velvet-36-rose-gold-diamond-set-silvered-diamond-pave-roman-strap---limited-to-88-pieces/ref-rddbve0016/id-39245",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://sothebys.com/en/buy/pdp/luxury/watches/watch/_velvet-reference-rddbve0042-e392",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://sothebys.com/en/buy/pdp/luxury/watches/watch/_velvet-reference-rddbve0079-2fb7",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchbox.com/de/de/shop/Roger-Dubuis-Excalibur-RDDBEX0223.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sothebys.com/en/brands/roger-dubuis",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://phillips.com/detail/roger-dubuis/175754",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/roger-dubuis/238864",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
