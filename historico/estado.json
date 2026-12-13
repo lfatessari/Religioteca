@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1707,
-  "ultima_versao": 1242,
+  "proxima_linha_marcas": 1713,
+  "ultima_versao": 1245,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24888,6 +24888,90 @@
       "grande": true,
       "fontes": 106,
       "obs": "Site oficial rgmt.co abriu (páginas vindas de busca e menus); paginação das coleções não abriu; Firecrawl sem créditos. Richard Harvey e Ril ficam para a próxima (RGMT grande, sozinha)."
+    },
+    {
+      "versao": 1243,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Riley Watch Co": {
+          "linha": 1711,
+          "relogios": 9,
+          "linhas_relogios": "173978-173986",
+          "fontes": 25,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "rileywatchco.com PROVENANCE_REQUIRED"
+        }
+      },
+      "adiadas": [
+        "Richard Harvey",
+        "Ril"
+      ],
+      "lacunas": {
+        "Richard Harvey": [
+          "G"
+        ]
+      },
+      "so_dados": 0,
+      "obs": "Firecrawl sem créditos; sites oficiais rileywatchco.com e rhwatchco.com não abriram pelo web-fetch."
+    },
+    {
+      "versao": 1244,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Riskers": {
+          "linha": 1712,
+          "relogios": 4,
+          "linhas_relogios": "173987-173990",
+          "fontes": 20,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "riskers.co PROVENANCE_REQUIRED"
+        }
+      },
+      "so_dados": 0,
+      "lacunas": {
+        "Riskers": [
+          "K (via marca.json, logo do kit de imprensa)",
+          "C não achado"
+        ]
+      },
+      "correcoes": {
+        "Riskers": [
+          "D",
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1244.json",
+      "obs": "Ritmo Mundo (1713) dimensionada grande: fica sozinha na próxima execução; RJ Watches (1714) também grande. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1245,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ritmo Mundo"
+      ],
+      "linha_marcas": 1713,
+      "relogios": 56,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 71,
+      "passadas": {
+        "1": [
+          55,
+          54
+        ],
+        "2": [
+          16,
+          2
+        ]
+      },
+      "lacunas": "K não achado (só M)",
+      "obs": "RJ Watches e Roamer (grandes) ficam para as próximas execuções; pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas na v1244"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

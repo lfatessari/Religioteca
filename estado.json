@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1712,
-  "ultima_versao": 1244,
+  "proxima_linha_marcas": 1713,
+  "ultima_versao": 1245,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24946,6 +24946,32 @@
       },
       "lote": "historico/passada_unica/lote_1244.json",
       "obs": "Ritmo Mundo (1713) dimensionada grande: fica sozinha na próxima execução; RJ Watches (1714) também grande. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1245,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ritmo Mundo"
+      ],
+      "linha_marcas": 1713,
+      "relogios": 56,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 71,
+      "passadas": {
+        "1": [
+          55,
+          54
+        ],
+        "2": [
+          16,
+          2
+        ]
+      },
+      "lacunas": "K não achado (só M)",
+      "obs": "RJ Watches e Roamer (grandes) ficam para as próximas execuções; pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas na v1244"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25054,37 +25080,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T09:43:03Z",
-  "ultimo_sinal": "2026-12-13T09:52:57Z",
-  "em_andamento": {
-    "marcas": [
-      "Ritmo Mundo"
-    ],
-    "linha_marcas": 1713,
-    "grande": false,
-    "relogios": "historico/parcial_Ritmo_Mundo_relogios.txt",
-    "fontes": "historico/parcial_Ritmo_Mundo_fontes.txt",
-    "notas": "historico/notas_Ritmo_Mundo.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "falta": [
-      "K"
-    ],
-    "obs": "RJ Watches e Roamer adiadas para próximas execuções (grandes); gravando v1245"
-  }
+  "adiadas_obs": {}
 }
