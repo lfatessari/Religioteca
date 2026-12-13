@@ -25346,7 +25346,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T19:42:45Z",
-  "ultimo_sinal": "2026-12-13T19:48:09Z",
+  "ultimo_sinal": "2026-12-13T19:55:01Z",
   "em_andamento": {
     "marcas": [
       "Rolf Cremer"
@@ -25357,7 +25357,10 @@
     "fontes": "historico/parcial_Rolf_Cremer_fontes.txt",
     "notas": "historico/notas_Rolf_Cremer.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2-parcial",
+      "3",
+      "7-parcial"
     ],
     "passada": 1,
     "obs": "Rolf Cremer grande (dezenas de refs 49xxxx-509xxx); site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; Rolf Lang e Romain Gauthier ficam para a próxima"
