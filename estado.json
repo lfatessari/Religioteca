@@ -25314,7 +25314,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-13T18:43:09Z",
-  "ultimo_sinal": "2026-12-13T18:43:50Z",
+  "ultimo_sinal": "2026-12-13T18:49:41Z",
   "em_andamento": {
     "marcas": [
       "Rolex"
@@ -25324,7 +25324,10 @@
     "relogios": "historico/parcial_Rolex_relogios.txt",
     "fontes": "historico/parcial_Rolex_fontes.txt",
     "notas": "historico/notas_Rolex.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
     "passada": 1
   }
 }
