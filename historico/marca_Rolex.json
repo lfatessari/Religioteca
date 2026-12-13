@@ -1,0 +1,342 @@
+{
+ "marca": "Rolex",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 13/12/2026 (v1254): coleção atual do site oficial (páginas 'all-models' de cada linha, fotos media.rolex.com) e referências históricas/descontinuadas de guias e lojas. VERMELHO: as páginas oficiais de Datejust, Lady-Datejust, Day-Date e Oyster Perpetual mostram só 56 variações cada (há mais mostradores no site) e as linhas antigas (Datejust, Day-Date, Cellini, Oysterquartz, Lady-Datejust, Air-King) têm centenas de referências e variações sem lista completa; Cellini antigos (manuais e quartzo) e cronógrafos dos anos 1930–50 sem foto ficaram de fora. 103 linhas antigas estão sem foto (a coluna C traz o link da página que cita a referência). O site rolex.com só abriu pelas páginas achadas em busca (endereço direto deu PROVENANCE_REQUIRED na ferramenta, não é bloqueio do site).",
+ "fontes": [
+  {
+   "url": "https://www.rolex.com/watches/submariner/all-models",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/new-watches/all-models",
+   "passada": 1,
+   "novos": 56
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/land-dweller/all-models",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/find-rolex/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/watches/datejust/all-models",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/datejust/all-models?group=0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/watches/lady-datejust/all-models",
+   "passada": 1,
+   "novos": 56
+  },
+  {
+   "url": "https://www.rolex.com/watches/day-date/all-models",
+   "passada": 1,
+   "novos": 56
+  },
+  {
+   "url": "https://www.rolex.com/watches/cosmograph-daytona/all-models",
+   "passada": 1,
+   "novos": 47
+  },
+  {
+   "url": "https://www.rolex.com/watches/gmt-master-ii/all-models",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.rolex.com/watches/oyster-perpetual/all-models?group=0",
+   "passada": 1,
+   "novos": 47
+  },
+  {
+   "url": "https://www.rolex.com/watches/sky-dweller/all-models",
+   "passada": 1,
+   "novos": 39
+  },
+  {
+   "url": "https://www.rolex.com/watches/yacht-master/all-models",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.rolex.com/watches/yacht-master-ii/all-models",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/explorer/all-models",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.rolex.com/watches/explorer-ii/all-models",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.rolex.com/watches/sea-dweller/all-models.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.rolex.com/en-au/watches/deepsea/all-models",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.rolex.com/watches/1908/all-models",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://watchesofswitzerland.com/rolex/air-king",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/rolex-submariner-guide/",
+   "passada": 1,
+   "novos": 26
+  },
+  {
+   "url": "https://monochrome-watches.com/rolex-submariner-history-part-3-the-5-digit-references/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/editorial/discontinued-rolex-watches.html",
+   "passada": 1,
+   "novos": 77
+  },
+  {
+   "url": "https://www.watchscanning.com/guides/discontinued-rolex-models/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.historyoasis.com/post/discontinued-rolex-models",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://beckertime.com/?p=191461",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.watchguys.com/pages/rolex-reference-numbers",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.luxurybazaar.com/grey-market/rolex-reference-numbers/",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://rubberb.com/blog/rolex-model-list/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://beckertime.com/?p=191201",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://worldvectorlogo.com/logo/rolex",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/resources/rolex-logo-history.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/watches/find-rolex?family=datejust",
+   "passada": 2,
+   "novos": 32
+  },
+  {
+   "url": "https://www.rolex.com/en-in/watches/oyster-perpetual/all-models",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rolex.com/en-my/watches/day-date/all-models",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/discontinued-rolex-models",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.sothebys.com/en/articles/how-to-start-collecting-the-rolex-submariner?locale=en",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/new-watches/1908",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/new-watches/sky-dweller",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/new-watches-2024/gmt-master-ii",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/perpetual-collection",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/new-watches-2022/air-king",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newsroom.rolex.com/watches/oyster-collection/yacht-master",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-hk/watches/datejust/all-models",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-gr/watches/find-rolex/day-date",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aviandco.com/pages/rolex-submariner-reference-guide",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/resources/series-rolex-submariner-ultimate-reference-guide.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/watch-review/5-key-vintage-rolex-sports-models-intro.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/editorial/current-vs-discontinued-rolex-watches.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.the1916company.com/blog/rolex-history.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/watch-review/vintage-rolex-collectibles.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolexforums.com/showthread.php?p=12804123",
+   "passada": 3,
+   "novos": 70
+  },
+  {
+   "url": "https://www.europeanwatch.com/rolex.html",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a37445834/rolex-watches-for-men/",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://rolex.com/media/brochures",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://www.rolex.com/watches/find-rolex/oyster-perpetual",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-in/watches/find-rolex/all",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-au/watches/find-rolex/all",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/en-us/watches/find-rolex?group=0&new=new",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rolex.com/watches/find-rolex.html.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesofswitzerland.com/rolex/submariner",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mayors.com/rolex/submariner",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harrods.com/en-om/rolex/watches/gmt-master-ii",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harrods.com/en-sa/rolex/watches/deepsea",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.harrods.com/en-mo/rolex/watches/1908",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bobswatches.com/rolex-blog/editorial/letters-meaning-rolex-references.html",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
