@@ -1,0 +1,832 @@
+{
+ "marca": "Revolution Watch Company",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – shop.revolutionwatch.com (loja oficial) PROVENANCE_REQUIRED; revolutionwatch.com abre. Revisitar a loja com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://revolutionwatch.com/limited",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://revolutionwatch.com/category/limited-edition/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/limited-editions/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/limited-edition/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://revolutionwatch.com/revolution-rake-special-edition-watches-retrospective-seven-years/",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/shop-revolution/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.revolutionwatch.com/products/revolution-x-maghnam-mohareb-desert-relic-20u2y",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/page/2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/alain-silberstein-40th-anniversary-box-set/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/chopard-l-u-c-quattro-revolution-re-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/christiaan-van-der-klaauw-x-revolution-grand-planetarium-eccentric-si14-silicium/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/lederer-cic-39-eddy-jaquet-yann-von-kaenel-for-revolution/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/alterum-worldtimer-horizon/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/panerai-x-revolution-luminor-marina-carbotech-destro-pam01708/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/atelier-wen-x-revolution-ancestra-yao/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/bvlgari-x-revolution-octo-finissimo-xx-anniversario/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/armin-strom-x-revolution-dual-time-gmt-resonance-tremblage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/celadon-cloisonne-enamel-imperial-four-nobles/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/czapek-x-revolution-antarctique-revelation-spectrum/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/the-alterum-worldtimer-los-angeles-new-york-editions/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/category/limited-edition/page/2/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://revolutionwatch.com/category/limited-edition/page/7/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/limited/naoya-hida-rising-star/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-ralph-lauren-x-revolution-the-rake-snow-beach-bear-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/massena-lab-revolution-uni-racer-1949/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/de-rijke-miffy-double-moonphase/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/vulcain-cricket-style-moderne-for-revolution-the-rake-with-guillaume-laidet/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-chopard-l-u-c-1860-revolution-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/up-close-with-nomos-x-revolution-tangente-neomatik-41-update-resilience/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/atelier-wen-revolution-perception-xi/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/frederique-constant-revolution-slimline-monolithic-fps/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/vulcain-seconde-seconde-revolution-cricket-tradition-vulcain-salute/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://revolutionwatch.com/unimatic-x-revolution-modello-uno-gmt-arctic-fox/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/maison-de-revolution-x-fam-al-hut-nebula/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/zenith-cover-girl-carbon/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/nothing-but-love-and-sambal-nomos-glashutte-zurich-world-time-sambal-for-revolution/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/revolution-grail-watch-arabia-exclusive-limited-editions/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://revolutionwatch.com/available-in-the-shop-the-hanhart-bronze-417-chronograph-edition-no-2-copperhead-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/tutima-revolution-m2-coastline-chronograph/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/jacques-bianchi-revolution-limited-edition-jb-200-meduse/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-parmigiani-fleurier-x-revolution-tonda-pf-micro-rotor-serenissima-due/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/purity-in-craft-atelier-wen-x-revolution-perception-cui/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/christiaan-van-der-klaauw-x-revolution-planetarium-prometheus/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/mirrored-mayhem-isotope-x-revolution-mercury-limited-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/sinn-155-s-bright-star-tegiment-155-s-revolution-ii/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/angelus-revolution-chronodate-angels-share/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/nivada-revolution-rake-depthmaster-no-barracuda/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-reservoir-x-revolution-hydrosphere-bronze-maldives-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/available-now-the-undone-vintage-chrono-for-the-rake-revolution/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/atelier-wen-and-revolution-collaborate-on-a-limited-edition-perception-with-a-bright-red-dial-and-hand-applied-guilloche-pattern/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/chopard-l-u-c-1860-revolution-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reservoir-watch.com/vintage-watch-collection/partnership/revolution-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch/?p_number=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch/?p_type=EDITORIAL",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-9-moritz-grossmann-x-kari-voutilainen-benu-37-silver-bullet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2024/5/grail-watch-11-sartory-billard-sb07-ghost-limited-edition-release-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-ressence-x-alain-silberstein-type-1-rev-grail-watch-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/tags/grail-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/grail-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/?p=120964",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/?p=141135",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/?p=143077",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_type=EDITORIAL",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/revolution-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/de-rijke-co-revolution-miffy-double-moonphase-black-pink/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2022/8/parmigiani-fleurier-tonda-pf-micro-rotor-serenissima-for-revolution-the-rake-info",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2024/2/revolution-chopard-l-u-c-1860-collaboration-limited-edition-release-info",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-2-franck-muller-30th-anniversary-tribute-chronographs/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/up-close-with-grail-watch-2-tri-compax-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/up-close-with-grail-watch-2-bi-compax-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/up-close-with-grail-watch-2-double-sided-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-3-trilobe-une-folle-soiree-wild-night/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-4-bell-ross-alain-silberstein-black-ceramic-trilogy/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-chronoswiss-opus-blue/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-6-de-bethune-db25-perpetual-calendar/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-7-angelus-alain-silberstein-u11-streamline-tourbillon/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-8-kudoke-2-starry-night/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-9-1-moritz-grossmann-x-kari-voutilainen-benu-37-stainless-steel-german-silver/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/grail-watch-1-ressence-x-alain-silberstein-carpe-diem/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-bell-ross-bellytanker-chronographs-negronitime-for-the-rake-and-spritzoclock-for-revolution/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://revolutionwatch.com/moritz-grossmann-benu-37-steel-with-grand-feu-enamel-dial-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-laurent-ferrier-classic-origin-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/the-pam00599-revolution-10th-anniversary-special-edition-live-pics-specs-price-availability/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://therake.com/default/stories/introducing-the-laurent-ferrier-classic-micro-rotor-classic-origin-with-breguet-numerals-for-revolution-the-rake",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://therake.com/stories/introducing-the-chopard-l-u-c-qf-the-rake-revolution-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-zenith-a3818-the-airweight-cover-girl-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/tag/revolution-x-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/revolution-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/the-rake/page/2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/the-rake/page/5/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/detail/bulgari/HK080422/8016",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://phillips.com/detail/baltic/HK080422/8043",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/laurent-ferrier-lcf036ac-rake-lcf036-revolution-and-the-rake-ss-c-63121",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/salmon-dial-watches-and-limited-editions-by-hodinkee-and-revolution/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-worlds-first-bvlgari-octo-finissimo-chronograph-gmt-in-black-ceramic-the-nuclear-option-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-baltic-bicompax-pulso-for-revolution-the-rake/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=85475",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2020/2/revolution-zenith-cover-girl-70s-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/hublot-for-the-rake-and-revolution-aerofusion-chronograph-molon-labe/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag-heuer-x-rake-revolution-blue-dreamer-carrera-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/available-now-introducing-the-undone-aero-scientific-1940-for-the-rake-revolution/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolution.watch/introducing-the-usd325-undone-tropical-dial-type-20-for-the-rake-revolution/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-iwc-pilots-watch-automatic-36-special-edition-for-the-rake-revolution/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/undone/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a34124223/undone-revolution-aero-scientific-1940-limited-edition-military-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://therake.com/stories/the-undone-vintage-chrono-for-the-rake-revolution/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/ralph-lauren-rake-bearfoot-negroni-bear-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=8",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=9",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch/?p_number=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch/?p_number=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/grail-watch/?p_number=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=12",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=13",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=14",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/revolution/?p_number=15",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/atelier-wen-and-revolution-team-up-for-a-second-time-on-a-gorgeous-perception-limited-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thelimitededition.co.uk/product/atelier-wen-x-revolution-perception-can-%e7%b2%b2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-chopard-l-u-c-1860-flying-t-special-revolution/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/chopard-luc-flying-t-twin-revolution-edition-introducing-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/warrior-spirit-maghnam-x-revolution-mohareb-ocean-relic-and-desert-relic/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-bamford-x-revolution-gmt-joe-cool/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-chopard-l-u-c-qf-revolution-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hairspring.com/blogs/finds/1-of-5-chopard-luc-1860-flying-t-for-revolution",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchonista.com/articles/portuguese-hand-wound-special-edition-revolution-10th-anniversary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/revolution-magazine-celebrates-10th-anniversary-new-look-for-uk-edition-in-london/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/?p=16461",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchbox.com/ch/en/shop/4762050.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1673033",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/hanhart-x-the-rake-revolution-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/panerai-luminor-marina-8-days-special-edition-for-revolution-magazine-10th-anniversary/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/partnership/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/online-shop/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.revolution.watch/reservoir-hydrosphere-bronze-x-revolution-the-maldives-edition.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/welcome-to-revolution-e-commerce/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/author/constant/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/limited-edition/page/2/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/limited-edition/page/3/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/limited-editions/page/2/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/hamilton-x-revolution-a-proud-partnership/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/a-taste-of-honey-the-making-of-the-oris-for-revolution-divers-sixty-five-honey/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/concepto/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/revolution",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/available-in-shop-the-captain-cook-ghost-captain-by-rado-x-the-rake-revolution/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/urwerk-x-revolution-ur-105-bronze-samurai/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-urwerk-x-revolution-ur-105-bronze-tiger",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/bamford-x-revolution-x-huitcinq-1988/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urwerk/HK080122/835?utm_id=HK080122",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/introducing-the-urwerk-ur-105-bronze-guardian-lions-engraved-by-johnny-king-nerd-dowell/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://revolutionwatch.com/tag/ur-105/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/?p=90783",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/bamford-watch-department/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://revolutionwatch.com/brands/bamford-watch-department/?p_type=VIDEO",
+   "passada": 2,
+   "novos": 0
+  }
+ ],
+ "observacoes": "Relógios gravados em 13/12/2026 (v1239): 114 edições limitadas, colaborações e peças únicas feitas pela revista Revolution (e muitas com a The Rake), de 2013 a 2026, inclusive a série Grail Watch 1 a 11. Fonte principal: revolutionwatch.com (/limited, retrospectiva de sete anos, categoria Limited Edition, artigos de cada edição). Marca pintada de vermelho: a loja shop.revolutionwatch.com não abriu para leitura automática e várias listagens antigas do site (categoria Limited Edition páginas 3 a 6, marca Revolution páginas 16 a 39) também não; ainda devem faltar edições. Citadas sem dados suficientes e deixadas de fora: Alterum Worldtimer 'Singapore' (só um link de loja), versões 'Nocturne' e zodiacal do Kudoke 2, relógios de leilões beneficentes. G aponta para a loja (shop.revolutionwatch.com); o site principal é revolutionwatch.com (só anotado)."
+}
