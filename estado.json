@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1726,
-  "ultima_versao": 1253,
+  "proxima_linha_marcas": 1727,
+  "ultima_versao": 1254,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25204,6 +25204,38 @@
         ]
       },
       "obs": "Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl: 6 créditos até acabarem."
+    },
+    {
+      "versao": 1254,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Rolex"
+      ],
+      "linha_marcas": 1727,
+      "relogios": 721,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 66,
+      "passadas": {
+        "1": [
+          32,
+          605
+        ],
+        "2": [
+          19,
+          39
+        ],
+        "3": [
+          15,
+          77
+        ]
+      },
+      "dados_marcas": {
+        "Rolex": [
+          "K"
+        ]
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25312,30 +25344,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T18:43:09Z",
-  "ultimo_sinal": "2026-12-13T19:13:54Z",
-  "em_andamento": {
-    "marcas": [
-      "Rolex"
-    ],
-    "linha_marcas": 1727,
-    "grande": true,
-    "relogios": "historico/parcial_Rolex_relogios.txt",
-    "fontes": "historico/parcial_Rolex_fontes.txt",
-    "notas": "historico/notas_Rolex.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "11b-2"
-    ],
-    "passada": 3,
-    "obs": "gravando v1254"
-  }
+  "adiadas_obs": {}
 }
