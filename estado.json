@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1702,
-  "ultima_versao": 1239,
+  "proxima_linha_marcas": 1705,
+  "ultima_versao": 1240,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24825,6 +24825,29 @@
       "lacunas": {},
       "correcoes": {},
       "obs": "Marca sem dados faltando (só modelos). Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes (v1238). Firecrawl sem créditos. Próximas: Rewind (1704) e Rexhep Rexhepi (1705)."
+    },
+    {
+      "versao": 1240,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rexhep Rexhepi": {
+          "linha": 1705,
+          "relogios": 26,
+          "linhas_relogios": "173655-173680",
+          "fontes": 56,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": false
+        }
+      },
+      "so_dados": 0,
+      "lacunas": {
+        "Rexhep Rexhepi": [
+          "K"
+        ]
+      },
+      "obs": "K (logo) gravado; G corrigido para rexheprexhepi.com e J corrigido (sem 'RRCC Rattrapante'). Rewind foi para ADIADAS (só lojas de usados homônimas). RGM (grande) fica para a próxima. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -24933,26 +24956,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T04:43:08Z",
-  "ultimo_sinal": "2026-12-13T05:07:39Z",
-  "em_andamento": {
-    "marcas": [
-      "Rexhep Rexhepi"
-    ],
-    "linha_marcas": 1705,
-    "grande": false,
-    "relogios": "historico/parcial_Rexhep_Rexhepi_relogios.txt",
-    "fontes": "historico/parcial_Rexhep_Rexhepi_fontes.txt",
-    "notas": "historico/notas_Rexhep_Rexhepi.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "8"
-    ],
-    "passada": 1,
-    "obs": "Rewind vai para ADIADAS (sem marca própria achada); RGM grande fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
