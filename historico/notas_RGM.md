@@ -6,3 +6,4 @@ Instagram: site e Monochrome ligam @rgmwatches (H tem @rgmwatchco) — corrigir 
 Cidade: Mount Joy (801 West Main Street) — confere.
 Passada 1 encerrada: 88 fontes, 124 relógios (3 últimas sem novidade).
 Decisão: VERMELHA — encomendas personalizadas (Model 25 Kauai, /custom), 5 quadros sem nome na galeria do Model 25, opções de mostrador sem nome. 2ª passada: /custom, /guilloche, /new-products, galerias, Phillips, WatchProSite, Hodinkee, 350-TZBD, 160M, Lady.
+Passada 2: 30 fontes, 22 relógios (encomendas). Precisa 3ª passada.
