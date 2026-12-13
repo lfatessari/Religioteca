@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1701,
-  "ultima_versao": 1238,
+  "proxima_linha_marcas": 1706,
+  "ultima_versao": 1241,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24802,6 +24802,78 @@
       },
       "lote": "historico/passada_unica/lote_1238.json",
       "obs": "Revolution Watch Company (1702) tratada como grande (dezenas de edições limitadas em revolutionwatch.com/limited): fica sozinha na próxima execução; Rewind depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1239,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Revolution Watch Company": {
+          "linha": 1702,
+          "relogios": 114,
+          "linhas_relogios": "173541-173654",
+          "fontes": 164,
+          "passadas": {
+            "1": 142,
+            "2": 22
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "Parcial – shop.revolutionwatch.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {},
+      "correcoes": {},
+      "obs": "Marca sem dados faltando (só modelos). Pendências dos posts (Airain, Aision, Aion Watch) já aplicadas antes (v1238). Firecrawl sem créditos. Próximas: Rewind (1704) e Rexhep Rexhepi (1705)."
+    },
+    {
+      "versao": 1240,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Rexhep Rexhepi": {
+          "linha": 1705,
+          "relogios": 26,
+          "linhas_relogios": "173655-173680",
+          "fontes": 56,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": false
+        }
+      },
+      "so_dados": 0,
+      "lacunas": {
+        "Rexhep Rexhepi": [
+          "K"
+        ]
+      },
+      "obs": "K (logo) gravado; G corrigido para rexheprexhepi.com e J corrigido (sem 'RRCC Rattrapante'). Rewind foi para ADIADAS (só lojas de usados homônimas). RGM (grande) fica para a próxima. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas."
+    },
+    {
+      "versao": 1241,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "RGM": {
+          "linha": 1706,
+          "relogios": 153,
+          "linhas_relogios": "173681-173833",
+          "fontes": 135,
+          "passadas": {
+            "1": 88,
+            "2": 30,
+            "3": 17
+          },
+          "vermelho": true,
+          "grande": true,
+          "site_bloqueado": "raiz rgmwatches.com não abriu (PROVENANCE_REQUIRED); subpáginas abriram"
+        }
+      },
+      "correcoes": {
+        "H": "@rgmwatchco -> @rgmwatches"
+      },
+      "so_dados": 0,
+      "obs": "RGM grande, feita sozinha; RGMT e Richard Harvey ficam para a próxima execução. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
