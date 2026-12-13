@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1727,
-  "ultima_versao": 1254,
+  "proxima_linha_marcas": 1728,
+  "ultima_versao": 1255,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25236,6 +25236,25 @@
           "K"
         ]
       }
+    },
+    {
+      "versao": 1255,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Rolf Cremer"
+      ],
+      "linha_marcas": 1728,
+      "relogios": 419,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 101,
+      "passadas": {
+        "1": 90,
+        "2": 11
+      },
+      "lacunas": "H, I, K",
+      "obs": "site oficial rolf-cremer.de (298 variantes) + lojas/eBay; Firecrawl sem créditos; Rolf Lang e Romain Gauthier ficam para a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25344,34 +25363,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-13T19:42:45Z",
-  "ultimo_sinal": "2026-12-13T20:17:44Z",
-  "em_andamento": {
-    "marcas": [
-      "Rolf Cremer"
-    ],
-    "linha_marcas": 1728,
-    "grande": true,
-    "relogios": "historico/parcial_Rolf_Cremer_relogios.txt",
-    "fontes": "historico/parcial_Rolf_Cremer_fontes.txt",
-    "notas": "historico/notas_Rolf_Cremer.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Rolf Cremer grande (dezenas de refs 49xxxx-509xxx); site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos; Rolf Lang e Romain Gauthier ficam para a próxima; 383 relógios na 1ª passada (298 do site oficial), 77 fontes; scripts em historico/rolf_cremer_*.py"
-  }
+  "adiadas_obs": {}
 }
