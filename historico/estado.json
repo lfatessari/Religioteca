@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1700,
-  "ultima_versao": 1237,
+  "proxima_linha_marcas": 1701,
+  "ultima_versao": 1238,
   "historico": [
     {
       "data": "2026-10-16",
@@ -24772,6 +24772,36 @@
       },
       "lote": "historico/passada_unica/lote_1237.json",
       "obs": "Retomada da Revelot (em_andamento da v1236). Pendências dos posts já aplicadas; ferramenta Projects não disponível. Firecrawl não usado (sem créditos em 13/12)."
+    },
+    {
+      "versao": 1238,
+      "data": "2026-12-13",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Reverie": {
+          "linha": 1701,
+          "relogios": 10,
+          "linhas_relogios": "173531-173540",
+          "fontes": 25,
+          "vermelho": false,
+          "grande": false,
+          "site_bloqueado": "reveriewatches.com PROVENANCE_REQUIRED"
+        }
+      },
+      "lacunas": {
+        "Reverie": [
+          "K não achado (só M)"
+        ]
+      },
+      "correcoes": {
+        "Reverie": [
+          "D",
+          "I",
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1238.json",
+      "obs": "Revolution Watch Company (1702) tratada como grande (dezenas de edições limitadas em revolutionwatch.com/limited): fica sozinha na próxima execução; Rewind depois. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
