@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1711,
- "ultima_versao": 1243,
+ "proxima_linha_marcas": 1712,
+ "ultima_versao": 1244,
  "historico": [
   {
    "data": "2026-10-16",
@@ -24915,6 +24915,37 @@
    },
    "so_dados": 0,
    "obs": "Firecrawl sem créditos; sites oficiais rileywatchco.com e rhwatchco.com não abriram pelo web-fetch."
+  },
+  {
+   "versao": 1244,
+   "data": "2026-12-13",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Riskers": {
+     "linha": 1712,
+     "relogios": 4,
+     "linhas_relogios": "173987-173990",
+     "fontes": 20,
+     "vermelho": false,
+     "grande": false,
+     "site_bloqueado": "riskers.co PROVENANCE_REQUIRED"
+    }
+   },
+   "so_dados": 0,
+   "lacunas": {
+    "Riskers": [
+     "K (via marca.json, logo do kit de imprensa)",
+     "C não achado"
+    ]
+   },
+   "correcoes": {
+    "Riskers": [
+     "D",
+     "J"
+    ]
+   },
+   "lote": "historico/passada_unica/lote_1244.json",
+   "obs": "Ritmo Mundo (1713) dimensionada grande: fica sozinha na próxima execução; RJ Watches (1714) também grande. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -25023,30 +25054,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-13T08:42:42Z",
- "ultimo_sinal": "2026-12-13T08:46:34Z",
- "em_andamento": {
-  "marcas": [
-   "Riskers"
-  ],
-  "linha_marcas": 1712,
-  "grande": false,
-  "relogios": "historico/parcial_Riskers_relogios.txt",
-  "fontes": "historico/parcial_Riskers_fontes.txt",
-  "notas": "historico/notas_Riskers.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "6",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Ritmo Mundo (1713) dimensionada grande: fica sozinha na próxima execução; RJ Watches (1714) também grande."
- }
+ "adiadas_obs": {}
 }
