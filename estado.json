@@ -25625,7 +25625,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T06:43:45Z",
-  "ultimo_sinal": "2026-12-14T06:43:45Z",
+  "ultimo_sinal": "2026-12-14T06:49:55Z",
   "em_andamento": {
     "marcas": [
       "S.Oliver"
@@ -25635,7 +25635,14 @@
     "relogios": "historico/parcial_S.Oliver_relogios.txt",
     "fontes": "historico/parcial_S.Oliver_fontes.txt",
     "notas": "historico/notas_S.Oliver.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8"
+    ],
     "passada": 1
   }
 }
