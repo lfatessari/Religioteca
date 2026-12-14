@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1740,
- "ultima_versao": 1260,
+ "proxima_linha_marcas": 1743,
+ "ultima_versao": 1261,
  "historico": [
   {
    "data": "2026-10-16",
@@ -25390,6 +25390,35 @@
     "Rotoris": "só M (K não achado)"
    },
    "obs": "Sites oficiais com PROVENANCE_REQUIRED em páginas internas; Firecrawl sem créditos; pendências dos posts já estavam aplicadas (Aion Watch item 101 tentado várias vezes antes, não repetido)."
+  },
+  {
+   "versao": 1261,
+   "data": "2026-12-14",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Roue",
+    "Rpaige"
+   ],
+   "adiadas": [
+    "Royter Watches"
+   ],
+   "relogios": {
+    "Roue": 23,
+    "Rpaige": 22
+   },
+   "fontes": {
+    "Roue": 31,
+    "Rpaige": 28,
+    "Royter Watches": 13
+   },
+   "vermelho": false,
+   "so_dados": 0,
+   "lacunas": {
+    "Roue": "só M (K não achado)",
+    "Royter Watches": "K (logo do Microbrand Atlas) + M",
+    "Rpaige": "só M (C, K não achados)"
+   },
+   "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já estavam aplicadas (Airain, Aision e Aion Watch conferidos na v1260)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -25498,32 +25527,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-14T01:43:14Z",
- "ultimo_sinal": "2026-12-14T01:52:02Z",
- "em_andamento": {
-  "marcas": [
-   "Roue",
-   "Royter Watches",
-   "Rpaige"
-  ],
-  "linha_marcas": 1741,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_bateria_v1261.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b",
-   "gravacao"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
