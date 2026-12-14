@@ -25611,7 +25611,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T05:43:12Z",
-  "ultimo_sinal": "2026-12-14T05:51:17Z",
+  "ultimo_sinal": "2026-12-14T05:56:05Z",
   "em_andamento": {
     "marcas": [
       "RZE"
@@ -25626,9 +25626,14 @@
       "2",
       "2c",
       "3",
+      "4",
       "5",
+      "6",
       "7",
-      "9"
+      "8",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
     "obs": "S.Oliver (1751) tratada como grande (centenas de referências SO-xxxx): fica para a próxima execução, sozinha."
