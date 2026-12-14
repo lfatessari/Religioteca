@@ -25785,7 +25785,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T11:42:50Z",
-  "ultimo_sinal": "2026-12-14T11:51:16Z",
+  "ultimo_sinal": "2026-12-14T11:56:07Z",
   "em_andamento": {
     "marcas": [
       "Sandoz"
@@ -25797,13 +25797,15 @@
     "notas": "historico/notas_Sandoz.md",
     "secoes_feitas": [
       "1",
+      "2",
       "3",
       "5",
       "7",
       "8",
-      "9"
+      "9",
+      "2ª passada"
     ],
-    "passada": 1,
+    "passada": 2,
     "obs": "Sandoz grande (El Corte Inglés 92 produtos + vintage); sozinha. Sangamon e Sangin ficam para a próxima. sandozwatches.com PROVENANCE_REQUIRED; Firecrawl sem créditos."
   }
 }
