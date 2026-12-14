@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1745,
-  "ultima_versao": 1262,
+  "proxima_linha_marcas": 1746,
+  "ultima_versao": 1263,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25443,6 +25443,31 @@
         "J"
       ],
       "obs": "Ruhla (grande) fica sozinha na próxima execução; depois RVLVR"
+    },
+    {
+      "data": "2026-12-14",
+      "versao": 1263,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ruhla"
+      ],
+      "linhas_marcas": [
+        1746
+      ],
+      "relogios": 171,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 70,
+      "fontes_passadas": {
+        "1": 53,
+        "2": 17
+      },
+      "corrigido": [
+        "G",
+        "J"
+      ],
+      "dados_preenchidos": [],
+      "obs": "ruhla.de era o site da cidade -> ruhla-uhr.de; K não achado; linhas Ruhla 1929 (Point Tec), UMR, UMF Ruhla e vintage RDA; TUW Ruhla fora. Próximas: RVLVR, RVNDSGN"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25551,32 +25576,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T03:42:49Z",
-  "ultimo_sinal": "2026-12-14T03:54:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Ruhla"
-    ],
-    "linha_marcas": 1746,
-    "grande": true,
-    "relogios": "historico/parcial_Ruhla_relogios.txt",
-    "fontes": "historico/parcial_Ruhla_fontes.txt",
-    "notas": "historico/notas_Ruhla.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "ruhla.de é o site da CIDADE, não da marca; Firecrawl sem créditos"
-  }
+  "adiadas_obs": {}
 }
