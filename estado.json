@@ -25893,5 +25893,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T18:43:07Z",
-  "ultimo_sinal": "2026-12-14T18:43:07Z"
+  "ultimo_sinal": "2026-12-14T18:43:32Z",
+  "em_andamento": {
+    "marcas": [
+      "Sartory Billard"
+    ],
+    "linha_marcas": 1765,
+    "grande": true,
+    "relogios": "historico/parcial_Sartory_Billard_relogios.txt",
+    "fontes": "historico/parcial_Sartory_Billard_fontes.txt",
+    "notas": "historico/notas_Sartory_Billard.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Sartory Billard tratada como grande (relógios configuráveis peça a peça); Satori e Saturn ficam para a próxima."
+  }
 }
