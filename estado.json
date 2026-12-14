@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1768,
- "ultima_versao": 1281,
+ "proxima_linha_marcas": 1771,
+ "ultima_versao": 1282,
  "historico": [
   {
    "data": "2026-10-16",
@@ -25853,6 +25853,31 @@
    "lacunas": [],
    "lote": "historico/passada_unica/lote_1281.json",
    "obs": "Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos. Só imprensa e leilões. C e K não achados. Schaefer & Companions e Schaerer ficam para a próxima."
+  },
+  {
+   "versao": 1282,
+   "data": "2026-12-14",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Schaefer & Companions",
+    "Schäuble & Söhne"
+   ],
+   "adiadas": [
+    "Schaerer"
+   ],
+   "linha_marcas": "1769-1771",
+   "relogios": {
+    "Schaefer & Companions": 18,
+    "Schäuble & Söhne": 46
+   },
+   "fontes": {
+    "Schaefer & Companions": 28,
+    "Schäuble & Söhne": 66
+   },
+   "linhas_relogios": "180005-180068",
+   "vermelho": false,
+   "lote": "historico/passada_unica/lote_1282.json",
+   "obs": "Pendências 110-112 (Aittokoski) e 101 (Aion) não feitas: sites PROVENANCE_REQUIRED e Firecrawl sem créditos. Schaerer adiada (1 modelo, 1 editora). Correções na Schäuble: C e J."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -25961,26 +25986,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-14T21:41:01Z",
- "ultimo_sinal": "2026-12-14T22:17:07Z",
- "em_andamento": {
-  "marcas": [
-   "Schaefer & Companions",
-   "Schaerer",
-   "Schäuble & Söhne"
-  ],
-  "linha_marcas": 1769,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_bateria_v1282.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3"
-  ],
-  "passada": 1,
-  "obs": "Pendências 110-112 (Aittokoski) e 101 (Aion): sites PROVENANCE_REQUIRED de novo, Firecrawl sem créditos."
- }
+ "adiadas_obs": {}
 }
