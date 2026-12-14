@@ -1,0 +1,5 @@
+# Sangin Instruments (linha 1759) — grande (sozinha). Execução 14/12/2026.
+Firecrawl COM créditos (baixos). WebFetch direta ausente → ajudante web-fetch. products.json oficial via Firecrawl (json, 6 págs de 12).
+Fundadores: Jacob (Jake) Servantes (ex-Marine Raider) e Paris (WOE 2024). Kinetic 1 = 1º relógio, pré-venda 250 peças (2017). Nome: Sangin, Helmand (Afeganistão). Comunicado 2026: Aberdeen, NC (C atual: El Cajon CA).
+Modelos atuais: Atlas III, Neptune, Kinetic II Pilot/Expedition/Ti, Professional, Professional Chronograph, Hydra II, Overlord, Merlin, Kingmaker, Titan, Spiritus Titan (40 pçs), GBRS K2 Ti, Overlord SE, Kinetic II SE (Orangesicle/Yellow Jacket/Oxford White/Midnight), Kinetic II Ti SE (Orangsicle/Yellow Jacket), HunterSeven Professional, Field Ethos (Overlord), Kinetic Gypsy (WRMFZY), Marauder (75th Ranger).
+Antigos: Kinetic (1), Atlas (NE15C, cerâmica), Neptune V1 (2019, US$695) e V2 (NE15C), Hydra V1, Professional TAD / Dark TAD, Para Overlord, Professional CIA DPS.
