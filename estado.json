@@ -25660,7 +25660,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T07:43:13Z",
-  "ultimo_sinal": "2026-12-14T07:48:03Z",
+  "ultimo_sinal": "2026-12-14T07:50:49Z",
   "em_andamento": {
     "marcas": [
       "S.T. Dupont",
@@ -25672,7 +25672,9 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "S.T. Dupont completa (dados e marca.json em historico/)"
+      "S.T. Dupont completa",
+      "Sablier completa",
+      "gravação em curso"
     ],
     "passada": 1,
     "obs": "Saint Honoré (1754) a dimensionar; provável grande, fica para a próxima"
