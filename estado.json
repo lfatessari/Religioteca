@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1737,
-  "ultima_versao": 1259,
+  "proxima_linha_marcas": 1740,
+  "ultima_versao": 1260,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25362,6 +25362,34 @@
       "so_dados": 0,
       "lacunas": {},
       "obs": "Rotary grande e vermelha: loja oficial ~1047 produtos, lidas 8 das 21 páginas + coleções; products.json PROVENANCE_REQUIRED; Firecrawl sem créditos. Pendências dos posts já aplicadas."
+    },
+    {
+      "versao": 1260,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Rotate North",
+        "Rotoris"
+      ],
+      "adiadas": [
+        "Rothenschild"
+      ],
+      "relogios": {
+        "Rotate North": 19,
+        "Rotoris": 33
+      },
+      "fontes": {
+        "Rotate North": 35,
+        "Rotoris": 30
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lacunas": {
+        "Rotate North": "só M (H, K não achados)",
+        "Rothenschild": "só M (C, G, K; marca de acessórios)",
+        "Rotoris": "só M (K não achado)"
+      },
+      "obs": "Sites oficiais com PROVENANCE_REQUIRED em páginas internas; Firecrawl sem créditos; pendências dos posts já estavam aplicadas (Aion Watch item 101 tentado várias vezes antes, não repetido)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25470,29 +25498,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T00:43:14Z",
-  "ultimo_sinal": "2026-12-14T00:52:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Rotate North",
-      "Rothenschild",
-      "Rotoris"
-    ],
-    "linha_marcas": 1738,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Rothenschild: só caixas/watch winders (sem relógios) — vai para ADIADAS. Rotate North quase pronta (Faire b_rccrzmud9b), Rotoris em andamento."
-  }
+  "adiadas_obs": {}
 }
