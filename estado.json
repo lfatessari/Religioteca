@@ -25726,7 +25726,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T09:43:04Z",
-  "ultimo_sinal": "2026-12-14T09:52:48Z",
+  "ultimo_sinal": "2026-12-14T09:56:12Z",
   "em_andamento": {
     "marcas": [
       "Salvatore Ferragamo"
@@ -25739,12 +25739,16 @@
     "secoes_feitas": [
       "1",
       "2",
+      "2c",
       "3",
+      "4",
       "5",
       "7",
-      "9"
+      "9",
+      "10",
+      "10b"
     ],
-    "passada": 1,
+    "passada": 2,
     "falta": [
       "K"
     ]
