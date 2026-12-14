@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1764,
-  "ultima_versao": 1277,
+  "proxima_linha_marcas": 1765,
+  "ultima_versao": 1278,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25783,6 +25783,29 @@
         "K"
       ],
       "obs": "3 passadas (110+22+10 fontes; 98+7+1 relógios). Site oficial PROVENANCE pelo web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Harmaja (J) não encontrado. S.U.F. Helsinki e MB&F MoonMachine fora. Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1278,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sartory Billard"
+      ],
+      "linha_marcas": 1765,
+      "relogios": 85,
+      "fontes": 115,
+      "linhas_relogios": "179887-179971",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "correcoes": {
+        "G": "sartorybillard.com -> sartory-billard.com"
+      },
+      "lote": "historico/passada_unica/lote_1278.json",
+      "obs": "2 passadas (95+20 fontes; 83+3 relógios). Site oficial PROVENANCE_REQUIRED pelo web-fetch; Firecrawl não usado (sem créditos até 15/12 13:43 UTC). Satori Watches e Saturn Watches ficam para a próxima. Pendências dos posts já estavam aplicadas; item 101 (Aion) não refeito (site recusou em várias execuções)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25891,36 +25914,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T18:43:07Z",
-  "ultimo_sinal": "2026-12-14T18:55:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Sartory Billard"
-    ],
-    "linha_marcas": 1765,
-    "grande": true,
-    "relogios": "historico/parcial_Sartory_Billard_relogios.txt",
-    "fontes": "historico/parcial_Sartory_Billard_fontes.txt",
-    "notas": "historico/notas_Sartory_Billard.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11",
-      "11b"
-    ],
-    "passada": 2,
-    "obs": "Sartory Billard tratada como grande (relógios configuráveis peça a peça); Satori e Saturn ficam para a próxima."
-  }
+  "adiadas_obs": {}
 }
