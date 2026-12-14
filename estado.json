@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1767,
-  "ultima_versao": 1280,
+  "proxima_linha_marcas": 1768,
+  "ultima_versao": 1281,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25835,6 +25835,24 @@
       ],
       "obs": "Itens 108 (D) e 109 (I) do post de 14/12/2026 aplicados. Itens 110, 111 e 112 não feitos: aittokoski.watch recusou (PROVENANCE_REQUIRED) e Firecrawl sem créditos. Item 101 (Aion) já estava aplicado.",
       "lote": "historico/posts/lote_1280.json"
+    },
+    {
+      "versao": 1281,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Scalfaro"
+      ],
+      "linha_marcas": 1768,
+      "relogios": 21,
+      "fontes": 31,
+      "linhas_relogios": "179984-180004",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "lacunas": [],
+      "lote": "historico/passada_unica/lote_1281.json",
+      "obs": "Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos. Só imprensa e leilões. C e K não achados. Schaefer & Companions e Schaerer ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25943,28 +25961,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T20:42:52Z",
-  "ultimo_sinal": "2026-12-14T20:56:46Z",
-  "em_andamento": {
-    "marcas": [
-      "Scalfaro"
-    ],
-    "linha_marcas": 1768,
-    "grande": true,
-    "relogios": "historico/parcial_Scalfaro_relogios.txt",
-    "fontes": "historico/parcial_Scalfaro_fontes.txt",
-    "notas": "historico/notas_Scalfaro.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
