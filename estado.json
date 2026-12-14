@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1767,
-  "ultima_versao": 1279,
+  "ultima_versao": 1280,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25825,6 +25825,16 @@
         "Saturn Watches": 11
       },
       "obs": "Saturn só com site oficial (exceção). Scalfaro (grande) fica para a próxima. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas."
+    },
+    {
+      "versao": 1280,
+      "data": "2026-12-14",
+      "tipo": "posts",
+      "marcas": [
+        "Aittokoski Timecrafts Fractalis"
+      ],
+      "obs": "Itens 108 (D) e 109 (I) do post de 14/12/2026 aplicados. Itens 110, 111 e 112 não feitos: aittokoski.watch recusou (PROVENANCE_REQUIRED) e Firecrawl sem créditos. Item 101 (Aion) já estava aplicado.",
+      "lote": "historico/posts/lote_1280.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25935,7 +25945,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T20:42:52Z",
-  "ultimo_sinal": "2026-12-14T20:50:06Z",
+  "ultimo_sinal": "2026-12-14T20:56:46Z",
   "em_andamento": {
     "marcas": [
       "Scalfaro"
