@@ -1,0 +1,4 @@
+# Bateria v1282 — Schaefer & Companions, Schaerer, Schäuble & Söhne
+- Schaefer: site home PROVENANCE, mas fichas e /collections/all abriram (vieram de busca/links). 16 produtos em collections/all (2 bespoke). Fontes de fora: Fratello (2 artigos + página marca), Oracle of Time, Lifetime, Europa Star, Cornea Impression, Trendhunter x2. Fundador Christophe Schaefer, 2024, Le Locle (imprensa) / endereço Alle (site). Instagram @schaeferandcompanions; logo cdn/shop/files/Logo_SC.png.
+- Schaerer: site PROVENANCE. Só Pyramis Sapphire Blue (thetimeproduction review, brand page, substack); moneyhouse/business-monitor (GmbH 2022, Bielstrasse 39 Grenchen). -> ADIADA (poucas fontes, 1 modelo).
+- Schäuble: site oficial schaeuble-soehne.de abriu (busca). ~45 modelos. Instagram @schaeubleundsoehne, logo Schaeuble_braun.svg, endereço Gerwigstraße 34 Karlsruhe. Fundada 1924 (Bruchsal), Karlsruhe desde 1945-47.
