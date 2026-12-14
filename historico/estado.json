@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1749,
-  "ultima_versao": 1264,
+  "proxima_linha_marcas": 1751,
+  "ultima_versao": 1266,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25501,6 +25501,55 @@
         "Ryser Kentfield": "só M"
       },
       "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas (v1260)."
+    },
+    {
+      "versao": 1265,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "RZE"
+      ],
+      "linha_marcas": 1750,
+      "relogios": 95,
+      "fontes": 95,
+      "vermelho": false,
+      "grande": true,
+      "obs": "S.Oliver (1751) tratada como grande e deixada para a próxima execução; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1266,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "S.Oliver"
+      ],
+      "linha_marcas": 1751,
+      "relogios": 274,
+      "fontes": 88,
+      "passadas": {
+        "1": [
+          41,
+          188
+        ],
+        "2": [
+          28,
+          59
+        ],
+        "3": [
+          19,
+          27
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "soliver.com PROVENANCE_REQUIRED",
+      "so_dados": 0,
+      "lacunas": {
+        "S.Oliver": [
+          "K (via marca.json, logo do Digitec)"
+        ]
+      },
+      "obs": "S.Oliver grande, sozinha; S.T. Dupont e Sablier ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

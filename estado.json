@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1750,
-  "ultima_versao": 1265,
+  "proxima_linha_marcas": 1751,
+  "ultima_versao": 1266,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25515,6 +25515,41 @@
       "vermelho": false,
       "grande": true,
       "obs": "S.Oliver (1751) tratada como grande e deixada para a próxima execução; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1266,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "S.Oliver"
+      ],
+      "linha_marcas": 1751,
+      "relogios": 274,
+      "fontes": 88,
+      "passadas": {
+        "1": [
+          41,
+          188
+        ],
+        "2": [
+          28,
+          59
+        ],
+        "3": [
+          19,
+          27
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "soliver.com PROVENANCE_REQUIRED",
+      "so_dados": 0,
+      "lacunas": {
+        "S.Oliver": [
+          "K (via marca.json, logo do Digitec)"
+        ]
+      },
+      "obs": "S.Oliver grande, sozinha; S.T. Dupont e Sablier ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25623,29 +25658,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T06:43:45Z",
-  "ultimo_sinal": "2026-12-14T06:52:10Z",
-  "em_andamento": {
-    "marcas": [
-      "S.Oliver"
-    ],
-    "linha_marcas": 1751,
-    "grande": true,
-    "relogios": "historico/parcial_S.Oliver_relogios.txt",
-    "fontes": "historico/parcial_S.Oliver_fontes.txt",
-    "notas": "historico/notas_S.Oliver.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "2a passada"
-    ],
-    "passada": 2
-  }
+  "adiadas_obs": {}
 }
