@@ -26014,5 +26014,22 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T23:41:08Z",
-  "ultimo_sinal": "2026-12-14T23:41:08Z"
+  "ultimo_sinal": "2026-12-14T23:51:40Z",
+  "em_andamento": {
+    "marcas": [
+      "Sconvolto",
+      "Scurfa",
+      "Seaborne"
+    ],
+    "linha_marcas": 1777,
+    "grande": false,
+    "relogios": "historico/dados_<marca>.txt",
+    "fontes": "historico/marca_<marca>.json",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [
+      "pesquisa concluída",
+      "gravando"
+    ],
+    "passada": 1
+  }
 }
