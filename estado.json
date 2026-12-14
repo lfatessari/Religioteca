@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1754,
-  "ultima_versao": 1268,
+  "proxima_linha_marcas": 1755,
+  "ultima_versao": 1269,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25616,6 +25616,31 @@
         "Saint Honoré": "BCDEFGIJK + M (H não achado com 2 fontes)"
       },
       "obs": "Saint Honoré grande, sozinha; Salvatore Ferragamo e San Martin ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1269,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Salvatore Ferragamo"
+      ],
+      "linha_marcas": 1755,
+      "relogios": 302,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 134,
+      "passadas": {
+        "1": 82,
+        "2": 25,
+        "3": 27
+      },
+      "lacunas": {
+        "Salvatore Ferragamo": [
+          "K"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; site oficial com vitrine em JavaScript; pendências dos posts já aplicadas antes (nada novo)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25724,34 +25749,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T09:43:04Z",
-  "ultimo_sinal": "2026-12-14T10:17:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Salvatore Ferragamo"
-    ],
-    "linha_marcas": 1755,
-    "grande": true,
-    "relogios": "historico/parcial_Salvatore_Ferragamo_relogios.txt",
-    "fontes": "historico/parcial_Salvatore_Ferragamo_fontes.txt",
-    "notas": "historico/notas_Salvatore_Ferragamo.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 3,
-    "falta": [
-      "K"
-    ],
-    "obs": "pesquisa encerrada; gravando v1269"
-  }
+  "adiadas_obs": {}
 }

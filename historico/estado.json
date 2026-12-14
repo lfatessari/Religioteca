@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1751,
-  "ultima_versao": 1266,
+  "proxima_linha_marcas": 1755,
+  "ultima_versao": 1269,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25550,6 +25550,97 @@
         ]
       },
       "obs": "S.Oliver grande, sozinha; S.T. Dupont e Sablier ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1267,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "S.T. Dupont",
+        "Sablier"
+      ],
+      "linhas_marcas": [
+        1752,
+        1753
+      ],
+      "relogios": {
+        "S.T. Dupont": 18,
+        "Sablier": 8
+      },
+      "fontes": {
+        "S.T. Dupont": 29,
+        "Sablier": 16
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lacunas": {
+        "Sablier": "só M (K não achado)"
+      },
+      "correcoes": {
+        "Sablier": [
+          "J"
+        ]
+      },
+      "site_bloqueado": "st-dupont.com e sablierwatches.com PROVENANCE_REQUIRED",
+      "obs": "Saint Honoré (1754) parece grande (catálogo amplo) e fica para a próxima execução, sozinha. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1268,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Saint Honoré"
+      ],
+      "linha_marcas": 1754,
+      "relogios": 191,
+      "fontes": 123,
+      "passadas": {
+        "1": [
+          100,
+          144
+        ],
+        "2": [
+          12,
+          35
+        ],
+        "3": [
+          11,
+          4
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": "sainthonore.com PROVENANCE_REQUIRED",
+      "so_dados": 0,
+      "lacunas": {
+        "Saint Honoré": "BCDEFGIJK + M (H não achado com 2 fontes)"
+      },
+      "obs": "Saint Honoré grande, sozinha; Salvatore Ferragamo e San Martin ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1269,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Salvatore Ferragamo"
+      ],
+      "linha_marcas": 1755,
+      "relogios": 302,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "fontes": 134,
+      "passadas": {
+        "1": 82,
+        "2": 25,
+        "3": 27
+      },
+      "lacunas": {
+        "Salvatore Ferragamo": [
+          "K"
+        ]
+      },
+      "obs": "Firecrawl sem créditos; site oficial com vitrine em JavaScript; pendências dos posts já aplicadas antes (nada novo)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
