@@ -25529,5 +25529,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T02:43:18Z",
-  "ultimo_sinal": "2026-12-14T02:43:18Z"
+  "ultimo_sinal": "2026-12-14T02:43:43Z",
+  "em_andamento": {
+    "marcas": [
+      "Rudis Sylvia"
+    ],
+    "linha_marcas": 1745,
+    "grande": false,
+    "relogios": "historico/parcial_Rudis_Sylvia_relogios.txt",
+    "fontes": "historico/parcial_Rudis_Sylvia_fontes.txt",
+    "notas": "historico/notas_Rudis_Sylvia.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Ruhla (grande) e RVLVR ficam para a próxima execução"
+  }
 }
