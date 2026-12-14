@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1749,
-  "ultima_versao": 1264,
+  "proxima_linha_marcas": 1750,
+  "ultima_versao": 1265,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25501,6 +25501,20 @@
         "Ryser Kentfield": "só M"
       },
       "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas (v1260)."
+    },
+    {
+      "versao": 1265,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "RZE"
+      ],
+      "linha_marcas": 1750,
+      "relogios": 95,
+      "fontes": 95,
+      "vermelho": false,
+      "grande": true,
+      "obs": "S.Oliver (1751) tratada como grande e deixada para a próxima execução; Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25609,33 +25623,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T05:43:12Z",
-  "ultimo_sinal": "2026-12-14T05:56:05Z",
-  "em_andamento": {
-    "marcas": [
-      "RZE"
-    ],
-    "linha_marcas": 1750,
-    "grande": true,
-    "relogios": "historico/parcial_RZE_relogios.txt",
-    "fontes": "historico/parcial_RZE_fontes.txt",
-    "notas": "historico/notas_RZE.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "S.Oliver (1751) tratada como grande (centenas de referências SO-xxxx): fica para a próxima execução, sozinha."
-  }
+  "adiadas_obs": {}
 }
