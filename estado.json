@@ -25693,7 +25693,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T08:40:58Z",
-  "ultimo_sinal": "2026-12-14T08:48:13Z",
+  "ultimo_sinal": "2026-12-14T08:51:16Z",
   "em_andamento": {
     "marcas": [
       "Saint Honoré"
@@ -25705,11 +25705,16 @@
     "notas": "historico/notas_Saint Honoré.md",
     "secoes_feitas": [
       "1",
+      "2",
       "3",
       "5",
-      "9"
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
     ],
-    "passada": 1,
+    "passada": 2,
     "obs": "Passada única v1268; Salvatore Ferragamo e San Martin ficam para depois (Saint Honoré grande, sozinha)."
   }
 }
