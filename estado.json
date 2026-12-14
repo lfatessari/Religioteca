@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1763,
-  "ultima_versao": 1276,
+  "proxima_linha_marcas": 1764,
+  "ultima_versao": 1277,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25765,6 +25765,24 @@
       "vermelho": false,
       "site_bloqueado": true,
       "obs": "Sarpaneva (próxima) tratada como grande: fica sozinha na próxima execução; K da Sarcar não achado"
+    },
+    {
+      "versao": 1277,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sarpaneva"
+      ],
+      "linha_marcas": 1764,
+      "relogios": 96,
+      "fontes": 142,
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "obs": "3 passadas (110+22+10 fontes; 98+7+1 relógios). Site oficial PROVENANCE pelo web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Harmaja (J) não encontrado. S.U.F. Helsinki e MB&F MoonMachine fora. Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25873,35 +25891,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T17:41:02Z",
-  "ultimo_sinal": "2026-12-14T17:55:30Z",
-  "em_andamento": {
-    "marcas": [
-      "Sarpaneva"
-    ],
-    "linha_marcas": 1764,
-    "grande": true,
-    "relogios": "historico/parcial_Sarpaneva_relogios.txt",
-    "fontes": "historico/parcial_Sarpaneva_fontes.txt",
-    "notas": "historico/notas_Sarpaneva.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
