@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1746,
-  "ultima_versao": 1263,
+  "proxima_linha_marcas": 1749,
+  "ultima_versao": 1264,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25468,6 +25468,39 @@
       ],
       "dados_preenchidos": [],
       "obs": "ruhla.de era o site da cidade -> ruhla-uhr.de; K não achado; linhas Ruhla 1929 (Point Tec), UMR, UMF Ruhla e vintage RDA; TUW Ruhla fora. Próximas: RVLVR, RVNDSGN"
+    },
+    {
+      "data": "2026-12-14",
+      "versao": 1264,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "RVNDSGN"
+      ],
+      "adiadas": [
+        "RVLVR",
+        "Ryser Kentfield"
+      ],
+      "linhas_marcas": [
+        1747,
+        1748,
+        1749
+      ],
+      "relogios": {
+        "RVNDSGN": 3
+      },
+      "fontes": {
+        "RVNDSGN": 15,
+        "RVLVR": 4,
+        "Ryser Kentfield": 6
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lacunas": {
+        "RVNDSGN": "K + M",
+        "RVLVR": "só M",
+        "Ryser Kentfield": "só M"
+      },
+      "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já aplicadas (v1260)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25576,23 +25609,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T04:43:16Z",
-  "ultimo_sinal": "2026-12-14T05:03:17Z",
-  "em_andamento": {
-    "marcas": [
-      "RVLVR",
-      "RVNDSGN",
-      "Ryser Kentfield"
-    ],
-    "linha_marcas": 1747,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1264"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
