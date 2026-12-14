@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1755,
-  "ultima_versao": 1269,
+  "proxima_linha_marcas": 1756,
+  "ultima_versao": 1270,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25641,6 +25641,40 @@
         ]
       },
       "obs": "Firecrawl sem créditos; site oficial com vitrine em JavaScript; pendências dos posts já aplicadas antes (nada novo)"
+    },
+    {
+      "versao": 1270,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "San Martin"
+      ],
+      "linha_marcas": 1756,
+      "relogios": 339,
+      "linhas_relogios": "179025-179363",
+      "vermelho": true,
+      "grande": true,
+      "fontes": 101,
+      "passadas": {
+        "1": [
+          75,
+          308
+        ],
+        "2": [
+          11,
+          13
+        ],
+        "3": [
+          15,
+          17
+        ]
+      },
+      "correcoes": {
+        "G": "sanmartinwatches.com",
+        "H": "@sanmartinwatches",
+        "C": "Dongguan"
+      },
+      "obs": "Firecrawl sem créditos; páginas 18-21, 23-24, 26-28 da loja oficial não alcançadas. Sandoz e Sangamon ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
