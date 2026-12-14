@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1761,
-  "ultima_versao": 1275,
+  "proxima_linha_marcas": 1763,
+  "ultima_versao": 1276,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25752,6 +25752,19 @@
       "fontes": 13,
       "catalogo_fechado": true,
       "obs": "Santura: 5 relógios, catálogo fechado (loja oficial + Prelaunch, Mainspring, Watcheers). Sarcar (1763) e Sarpaneva (1764) tratadas como grandes (Sarcar: maison de joalheria com décadas de modelos vintage; Sarpaneva: muitas edições com mostrador de nome próprio): cada uma sozinha nas próximas execuções. Sites oficiais deram PROVENANCE_REQUIRED pelo ajudante web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1276,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sarcar"
+      ],
+      "relogios": 51,
+      "fontes": 64,
+      "vermelho": false,
+      "site_bloqueado": true,
+      "obs": "Sarpaneva (próxima) tratada como grande: fica sozinha na próxima execução; K da Sarcar não achado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25860,32 +25873,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T16:43:14Z",
-  "ultimo_sinal": "2026-12-14T16:51:09Z",
-  "em_andamento": {
-    "marcas": [
-      "Sarcar"
-    ],
-    "linha_marcas": 1763,
-    "grande": false,
-    "relogios": "historico/parcial_Sarcar_relogios.txt",
-    "fontes": "historico/parcial_Sarcar_fontes.txt",
-    "notas": "historico/notas_Sarcar.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Sarpaneva (2ª) tratada como grande: fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
