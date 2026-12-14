@@ -25988,5 +25988,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T22:42:49Z",
-  "ultimo_sinal": "2026-12-14T22:42:49Z"
+  "ultimo_sinal": "2026-12-14T22:43:49Z",
+  "em_andamento": {
+    "marcas": [
+      "Schild",
+      "Schneider & Co",
+      "Schofield"
+    ],
+    "linha_marcas": 1773,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Pendências 110-112 Aittokoski: site recusado (PROVENANCE_REQUIRED) e Firecrawl sem créditos; Aion 101 já aplicado em 07/12."
+  }
 }
