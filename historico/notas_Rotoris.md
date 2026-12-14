@@ -1,0 +1,4 @@
+# Rotoris notas
+Fontes abertas: rotoris.com (home), blog complete-guide, blog sold-out, products astonia-sunset-carbon, astonia-victory-gold, astonia-titanium-ice, new-release/astonia, thehourmarkers, dev.rotoris.com, headless.rotoris.com, oneindia manifesta, gigwise manifesta, fashionweekonline astonia.
+1ª série (fev/2026, 2100 peças): Astonia Silver/Trophy Gold/Dusk Gold/Dusk Rose/Stealth Silver (VK63 quartzo), Astonia Sports Phantom Black/Podium Green/Circuit Blue; Auriqua Ocean Blue/Racing Green/Noir Rose; Manifesta Blue Aventurine/Mother of Pearl/Black Onyx/MoP Guilloché 36; Monarch Silver Black/Rose Gold; Arvion Espresso Silver/Blue/Red.
+2ª série 2026-27: Astonia Ronda 5030.D Titanium Ice (75), Crimson Carbon (225), Sunset Carbon, Velocity Green (575), Victory Gold (750); Manifesta stone dials Lapis/MoP/Imperial Jade/Pietersite em 40/36 (+Pietersite Shantnu Nikhil Edition).
