@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1759,
-  "ultima_versao": 1273,
+  "proxima_linha_marcas": 1762,
+  "ultima_versao": 1274,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25722,6 +25722,21 @@
         "3": 10
       },
       "obs": "Sangin grande e vermelha, sozinha: linha pública do site oficial (products.json via Firecrawl, com créditos baixos) + gerações antigas + edições restritas (SOF/LEO/FR/EOD/CCT) e projetos de unidades vistos nas avaliações Loox. Nenhum dado vazio na aba Marcas; C/J/I só anotados em M. Pendências dos posts já estavam aplicadas. Próximas: Sans Arrêt e Santura."
+    },
+    {
+      "versao": 1274,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Santurce"
+      ],
+      "linha_marcas": 1762,
+      "relogios": 33,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 15,
+      "lote": "historico/passada_unica/lote_1274.json",
+      "obs": "Santurce: 33 relógios (loja oficial via Firecrawl + imprensa); G corrigido para santurcecollection.com; K logo. Sans Arrêt adiada (44 relógios só no site oficial + 1 fonte de fora; lista em historico/sans_arret_lista_site_oficial.txt); K preenchido. Santura: K preenchido, relógios ficam para a próxima (faltou 1 fonte; notas em historico/santura_lista_site_oficial.txt). Firecrawl ficou sem créditos no meio. Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25830,23 +25845,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T14:40:55Z",
-  "ultimo_sinal": "2026-12-14T14:49:13Z",
-  "em_andamento": {
-    "marcas": [
-      "Sans Arrêt",
-      "Santura",
-      "Santurce"
-    ],
-    "linha_marcas": 1760,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
