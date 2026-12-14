@@ -25800,19 +25800,28 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-14T12:42:55Z",
-  "ultimo_sinal": "2026-12-14T12:43:33Z",
+  "ultimo_sinal": "2026-12-14T12:48:39Z",
   "em_andamento": {
     "marcas": [
-      "Sangamon ",
-      "Sangin Instruments",
-      "Sans Arrêt"
+      "Sangamon "
     ],
     "linha_marcas": 1758,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "relogios": "historico/parcial_Sangamon_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b"
+    ],
+    "passada": 1,
+    "obs": "Sangamon pesquisada (36 relógios, 34 fontes), gravando v1272; Sangin Instruments tratada como grande (fica sozinha na próxima)"
   }
 }
