@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1759,
- "ultima_versao": 1273,
+ "proxima_linha_marcas": 1761,
+ "ultima_versao": 1275,
  "historico": [
   {
    "data": "2026-10-16",
@@ -25722,6 +25722,36 @@
     "3": 10
    },
    "obs": "Sangin grande e vermelha, sozinha: linha pública do site oficial (products.json via Firecrawl, com créditos baixos) + gerações antigas + edições restritas (SOF/LEO/FR/EOD/CCT) e projetos de unidades vistos nas avaliações Loox. Nenhum dado vazio na aba Marcas; C/J/I só anotados em M. Pendências dos posts já estavam aplicadas. Próximas: Sans Arrêt e Santura."
+  },
+  {
+   "versao": 1274,
+   "data": "2026-12-14",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Santurce"
+   ],
+   "linha_marcas": 1762,
+   "relogios": 33,
+   "vermelho": false,
+   "grande": false,
+   "fontes": 15,
+   "lote": "historico/passada_unica/lote_1274.json",
+   "obs": "Santurce: 33 relógios (loja oficial via Firecrawl + imprensa); G corrigido para santurcecollection.com; K logo. Sans Arrêt adiada (44 relógios só no site oficial + 1 fonte de fora; lista em historico/sans_arret_lista_site_oficial.txt); K preenchido. Santura: K preenchido, relógios ficam para a próxima (faltou 1 fonte; notas em historico/santura_lista_site_oficial.txt). Firecrawl ficou sem créditos no meio. Pendências dos posts já estavam aplicadas."
+  },
+  {
+   "versao": 1275,
+   "data": "2026-12-14",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Santura"
+   ],
+   "linha_marcas": 1761,
+   "relogios": 5,
+   "vermelho": false,
+   "grande": false,
+   "fontes": 13,
+   "catalogo_fechado": true,
+   "obs": "Santura: 5 relógios, catálogo fechado (loja oficial + Prelaunch, Mainspring, Watcheers). Sarcar (1763) e Sarpaneva (1764) tratadas como grandes (Sarcar: maison de joalheria com décadas de modelos vintage; Sarpaneva: muitas edições com mostrador de nome próprio): cada uma sozinha nas próximas execuções. Sites oficiais deram PROVENANCE_REQUIRED pelo ajudante web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Pendências dos posts já estavam aplicadas."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1762,
- "ultima_versao": 1274,
+ "proxima_linha_marcas": 1761,
+ "ultima_versao": 1275,
  "historico": [
   {
    "data": "2026-10-16",
@@ -25737,6 +25737,21 @@
    "fontes": 15,
    "lote": "historico/passada_unica/lote_1274.json",
    "obs": "Santurce: 33 relógios (loja oficial via Firecrawl + imprensa); G corrigido para santurcecollection.com; K logo. Sans Arrêt adiada (44 relógios só no site oficial + 1 fonte de fora; lista em historico/sans_arret_lista_site_oficial.txt); K preenchido. Santura: K preenchido, relógios ficam para a próxima (faltou 1 fonte; notas em historico/santura_lista_site_oficial.txt). Firecrawl ficou sem créditos no meio. Pendências dos posts já estavam aplicadas."
+  },
+  {
+   "versao": 1275,
+   "data": "2026-12-14",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Santura"
+   ],
+   "linha_marcas": 1761,
+   "relogios": 5,
+   "vermelho": false,
+   "grande": false,
+   "fontes": 13,
+   "catalogo_fechado": true,
+   "obs": "Santura: 5 relógios, catálogo fechado (loja oficial + Prelaunch, Mainspring, Watcheers). Sarcar (1763) e Sarpaneva (1764) tratadas como grandes (Sarcar: maison de joalheria com décadas de modelos vintage; Sarpaneva: muitas edições com mostrador de nome próprio): cada uma sozinha nas próximas execuções. Sites oficiais deram PROVENANCE_REQUIRED pelo ajudante web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Pendências dos posts já estavam aplicadas."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -25845,21 +25860,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-14T15:43:36Z",
- "ultimo_sinal": "2026-12-14T15:43:36Z",
- "em_andamento": {
-  "marcas": [
-   "Santura",
-   "Sarcar",
-   "Sarpaneva"
-  ],
-  "linha_marcas": 1761,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
