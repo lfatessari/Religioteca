@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1757,
-  "ultima_versao": 1271,
+  "proxima_linha_marcas": 1758,
+  "ultima_versao": 1272,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25690,6 +25690,19 @@
       "fontes": 105,
       "site_bloqueado": "parcial (sandozwatches.com)",
       "obs": "Sandoz grande e vermelha, sozinha: site oficial suíço sandoz1870.com (69 relógios) + linha espanhola Munreco + vintage. D corrigido 1859->1870; K logo sandoz1870. Sangamon e Sangin Instruments ficam para a próxima. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1272,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sangamon "
+      ],
+      "relogios": 36,
+      "fontes": 34,
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1272.json",
+      "obs": "Sangin Instruments (próxima) tratada como grande: fica sozinha na execução seguinte; Sans Arrêt depois dela. Pendências dos posts (Airain, Aision, Aion Watch) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25798,30 +25811,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T12:42:55Z",
-  "ultimo_sinal": "2026-12-14T12:48:39Z",
-  "em_andamento": {
-    "marcas": [
-      "Sangamon "
-    ],
-    "linha_marcas": 1758,
-    "grande": false,
-    "relogios": "historico/parcial_Sangamon_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Sangamon pesquisada (36 relógios, 34 fontes), gravando v1272; Sangin Instruments tratada como grande (fica sozinha na próxima)"
-  }
+  "adiadas_obs": {}
 }
