@@ -1,0 +1,4 @@
+# RZE — notas (v1265)
+Linhas: Resolute (2020, Kickstarter; orig cores?), Resolute SC, Resolute Pro (enamel 40mm), Resolute Stratos, Resolute 36 (Halcyon/Tempo/Mojito), Resolute Type A (4), Endeavour (2021; Glacier; Vatnajokull, Yulong, Pacific Blue, Medallion Yellow, Azure Blue, Polaris White), Valour (chrono meca-quartz 2021; Crusader White), Valour 38 (Whistler White, Calcite, Carbon Black, Slate Grey, Vervain Blue), Fortitude, GTM, GMT-S, Fortitude GMT (Nighthawk, Crimson Red, TurboTeal), Ascendar, Urbanist (solar 2024), Aspirare (Diamond White), UTD-8000 (BK,MY,NB,MYN,BKP,BB,STG,PF,ANT,DP,CKO,CKT,CKG,SBWC), UTD-8080 (ST, CMY), Seeker (3), Vostra ALT-8080 (3, Vostra Designs powered by RZE), Fratello x RZE Resolute Pro Contour, Spruce Green SE.
+Fundada 2020 (site: since 2020), equipe em Singapura e Malásia.
+Seções: 1,2 (parcial),3 parcial,5,7 parcial
