@@ -1,0 +1,3 @@
+# Ryser Kentfield (14/12/2026, v1264) — ADIADA
+- ryserwatches.com: PROVENANCE_REQUIRED; Firecrawl sem créditos.
+- Fontes: masterhorologer.com/ryser-kentfield-watches/ (fundada 1995, Urs Ryser ex-Rado; Deco 35, Deco 40, Deco 40 Skeleton; US$ 4.000–15.000); masterhorologer RK S-160 Chronograph Deco-Pilot (2013, Val 7750, 38,5x42,5x14 mm, 50 m, US$ 6.590, foto https://masterhorologer.com/wp-content/uploads/2013/10/Ryser-Kentfield-RK-S-160-Chronograph-Deco-Pilot-1.jpg); europastar.com news 1003546264 (2007); fratello (sem conteúdo); wornandwound ?p=41518 (Kent Wang, não é Ryser); bestdamnwatchforum t=586 (não abriu).
