@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1756,
-  "ultima_versao": 1270,
+  "proxima_linha_marcas": 1757,
+  "ultima_versao": 1271,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25675,6 +25675,21 @@
         "C": "Dongguan"
       },
       "obs": "Firecrawl sem créditos; páginas 18-21, 23-24, 26-28 da loja oficial não alcançadas. Sandoz e Sangamon ficam para a próxima."
+    },
+    {
+      "versao": 1271,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sandoz"
+      ],
+      "linha_marcas": 1757,
+      "relogios": 221,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 105,
+      "site_bloqueado": "parcial (sandozwatches.com)",
+      "obs": "Sandoz grande e vermelha, sozinha: site oficial suíço sandoz1870.com (69 relógios) + linha espanhola Munreco + vintage. D corrigido 1859->1870; K logo sandoz1870. Sangamon e Sangin Instruments ficam para a próxima. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1756,
-  "ultima_versao": 1270,
+  "proxima_linha_marcas": 1757,
+  "ultima_versao": 1271,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25675,6 +25675,21 @@
         "C": "Dongguan"
       },
       "obs": "Firecrawl sem créditos; páginas 18-21, 23-24, 26-28 da loja oficial não alcançadas. Sandoz e Sangamon ficam para a próxima."
+    },
+    {
+      "versao": 1271,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sandoz"
+      ],
+      "linha_marcas": 1757,
+      "relogios": 221,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 105,
+      "site_bloqueado": "parcial (sandozwatches.com)",
+      "obs": "Sandoz grande e vermelha, sozinha: site oficial suíço sandoz1870.com (69 relógios) + linha espanhola Munreco + vintage. D corrigido 1859->1870; K logo sandoz1870. Sangamon e Sangin Instruments ficam para a próxima. Firecrawl sem créditos; páginas pelo ajudante web-fetch. Pendências dos posts já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25783,29 +25798,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T11:42:50Z",
-  "ultimo_sinal": "2026-12-14T12:18:38Z",
-  "em_andamento": {
-    "marcas": [
-      "Sandoz"
-    ],
-    "linha_marcas": 1757,
-    "grande": true,
-    "relogios": "historico/parcial_Sandoz_relogios.txt",
-    "fontes": "historico/parcial_Sandoz_fontes.txt",
-    "notas": "historico/notas_Sandoz.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "2ª passada"
-    ],
-    "passada": 3,
-    "obs": "Sandoz grande (El Corte Inglés 92 produtos + vintage); sozinha. Sangamon e Sangin ficam para a próxima. sandozwatches.com PROVENANCE_REQUIRED; Firecrawl sem créditos."
-  }
+  "adiadas_obs": {}
 }
