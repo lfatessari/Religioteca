@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1751,
-  "ultima_versao": 1266,
+  "proxima_linha_marcas": 1753,
+  "ultima_versao": 1267,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25550,6 +25550,39 @@
         ]
       },
       "obs": "S.Oliver grande, sozinha; S.T. Dupont e Sablier ficam para a próxima. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1267,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "S.T. Dupont",
+        "Sablier"
+      ],
+      "linhas_marcas": [
+        1752,
+        1753
+      ],
+      "relogios": {
+        "S.T. Dupont": 18,
+        "Sablier": 8
+      },
+      "fontes": {
+        "S.T. Dupont": 29,
+        "Sablier": 16
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "lacunas": {
+        "Sablier": "só M (K não achado)"
+      },
+      "correcoes": {
+        "Sablier": [
+          "J"
+        ]
+      },
+      "site_bloqueado": "st-dupont.com e sablierwatches.com PROVENANCE_REQUIRED",
+      "obs": "Saint Honoré (1754) parece grande (catálogo amplo) e fica para a próxima execução, sozinha. Pendências dos posts já estavam aplicadas. Firecrawl sem créditos; páginas pelo ajudante web-fetch."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25658,25 +25691,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T07:43:13Z",
-  "ultimo_sinal": "2026-12-14T08:08:11Z",
-  "em_andamento": {
-    "marcas": [
-      "S.T. Dupont",
-      "Sablier"
-    ],
-    "linha_marcas": 1752,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "S.T. Dupont completa",
-      "Sablier completa",
-      "gravação em curso"
-    ],
-    "passada": 1,
-    "obs": "Saint Honoré (1754) a dimensionar; provável grande, fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
