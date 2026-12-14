@@ -1,0 +1,382 @@
+{
+ "marca": "Rotary",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – rotarywatches.com products.json PROVENANCE_REQUIRED na leitura automática (14/12/2026); páginas de coleção abriram; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 14/12/2026 (v1259). Marca grande e pintada de vermelho: a loja oficial rotarywatches.com tem cerca de 1.047 produtos em 21 páginas, mas o products.json deu PROVENANCE_REQUIRED e o Firecrawl estava sem créditos; foram lidas só as páginas 1, 2, 3, 4, 6, 9, 12 e 19 da coleção 'all' e várias coleções (outlet, colleague, automáticos, até £200, novidades). Faltam as páginas 5, 7, 8, 10, 11, 13–18, 20 e 21 da loja e a linha vintage (só 13 peças antigas com foto: Rotary24/Super Sports, Maximus, Junior, Aquaplunge, Art Déco). Linhas vistas só em lista de loja, sem foto, levam o link da página na coluna C. Fora: relógios de bolso, Nurse's Fob, kits de presente; RGB10047/01 e LB05106/02 (foto de outra referência); 12 refs Henley/RW 1895 vistas só em resumo (GB05180/05, GB05180/59, GB05181/05, GB05210/05, GB05210/06, GB05215/04, GB05235/04, GB05235/05, GB05290/04, GB05290/70, GB05291/05). Super 7 SCUBA (S7S003B, S7S004S) entrou por estar na coleção Rotary da WatchNation; conferir se é da Rotary. Só anotado: D diz 'equipou soldados nas duas guerras'; a Wikipedia e o site oficial falam em fornecedora oficial do Exército Britânico a partir de 1940 (2ª Guerra), sem citar a 1ª. A marca nasceu em La Chaux-de-Fonds (Suíça) em 1895, com Moise Dreyfuss, e foi para Londres no começo do século XX; segundo a Wikipedia, desde fevereiro de 2025 a Peers Hardy cuida do design, fabricação e distribuição.",
+ "fontes": [
+  {
+   "url": "https://rotarywatches.com/collections/all.oembed?page=15",
+   "passada": 1,
+   "novos": 110
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all.oembed?page=18",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/outlet.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/colleague-collection.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/colleague-collection.oembed?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/fr-eu/collections/automatic-watches.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=12",
+   "passada": 1,
+   "novos": 50
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=19",
+   "passada": 1,
+   "novos": 50
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all",
+   "passada": 1,
+   "novos": 33
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=2",
+   "passada": 1,
+   "novos": 40
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=3",
+   "passada": 1,
+   "novos": 31
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=4",
+   "passada": 1,
+   "novos": 39
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=6",
+   "passada": 1,
+   "novos": 35
+  },
+  {
+   "url": "https://rotarywatches.com/collections/all?page=9",
+   "passada": 1,
+   "novos": 45
+  },
+  {
+   "url": "https://rotarywatches.com/en-eu/collections/all",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://rotarywatches.com/collections/watches-under-200.oembed?page=4",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://rotarywatches.com/collections/automatic-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://whamond.com/collections/rotary?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/rotary-watches?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/rotary-watches?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timewatches.co.za/collections/rotary-watches?page=4",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/rotary-watches.oembed",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/rotary?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fhinds.co.uk/watches/watches-by-brand/rotary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ernestjones.co.uk/l/rotary-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/?p=6186",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hsamuel.co.uk/discover-rotary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/rotary-watches/dial-colour-green",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.fields.ie/rotary.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/rotary/watch-32192607",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/rotary-watch-vintage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/rotary-vintage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/1930s-vintage-rotary24-super-sports-gold-plated-cushion-military-watch/id-j_9076312",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a566925/3-vintage-watches-from-an-overlooked-brand/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_1970s_rotary_wrist_watch_super_condition_a14122/as170a14122",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/1960s_rotary_mid-size_automatic_wrist_watch_a5379/as170a5379",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_1960s_rotary_wrist_watch_a8475/as170a8475",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/es-eu/blogs/rotary-blog/over-130-years-of-rotary-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/blogs/rotary-blog/spring-launch-overview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/blogs/rotary-blog?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Rotary_Watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/rotary-rw-1895-heritage-chronograph-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/en-ca/blogs/magazine/rotary-watches-rw-1895-chronograph",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://t3.com/news/grab-one-of-these-limited-run-rotary-heritage-watches-while-you-still-can",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/rotary-watch-releases",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/rotary-watches-and-wonders",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/latest-watch-releases/brand-rotary",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/en-ca/collections/rotary-henley",
+   "passada": 2,
+   "novos": 18
+  },
+  {
+   "url": "https://rotarywatches.com/en-rw/collections/henley",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/fathers-day-sale.oembed",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://rotarywatches.com/collections/ladies",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/watches-under-200.oembed?page=2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/ladies-bracelet-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/collections/two-tone-watches.oembed?page=2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.striacroft.co.uk/collections/rotary-watches.oembed?page=2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thbaker.co.uk/rotary",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houseofwatches.co.uk/rotary",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/rotary-watches/subcat-henley",
+   "passada": 2,
+   "novos": 13
+  },
+  {
+   "url": "https://www.hsamuel.co.uk/l/ladies-rotary-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_9_carat_gold_rotary_maximus_watch_1953/as170a5018",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_9ct_gold_rotary_maximus_wristwatch_1952_a9658/as170a9658",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/mid-size_rotary_junior_wrist_watch_c1950s_a8495/as170a8495",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/en-de/collections/rotary.oembed",
+   "passada": 3,
+   "novos": 5
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/rotary/subcat-avenger.oembed",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://rotarywatches.com/en-de/products/rotary-classic-gb90517-01",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://rotarywatches.com/products/rotary-les-originales-limited-edition-le90010-10",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/388488101079",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/16047962942",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/a_1930s_rotary_super_sports_wrist_watch_a4643/as170a4643",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_gold_rotary_super_sports_watch_boxed_1946_a4053/as170a4053",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.antiques-atlas.com/antique/gents_1940s_rotary_art_deco_wrist_watch_a6225/as170a6225",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/gold-plated-vintage-1940s-rotary-automatic-military-watch/id-j_8323882",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://loveantiques.com/items/listings/watch-1940s-rotary-super-sports-wrist-watch-LA486603",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
