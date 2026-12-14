@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1743,
-  "ultima_versao": 1261,
+  "proxima_linha_marcas": 1745,
+  "ultima_versao": 1262,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25419,6 +25419,30 @@
         "Rpaige": "só M (C, K não achados)"
       },
       "obs": "Sites oficiais com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências dos posts já estavam aplicadas (Airain, Aision e Aion Watch conferidos na v1260)."
+    },
+    {
+      "data": "2026-12-14",
+      "versao": 1262,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Rudis Sylvia"
+      ],
+      "linhas_marcas": [
+        1745
+      ],
+      "relogios": 30,
+      "vermelho": false,
+      "fontes": 52,
+      "dados_preenchidos": [
+        "G",
+        "H",
+        "K"
+      ],
+      "corrigido": [
+        "D",
+        "J"
+      ],
+      "obs": "Ruhla (grande) fica sozinha na próxima execução; depois RVLVR"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -25527,33 +25551,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T02:43:18Z",
-  "ultimo_sinal": "2026-12-14T02:49:00Z",
-  "em_andamento": {
-    "marcas": [
-      "Rudis Sylvia"
-    ],
-    "linha_marcas": 1745,
-    "grande": false,
-    "relogios": "historico/parcial_Rudis_Sylvia_relogios.txt",
-    "fontes": "historico/parcial_Rudis_Sylvia_fontes.txt",
-    "notas": "historico/notas_Rudis_Sylvia.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Ruhla (grande) e RVLVR ficam para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
