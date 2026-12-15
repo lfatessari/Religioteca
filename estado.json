@@ -26089,5 +26089,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T02:42:15Z",
-  "ultimo_sinal": "2026-12-15T02:42:15Z"
+  "ultimo_sinal": "2026-12-15T02:42:55Z",
+  "em_andamento": {
+    "marcas": [
+      "Seaholm",
+      "Seals Watch Company",
+      "seconde/seconde/"
+    ],
+    "linha_marcas": 1782,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_bateria_v1287.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
