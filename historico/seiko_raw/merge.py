@@ -10,7 +10,9 @@ for f in sorted(glob.glob('raw*.txt')):
         if k not in d: d[k]=[n,r,i,c]; order.append(k)
         else:
             o=d[k]
-            if (not o[2] or '/products/' in o[2] and '/media/' not in o[2] and 'lineup' in o[2]) and i and 'lineup' not in i: o[2]=i
+            def img(u): return bool(re.search(r'\.(jpg|jpeg|png|webp)', u, re.I)) or 'watchcharts' in u or '_next/image' in u
+            if i and img(i) and (not o[2] or not img(o[2])): o[2]=i
+            elif i and not o[2]: o[2]=i
             if len(c)>len(o[3]) and 'Visto só' not in c: o[3]=c
 with open('dados_Seiko.txt','w') as o:
     for k in order:
