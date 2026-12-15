@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1814,
-  "ultima_versao": 1303,
+  "proxima_linha_marcas": 1816,
+  "ultima_versao": 1304,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26387,6 +26387,27 @@
       "lote": "historico/passada_unica/lote_1303.json",
       "em_andamento": "Shiro Kara (1807) e Signum (1813) aguardam o Firecrawl (créditos voltam 16/12 13:43 UTC).",
       "obs": "Simon Brette: site oficial PROVENANCE_REQUIRED (L preenchida); 6 versões do Chronomètre Artisans (4 edições + 2 peças únicas). H corrigido para @simon_brette_watches; K = logo usado pela Watchonista. Simon et Laurent adiada (sem fontes). Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas; nada a gravar."
+    },
+    {
+      "versao": 1304,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Singer Reimagined"
+      ],
+      "linha_marcas": 1816,
+      "relogios": 44,
+      "linhas_relogios": "182439-182482",
+      "vermelho": {
+        "Singer Reimagined": false
+      },
+      "grande": true,
+      "fontes": {
+        "Singer Reimagined": 67
+      },
+      "lote": "historico/passada_unica/lote_1304.json",
+      "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "Singer Reimagined tratada como grande (44 relógios): site oficial PROVENANCE_REQUIRED (L preenchida); K = logo usado pela Watchonista. Pendências dos posts já estavam aplicadas. Próximas: Sirrush e SISU."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26525,22 +26546,6 @@
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
-    ],
-    "bateria_atual": {
-      "marcas": [
-        "Singer Reimagined",
-        "Sirrush",
-        "SISU"
-      ],
-      "linhas": [
-        1816,
-        1818,
-        1819
-      ],
-      "inicio": "2026-12-15T19:43:13Z",
-      "obs": "Singer Reimagined grande (44 relógios, 67 fontes): gravando v1304. Sirrush e SISU ficam para a próxima."
-    }
-  },
-  "em_execucao": "2026-12-15T19:42:33Z",
-  "ultimo_sinal": "2026-12-15T19:52:07Z"
+    ]
+  }
 }
