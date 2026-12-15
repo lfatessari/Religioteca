@@ -26473,6 +26473,22 @@
   "adiadas_obs": {},
   "em_andamento": {
     "marcas": [
+      "Signum",
+      "Simon Brette"
+    ],
+    "linha_marcas": 1813,
+    "grande": false,
+    "relogios": "historico/parcial_Signum_relogios.txt",
+    "fontes": "historico/parcial_Signum_fontes.txt",
+    "notas": "historico/notas_Signum.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (sem créditos até 16/12 13:43 UTC); dados em em_andamento_shiro_kara."
+  },
+  "em_execucao": "2026-12-15T18:42:58Z",
+  "ultimo_sinal": "2026-12-15T18:43:45Z",
+  "em_andamento_shiro_kara": {
+    "marcas": [
       "Shiro Kara"
     ],
     "linha_marcas": 1807,
@@ -26497,7 +26513,5 @@
     "passada": 2,
     "vermelho": true,
     "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
-  },
-  "em_execucao": "2026-12-15T18:42:58Z",
-  "ultimo_sinal": "2026-12-15T18:42:58Z"
+  }
 }
