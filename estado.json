@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1786,
-  "ultima_versao": 1289,
+  "proxima_linha_marcas": 1787,
+  "ultima_versao": 1290,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26062,6 +26062,23 @@
       },
       "site_bloqueado": "parcial",
       "obs": "Seestern e Seiko ficam para as próximas. Pendências 110–112 da Aittokoski não feitas (site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos)."
+    },
+    {
+      "versao": 1290,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Seestern"
+      ],
+      "linha_marcas": 1787,
+      "relogios": 61,
+      "fontes": 36,
+      "linhas_relogios": "180878-180938",
+      "vermelho": false,
+      "grande": false,
+      "lacunas": [],
+      "lote": "historico/passada_unica/lote_1290.json",
+      "obs": "Só Seestern: Seiko (grande) fica sozinha para a próxima. Sem site oficial próprio (vendida pela loja da Sugess); C, G, K não achados. Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos até 15/12 13:43 UTC; item 101 (Aion) já estava aplicado (v1143+)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26170,22 +26187,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T05:42:28Z",
-  "ultimo_sinal": "2026-12-15T05:48:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Seestern"
-    ],
-    "linha_marcas": 1787,
-    "grande": false,
-    "relogios": "historico/parcial_Seestern_relogios.txt",
-    "fontes": "historico/parcial_Seestern_fontes.txt",
-    "notas": "historico/notas_Seestern.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1,
-    "obs": "Seiko (grande) fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
