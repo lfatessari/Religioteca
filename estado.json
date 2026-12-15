@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1810,
-  "ultima_versao": 1301,
+  "proxima_linha_marcas": 1812,
+  "ultima_versao": 1302,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26337,6 +26337,31 @@
       "lote": "historico/passada_unica/lote_1301.json",
       "em_andamento": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (créditos voltam 16/12 13:43 UTC).",
       "obs": "Sicura grande e vermelha: 1ª passada 60 fontes (46 relógios), 2ª 17 fontes (3 novos). Site oficial sicura-watches.com com PROVENANCE_REQUIRED e Firecrawl sem créditos (L preenchida). I corrigida (relançamento 2026 pela D Group). H e K não achados. Próximas: Shiro Kara (retomar) e Sidereus Watches."
+    },
+    {
+      "versao": 1302,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Siduna"
+      ],
+      "adiadas": [
+        "Sidereus Watches"
+      ],
+      "linha_marcas": 1812,
+      "relogios": 16,
+      "linhas_relogios": "182417-182432",
+      "vermelho": {
+        "Siduna": false
+      },
+      "grande": false,
+      "fontes": {
+        "Siduna": 40,
+        "Sidereus Watches": 10
+      },
+      "lote": "historico/passada_unica/lote_1302.json",
+      "em_andamento": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "Siduna: loja oficial aberta por links de busca (página inicial direta deu PROVENANCE_REQUIRED); K = logo oficial. Sidereus adiada (10 fontes, site oficial fora do ar para leitura). Pendências dos posts (108–112 e 101) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26448,55 +26473,29 @@
   "adiadas_obs": {},
   "em_andamento": {
     "marcas": [
-      "Sidereus Watches",
-      "Siduna"
+      "Shiro Kara"
     ],
-    "linha_marcas": 1811,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
+    "linha_marcas": 1807,
+    "grande": true,
+    "relogios": "historico/parcial_Shiro_Kara_relogios.txt",
+    "fontes": "historico/parcial_Shiro_Kara_fontes.txt",
+    "notas": "historico/notas_Shiro_Kara.md",
     "secoes_feitas": [
       "1",
       "2",
       "2c",
       "3",
+      "4",
       "5",
+      "6",
       "7",
       "8",
       "9",
-      "10"
+      "10",
+      "10b"
     ],
-    "passada": 1,
-    "obs": "Shiro Kara continua pendente (2ª passada precisa do Firecrawl, sem créditos até 16/12 13:43 UTC): ver shiro_kara_pendente.",
-    "shiro_kara_pendente": {
-      "marcas": [
-        "Shiro Kara"
-      ],
-      "linha_marcas": 1807,
-      "grande": true,
-      "relogios": "historico/parcial_Shiro_Kara_relogios.txt",
-      "fontes": "historico/parcial_Shiro_Kara_fontes.txt",
-      "notas": "historico/notas_Shiro_Kara.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "2c",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "10b"
-      ],
-      "passada": 2,
-      "vermelho": true,
-      "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
-    }
-  },
-  "em_execucao": "2026-12-15T17:42:56Z",
-  "ultimo_sinal": "2026-12-15T17:51:07Z"
+    "passada": 2,
+    "vermelho": true,
+    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
+  }
 }
