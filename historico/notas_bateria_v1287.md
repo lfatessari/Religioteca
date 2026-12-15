@@ -1,0 +1,7 @@
+# Bateria v1287 — Seaholm, Seals Watch Company, seconde/seconde/
+Sites oficiais (seaholmautomatic.com, seals-watches.com, seconde-seconde.com) e aittokoski.watch: PROVENANCE_REQUIRED (web-fetch). Firecrawl sem créditos até 15/12 13:43 UTC.
+Seaholm fontes(15 abertas): reach.dog flats black, delraywatch brand + offshore SOFF0001, dickfergusons flats/rover/offshore/collection, sportfish flats navy, surfersjournal x2 (sem dados), fratello, calibratedwrist rover, silodrome offshore, gearmoose clark LE, atxwatches(0), watchpatrol clark 138, watchcharts offshore; topper x2 falharam.
+Modelos Seaholm: Offshore (black bezel; green?), Rover (black dial), Flats Chronograph (black, navy bezel), Clark LE (numerado), Seaholm x Surfer's Journal LE.
+Seals fontes(17): timebum collection 2018, w&w brand, ablogtowatch dark seal fixed, 2bws dark seal, ablogtowatch A.5, w&w model C, fratello, comstocks, reach.dog land//sea GMT, w&w dark seal first look, timebum sea storm, watchcrunch sea foam, coolector 2015, coolector A.5, wristwatchreview, watchpatrol sea storm, w&w tag stp.
+Modelos Seals: Model A, A.5 (Burgundy Roulette, Acid Green), Model B Swiss Automatic, Model C Field Explorer (black, German blue), Dark Seal 12-hour (black), Dark Seal fixed (black/orange, blue), Sea Storm (Granulated Silver/black bezel, Storm Gray, Sea Foam), Land//Sea GMT (Olive Drab, Everest Blue, Burnt Sun).
+seconde: ~25 colaborações (ver dados).
