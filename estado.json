@@ -26436,13 +26436,20 @@
     "notas": "historico/notas_Sicura.md",
     "secoes_feitas": [
       "1",
+      "2",
+      "2c",
       "3",
+      "4",
       "5",
+      "6",
       "7",
       "8",
-      "9"
+      "9",
+      "10",
+      "10b",
+      "2a passada"
     ],
-    "passada": 1,
+    "passada": 2,
     "obs": "Shiro Kara continua pendente (2ª passada precisa do Firecrawl): ver campo shiro_kara_pendente.",
     "shiro_kara_pendente": {
       "marcas": [
@@ -26473,5 +26480,5 @@
     }
   },
   "em_execucao": "2026-12-15T16:40:48Z",
-  "ultimo_sinal": "2026-12-15T16:46:47Z"
+  "ultimo_sinal": "2026-12-15T16:53:16Z"
 }
