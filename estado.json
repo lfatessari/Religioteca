@@ -26043,5 +26043,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T00:43:08Z",
-  "ultimo_sinal": "2026-12-15T00:43:08Z"
+  "ultimo_sinal": "2026-12-15T00:48:02Z",
+  "em_andamento": {
+    "marcas": [
+      "Sea-God"
+    ],
+    "linha_marcas": 1780,
+    "grande": false,
+    "relogios": "historico/dados_Sea-God.txt",
+    "notas": "historico/marca_Sea-God.json",
+    "secoes_feitas": [
+      "todas"
+    ],
+    "passada": 1,
+    "obs": "pesquisa concluída, gravando v1285"
+  }
 }
