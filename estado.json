@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1821,
-  "ultima_versao": 1307,
+  "ultima_versao": 1308,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26489,6 +26489,16 @@
       "lote": "historico/passada_unica/lote_1307.json",
       "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl.",
       "obs": "Skagen grande e vermelha. skagen.com: home PROVENANCE_REQUIRED, páginas de coleção abriram via busca e mostraram o padrão de foto fossil.scene7.com/is/image/FossilPartners/<REF>_main, usado em ~199 modelos sem foto nas lojas. C = Richardson (Texas, EUA); K = logo da página About us oficial; L = Parcial. Firecrawl sem créditos. Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas na v1306."
+    },
+    {
+      "versao": 1308,
+      "data": "2026-12-15",
+      "tipo": "posts",
+      "marcas": [
+        "Ajwain Watches"
+      ],
+      "itens": "113-116",
+      "obs": "Pendências do post da Ajwain (15/12/2026): I e J substituídas, M acrescentada (itens 113, 114, 115) e características acrescentadas em DASARA, DEVI e Kakori 8 Down centenário na aba Relógios (item 116). Aittokoski 108–112 e Aion 101 já estavam aplicadas (v1280/v1298/v1166). Script: historico/posts/pendencias_1308.py."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
