@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1812,
-  "ultima_versao": 1302,
+  "proxima_linha_marcas": 1814,
+  "ultima_versao": 1303,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26362,6 +26362,31 @@
       "lote": "historico/passada_unica/lote_1302.json",
       "em_andamento": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (créditos voltam 16/12 13:43 UTC).",
       "obs": "Siduna: loja oficial aberta por links de busca (página inicial direta deu PROVENANCE_REQUIRED); K = logo oficial. Sidereus adiada (10 fontes, site oficial fora do ar para leitura). Pendências dos posts (108–112 e 101) já estavam aplicadas."
+    },
+    {
+      "versao": 1303,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Simon Brette"
+      ],
+      "adiadas": [
+        "Simon et Laurent"
+      ],
+      "linha_marcas": 1814,
+      "relogios": 6,
+      "linhas_relogios": "182433-182438",
+      "vermelho": {
+        "Simon Brette": false
+      },
+      "grande": false,
+      "fontes": {
+        "Simon Brette": 24,
+        "Signum": 22
+      },
+      "lote": "historico/passada_unica/lote_1303.json",
+      "em_andamento": "Shiro Kara (1807) e Signum (1813) aguardam o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "Simon Brette: site oficial PROVENANCE_REQUIRED (L preenchida); 6 versões do Chronomètre Artisans (4 edições + 2 peças únicas). H corrigido para @simon_brette_watches; K = logo usado pela Watchonista. Simon et Laurent adiada (sem fontes). Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas; nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26473,26 +26498,6 @@
   "adiadas_obs": {},
   "em_andamento": {
     "marcas": [
-      "Signum",
-      "Simon Brette"
-    ],
-    "linha_marcas": 1813,
-    "grande": false,
-    "relogios": "historico/parcial_Signum_relogios.txt",
-    "fontes": "historico/parcial_Signum_fontes.txt",
-    "notas": "historico/notas_Signum.md",
-    "secoes_feitas": [
-      "Simon Brette: 1-10b",
-      "Signum: 1,2(bloqueado),3"
-    ],
-    "passada": 1,
-    "obs": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (sem créditos até 16/12 13:43 UTC); dados em em_andamento_shiro_kara.",
-    "relogios_simon": "historico/parcial_Simon_Brette_relogios.txt"
-  },
-  "em_execucao": "2026-12-15T18:42:58Z",
-  "ultimo_sinal": "2026-12-15T19:04:43Z",
-  "em_andamento_shiro_kara": {
-    "marcas": [
       "Shiro Kara"
     ],
     "linha_marcas": 1807,
@@ -26516,6 +26521,10 @@
     ],
     "passada": 2,
     "vermelho": true,
-    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
+    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303).",
+    "marcas_aguardando_firecrawl": [
+      "Shiro Kara",
+      "Signum"
+    ]
   }
 }
