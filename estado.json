@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1779,
-  "ultima_versao": 1284,
+  "proxima_linha_marcas": 1780,
+  "ultima_versao": 1285,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25933,6 +25933,27 @@
       ],
       "lote": "historico/passada_unica/lote_1284.json",
       "obs": "Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos. Scurfa: home oficial recusada (L parcial), C não achado."
+    },
+    {
+      "versao": 1285,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sea-God"
+      ],
+      "linha_marcas": 1780,
+      "relogios": 13,
+      "fontes": 31,
+      "linhas_relogios": "180192-180204",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "lacunas": [
+        "G",
+        "K"
+      ],
+      "lote": "historico/passada_unica/lote_1285.json",
+      "obs": "Só Sea-God: SeaGull (grande) fica sozinha para a próxima. sea-god.ch PROVENANCE_REQUIRED; Firecrawl sem créditos até 15/12 13:43 UTC. C não achado. Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos; item 101 (Aion) já estava aplicado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26041,21 +26062,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T00:43:08Z",
-  "ultimo_sinal": "2026-12-15T00:48:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Sea-God"
-    ],
-    "linha_marcas": 1780,
-    "grande": false,
-    "relogios": "historico/dados_Sea-God.txt",
-    "notas": "historico/marca_Sea-God.json",
-    "secoes_feitas": [
-      "todas"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída, gravando v1285"
-  }
+  "adiadas_obs": {}
 }
