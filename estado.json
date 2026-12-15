@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1819,
-  "ultima_versao": 1305,
+  "proxima_linha_marcas": 1820,
+  "ultima_versao": 1306,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26433,6 +26433,27 @@
       "lote": "historico/passada_unica/lote_1305.json",
       "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
       "obs": "SISU: G corrigido sisuguard.com -> sisuwatches.com; K = logo do site oficial; Tribe/Vagabond de J não encontrados. Sirrush adiada (só o Corbetti, 3 fontes); G = sirrushwatches.com pelo lote. Sjöö Sandström (1820) tratada como grande (watchesofscandinavia com 4+ páginas, marca desde 1986): fica sozinha na próxima execução. Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas (v1303/v1304); nada a gravar."
+    },
+    {
+      "versao": 1306,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sjöö Sandström"
+      ],
+      "linha_marcas": 1820,
+      "relogios": 94,
+      "linhas_relogios": "182515-182608",
+      "vermelho": {
+        "Sjöö Sandström": false
+      },
+      "grande": true,
+      "fontes": {
+        "Sjöö Sandström": 83
+      },
+      "lote": "historico/passada_unica/lote_1306.json",
+      "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "Sjöö Sandström grande: site oficial sjoosandstrom.se redireciona para www.sjoosandstrom.com (não aberto; L preenchida); páginas antigas do .se abertas em cópia. Base: sala de imprensa oficial no Mynewsdesk (~20 comunicados), Watches of Scandinavia, Care of Carl, Masterhorologer. J corrigido (Royal Diver/Night Vision não existem); K = logo da sala de imprensa. Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas; nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26571,33 +26592,6 @@
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
-    ],
-    "bateria_atual": {
-      "marcas": [
-        "Sjöö Sandström"
-      ],
-      "linha_marcas": 1820,
-      "grande": true,
-      "relogios": "historico/parcial_Sjoo_Sandstrom_relogios.txt",
-      "fontes": "historico/parcial_Sjoo_Sandstrom_fontes.txt",
-      "notas": "historico/notas_Sjoo_Sandstrom.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "2c",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9",
-        "10",
-        "10b"
-      ],
-      "passada": 1
-    }
-  },
-  "em_execucao": "2026-12-15T21:46:00Z",
-  "ultimo_sinal": "2026-12-15T22:01:05Z"
+    ]
+  }
 }
