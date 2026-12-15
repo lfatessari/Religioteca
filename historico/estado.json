@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1801,
-  "ultima_versao": 1295,
+  "proxima_linha_marcas": 1804,
+  "ultima_versao": 1296,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26213,6 +26213,32 @@
       },
       "lote": "historico/passada_unica/lote_1295.json",
       "obs": "Sewills: G/H preenchidos (Timefactors). Shaw: home e fichas PROVENANCE_REQUIRED, 4 relógios com link de página. Firecrawl sem créditos até 13:43 UTC. Pendências 110–112 (Aittokoski) de novo não feitas (aittokoski.watch bloqueado, Firecrawl sem créditos); 108/109 (v1280) e 101 (Aion) já aplicados."
+    },
+    {
+      "versao": 1296,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sheffield Watches",
+        "Shelby Watch Company",
+        "Sherpa Watches"
+      ],
+      "adiadas": [],
+      "linha_marcas": "1802-1804",
+      "relogios": {
+        "Sheffield Watches": 50,
+        "Shelby Watch Company": 3,
+        "Sherpa Watches": 8
+      },
+      "linhas_relogios": "181913-181973",
+      "vermelho": false,
+      "fontes": {
+        "Sheffield Watches": 62,
+        "Shelby Watch Company": 19,
+        "Sherpa Watches": 43
+      },
+      "lote": "historico/passada_unica/lote_1296.json",
+      "obs": "Sites oficiais diretos com PROVENANCE_REQUIRED, mas páginas vindas de busca abriram (Sheffield, Shelby). Firecrawl sem créditos até 13:43 UTC. Shelby H/K preenchidos; Sheffield K e Sherpa H/K não achados. Pendências 110–112 (Aittokoski) de novo não feitas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
