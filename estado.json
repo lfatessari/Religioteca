@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1816,
-  "ultima_versao": 1304,
+  "proxima_linha_marcas": 1819,
+  "ultima_versao": 1305,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26408,6 +26408,31 @@
       "lote": "historico/passada_unica/lote_1304.json",
       "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
       "obs": "Singer Reimagined tratada como grande (44 relógios): site oficial PROVENANCE_REQUIRED (L preenchida); K = logo usado pela Watchonista. Pendências dos posts já estavam aplicadas. Próximas: Sirrush e SISU."
+    },
+    {
+      "versao": 1305,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "SISU"
+      ],
+      "adiadas": [
+        "Sirrush"
+      ],
+      "linha_marcas": 1819,
+      "relogios": 32,
+      "linhas_relogios": "182483-182514",
+      "vermelho": {
+        "SISU": false
+      },
+      "grande": false,
+      "fontes": {
+        "SISU": 51,
+        "Sirrush": 3
+      },
+      "lote": "historico/passada_unica/lote_1305.json",
+      "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "SISU: G corrigido sisuguard.com -> sisuwatches.com; K = logo do site oficial; Tribe/Vagabond de J não encontrados. Sirrush adiada (só o Corbetti, 3 fontes); G = sirrushwatches.com pelo lote. Sjöö Sandström (1820) tratada como grande (watchesofscandinavia com 4+ páginas, marca desde 1986): fica sozinha na próxima execução. Pendências dos posts (Aittokoski 108–112, Aion 101) já estavam aplicadas (v1303/v1304); nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26546,15 +26571,6 @@
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
-    ],
-    "bateria_v1305": {
-      "marcas": [
-        "Sirrush",
-        "SISU"
-      ],
-      "obs": "SISU pronta (historico/dados_SISU.txt, marca_SISU.json); Sirrush adiada (notas_Sirrush.md)."
-    }
-  },
-  "em_execucao": "2026-12-15T20:43:07Z",
-  "ultimo_sinal": "2026-12-15T20:51:50Z"
+    ]
+  }
 }
