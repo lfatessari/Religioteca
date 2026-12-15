@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1787,
-  "ultima_versao": 1290,
+  "proxima_linha_marcas": 1788,
+  "ultima_versao": 1291,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26079,6 +26079,37 @@
       "lacunas": [],
       "lote": "historico/passada_unica/lote_1290.json",
       "obs": "Só Seestern: Seiko (grande) fica sozinha para a próxima. Sem site oficial próprio (vendida pela loja da Sugess); C, G, K não achados. Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos até 15/12 13:43 UTC; item 101 (Aion) já estava aplicado (v1143+)."
+    },
+    {
+      "versao": 1291,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Seiko"
+      ],
+      "linha_marcas": 1788,
+      "relogios": 831,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 101,
+      "passadas": {
+        "1": [
+          51,
+          769
+        ],
+        "2": [
+          20,
+          29
+        ],
+        "3": [
+          30,
+          13
+        ]
+      },
+      "linhas_relogios": "180939-181769",
+      "site_bloqueado": "parcial",
+      "lacunas": [],
+      "obs": "Só Seiko (grande). 470 com foto direta, 361 com link de página. Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos até 15/12 13:43 UTC."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26187,35 +26218,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T06:43:05Z",
-  "ultimo_sinal": "2026-12-15T07:08:30Z",
-  "em_andamento": {
-    "marcas": [
-      "Seiko"
-    ],
-    "linha_marcas": 1788,
-    "grande": true,
-    "relogios": "historico/parcial_Seiko_relogios.txt",
-    "fontes": "historico/parcial_Seiko_fontes.txt",
-    "notas": "historico/notas_Seiko.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 2,
-    "obs": "Pesquisa encerrada (101 fontes, 831 relógios); gravando v1291."
-  }
+  "adiadas_obs": {}
 }
