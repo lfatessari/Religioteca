@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1788,
-  "ultima_versao": 1291,
+  "proxima_linha_marcas": 1791,
+  "ultima_versao": 1292,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26110,6 +26110,32 @@
       "site_bloqueado": "parcial",
       "lacunas": [],
       "obs": "Só Seiko (grande). 470 com foto direta, 361 com link de página. Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos até 15/12 13:43 UTC."
+    },
+    {
+      "versao": 1292,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Selten",
+        "Semper & Adhuc"
+      ],
+      "adiadas": [
+        "Sekford"
+      ],
+      "linha_marcas": 1791,
+      "relogios": 34,
+      "linhas_relogios": "181770-181803",
+      "vermelho": {
+        "Selten": true,
+        "Semper & Adhuc": false
+      },
+      "fontes": {
+        "Selten": 44,
+        "Semper & Adhuc": 23,
+        "Sekford": 8
+      },
+      "lote": "historico/passada_unica/lote_1292.json",
+      "obs": "Sites oficiais dos 3 com PROVENANCE_REQUIRED, Firecrawl sem créditos. Sekford adiada (8 fontes). Semper: G corrigido para semperadhuc.fr e J corrigido; K preenchido. Pendências 110–112 (Aittokoski) de novo não feitas: site bloqueado; para o item 112 faltam os preços individuais do site."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26218,24 +26244,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T07:42:28Z",
-  "ultimo_sinal": "2026-12-15T08:04:10Z",
-  "em_andamento": {
-    "marcas": [
-      "Sekford",
-      "Selten",
-      "Semper & Adhuc"
-    ],
-    "linha_marcas": 1789,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
