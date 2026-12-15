@@ -26400,7 +26400,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-15T15:42:56Z",
- "ultimo_sinal": "2026-12-15T15:46:33Z",
+ "ultimo_sinal": "2026-12-15T15:49:16Z",
  "em_andamento": {
   "marcas": [
    "Shiro Kara"
@@ -26413,8 +26413,19 @@
   "secoes_feitas": [
    "1",
    "2",
-   "2c"
+   "2c",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "10b"
   ],
-  "passada": 1
+  "passada": 2,
+  "vermelho": true,
+  "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
  }
 }
