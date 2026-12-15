@@ -149,3 +149,14 @@ Dados: C vazio -> sede Richardson, Texas (Wikipedia, Gear Patrol, Jura); fundada
 2|https://www.lyst.co.uk/shop/mens-skagen-watches/|2
 2|https://www.lyst.com/shop/skagen-watches/|0
 2|https://pricespy.co.nz/s/skagen-watches/|68
+3|https://pricespy.co.uk/s/skagen-watches-skagen/|10
+3|https://pricespy.co.uk/s/skagen-denmark-watches-for-women/|5
+3|https://pricespy.co.uk/s/skagen-watches-for-women/|3
+3|https://pricespy.co.nz/s/skagen-watches-for-women/|0
+3|https://pricespy.co.nz/product.php?p=1664107|1
+3|https://pricespy.co.nz/product.php?p=4663400|0
+3|https://pricespy.co.nz/product.php?p=3206450|1
+3|https://www.pricerunner.dk/cl/349/Ure?man_id=2405|1
+3|https://www.pricerunner.dk/mi/2405/Skagen|0
+3|https://www.pricerunner.dk/sp/skagen-ur-dame.html|14
+3|https://www.pricerunner.se/cl/349/Klockor?man_id=2405|2
