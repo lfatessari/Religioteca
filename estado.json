@@ -26481,12 +26481,16 @@
     "relogios": "historico/parcial_Signum_relogios.txt",
     "fontes": "historico/parcial_Signum_fontes.txt",
     "notas": "historico/notas_Signum.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "Simon Brette: 1-10b",
+      "Signum: 1,2(bloqueado),3"
+    ],
     "passada": 1,
-    "obs": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (sem créditos até 16/12 13:43 UTC); dados em em_andamento_shiro_kara."
+    "obs": "Shiro Kara (1807) continua pendente da 2ª passada pelo Firecrawl (sem créditos até 16/12 13:43 UTC); dados em em_andamento_shiro_kara.",
+    "relogios_simon": "historico/parcial_Simon_Brette_relogios.txt"
   },
   "em_execucao": "2026-12-15T18:42:58Z",
-  "ultimo_sinal": "2026-12-15T18:43:45Z",
+  "ultimo_sinal": "2026-12-15T18:49:25Z",
   "em_andamento_shiro_kara": {
     "marcas": [
       "Shiro Kara"
