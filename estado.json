@@ -26064,5 +26064,17 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T01:42:26Z",
-  "ultimo_sinal": "2026-12-15T01:42:26Z"
+  "ultimo_sinal": "2026-12-15T01:43:10Z",
+  "em_andamento": {
+    "marcas": [
+      "SeaGull"
+    ],
+    "linha_marcas": 1781,
+    "grande": true,
+    "relogios": "historico/parcial_SeaGull_relogios.txt",
+    "fontes": "historico/parcial_SeaGull_fontes.txt",
+    "notas": "historico/notas_SeaGull.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
