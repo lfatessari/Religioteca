@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1805,
-  "ultima_versao": 1298,
+  "proxima_linha_marcas": 1806,
+  "ultima_versao": 1299,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26269,6 +26269,27 @@
         "Aittokoski Timecrafts Fractalis"
       ],
       "obs": "Pendências 110–112 do post da Aittokoski aplicadas (site oficial aberto pelo Firecrawl): linha nova Quantalor Aerotype (sem foto no site; link da página /buy), fotos diretas no R-27 Arctic Steel e R-27 Stealth Black (Fractalis Super Steel e Titânio sem foto própria no site), M com a média recalculada (€ 6.283 × 6,21 = R$ 39.020, faixa 5; E/F não mudaram). gravar_marca.py recusou por contiguidade (anomalias antigas abaixo do bloco); usado complemento_ait_1298.py (inserção de 1 linha, verificado)."
+    },
+    {
+      "versao": 1299,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Shinola"
+      ],
+      "adiadas": [],
+      "linha_marcas": 1806,
+      "relogios": 252,
+      "linhas_relogios": "182098-182349",
+      "vermelho": {
+        "Shinola": true
+      },
+      "grande": true,
+      "fontes": {
+        "Shinola": 89
+      },
+      "lote": "historico/passada_unica/lote_1299.json",
+      "obs": "Shinola grande e vermelha: 1ª passada 61 fontes, 2ª 18 (páginas ocultas do site oficial), 3ª 10 (imprensa de edições limitadas). Loja oficial lida inteira pelo Firecrawl (products.json). K preenchido com o ícone oficial (favicon SVG). Inclui a linha Gomelsky. Próxima: Shiro Kara e Shipwrecked Watch Company."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26377,32 +26398,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T13:43:08Z",
-  "ultimo_sinal": "2026-12-15T14:45:55Z",
-  "em_andamento": {
-    "marcas": [
-      "Shinola"
-    ],
-    "linha_marcas": 1806,
-    "grande": true,
-    "relogios": "historico/parcial_Shinola_relogios.txt",
-    "fontes": "historico/parcial_Shinola_fontes.txt",
-    "notas": "historico/notas_Shinola.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
