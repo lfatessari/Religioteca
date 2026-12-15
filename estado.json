@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1806,
- "ultima_versao": 1299,
+ "proxima_linha_marcas": 1809,
+ "ultima_versao": 1300,
  "historico": [
   {
    "data": "2026-10-16",
@@ -26290,6 +26290,32 @@
    },
    "lote": "historico/passada_unica/lote_1299.json",
    "obs": "Shinola grande e vermelha: 1ª passada 61 fontes, 2ª 18 (páginas ocultas do site oficial), 3ª 10 (imprensa de edições limitadas). Loja oficial lida inteira pelo Firecrawl (products.json). K preenchido com o ícone oficial (favicon SVG). Inclui a linha Gomelsky. Próxima: Shiro Kara e Shipwrecked Watch Company."
+  },
+  {
+   "versao": 1300,
+   "data": "2026-12-15",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Shipwrecked Watch Company",
+    "Shoreham"
+   ],
+   "linha_marcas": "1808-1809",
+   "relogios": {
+    "Shipwrecked Watch Company": 23,
+    "Shoreham": 4
+   },
+   "linhas_relogios": "182350-182376",
+   "vermelho": false,
+   "fontes": {
+    "Shipwrecked Watch Company": 24,
+    "Shoreham": 14
+   },
+   "catalogo_fechado": [
+    "Shoreham"
+   ],
+   "lote": "historico/passada_unica/lote_1300.json",
+   "em_andamento": "Shiro Kara (1807): 1ª passada encerrada (28 fontes, 103 relógios), grande e vermelha; 2ª passada pendente por falta de créditos do Firecrawl (posts do Instagram).",
+   "obs": "Firecrawl sem créditos a partir do meio da execução (voltam ~16/12 13:40 UTC). Shipwrecked: B,D,E,F,G,H,I,J,K preenchidos (C a confirmar: Naugatuck, CT). Shoreham: H,K preenchidos. Pendências dos posts (Aittokoski 108–112 e Aion 101) já estavam aplicadas (v1280, v1298)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -26399,8 +26425,6 @@
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
- "em_execucao": "2026-12-15T15:42:56Z",
- "ultimo_sinal": "2026-12-15T15:54:38Z",
  "em_andamento": {
   "marcas": [
    "Shiro Kara"
