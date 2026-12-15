@@ -26116,5 +26116,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T03:42:47Z",
-  "ultimo_sinal": "2026-12-15T03:42:47Z"
+  "ultimo_sinal": "2026-12-15T03:43:29Z",
+  "em_andamento": {
+    "marcas": [
+      "Second Hour"
+    ],
+    "linha_marcas": 1785,
+    "grande": false,
+    "relogios": "historico/parcial_Second Hour_relogios.txt",
+    "fontes": "historico/parcial_Second Hour_fontes.txt",
+    "notas": "historico/notas_Second Hour.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Sector (linha 1786) tratada como grande (catálogo de centenas de referências R32..): fica sozinha na próxima execução."
+  }
 }
