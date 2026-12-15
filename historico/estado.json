@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1784,
-  "ultima_versao": 1287,
+  "proxima_linha_marcas": 1785,
+  "ultima_versao": 1288,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26006,6 +26006,33 @@
       "lacunas": [],
       "lote": "historico/passada_unica/lote_1287.json",
       "obs": "Sites oficiais das 3 marcas e aittokoski.watch: PROVENANCE_REQUIRED; Firecrawl sem créditos. H/K (Seaholm, seconde) e K (Seals) não achados. Pendências 110-112 (Aittokoski) de novo não feitas; item 101 (Aion) já aplicado."
+    },
+    {
+      "versao": 1288,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Second Hour"
+      ],
+      "linha_marcas": 1785,
+      "relogios": 54,
+      "fontes": 63,
+      "passadas": {
+        "1": 63
+      },
+      "linhas_relogios": "180539-180592",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "correcoes": {
+        "C": "Austrália→Melbourne",
+        "J": "genérico→coleções"
+      },
+      "lote": "historico/passada_unica/lote_1288.json",
+      "obs": "Só Second Hour: Sector (1786) tratada como grande (centenas de referências), fica sozinha na próxima. secondhour.com.au PROVENANCE_REQUIRED; base Long Island Watch (SKUs SEC-HOU-01..31), WatchGecko e imprensa. Firecrawl sem créditos. Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED (home, the-fractalis, r-27)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

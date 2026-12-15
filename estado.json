@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1784,
-  "ultima_versao": 1287,
+  "proxima_linha_marcas": 1785,
+  "ultima_versao": 1288,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26006,6 +26006,33 @@
       "lacunas": [],
       "lote": "historico/passada_unica/lote_1287.json",
       "obs": "Sites oficiais das 3 marcas e aittokoski.watch: PROVENANCE_REQUIRED; Firecrawl sem créditos. H/K (Seaholm, seconde) e K (Seals) não achados. Pendências 110-112 (Aittokoski) de novo não feitas; item 101 (Aion) já aplicado."
+    },
+    {
+      "versao": 1288,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Second Hour"
+      ],
+      "linha_marcas": 1785,
+      "relogios": 54,
+      "fontes": 63,
+      "passadas": {
+        "1": 63
+      },
+      "linhas_relogios": "180539-180592",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "correcoes": {
+        "C": "Austrália→Melbourne",
+        "J": "genérico→coleções"
+      },
+      "lote": "historico/passada_unica/lote_1288.json",
+      "obs": "Só Second Hour: Sector (1786) tratada como grande (centenas de referências), fica sozinha na próxima. secondhour.com.au PROVENANCE_REQUIRED; base Long Island Watch (SKUs SEC-HOU-01..31), WatchGecko e imprensa. Firecrawl sem créditos. Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED (home, the-fractalis, r-27)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26114,32 +26141,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T03:42:47Z",
-  "ultimo_sinal": "2026-12-15T03:52:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Second Hour"
-    ],
-    "linha_marcas": 1785,
-    "grande": false,
-    "relogios": "historico/parcial_Second Hour_relogios.txt",
-    "fontes": "historico/parcial_Second Hour_fontes.txt",
-    "notas": "historico/notas_Second Hour.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Sector (linha 1786) tratada como grande (catálogo de centenas de referências R32..): fica sozinha na próxima execução."
-  }
+  "adiadas_obs": {}
 }
