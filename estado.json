@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1794,
-  "ultima_versao": 1293,
+  "proxima_linha_marcas": 1797,
+  "ultima_versao": 1294,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26161,6 +26161,32 @@
       },
       "lote": "historico/passada_unica/lote_1293.json",
       "obs": "sequentworld.com PROVENANCE_REQUIRED (coluna L), Firecrawl sem créditos; Sequent vermelha com 2ª passada de 17 fontes (3ª passada não feita, revisitar com navegador). Serica: J corrigido. Chutov: B–K preenchidos, história nova (7 fontes). Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED; Aion item 101 já estava aplicado (07/12)."
+    },
+    {
+      "versao": 1294,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Serket Watch Co",
+        "Sero Watch Company"
+      ],
+      "adiadas": [
+        "Seven Dunes"
+      ],
+      "linha_marcas": 1797,
+      "relogios": 37,
+      "linhas_relogios": "181862-181898",
+      "vermelho": {
+        "Serket Watch Co": true,
+        "Sero Watch Company": false
+      },
+      "fontes": {
+        "Serket Watch Co": 36,
+        "Sero Watch Company": 17,
+        "Seven Dunes": 0
+      },
+      "lote": "historico/passada_unica/lote_1294.json",
+      "obs": "Sites oficiais serketwatch.com, serowatchcompany.com, thesevendunes.com e aittokoski.watch com PROVENANCE_REQUIRED (web-fetch); Firecrawl sem créditos até 13:43 UTC. Serket vermelha (2ª passada 11 fontes, 3 novos). Seven Dunes adiada (nenhuma fonte de fora). H/K de Serket e Sero não achados. Pendências 110–112 (Aittokoski) de novo não feitas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26269,34 +26295,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T09:42:46Z",
-  "ultimo_sinal": "2026-12-15T10:08:36Z",
-  "em_andamento": {
-    "marcas": [
-      "Serket Watch Co",
-      "Sero Watch Company",
-      "Seven Dunes"
-    ],
-    "linha_marcas": 1795,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1294.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada Serket",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
