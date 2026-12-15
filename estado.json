@@ -26172,7 +26172,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T05:42:28Z",
-  "ultimo_sinal": "2026-12-15T05:43:14Z",
+  "ultimo_sinal": "2026-12-15T05:48:18Z",
   "em_andamento": {
     "marcas": [
       "Seestern"
@@ -26182,7 +26182,9 @@
     "relogios": "historico/parcial_Seestern_relogios.txt",
     "fontes": "historico/parcial_Seestern_fontes.txt",
     "notas": "historico/notas_Seestern.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída; gravando"
+    ],
     "passada": 1,
     "obs": "Seiko (grande) fica para a próxima"
   }
