@@ -26571,8 +26571,20 @@
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
-    ]
+    ],
+    "bateria_atual": {
+      "marcas": [
+        "Sjöö Sandström"
+      ],
+      "linha_marcas": 1820,
+      "grande": true,
+      "relogios": "historico/parcial_Sjoo_Sandstrom_relogios.txt",
+      "fontes": "historico/parcial_Sjoo_Sandstrom_fontes.txt",
+      "notas": "historico/notas_Sjoo_Sandstrom.md",
+      "secoes_feitas": [],
+      "passada": 1
+    }
   },
   "em_execucao": "2026-12-15T21:46:00Z",
-  "ultimo_sinal": "2026-12-15T21:46:00Z"
+  "ultimo_sinal": "2026-12-15T21:46:21Z"
 }
