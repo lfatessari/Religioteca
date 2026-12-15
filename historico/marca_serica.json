@@ -1,0 +1,171 @@
+{
+ "marca": "Serica",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 15/12/2026 (v1293) com 30 fontes (site oficial, loja Time+Tide e imprensa): 30 relógios de W.W.W. (2019) a 7505 e 5330 (2026). Corrigido J: '5303, 8315 Diver, Chronographe, 6190 Field' → linhas atuais do site oficial (o 8315 é o GMT Travel Chronometer, não um mergulho, e nenhuma fonte mostra um cronógrafo Serica). Ainda a verificar: E=2 e F=5.000 não batem com os preços do site oficial (€ 1.090 a € 2.090; média de 16 relógios € 1.465 × 6,2257 = R$ 9.121, faixa 3); fundada em Paris em 2019 por Jérôme Burgert e Gabriel Vachette (página 'Our history'). K (logo) não achado: a marca não usa nome no mostrador e o site/guia de marca não mostram a imagem do logo.",
+ "correcoes": {
+  "J": "5303 Diving Chronometer — mergulho COSC de 39 mm, 300 m; € 1.590\n\n8315 Travel Chronometer — GMT COSC com luneta de cerâmica; € 2.090\n\n6190 Field Chronometer (M.S.L., California, Commando, Denali, Tuxedo) — relógio de campo COSC; € 1.090–1.190\n\n1174 Parade — relógio social automático de 8,3 mm; € 1.490"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://www.serica-watches.com/en/",
+   "https://serica-watches.com/en/pages/our-history"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.serica-watches.com/en/",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://serica-watches.com/en/collections/collection-6190",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.serica-watches.com/en/product/serica-4512-wmb/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://serica-watches.com/en/product/5303-3-cosc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://serica-watches.com/en/product/5303-2-cosc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/collections/serica",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.serica-watches.com/en/women",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://serica-watches.com/en/pages/our-history",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://serica-watches.com/en/blogs/serica-stories/4512-chronometre-observatoire-besancon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/review-serica-w-w-w-wmb-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-serica-4512-california-txd-with-enamel-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/the-serica-4512-california-is-a-surprisingly-refreshing-take-on-the-military-field-watch-style/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/the-new-serica-travel-chronometer-golden-green-ref-8315-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.timeandtidewatches.com/products/serica-8315-travel-chronometer-desert-red",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://serica-watches.com/en/collection-8315",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrand/serica",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chronohunter.com/chronicles/serica-5303-watch-collection-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/de/l/100883948-serica-chronometer-5303-2025",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://drouot.com/en/l/25913368-serica-reisechronometer-zu-202",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://drouot.com/en/l/25913360-serica-california-verso-2020-r",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://analogshift.com/products/serica-gmt-as12008",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://serica-watches.com/en/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://serica-watches.com/en/certified",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/hands-on-review-the-serica-4512/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/brand/serica/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-serica-5303-3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/1668300/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.therevolverclub.com/a/s/products/serica-4512-field-watch-38mm-manual",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://madegooddesigns.com/serica-brand-guidelines/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/serica?page=2",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

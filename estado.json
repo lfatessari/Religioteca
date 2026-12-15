@@ -26246,7 +26246,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T08:42:22Z",
-  "ultimo_sinal": "2026-12-15T08:46:52Z",
+  "ultimo_sinal": "2026-12-15T08:54:09Z",
   "em_andamento": {
     "marcas": [
       "Sequent",
@@ -26258,7 +26258,10 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_bateria_v1293.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa completa",
+      "gravando v1293"
+    ],
     "passada": 1,
     "obs": "Pendências Aittokoski 110–112: site/Firecrawl indisponíveis no início."
   }
