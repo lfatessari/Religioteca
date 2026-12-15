@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1764,
-  "ultima_versao": 1277,
+  "proxima_linha_marcas": 1779,
+  "ultima_versao": 1284,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25783,6 +25783,156 @@
         "K"
       ],
       "obs": "3 passadas (110+22+10 fontes; 98+7+1 relógios). Site oficial PROVENANCE pelo web-fetch; Firecrawl sem créditos até 15/12 13:43 UTC. Harmaja (J) não encontrado. S.U.F. Helsinki e MB&F MoonMachine fora. Pendências dos posts já estavam aplicadas."
+    },
+    {
+      "versao": 1278,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sartory Billard"
+      ],
+      "linha_marcas": 1765,
+      "relogios": 85,
+      "fontes": 115,
+      "linhas_relogios": "179887-179971",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "correcoes": {
+        "G": "sartorybillard.com -> sartory-billard.com"
+      },
+      "lote": "historico/passada_unica/lote_1278.json",
+      "obs": "2 passadas (95+20 fontes; 83+3 relógios). Site oficial PROVENANCE_REQUIRED pelo web-fetch; Firecrawl não usado (sem créditos até 15/12 13:43 UTC). Satori Watches e Saturn Watches ficam para a próxima. Pendências dos posts já estavam aplicadas; item 101 (Aion) não refeito (site recusou em várias execuções)."
+    },
+    {
+      "versao": 1279,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Satori Watches",
+        "Saturn Watches"
+      ],
+      "relogios": {
+        "Satori Watches": 9,
+        "Saturn Watches": 3
+      },
+      "vermelho": false,
+      "fontes": {
+        "Satori Watches": 16,
+        "Saturn Watches": 11
+      },
+      "obs": "Saturn só com site oficial (exceção). Scalfaro (grande) fica para a próxima. Pendências dos posts (Airain, Aision, Aion) já estavam aplicadas."
+    },
+    {
+      "versao": 1280,
+      "data": "2026-12-14",
+      "tipo": "posts",
+      "marcas": [
+        "Aittokoski Timecrafts Fractalis"
+      ],
+      "obs": "Itens 108 (D) e 109 (I) do post de 14/12/2026 aplicados. Itens 110, 111 e 112 não feitos: aittokoski.watch recusou (PROVENANCE_REQUIRED) e Firecrawl sem créditos. Item 101 (Aion) já estava aplicado.",
+      "lote": "historico/posts/lote_1280.json"
+    },
+    {
+      "versao": 1281,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Scalfaro"
+      ],
+      "linha_marcas": 1768,
+      "relogios": 21,
+      "fontes": 31,
+      "linhas_relogios": "179984-180004",
+      "vermelho": false,
+      "grande": false,
+      "site_bloqueado": true,
+      "lacunas": [],
+      "lote": "historico/passada_unica/lote_1281.json",
+      "obs": "Site oficial PROVENANCE_REQUIRED; Firecrawl sem créditos. Só imprensa e leilões. C e K não achados. Schaefer & Companions e Schaerer ficam para a próxima."
+    },
+    {
+      "versao": 1282,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Schaefer & Companions",
+        "Schäuble & Söhne"
+      ],
+      "adiadas": [
+        "Schaerer"
+      ],
+      "linha_marcas": "1769-1771",
+      "relogios": {
+        "Schaefer & Companions": 18,
+        "Schäuble & Söhne": 46
+      },
+      "fontes": {
+        "Schaefer & Companions": 28,
+        "Schäuble & Söhne": 66
+      },
+      "linhas_relogios": "180005-180068",
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1282.json",
+      "obs": "Pendências 110-112 (Aittokoski) e 101 (Aion) não feitas: sites PROVENANCE_REQUIRED e Firecrawl sem créditos. Schaerer adiada (1 modelo, 1 editora). Correções na Schäuble: C e J."
+    },
+    {
+      "versao": 1283,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Schild",
+        "Schofield"
+      ],
+      "adiadas": [
+        "Schneider & Co"
+      ],
+      "linha_marcas": "1773-1775",
+      "relogios": {
+        "Schild": 47,
+        "Schofield": 19
+      },
+      "fontes": {
+        "Schild": 55,
+        "Schofield": 38
+      },
+      "linhas_relogios": "180069-180134",
+      "vermelho": false,
+      "site_bloqueado": true,
+      "lote": "historico/passada_unica/lote_1283.json",
+      "obs": "Sites oficiais schild1896.com e schofieldwatchcompany.com PROVENANCE_REQUIRED; Firecrawl sem créditos. Schneider & Co adiada (6 fontes, sem site oficial). Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch recusado; item 101 (Aion) já aplicado em 07/12."
+    },
+    {
+      "versao": 1284,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sconvolto",
+        "Scurfa",
+        "Seaborne"
+      ],
+      "adiadas": [],
+      "linha_marcas": "1777-1779",
+      "relogios": {
+        "Sconvolto": 4,
+        "Scurfa": 43,
+        "Seaborne": 10
+      },
+      "fontes": {
+        "Sconvolto": 12,
+        "Scurfa": 73,
+        "Seaborne": 15
+      },
+      "linhas_relogios": "180135-180191",
+      "vermelho": false,
+      "catalogo_fechado": [
+        "Sconvolto"
+      ],
+      "lote": "historico/passada_unica/lote_1284.json",
+      "obs": "Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos. Scurfa: home oficial recusada (L parcial), C não achado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

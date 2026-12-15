@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1775,
-  "ultima_versao": 1283,
+  "proxima_linha_marcas": 1779,
+  "ultima_versao": 1284,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25904,6 +25904,35 @@
       "site_bloqueado": true,
       "lote": "historico/passada_unica/lote_1283.json",
       "obs": "Sites oficiais schild1896.com e schofieldwatchcompany.com PROVENANCE_REQUIRED; Firecrawl sem créditos. Schneider & Co adiada (6 fontes, sem site oficial). Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch recusado; item 101 (Aion) já aplicado em 07/12."
+    },
+    {
+      "versao": 1284,
+      "data": "2026-12-14",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sconvolto",
+        "Scurfa",
+        "Seaborne"
+      ],
+      "adiadas": [],
+      "linha_marcas": "1777-1779",
+      "relogios": {
+        "Sconvolto": 4,
+        "Scurfa": 43,
+        "Seaborne": 10
+      },
+      "fontes": {
+        "Sconvolto": 12,
+        "Scurfa": 73,
+        "Seaborne": 15
+      },
+      "linhas_relogios": "180135-180191",
+      "vermelho": false,
+      "catalogo_fechado": [
+        "Sconvolto"
+      ],
+      "lote": "historico/passada_unica/lote_1284.json",
+      "obs": "Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos. Scurfa: home oficial recusada (L parcial), C não achado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26012,24 +26041,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-14T23:41:08Z",
-  "ultimo_sinal": "2026-12-14T23:51:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Sconvolto",
-      "Scurfa",
-      "Seaborne"
-    ],
-    "linha_marcas": 1777,
-    "grande": false,
-    "relogios": "historico/dados_<marca>.txt",
-    "fontes": "historico/marca_<marca>.json",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
