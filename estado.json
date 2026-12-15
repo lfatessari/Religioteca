@@ -26349,5 +26349,18 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-15T12:42:32Z",
- "ultimo_sinal": "2026-12-15T12:42:32Z"
+ "ultimo_sinal": "2026-12-15T12:42:53Z",
+ "em_andamento": {
+  "marcas": [
+   "Shield Watches"
+  ],
+  "linha_marcas": 1805,
+  "grande": false,
+  "relogios": "historico/parcial_Shield Watches_relogios.txt",
+  "fontes": "historico/parcial_Shield Watches_fontes.txt",
+  "notas": "historico/notas_Shield Watches.md",
+  "secoes_feitas": [],
+  "passada": 1,
+  "obs": "Shinola (grande) fica para a próxima execução, sozinha."
+ }
 }
