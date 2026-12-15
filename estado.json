@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1797,
-  "ultima_versao": 1294,
+  "proxima_linha_marcas": 1801,
+  "ultima_versao": 1295,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26187,6 +26187,32 @@
       },
       "lote": "historico/passada_unica/lote_1294.json",
       "obs": "Sites oficiais serketwatch.com, serowatchcompany.com, thesevendunes.com e aittokoski.watch com PROVENANCE_REQUIRED (web-fetch); Firecrawl sem créditos até 13:43 UTC. Serket vermelha (2ª passada 11 fontes, 3 novos). Seven Dunes adiada (nenhuma fonte de fora). H/K de Serket e Sero não achados. Pendências 110–112 (Aittokoski) de novo não feitas."
+    },
+    {
+      "versao": 1295,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sewills",
+        "Shaw"
+      ],
+      "adiadas": [
+        "Seven Watches"
+      ],
+      "linha_marcas": "1799-1801",
+      "relogios": {
+        "Sewills": 6,
+        "Shaw": 8
+      },
+      "linhas_relogios": "181899-181912",
+      "vermelho": false,
+      "fontes": {
+        "Sewills": 19,
+        "Shaw": 15,
+        "Seven Watches": 0
+      },
+      "lote": "historico/passada_unica/lote_1295.json",
+      "obs": "Sewills: G/H preenchidos (Timefactors). Shaw: home e fichas PROVENANCE_REQUIRED, 4 relógios com link de página. Firecrawl sem créditos até 13:43 UTC. Pendências 110–112 (Aittokoski) de novo não feitas (aittokoski.watch bloqueado, Firecrawl sem créditos); 108/109 (v1280) e 101 (Aion) já aplicados."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26295,23 +26321,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T10:42:49Z",
-  "ultimo_sinal": "2026-12-15T11:02:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Seven Watches",
-      "Sewills",
-      "Shaw"
-    ],
-    "linha_marcas": 1799,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1295.md",
-    "secoes_feitas": [
-      "pesquisa concluida; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
