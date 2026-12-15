@@ -4,4 +4,4 @@
 - seagullwatches.com (loja): só títulos, sem links/fotos na leitura.
 - 1ª passada: 38 fontes (loja oficial home, men p2, diving, 12 fichas; seagullwatches 15 coleções; LIW coleção vazia; thewatchcompany; chinawatchshop featured; poljot24; hktdc x2; ablogtowatch).
 - Marca grande e vermelha (centenas de referências; vintage desde 1955 sem lista).
-- 2ª passada: 49 fontes (LIW 9, chinawatchshop 22, história 5, fichas 13). 3ª passada: 13 fontes. Montando dados.
+- Gravado v1286: 265 relógios (linhas 180205-180469), vermelha, RESULTADO OK. Aittokoski 110-112: aittokoski.watch/buy PROVENANCE_REQUIRED de novo.

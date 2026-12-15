@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1780,
-  "ultima_versao": 1285,
+  "proxima_linha_marcas": 1781,
+  "ultima_versao": 1286,
   "historico": [
     {
       "data": "2026-10-16",
@@ -25954,6 +25954,31 @@
       ],
       "lote": "historico/passada_unica/lote_1285.json",
       "obs": "Só Sea-God: SeaGull (grande) fica sozinha para a próxima. sea-god.ch PROVENANCE_REQUIRED; Firecrawl sem créditos até 15/12 13:43 UTC. C não achado. Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED e Firecrawl sem créditos; item 101 (Aion) já estava aplicado."
+    },
+    {
+      "versao": 1286,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "SeaGull"
+      ],
+      "linha_marcas": 1781,
+      "relogios": 265,
+      "fontes": 100,
+      "passadas": {
+        "1": 38,
+        "2": 49,
+        "3": 13
+      },
+      "linhas_relogios": "180205-180469",
+      "vermelho": true,
+      "grande": true,
+      "site_bloqueado": true,
+      "lacunas": [
+        "K"
+      ],
+      "lote": "historico/passada_unica/lote_1286.json",
+      "obs": "Só SeaGull (grande). seagullwatch.com PROVENANCE_REQUIRED; base na loja seagullwatchofficial.com, chinawatchshop, Long Island Watch, seagullwatches.com (~100 nomes só por título, com link da coleção). Firecrawl sem créditos. Pendências 110-112 (Aittokoski) de novo não feitas: aittokoski.watch/buy PROVENANCE_REQUIRED."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26062,32 +26087,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-15T01:42:26Z",
-  "ultimo_sinal": "2026-12-15T01:51:22Z",
-  "em_andamento": {
-    "marcas": [
-      "SeaGull"
-    ],
-    "linha_marcas": 1781,
-    "grande": true,
-    "relogios": "historico/parcial_SeaGull_relogios.txt",
-    "fontes": "historico/parcial_SeaGull_fontes.txt",
-    "notas": "historico/notas_SeaGull.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "11b-2",
-      "11b-3"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída (100 fontes, 265 relógios); gravando v1286"
-  }
+  "adiadas_obs": {}
 }
