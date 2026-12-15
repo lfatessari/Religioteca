@@ -26143,7 +26143,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T04:42:58Z",
-  "ultimo_sinal": "2026-12-15T04:50:13Z",
+  "ultimo_sinal": "2026-12-15T04:54:30Z",
   "em_andamento": {
     "marcas": [
       "Sector"
@@ -26159,10 +26159,16 @@
       "2c",
       "3",
       "5",
+      "6",
       "7",
-      "9"
+      "8",
+      "9",
+      "10",
+      "10b",
+      "2a passada",
+      "3a passada"
     ],
-    "passada": 1,
-    "obs": "Seestern e Seiko ficam para as próximas (Sector tratada como grande)."
+    "passada": 3,
+    "obs": "Seestern e Seiko ficam para as próximas (Sector tratada como grande). Pesquisa pronta: historico/dados_Sector.txt e historico/marca_Sector.json; falta só gravar."
   }
 }
