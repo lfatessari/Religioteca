@@ -26456,7 +26456,17 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
     "passada": 1,
     "obs": "Shiro Kara continua pendente (2ª passada precisa do Firecrawl, sem créditos até 16/12 13:43 UTC): ver shiro_kara_pendente.",
     "shiro_kara_pendente": {
@@ -26488,5 +26498,5 @@
     }
   },
   "em_execucao": "2026-12-15T17:42:56Z",
-  "ultimo_sinal": "2026-12-15T17:43:51Z"
+  "ultimo_sinal": "2026-12-15T17:47:54Z"
 }
