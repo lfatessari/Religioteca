@@ -26427,31 +26427,44 @@
   "adiadas_obs": {},
   "em_andamento": {
     "marcas": [
-      "Shiro Kara"
+      "Sicura"
     ],
-    "linha_marcas": 1807,
+    "linha_marcas": 1810,
     "grande": true,
-    "relogios": "historico/parcial_Shiro_Kara_relogios.txt",
-    "fontes": "historico/parcial_Shiro_Kara_fontes.txt",
-    "notas": "historico/notas_Shiro_Kara.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 2,
-    "vermelho": true,
-    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
+    "relogios": "historico/parcial_Sicura_relogios.txt",
+    "fontes": "historico/parcial_Sicura_fontes.txt",
+    "notas": "historico/notas_Sicura.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Shiro Kara continua pendente (2ª passada precisa do Firecrawl): ver campo shiro_kara_pendente.",
+    "shiro_kara_pendente": {
+      "marcas": [
+        "Shiro Kara"
+      ],
+      "linha_marcas": 1807,
+      "grande": true,
+      "relogios": "historico/parcial_Shiro_Kara_relogios.txt",
+      "fontes": "historico/parcial_Shiro_Kara_fontes.txt",
+      "notas": "historico/notas_Shiro_Kara.md",
+      "secoes_feitas": [
+        "1",
+        "2",
+        "2c",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "10b"
+      ],
+      "passada": 2,
+      "vermelho": true,
+      "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso."
+    }
   },
   "em_execucao": "2026-12-15T16:40:48Z",
-  "ultimo_sinal": "2026-12-15T16:40:48Z"
+  "ultimo_sinal": "2026-12-15T16:41:51Z"
 }
