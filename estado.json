@@ -26546,8 +26546,15 @@
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
-    ]
+    ],
+    "bateria_v1305": {
+      "marcas": [
+        "Sirrush",
+        "SISU"
+      ],
+      "obs": "SISU pronta (historico/dados_SISU.txt, marca_SISU.json); Sirrush adiada (notas_Sirrush.md)."
+    }
   },
   "em_execucao": "2026-12-15T20:43:07Z",
-  "ultimo_sinal": "2026-12-15T20:43:07Z"
+  "ultimo_sinal": "2026-12-15T20:51:50Z"
 }
