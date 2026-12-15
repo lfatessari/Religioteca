@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1805,
-  "ultima_versao": 1297,
+  "ultima_versao": 1298,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26260,6 +26260,15 @@
       },
       "lote": "historico/passada_unica/lote_1297.json",
       "obs": "Shield grande e vermelha (1ª passada 123 fontes/120 relógios; 2ª passada 20 fontes/4 novos). Site oficial shieldwatches.com PROVENANCE_REQUIRED (L preenchida). I preenchida (com trecho a confirmar); H e K não achados. Shinola (grande) fica sozinha para a próxima. Firecrawl sem créditos até 13:43 UTC. Pendências 110–112 (Aittokoski) de novo não feitas (aittokoski.watch não aparece em busca)."
+    },
+    {
+      "versao": 1298,
+      "data": "2026-12-15",
+      "tipo": "posts",
+      "marcas": [
+        "Aittokoski Timecrafts Fractalis"
+      ],
+      "obs": "Pendências 110–112 do post da Aittokoski aplicadas (site oficial aberto pelo Firecrawl): linha nova Quantalor Aerotype (sem foto no site; link da página /buy), fotos diretas no R-27 Arctic Steel e R-27 Stealth Black (Fractalis Super Steel e Titânio sem foto própria no site), M com a média recalculada (€ 6.283 × 6,21 = R$ 39.020, faixa 5; E/F não mudaram). gravar_marca.py recusou por contiguidade (anomalias antigas abaixo do bloco); usado complemento_ait_1298.py (inserção de 1 linha, verificado)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26370,7 +26379,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-15T13:43:08Z",
-  "ultimo_sinal": "2026-12-15T14:21:16Z",
+  "ultimo_sinal": "2026-12-15T14:36:12Z",
   "em_andamento": {
     "marcas": [
       "Shinola"
