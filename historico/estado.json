@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1791,
-  "ultima_versao": 1292,
+  "proxima_linha_marcas": 1794,
+  "ultima_versao": 1293,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26136,6 +26136,31 @@
       },
       "lote": "historico/passada_unica/lote_1292.json",
       "obs": "Sites oficiais dos 3 com PROVENANCE_REQUIRED, Firecrawl sem créditos. Sekford adiada (8 fontes). Semper: G corrigido para semperadhuc.fr e J corrigido; K preenchido. Pendências 110–112 (Aittokoski) de novo não feitas: site bloqueado; para o item 112 faltam os preços individuais do site."
+    },
+    {
+      "versao": 1293,
+      "data": "2026-12-15",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Sequent",
+        "Sergey Chutov",
+        "Serica"
+      ],
+      "linha_marcas": 1794,
+      "relogios": 58,
+      "linhas_relogios": "181804-181861",
+      "vermelho": {
+        "Sequent": true,
+        "Sergey Chutov": false,
+        "Serica": false
+      },
+      "fontes": {
+        "Sequent": 42,
+        "Sergey Chutov": 16,
+        "Serica": 30
+      },
+      "lote": "historico/passada_unica/lote_1293.json",
+      "obs": "sequentworld.com PROVENANCE_REQUIRED (coluna L), Firecrawl sem créditos; Sequent vermelha com 2ª passada de 17 fontes (3ª passada não feita, revisitar com navegador). Serica: J corrigido. Chutov: B–K preenchidos, história nova (7 fontes). Pendências 110–112 (Aittokoski) de novo não feitas: aittokoski.watch PROVENANCE_REQUIRED; Aion item 101 já estava aplicado (07/12)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
