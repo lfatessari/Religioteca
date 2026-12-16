@@ -1,0 +1,127 @@
+{
+ "marca": "Strayer",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Passada única 16/12/2026 (v1333): Corrigido D 'Microbrand de relógios de design contemporâneo' → frase sobre aros intercambiáveis (site oficial, Wallpaper, Crunchbase). I reescrita: o texto antigo falava em 'sonoridade germânica' e 'movimentos japoneses ou de quartzo', o que não confere (site oficial e aBlogtoWatch: Sellita SW 200 suíço). J 'Coleções esportivas e casuais' → modelos reais. Relógios: 6, pelo catálogo do site oficial strayerwatches.com (/pages/collection e /collections/watches). Ainda a verificar: aBlogtoWatch cita mostrador verde e a Watches of Scandinavia teve um 'STR 4602 SG' (só no endereço; a página não abre mais) — não estão no site; F (R$ 1.200, faixa 2) muito abaixo do preço real (SEK 51.000 ≈ R$ 28.600).",
+ "fontes": [
+  {
+   "url": "https://watchesofscandinavia.com/collections/strayer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesofscandinavia.com/products/str4601-blu",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesofscandinavia.com/products/str-4602-sg",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-strayer-str-4601",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wallpaper.com/watches-jewellery/interchangeable-strayer-watch-by-ola-stray",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://brucewaynex.com/products/strayer-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.cbinsights.com/company/strayer-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/pages/the-brand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/strayer-creates-a-watch-with-the-split-personality-of-bruce-wayne-and-the-dark-knight/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.crunchbase.com/organization/strayer-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/pages/collection",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://strayerwatches.com/collections/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str-x-wayne-%C2%A9dc",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str001",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str002",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str004",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str005",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://strayerwatches.com/products/str006",
+   "passada": 1,
+   "novos": 0
+  }
+ ],
+ "correcoes": {
+  "D": "Relógios suecos de fabricação suíça com aros intercambiáveis patenteados",
+  "I": "A Strayer é uma marca sueca de Estocolmo (empresa Stray Design AB) nascida do trabalho do designer industrial e engenheiro mecânico Ola Stray. Os relógios são desenhados na Suécia e fabricados na Suíça, com caixa de aço sueco reciclado.\n\nO modelo STR 4601, apresentado em 2023, tem um sistema patenteado de aros intercambiáveis: cada relógio vem com dois aros (aço polido e aço preto fosco) e duas pulseiras de couro, com movimento automático suíço Sellita SW 200, em mostradores branco, preto, rosa, marrom e azul. Em 2024 veio a edição STR x WAYNE ©DC, inspirada em Bruce Wayne e no Batman, limitada a 27 peças numeradas. [⚠️ a confirmar: Ola Stray como ex-chefe global de design da Atlas Copco e fundação em 2021, cada um citado por uma fonte só]",
+  "J": "STR 4601 (mostradores WHT, BLK, PNK, BRW e BLU), STR x WAYNE ©DC (edição de 27 peças)"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://strayerwatches.com/pages/the-brand",
+   "https://wallpaper.com/watches-jewellery/interchangeable-strayer-watch-by-ola-stray",
+   "https://www.crunchbase.com/organization/strayer-watches"
+  ],
+  "I": [
+   "https://strayerwatches.com/pages/the-brand",
+   "https://ablogtowatch.com/watch-review-strayer-str-4601",
+   "https://wallpaper.com/watches-jewellery/interchangeable-strayer-watch-by-ola-stray",
+   "https://www.crunchbase.com/organization/strayer-watches",
+   "https://strayerwatches.com/products/str-x-wayne-%C2%A9dc",
+   "https://usa.watchpro.com/strayer-creates-a-watch-with-the-split-personality-of-bruce-wayne-and-the-dark-knight/",
+   "https://www.cbinsights.com/company/strayer-watches"
+  ],
+  "J": [
+   "https://strayerwatches.com/pages/collection",
+   "https://strayerwatches.com/collections/watches"
+  ]
+ }
+}
