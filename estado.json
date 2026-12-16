@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1846,
-  "ultima_versao": 1322,
+  "ultima_versao": 1323,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26862,6 +26862,16 @@
       "grande": true,
       "linhas": "184364-184699",
       "obs": "Spinnaker 336 relógios (3 passadas: 95/20/21 fontes, 281/22/17 novos); C=Hong Kong preenchida; 104 linhas com link de página da Long Island Watch no lugar da foto."
+    },
+    {
+      "versao": 1323,
+      "data": "2026-12-16",
+      "tipo": "posts",
+      "marcas": [
+        "Akhor"
+      ],
+      "itens": "121-125",
+      "obs": "I e J substituídas, M anotada, 2 linhas novas na aba Relógios (Gold Chrysocolla, Steel Boulder Opal) e coluna E de 24 linhas preenchida"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27010,5 +27020,5 @@
     ]
   },
   "em_execucao": "2026-12-16T12:42:54Z",
-  "ultimo_sinal": "2026-12-16T12:42:54Z"
+  "ultimo_sinal": "2026-12-16T12:54:56Z"
 }
