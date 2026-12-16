@@ -143,3 +143,45 @@ for n,k,e in [('Liana Silver','8911782','Feminino, aço prateado.'),('Tulisa Gol
 LY='https://www.lyst.com/shop/mens-storm-designer-watches/'
 for n in ['Reflector V','Reflector V Slate','Reflector V Rubber','Reflector V Rubber Slate','Vyronet Slate Aqua','Navigator Slate Green','Avalonic Slate Blue','Oston Slate','Darth Slate Purple','Hydron Rubber Slate','Hydron Rubber Lazer','Camera V-Seven Slate','Roxton Slate']:
     if n not in idx: R.append((n,'',LY,'Visto só na listagem da Lyst (Wolf & Badger), sem foto individual; link da página.')); idx[n]=len(R)-1
+JC='https://jurawatches.co.uk/collections/storm-watches/gender-ladies+case-width-34mm'
+JP='https://www.jurawatches.co.uk/products/'
+for n,c,u,e in [('XIS-X Gold','47506/GD',JC,'Dourado. Visto só na coleção da Jura Watches (link da página).'),('XIS-X Blue','47506/B',JC,'Azul. Visto só na coleção da Jura Watches (link da página).'),('XIS Lazer Blue','47472/B',JC,'Lazer azul. Visto só na coleção da Jura Watches (link da página).'),('XIS Gold','47472/GD',JC,'Dourado. Visto só na coleção da Jura Watches (link da página).'),
+('Kombi Slate','47412/SL',JP+'storm-watch-kombi-slate-47412-sl','Mostrador preto, 44,5 mm, borracha, quartzo. Foto: página do produto.'),
+('Aquavon Slate','47440/SL',JP+'storm-watch-aquavon-slate-47440-sl','Mostrador cinza, PVD preto, 40 mm, 100 m, quartzo. Foto: página do produto.'),
+('Cyrex Silver','47488/S','https://cdn.shopify.com/s/files/1/0125/7792/products/swc-069-storm-watch-cyrex-silver-47488-s.jpg?v=1618560126','Aço escovado, malha de aço, aro lazer azul, data.'),
+('Cyrex Gold','47488/GD','https://cdn.shopify.com/s/files/1/0125/7792/products/swc-067-storm-watch-cyrex-gold-47488-gd.jpg?v=1618560065','Dourado, malha de aço, aro lazer azul, data.'),
+('V2 Navigator Slate Red','47246/SL/R',JP+'storm-watch-v2-navigator-slate-red-47246-sl-r','Mostrador vermelho, PVD preto, 47 mm, dois fusos, termômetro, bússola, data. Foto: página do produto.'),
+('Terelo Slate Green','47391/SL/GN',JP+'storm-watch-terelo-slate-green-47391-sl-gn','Feminino, mostrador verde, PVD preto, 41,5 mm, quartzo. Foto: página do produto.'),
+('Oxley','47392/BK','https://i.ebayimg.com/images/g/ZkIAAOSweFhoIyji/s-l1600.jpg','Mostrador preto, 46 mm, aço, quartzo.')]:
+    if n not in idx: R.append((n,c,u,e)); idx[n]=len(R)-1
+SG='https://thesecretgarden.uk.com/blogs/blog/storm-watches-always-be-on-time-with-style'
+FB='https://www.firstclasswatches.co.uk/blog/wp-content/uploads/2024/02/'
+def setc(n,c=None,u=None):
+    i=idx[n]; nn,cc,uu,e=R[i]; R[i]=(nn,c or cc,u or uu,e)
+setc('Temptress Charm Rose Gold Violet','47013/V')
+setc('New Remi Square Slate Blue',None,FB+'remi.jpg')
+add=[('Remi V2 Mesh Slate Red','47460/SL/R','https://thesecretgarden.uk.com/products/storm-london-remi-v2-slate-red','Discos giratórios, 41 mm, malha de aço, quartzo japonês, 50 m. Foto: página do produto.'),
+('Camera V6 Slate – edição limitada de 1000 peças (30 anos da marca)','47463/SL','https://www.jurawatches.co.uk/products/storm-watch-camera-v6-slate-limited-edition-47463-sl','Mostrador cinza, 41,8 mm, PVD preto, mecanismo de obturador inspirado no Camera de 1992. Foto: página do produto.'),
+('Darth Gold – edição especial','47001/GD/BK',FB+'darth.jpg','43,5 mm, aço dourado, mostrador preto, disco giratório, 50 m.'),
+('V2 Navigator Lazer Red – edição especial','47246/R',FB+'v2-navigator.jpg','Dois fusos, termômetro, bússola, data, aço.'),
+('Odesa Ice','47381/ICE',FB+'ice.jpg','Feminino, aço, mostrador branco, bracelete semiarqueado, 50 m.'),
+('New Remi Square Black Red','','https://cdn.shopify.com/s/files/1/1721/8627/files/Storm-New-Remi-Sq-black-red-watches-carathea.co.uk_480x480.jpg?v=1748765945','Discos giratórios, caixa quadrada.'),
+('Hemisphere','','https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY6uRGGxeY9D3G7l_oJbJWzgvTPdHihG6N-mNb9SRZFg4yjtsWBjgUj0zOPrNbZZxbLKoHH1YEbW9-jUFjpsw86c4bjpJIryuYVyL32l1AFugOloguJVWxwA4ycwHw3iYlI17kgZkIycH9/s1600/1415910358542.jpg','Modelo de 1997. Quartzo, caixa de latão com banho prateado, mostrador com hemisfério giratório.'),
+('HY1 – smartwatch híbrido','','https://www.firstclasswatches.co.uk/blog/wp-content/uploads/2018/05/HY1_DSC_1079-1024x684.jpg','Smartwatch híbrido conectado, 2018.'),
+('Time Chain','','https://www.watchpro.com/2016/10/Time-Chain-trio.jpg','Unissex, prateado, dourado e rosé; 2016.'),
+('Camera (original de 1992)','','https://carathea.co.uk/blogs/articles/wonderful-storm-watches-unique-iconic','Modelo original de 1992. Visto só citado em artigo (link da página).'),
+('Excepto Blue','','https://www.watchpro.com/?p=97656','Mostrador azul, minimalista. Visto só citado em artigo (link da página).'),
+('Zuzori Crystal Grey','47374/GY',SG,'Mostrador com cristais Swarovski. Visto só citado em artigo (link da página).'),
+('Cody Crystal Purple','47373/P',SG,'Mostrador com cristais Swarovski. Visto só citado em artigo (link da página).')]
+for n in ['Cyro XL Silver','Sotec Black','Reese Gold','Dualon Brown','Dualon Black','Dualon Silver','Dualon Rose Gold','Dualtec Slate','Raven Black','Dynamix Slate','New Remi Lazer Red','Arya Rose Gold','Reese Silver','Mini Sotec Lazer Blue','Chelsi Blue','Loreli Grey','Arin','Akiko Rose Gold Purple','Alvara Rose Gold Purple','Amiah White','Cosima Purple']:
+    add.append((n,'',SG,'Visto só citado em artigo da The Secret Garden (2019) (link da página).'))
+for x in add:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
+setc('Dualaton Blue','47539/B')
+i=idx['Zarex Lazer Green']; nn,c,u,e=R[i]; R[i]=(nn,c,'https://i.ebayimg.com/images/g/nW0AAeSw1dtqykNa/s-l1600.jpg',e)
+for x in [('Slim-X XL Lazer Blue','47159/B','https://www.jamesmoorejewellers.co.uk/shop/storm-slim-x-xl-lazer-blue-stainless-steel-47159-b/','Mostrador lazer azul, aço polido, quartzo, data, 50 m. Foto: página do produto.'),
+('Zentrek IP Black Lazer Blue','47243/B/IP/BLK','https://www.shadestation.co.uk/media/thumbs/920x920/media/product_images/STORM-Watch-47243B-frontfw920fh920.jpg','43 mm, aço IP preto fosco, multifunção (dia, data, 24 h), quartzo, 50 m.'),
+('Zarex Slate Red','47561/SL/R','https://www.argos.co.uk/product/8912066','Mostrador vermelho, aço IP preto, quartzo Miyota, hora mundial, 40,5 mm. Foto: página do produto.'),
+('Tuscany Rose Gold','','https://i.ebayimg.com/images/g/oDMAAOSwtuVa9Vno/s-l1600.jpg','Feminino, aço banhado rosé, quartzo, 50 m.'),
+('Aqua-Pro Silver – edição especial','47281/S','https://www.ebay.de/p/2255657611','Aço, mostrador prateado, data, ponteiros luminescentes. Visto só em anúncio do eBay (link da página).')]:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
