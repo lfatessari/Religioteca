@@ -27003,10 +27003,17 @@
       "relogios": "historico/parcial_Spinnaker_relogios.txt",
       "fontes": "historico/parcial_Spinnaker_fontes.txt",
       "notas": "historico/notas_Spinnaker.md",
-      "secoes_feitas": [],
+      "secoes_feitas": [
+        "1",
+        "2",
+        "2b",
+        "3",
+        "6",
+        "7"
+      ],
       "passada": 1
     }
   },
   "em_execucao": "2026-12-16T11:43:34Z",
-  "ultimo_sinal": "2026-12-16T11:50:49Z"
+  "ultimo_sinal": "2026-12-16T11:54:23Z"
 }
