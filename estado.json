@@ -26656,13 +26656,16 @@
       "2",
       "2c",
       "3",
+      "4",
       "5",
       "6",
       "7",
       "8",
-      "9"
+      "9",
+      "10",
+      "10b"
     ],
-    "passada": 1,
+    "passada": 3,
     "vermelho": true,
     "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310 (em curso): Slava (1823); Shiro Kara e Signum seguem aguardando o Firecrawl.",
     "marcas_aguardando_firecrawl": [
@@ -26671,5 +26674,5 @@
     ]
   },
   "em_execucao": "2026-12-16T00:43:05Z",
-  "ultimo_sinal": "2026-12-16T00:56:05Z"
+  "ultimo_sinal": "2026-12-16T00:59:45Z"
 }
