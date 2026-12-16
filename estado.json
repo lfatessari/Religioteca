@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1823,
-  "ultima_versao": 1310,
+  "proxima_linha_marcas": 1824,
+  "ultima_versao": 1311,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26568,6 +26568,31 @@
       "lote": "historico/passada_unica/lote_1310.json",
       "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl.",
       "obs": "Slava grande e vermelha. slava.su: PROVENANCE_REQUIRED, não aparece em busca (L = Site bloqueado). Modelos atuais via Yandex Market, lista de preços AllTime (Yango Maps) e imprensa russa; vintage via vintagewatchinc, soviet-box, sovietwatchstore, eBay. H e K não achados (só M). Firecrawl sem créditos. Pendências dos posts já estavam aplicadas (v1280/v1298/v1166/v1308)."
+    },
+    {
+      "versao": 1311,
+      "data": "2026-12-16",
+      "tipo": "passada_unica",
+      "marcas": [
+        "SLOMO"
+      ],
+      "linha_marcas": 1824,
+      "relogios": 3,
+      "linhas_relogios": "183876-183878",
+      "vermelho": {
+        "SLOMO": false
+      },
+      "grande": false,
+      "fontes": {
+        "SLOMO": 15
+      },
+      "catalogo_fechado": true,
+      "lacunas": [
+        "H",
+        "K"
+      ],
+      "lote": "historico/passada_unica/lote_1311.json",
+      "obs": "Só SLOMO: a seguinte (Slow Watches) é grande e fica sozinha na próxima execução; Shiro Kara e Signum aguardam o Firecrawl (sem créditos até 16/12 13:43 UTC)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26702,12 +26727,10 @@
     ],
     "passada": 2,
     "vermelho": true,
-    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1311: SLOMO (1824) gravada (3 relógios, catálogo fechado); próxima é Slow Watches (1825, grande, site oficial PROVENANCE_REQUIRED). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
     ]
-  },
-  "em_execucao": "2026-12-16T01:42:38Z",
-  "ultimo_sinal": "2026-12-16T01:46:00Z"
+  }
 }
