@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1825,
- "ultima_versao": 1312,
+ "proxima_linha_marcas": 1828,
+ "ultima_versao": 1313,
  "historico": [
   {
    "data": "2026-10-16",
@@ -26623,6 +26623,45 @@
    },
    "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl.",
    "obs": "Slow Watches grande e vermelha. slow-watches.com: home PROVENANCE_REQUIRED (L = Parcial); loja at.slow-watches.com e páginas de produto das lojas por país abertas via busca. Buracos na numeração (Jo 08/10/11/13/16/20/23 etc.) anotados em M. Firecrawl sem créditos. Pendências dos posts já estavam aplicadas."
+  },
+  {
+   "versao": 1313,
+   "data": "2026-12-16",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Slyde",
+    "Smith & Bradley",
+    "Smiths"
+   ],
+   "linha_marcas": "1826-1828",
+   "relogios": {
+    "Slyde": 13,
+    "Smith & Bradley": 28,
+    "Smiths": 30
+   },
+   "linhas_relogios": "183982-184052",
+   "vermelho": false,
+   "fontes": {
+    "Slyde": 31,
+    "Smith & Bradley": 35,
+    "Smiths": 50
+   },
+   "lote": "historico/passada_unica/lote_1313.json",
+   "correcoes": {
+    "Slyde": "I",
+    "Smith & Bradley": "C, I, J"
+   },
+   "lacunas": {
+    "Slyde": [
+     "C",
+     "G"
+    ],
+    "Smith & Bradley": [
+     "K"
+    ]
+   },
+   "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl.",
+   "obs": "Firecrawl sem créditos; páginas abertas pelo ajudante web-fetch. smithandbradley.com PROVENANCE_REQUIRED (L). Timefactors: várias fichas PROVENANCE_REQUIRED (L parcial). Pendências dos posts já estavam aplicadas (v1280/v1298/v1308)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -26757,21 +26796,10 @@
   ],
   "passada": 2,
   "vermelho": true,
-  "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1311: SLOMO (1824) gravada (3 relógios, catálogo fechado); próxima é Slow Watches (1825, grande, site oficial PROVENANCE_REQUIRED). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1312: Slow Watches (1825) gravada (grande e vermelha, 103 relógios). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+  "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1311: SLOMO (1824) gravada (3 relógios, catálogo fechado); próxima é Slow Watches (1825, grande, site oficial PROVENANCE_REQUIRED). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1312: Slow Watches (1825) gravada (grande e vermelha, 103 relógios). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1313: Slyde (1826), Smith & Bradley (1827) e Smiths (1828) gravadas; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
   "marcas_aguardando_firecrawl": [
    "Shiro Kara",
    "Signum"
-  ],
-  "bateria_atual": {
-   "marcas": [
-    "Slyde",
-    "Smith & Bradley",
-    "Smiths"
-   ],
-   "linha_marcas": 1826,
-   "notas": "historico/notas_bateria_v1313.md"
-  }
- },
- "em_execucao": "2026-12-16T03:41:16Z",
- "ultimo_sinal": "2026-12-16T04:17:28Z"
+  ]
+ }
 }
