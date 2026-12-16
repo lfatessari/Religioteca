@@ -1,0 +1,5 @@
+# Steinhart — notas (16/12/2026)
+- Grande. Site oficial steinhartwatches.de (Magento): WebFetch direto na home deu PROVENANCE_REQUIRED; páginas de categoria e fichas que vieram de busca abriram. Logo: https://www.steinhartwatches.de/static/version1797250178/frontend/Mxp/steinhart-redesign/en_US/images/logo/steinhart-logo-white.png (branco; K vazio). Instagram @steinhart_watches_official (H atual @steinhartwatches — anotar em M). Endereço WatchBase: Boschstraße 6, 86391 Stadtbergen (C = Baviera). Fundador Günter Steinhart, ~2001 (timetransformed).
+- Gnomon (distribuidora Ásia) tem 124 relógios em 6 páginas; p1, p2, p5 lidas; p3, p4, p6 PROVENANCE_REQUIRED (Firecrawl sem créditos). Majestix mostra 10 de 71. → marca vermelha.
+- Categorias oficiais não lidas: diver-watch-39mm/42mm/44mm, damenuhren, weitere-modelle, limited-edition (links vieram de página aberta; só abrir se vierem de busca).
+- Seções feitas: 1, 2 (parcial), 3, 5 (WatchBase, WatchCharts, WatchPatrol), 7 (Gnomon, Majestix), 9 (W&W, timetransformed, blogs).
