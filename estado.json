@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1829,
-  "ultima_versao": 1314,
+  "proxima_linha_marcas": 1830,
+  "ultima_versao": 1315,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26686,6 +26686,43 @@
       },
       "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl.",
       "obs": "Só SNGLRTY: a seguinte (Snyper) foi tratada como grande e fica sozinha; Sō Labs pré-pesquisada (historico/notas_So_Labs.md). Sites oficiais snglrty.com, snyper-watches.com e so-labs.co deram PROVENANCE_REQUIRED; Firecrawl sem créditos. Pendências dos posts já estavam aplicadas (v1298/v1308)."
+    },
+    {
+      "versao": 1315,
+      "data": "2026-12-16",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Snyper"
+      ],
+      "linha_marcas": 1830,
+      "relogios": 67,
+      "linhas_relogios": "184059-184125",
+      "vermelho": {
+        "Snyper": true
+      },
+      "grande": true,
+      "fontes": {
+        "Snyper": 141
+      },
+      "passadas": {
+        "1": [
+          109,
+          78
+        ],
+        "2": [
+          18,
+          6
+        ],
+        "3": [
+          14,
+          0
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1315.json",
+      "correcoes": {
+        "Snyper": "I"
+      },
+      "obs": "Site oficial snyper-watches.com PROVENANCE_REQUIRED (L); Firecrawl sem créditos; K (logo) não achado. Pendências dos posts (Aittokoski, Ajwain, Aion) já estavam aplicadas (v1298, v1308, v1166)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26820,12 +26857,10 @@
     ],
     "passada": 2,
     "vermelho": true,
-    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1311: SLOMO (1824) gravada (3 relógios, catálogo fechado); próxima é Slow Watches (1825, grande, site oficial PROVENANCE_REQUIRED). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1312: Slow Watches (1825) gravada (grande e vermelha, 103 relógios). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1313: Slyde (1826), Smith & Bradley (1827) e Smiths (1828) gravadas; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1314: SNGLRTY (1829) gravada (6 relógios). Snyper (1830) tratada como grande na dúvida (muitas referências One/Two/Three/Ironclad) e fica sozinha na próxima execução; Sō Labs (1831) já tem 16 fontes e 10 relógios pré-levantados em historico/parcial_So_Labs_*.txt e notas_So_Labs.md. Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1315 (em curso): Snyper (1830), grande, sozinha; parciais em historico/parcial_Snyper_*.txt e notas_Snyper.md.",
+    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1310: Slava (1823) gravada (grande e vermelha, 147 relógios); Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1311: SLOMO (1824) gravada (3 relógios, catálogo fechado); próxima é Slow Watches (1825, grande, site oficial PROVENANCE_REQUIRED). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1312: Slow Watches (1825) gravada (grande e vermelha, 103 relógios). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1313: Slyde (1826), Smith & Bradley (1827) e Smiths (1828) gravadas; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1314: SNGLRTY (1829) gravada (6 relógios). Snyper (1830) tratada como grande na dúvida (muitas referências One/Two/Three/Ironclad) e fica sozinha na próxima execução; Sō Labs (1831) já tem 16 fontes e 10 relógios pré-levantados em historico/parcial_So_Labs_*.txt e notas_So_Labs.md. Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1315: Snyper (1830) gravada (grande e vermelha, 67 relógios, 141 fontes em 3 passadas). Próxima: Sō Labs (1831, pré-pesquisa em historico/parcial_So_Labs_*). Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
     ]
-  },
-  "em_execucao": "2026-12-16T05:43:19Z",
-  "ultimo_sinal": "2026-12-16T06:15:44Z"
+  }
 }
