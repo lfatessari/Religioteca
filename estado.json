@@ -27049,8 +27049,15 @@
       "Sovrano",
       "Specht & Sohne",
       "Statera Watch Co."
-    ]
+    ],
+    "steeldive": {
+      "linha_marcas": 1855,
+      "grande": true,
+      "fontes": "historico/parcial_Steeldive_fontes.txt",
+      "relogios": "historico/parcial_Steeldive_raw*.txt (títulos da loja oficial steeldive.com + imagem img-va.myshopline.com/image/store/1741837954341/<arquivo>)",
+      "passada": 1
+    }
   },
   "em_execucao": "2026-12-16T14:43:15Z",
-  "ultimo_sinal": "2026-12-16T14:46:50Z"
+  "ultimo_sinal": "2026-12-16T14:54:00Z"
 }
