@@ -27146,8 +27146,18 @@
       "Stewart Dawson",
       "Stil Timepieces",
       "Stolas"
-    ]
+    ],
+    "storm": {
+      "marca": "Storm",
+      "linha_marcas": 1865,
+      "grande": true,
+      "relogios": "historico/parcial_Storm_relogios.txt",
+      "fontes": "historico/parcial_Storm_fontes.txt",
+      "notas": "historico/notas_Storm.md",
+      "script": "historico/storm_build.py",
+      "passada": 1
+    }
   },
   "em_execucao": "2026-12-16T18:43:28Z",
-  "ultimo_sinal": "2026-12-16T18:48:28Z"
+  "ultimo_sinal": "2026-12-16T18:54:36Z"
 }
