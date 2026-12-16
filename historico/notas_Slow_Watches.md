@@ -5,3 +5,7 @@
 - Fundadores: Corvin Lask e Christopher Noerskau (slowdown.media 2022). Designers Gabriele Guidi e May Margot.
 - Buracos: Jo 08-13,16,20-29,31; Mo 01,03,05,09,11-13,15,17+; Round 05,10,14,15,18-21; Round-S 01-09,11; Solar 06; O 02-14,16+; AM/PM.
 - Imagens: miniaturas 400x400 confirmadas.
+- Blog lido (10 posts; 7 abertos): Automatically slow 2016 (ETA 2893, 41 mm); colaboração ilustração Matt Gaudio "Slow Man" (usa Jo 05, não é relógio próprio); Orlando Bloom usa Jo 19.
+- Europa Star 2014: lançamento set/2014; fundadores Corvin Lask e Christopher Noerskau, de Hamburgo; designers May Margot e Gabriele Guidi. Cita Jo 01, 05, 20; Mo 03, 04, 10. -> Jo 20 sem página achada.
+- Instagram oficial: instagram.com/theslowwatch (página the-brand). Telefone +49 40 (Hamburgo).
+- Falta ainda: Jo 08,10,11,13,16,20,21,23,28; Mo 18+; Round 20,21; Round-S 11; O 16+. Lojas e usados.
