@@ -283,6 +283,7 @@ ADIADAS = {
     "Angelo Del Mare": "angelodelmare.com não abre pela WebFetch (PROVENANCE) e o mundo só tem ~6 fontes (Oceanic Time, Master Horologer, CronotempVs) — Royal Master e Royal Officer (15/11/2026, v636) — refazer com Firecrawl",
     "Ansley Watches": "ansleywatches.com não abre pela WebFetch (PROVENANCE) e as buscas só trazem diretórios (Design Ireland, DCCI, The Slender Wrist) (15/11/2026, v636) — refazer com Firecrawl",
     "Aperture": "aba Marcas sem dados (sem site/país) e nenhuma busca identificou a marca (15/11/2026, v636)",
+    "SpeedUp": "marca não identificada: buscas só trazem o Swatch Speed Up e relógios Speedo; sem site, país ou fonte de modelos (16/12/2026, v1321)",
     "Apex Timeworks": "aba Marcas sem dados e nenhuma busca identificou a marca (só Apex de outras marcas) (15/11/2026, v636)",
     "Apogee Watches": "apogee-watches.com fora das buscas (só aparece o Apogee da Bangalore Watch Co.) (15/11/2026, v636) — refazer com Firecrawl",
     "AURA": "aura.watch não abre pela WebFetch (PROVENANCE) e Firecrawl sem créditos; fora do site só nomes de ~30 variantes (Loox, EcomScout, Hypebeast) e 4 fotos; 17 fontes abertas, notas em historico/notas_AURA.md (16/11/2026, v647) — refazer com Firecrawl (collections/all, products.json)",
