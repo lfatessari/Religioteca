@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1821,
-  "ultima_versao": 1308,
+  "proxima_linha_marcas": 1822,
+  "ultima_versao": 1309,
   "historico": [
     {
       "data": "2026-10-16",
@@ -26499,6 +26499,40 @@
       ],
       "itens": "113-116",
       "obs": "Pendências do post da Ajwain (15/12/2026): I e J substituídas, M acrescentada (itens 113, 114, 115) e características acrescentadas em DASARA, DEVI e Kakori 8 Down centenário na aba Relógios (item 116). Aittokoski 108–112 e Aion 101 já estavam aplicadas (v1280/v1298/v1166). Script: historico/posts/pendencias_1308.py."
+    },
+    {
+      "versao": 1309,
+      "data": "2026-12-16",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Skmei"
+      ],
+      "linha_marcas": 1822,
+      "relogios": 600,
+      "linhas_relogios": "183129-183728",
+      "vermelho": {
+        "Skmei": true
+      },
+      "grande": true,
+      "fontes": {
+        "Skmei": 147
+      },
+      "passadas": {
+        "1": [
+          115,
+          557
+        ],
+        "2": [
+          22,
+          23
+        ],
+        "3": [
+          10,
+          5
+        ]
+      },
+      "em_andamento": "Shiro Kara (1807) e Signum (1813) continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
+      "obs": "Skmei grande e vermelha (site oficial: 6.000 SKUs). skmei.com: home direta PROVENANCE_REQUIRED; listas por script; fichas oficiais abertas via busca (fotos oss-global.matchpages.cn). Lojas: getskmei.com, skmei.eg, skmei.com.pk, fantastreet, rokomari, applegadgetsbd, Jumia. K = logo oficial; L = Parcial; C (Guangdong = província) só anotado em M. Firecrawl sem créditos. v1308 antes: pendências do post da Ajwain (113–116)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -26610,13 +26644,13 @@
   "adiadas_obs": {},
   "em_andamento": {
     "marcas": [
-      "Skmei"
+      "Shiro Kara"
     ],
-    "linha_marcas": 1822,
+    "linha_marcas": 1807,
     "grande": true,
-    "relogios": "historico/parcial_Skmei_db.json",
-    "fontes": "historico/parcial_Skmei_fontes.txt",
-    "notas": "historico/notas_Skmei.md",
+    "relogios": "historico/parcial_Shiro_Kara_relogios.txt",
+    "fontes": "historico/parcial_Shiro_Kara_fontes.txt",
+    "notas": "historico/notas_Shiro_Kara.md",
     "secoes_feitas": [
       "1",
       "2",
@@ -26629,17 +26663,14 @@
       "8",
       "9",
       "10",
-      "10b",
-      "11b"
+      "10b"
     ],
-    "passada": 3,
+    "passada": 2,
     "vermelho": true,
-    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC). | v1309 (em curso): Skmei (1822) grande; Shiro Kara e Signum seguem aguardando o Firecrawl (arquivos parciais delas continuam em historico/).",
+    "obs": "1ª passada encerrada (28 fontes, 103 relógios). Falta a 2ª passada (vermelha): precisa do Firecrawl para abrir posts do Instagram (créditos acabaram em 15/12; voltam ~16/12 13:40 UTC). Lista do que abrir em historico/notas_Shiro_Kara.md. Enquanto o Firecrawl estiver sem créditos, a execução pode seguir com as marcas seguintes (Shipwrecked, Shoreham) sem perder este progresso. | Signum (1813) também aguarda o Firecrawl: site oficial signumwatches.com não abre pela WebFetch nem aparece em busca; 22 fontes já abertas (historico/parcial_Signum_fontes.txt, parcial_Signum_relogios.txt, notas_Signum.md); falta abrir o site oficial e fechar o catálogo (v1303). | v1307: Skagen (1821) gravada; v1309: Skmei (1822) gravada; Shiro Kara e Signum continuam aguardando o Firecrawl (créditos voltam 16/12 13:43 UTC).",
     "marcas_aguardando_firecrawl": [
       "Shiro Kara",
       "Signum"
     ]
-  },
-  "em_execucao": "2026-12-15T23:42:49Z",
-  "ultimo_sinal": "2026-12-16T00:12:41Z"
+  }
 }
