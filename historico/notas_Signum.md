@@ -9,3 +9,7 @@
 - Decisão: não gravar nem adiar; esperar o Firecrawl (créditos voltam 16/12 13:43 UTC) para abrir signumwatches.com (/collections/all, products.json) e as páginas oficiais citadas: /products/signum-cuda-titanium-full-lume-collection, /products/signum-cuda-full-lume-dial, /products/signum-cero-bronze-forged-carbon-dial-infused-with-lume, /products/signum-sollus-chrono, /products/signum-cero-bronze-heat-meteorite.
 - Dados da aba Marcas (falta H, K): H provável @signumwatches (só o podcast Fine Watches; conferir no rodapé do site); K do cabeçalho do site.
 - Possível erro em B/C: nenhuma fonte liga a Signum à Polônia/Varsóvia; Primer Peak acha que é feita em Hong Kong; um vendedor (watchpatrol 1909082) diz que o relógio comprado da Signum veio de Hong Kong. Só anotar em M.
+
+## 16/12/2026 (v1326) — site oficial aberto pelo Firecrawl (home, 1 crédito)
+- Shopify; Instagram @signumwatches (jsonLd sameAs); logo: https://www.signumwatches.com/cdn/shop/files/06E1B7B3-5859-421D-B08F-058DDC4C6DFD_1383x.jpeg?v=1614314771
+- Produtos na home: Cuda Titanium GMT Sky/Mountain Full Lume (2025), Cuda Miami, Cuda 39mm Steel, Siege Automatic, Cuda Titanium Full Lume Collection, Sollus Automatic, Sollus Chrono, Cuda Titanium, Cuda Abalone dial, Orange/Green Sandstone. Falta abrir /collections/all (link veio da home) e os produtos para fechar o catálogo.
