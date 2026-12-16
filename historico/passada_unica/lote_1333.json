@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-16",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Straum": {
+   "M": "K não achado de novo: o cabeçalho de straum.co usa o nome em texto/SVG embutido, sem arquivo de imagem (coleções e fichas abertas nesta execução); nenhuma loja ou revista aberta mostrou o logo em arquivo."
+  },
+  "Strayer": {
+   "K": "https://strayerwatches.com/cdn/shop/files/strayer_logo3_250x.png?v=1661343145",
+   "M": "K: logo do cabeçalho do site oficial strayerwatches.com (página /pages/the-brand, aberta por link de busca)."
+  },
+  "Street Core 219": {
+   "M": "K não achado de novo: streetcore219.com pediu permissão (PROVENANCE_REQUIRED), o Firecrawl estava sem créditos e as buscas '\"Street Core 219\" watch' e 'streetcore219 montre Genève Le Lignon' não trouxeram nada sobre a marca. Relógios adiados (ver ADIADAS no proxima_marca.py): refazer com o Firecrawl."
+  }
+ }
+}
