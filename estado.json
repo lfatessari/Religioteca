@@ -27017,8 +27017,23 @@
       "Sothis",
       "Sovrano",
       "Specht & Sohne"
-    ]
+    ],
+    "bateria_atual": {
+      "marcas": [
+        "Spyker",
+        "Split Watches",
+        "STAALBLOCK"
+      ],
+      "versao": 1324,
+      "arquivos": [
+        "historico/dados_Spyker.txt",
+        "historico/marca_Spyker.json",
+        "historico/notas_Split_Watches.md",
+        "historico/notas_STAALBLOCK.md"
+      ],
+      "obs": "Spyker pronta (18 fontes, 6 relógios); Split e STAALBLOCK aguardam o Firecrawl (13:43 UTC) para o site oficial"
+    }
   },
   "em_execucao": "2026-12-16T12:42:54Z",
-  "ultimo_sinal": "2026-12-16T12:54:56Z"
+  "ultimo_sinal": "2026-12-16T12:55:19Z"
 }

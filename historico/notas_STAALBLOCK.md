@@ -1,0 +1,3 @@
+# STAALBLOCK (linha 1850) — v1324 em andamento
+Fontes abertas: microbrandatlas (4 modelos, 27 variantes; links da loja staalblock.de/shop/...-p701739177, -p646224673, -p732951604, -p794660263; logo supabase); thesutorhouse (Marine StaalMonster Super Size Blue PVD); kleinanzeigen (18 anúncios: Staalmonster Super Size, Super Size Flieger, No.1, Real Steel Gold, Ford Mustang Steel unikat, Supersize Grün); webvalid (GmbH HRB 16284, 2023, Hainbuchenring 10 Rostock); watchlounge (só home). Falharam: uhrforum, x.com, ebay.de/itm (2).
+staalblock.de PROVENANCE_REQUIRED; nada em site:staalblock.de. Falta: loja oficial pelo Firecrawl. Falta H, I, K.

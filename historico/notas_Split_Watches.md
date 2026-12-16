@@ -1,0 +1,4 @@
+# Split Watches (linha 1847) — v1324 em andamento
+Fontes abertas (11): gearpatrol mc-series; shortlist don letts; i-m-magazine in the skies; trendhunter split-gmt; the-gadgeteer ?p=514750; trustpilot; t3 glow up; t3 ozzy; shortlist ozzy; gogi.in in the skies; gearpatrol ?p=1010466 (GMT). Falhou: hypebeast (robots), gearpatrol best-chronographs-2026 (sem Split).
+Modelos: MC-1 bege, MC-2 preto, MC-3 azul, MC-4 verde-oliva (NE86A, 42 mm, Ceramod+, 100 m, 250 peças cada?); In the Skies (250, £1.800); The Ozzy (50, £2.350, MusiCares); GMT Delta(azul)/Westbourne(verde)/Rea(preto)/Hudson(bege) (Miyota 9075, 40 mm, 250 peças, US$ 904/£795). Trustpilot cita "Chronos". J da aba Marcas cita "Sub-7" — não visto.
+Falta: site oficial pelo Firecrawl (splitwatches.com/collections/all, /products/mc-2, /products/intheskies, /collections/gmt-collection, /products/delta). K vazio.
