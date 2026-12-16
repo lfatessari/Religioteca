@@ -1,0 +1,732 @@
+{
+ "marca": "Snyper",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – snyper-watches.com PROVENANCE_REQUIRED (WebFetch) e não aparece em busca; marca possivelmente extinta (aBlogtoWatch, 2021); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1315 (67 linhas, 141 fontes, 3 passadas): Snyper One (10.xxx), Snyper Two (20.xxx), Ironclad (50.xxx), Tourbillon F-117 (70.xxx) e Tourbillon Cadet (71.000.0L). Vermelha: há muitas referências de lojas sem foto e versões com diamantes, cores e pulseiras que não aparecem com nome; o site oficial não abriu (PROVENANCE_REQUIRED) e o Firecrawl estava sem créditos. Códigos da Gressive (Japão) com letra O (ex.: 20.200.OR) foram lidos como as referências de lojas com 0 (20.200.00) e anotados na coluna E. Corrigido na aba Marcas: I reescrita com fatos confirmados (fundação em Genebra em 2008 por Jean-François Ruchonnet e entusiastas — Masterhorologer e Europa Star; Snyper One de 2009 com 1ª série de 100 peças — Hypebeast e Professional Watches; módulos de laser/LED e isqueiro nas barras laterais, e não 'placas e parafusos' trocáveis — aBlogtoWatch e Masterhorologer; F-117 em séries de 25 — GPHG e Masterhorologer; parceria com o AS Monaco em 2016 e faixa de CHF 5 mil a 120 mil — Masterhorologer); tirado o aviso '[⚠️ informação pública confiável limitada…]'. Ainda a verificar: G (snyper-watches.com não abriu nem aparece em busca; o aBlogtoWatch de 2010 ligava snyperwatches.ch) e H (@snyperwatches não conferido); se a marca segue ativa (aBlogtoWatch 2016 fala em 'nova direção'; em 2021, 'parece extinta'). K (logo) não achado: nenhuma fonte aberta traz o logo; a marca registrada nos EUA (Snyper SA, 2015) é um símbolo de mira sem texto, não usado.",
+ "correcoes": {
+  "I": "A Snyper foi fundada em Genebra, na Suíça, em 2008, pelo designer suíço Jean-François Ruchonnet e um grupo de entusiastas. A estética remete a armas e equipamentos militares: o primeiro modelo, o Snyper One, lançado em 2009 numa primeira série de 100 peças, trazia ao lado da caixa barras de fixação onde se encaixam módulos intercambiáveis, como uma lanterna de LED com laser ou um isqueiro com cortador de charutos.\n\nDepois vieram o Snyper Two (caixa de 50 mm e calibre F100, com dia e data), o Ironclad (cronógrafo de 53 mm com o calibre F101, de base Valjoux 7750 decorada pela Concepto) e o turbilhão F-117, em séries de 25 peças, além do Tourbillon Cadet Ironclad. A marca levou modelos ao GPHG entre 2009 e 2016 e, em 2016, fez parceria com o clube de futebol AS Monaco, com uma edição do Snyper Two com o escudo do clube. Os preços iam de cerca de CHF 5 mil a CHF 120 mil.\n\nEm 2021, o aBlogtoWatch registrou que a marca parecia ter encerrado as atividades; os relógios continuam aparecendo em lojas e no mercado de usados."
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://masterhorologer.com/snyper-watches/",
+   "https://www.europastar.com/swisstime/1004096759-snyper-ironclad-steel-pvd-black-red-edition.html",
+   "https://ablogtowatch.com/no-longer-made-snyper-one-chronograph-watch",
+   "https://hypebeast.com/2009/5/snyper-watches-the-snyper-one",
+   "https://professionalwatches.com/first-impression-snyper-one",
+   "https://gphg.org/en/watches/snyper-one",
+   "https://gphg.org/en/watches/tourbillon-f-117-titanium",
+   "https://ablogtowatch.com/snyper-one-watch-review"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.jurawatches.co.uk/collections/snyper",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/pages/snyper",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/snyper",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/snyper-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/snyper-watches/gender-mens",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gphg.org/en/watches/ironclad-bicolor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/ironclad-titanium-g-5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/ironclad-pvd-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/tourbillon-cadet-ironclad",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/ironclad-pvd-black-bicolor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/snyper-one",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/snyper-watches/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://masterhorologer.com/2016/04/01/snyper-ironclad-automatic-chronograph-with-with-rubber-straps/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://ablogtowatch.com/snyper-one-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/no-longer-made-snyper-one-chronograph-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://news.dupontregistry.com/watches/snyper-dupont-registrys-2015-watch-guide",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/snyper/HK080117/993",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://theswisscollector.com/en/snyper/8480-18415-snyper-ironclad-chrono-day-date.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096759-snyper-ironclad-steel-pvd-black-red-edition.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2009/5/snyper-watches-the-snyper-one",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/snyper-two-automatic-watch",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/snyper-ironclad-44mm-502000m-chronograph-stainless-steel-mens-watch/id-j_24660052",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/snyper-watch-snyper-one-vintage-limited-edition-10-350-00",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ricardo.ch/fr/a/snyper-ironclad-chrono-auto-500100m-grey-dial-1182571148/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://whamond.com/collections/snyper",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://stuff.tv/?p=440709",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/tourbillon-f-117-titanium",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2013/08/22/snyper-tourbillon-f-117-titanium-pvd-black-limited-edition-watch-titanium-stainless-steel-and-pink-gold-versions/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-tourbillon-rubber-black-dial-snyper-70-210-00-sny7021000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-tourbillon-leather-silver-dial-snyper-70-910-00-sny7091000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.totaldesignreviews.com/2015/04/10/snyper-f-117-tourbillon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://passion-horlogere.com/?p=2396",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://Www.Timepiece.com/snyper-tourbillon-watch-70-210-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://Timepiece.com/snyper-tourbillon-watch-70-910-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2013/08/26/snyper-one-pure-36-white-diamonds/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2016/03/04/snyper-two-as-monaco-edition-watch-50mm-black-pvd-stainless-steel-case-self-winding-movement/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.frostoflondon.co.uk/products/snyper-two-monaco-black-pvd-red-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.frostoflondon.co.uk/products/snyper-one-g",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/snyper-watch-snyper-two-black-navy-20-290-00",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://lifeofawis.squarespace.com/blog/2016/5/23/hands-on-review-snyper-two-yellow",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristreview.com/?p=16278",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.desertcart.co.uk/products/78744788-snyper-watch-snyper-two-black-navy.md",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164626",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164625",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timetransformed.com/?p=6914",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://catawiki.com/no/l/86064677-snyper-iron-clad-513-chronograph-50-280-00sp-herre-2010-2020",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/104362986-snyper-snyper-two-men-2010-2020",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://exquisitetimepieces.com/chrono24.html?page=11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stuff.tv/news/snyper-one-buys-you-2016s-biggest-trend",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oajasp.storage.googleapis.com/five-of-the-top-snyper-watches-money-can-buy.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164607",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164609",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164610",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164611",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164612",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164613",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164614",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164618",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164619",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164620",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164621",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164622",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gressive.jp/brand/snyper/catalog/164623",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.massdrop.com/buy/snyper-iron-clad-513-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/snyper-watch-snyper-one-grey-pvd-10-300-00",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2013/08/23/snyper-one-vintage-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://passion-horlogere.com/?p=2355",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.frostoflondon.co.uk/products/snyper-one-bicolor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/snyper-one-7289.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-one-chronograph-textured-rubber-black-dial-snyper-10-405-00s-sny1040500s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://professionalwatches.com/first-impression-snyper-one",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blog.onparticipe.fr/products/snyper-watches-chrono-automatic-102sp00-limited-edition/1467646",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/snyper-one-watch-video",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-leather-grey-dial-snyper-50-010-00-sny5001000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-one-chronograph-leather-silvery-white-dial-snyper-10-115-84-sny1011584",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-stainless-steel-brown-dial-snyper-50-030-om-sny50030om",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-brushed-and-polished-stainlesss-steel-blue-dial-snyper-50-050-0m-sny500500m",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/blogs/watch-news/snyper-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/en-us/collections/snyper",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/snyper-two-watch-20-000-00.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-two-watch-20-255-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/snyper-two-watch-20-200-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/snyper-two-watch-20-300-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/snyper-two-watch-20-270-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/snyper-one-watch-10-115-84.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-ironclad-watch-50-450-00.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-ironclad-watch-50-000-00.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-ironclad-watch-50-050-0m.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-ironclad-watch-50-220-0m.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-ironclad-watch-50-010-00.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timepiece.com/snyper-ironclad-watch-50-030-om.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-one-watch-10-j84-00.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-one-watch-10-245-36b.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-one-watch-10-200-00dc.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/pid/240361/mens-ironclad-chronograph-leather-brown-dial-snyper-50-030-00-sny5003000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-brushed-and-polished-stainlesss-steel-black-dial-snyper-50-220-0m-sny502200m",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-leather-grey-dial-snyper-50-210-00-sny5021000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-chronograph-leather-black-dial-snyper-50-220-00-sny5022000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-513-chronograph-leather-blk-chrnored-dial-snyper-50-250-00-sny5025000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-ironclad-513-chronograph-leather-black-with-a-carbon-fiber-center-and-red-accents-dial-snyper-50-250-00sp-sny5025000sp",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-one-chronograph-textured-rubber-black-dial-snyper-10-f15-00-sny10f1500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.vn/products/55645831",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/snyper-one-watch-review/2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-two-rubber-grey-with-a-textured-center-and-a-red-ring-dial-snyper-20-300-00-sny2030000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/84004591-snyper-two-men-2011-present",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-two-watch-20-260-00.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/18076851838",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://passion-horlogere.com/?p=2361",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://passion-horlogere.com/?p=2360",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://passion-horlogere.com/?p=2392",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/55645834",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timepiece.com/snyper-ironclad-watch-50-400-00.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/55645835",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/39825606",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/55645836",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/55645833",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/103941011-snyper-snyper-two-men-2010-2020",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/103543631-snyper-snyper-two-men-2010-2020",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://tw.mercari.com/en/items/c7fdb53d-9ee9-4f46-95ff-6f93bb3c6aea",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2016/04/02/snyper-two-new-models-2016/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.desertcart.com.ar/products/66774530",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/snyper/106563",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www2.gphg.org/en/watches/tourbillon-f-117-titanium",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/collections/snyper-watches/dial-colour-blue",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1234935889",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1229068683",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1234979643",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2016/04/01/snyper-one-red-limited-chronograph-deep-water-horizon-movie/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/magazine/features/1004086159-sport-for-all.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.totaldesignreviews.com/?p=5609",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2014/01/15",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://djp-jewelers.com/products/193917",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/304817357533",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/256492607330",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=7929",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yahoo.com/now/hot-watch-summer-best-men-160048909.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004096759-snyper-ironclad-steel-pvd-black-red-edition.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/snyper-module-cigar-lighter-and-cutter-module-cigar-lighter-and-cutter",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://trademarks.justia.com/791/69/n-79169622.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://trademarks.justia.com/owners/snyper-sa-3306914",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://trademarks.justia.com/owners/snyper-sa-2104637",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
