@@ -1,0 +1,110 @@
+{
+ "marca": "Stranger",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – strangertime.com PROVENANCE_REQUIRED (e fora de todas as buscas); revisitar com navegador",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1331 com 16 fontes de fora (o site oficial strangertime.com pediu permissão e não aparece em busca; Firecrawl sem créditos): 9 modelos das duas coleções documentadas, Thoroughbred (Kickstarter, 2015) e Ocean Predator Diver (Kickstarter, 2016). Sem códigos de referência publicados; só o Bull Shark tem foto identificada, os demais têm o link da matéria em C. Cores divergentes entre as fontes no Barracuda e no Leopard Seal (anotado em E). A WristWatchReview diz que antes de 2016 a marca fazia sobretudo relógios sociais minimalistas, sem nomes achados; a WristReview cita um modelo feminino sem nome. K (logo) não achado: o site oficial não abriu e nenhuma matéria traz o logo. Corrigido: J (antes 'Coleções de design contemporâneo') → as duas coleções com os modelos (aBlogtoWatch, WristReview, WatchPaper); I: acrescentado o parágrafo sobre Jahn Karsybaev e as coleções (CEO: legenda da WristReview e Leanpub; Amir Watches e Miami Watch Company: WatchPaper e Leanpub), mantido o resto, aviso ajustado. Ainda a verificar: ano de fundação; a Astana Times diz que a Stranger foi 'desenvolvida nos EUA' (B/C mantidos).",
+ "correcoes": {
+  "I": "Com um nome que assume a posição de forasteiro, a Stranger é uma microbrand que aposta em design contemporâneo com identidade própria e proposta acessível.\n\nOs modelos tipicamente combinam design limpo e moderno com movimentos automáticos japoneses ou de quartzo e bom acabamento, dirigindo-se a quem valoriza estética e bom custo-benefício. Produção em pequenas séries.\n\nÀ frente da marca está Jahn Karsybaev, CEO da Stranger Watch Company, empresário que também lançou a Amir Watches e a Miami Watch Company. A primeira coleção, Thoroughbred, saiu pelo Kickstarter em 2015 com nomes de raças de cavalos (Andalusian, Oldenburg, Mangalarga e Akhal-Teke) e movimento Miyota 9120 com dia, mês e 24 horas. Em 2016 veio a Ocean Predator Diver, mergulhador de 44 mm com Seiko NH35, luneta interna e 200 m, em versões batizadas com predadores do mar: Bull Shark, Barracuda, Leopard Seal, Orca e Megalodon.\n\n[⚠️ verificar ano de fundação, coleções posteriores a 2017 e status atual antes de publicar]",
+  "J": "Ocean Predator Diver (Bull Shark, Barracuda, Leopard Seal, Orca, Megalodon); Thoroughbred Collection (Andalusian, Oldenburg, Mangalarga, Akhal-Teke)"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://wristreview.com/not-strange-at-all-a-unique-timepiece-collection-by-stranger-watches/",
+   "https://leanpub.com/watches",
+   "https://watchpaper.com/tag/stranger-watch",
+   "https://watchpaper.com/?p=6907",
+   "https://ablogtowatch.com/stranger-ocean-predator-diver-watch"
+  ],
+  "J": [
+   "https://ablogtowatch.com/watch-winner-review-stranger-ocean-predator-diver",
+   "https://wristreview.com/not-strange-at-all-a-unique-timepiece-collection-by-stranger-watches/",
+   "https://watchpaper.com/?p=6907"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://ablogtowatch.com/watch-winner-review-stranger-ocean-predator-diver",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-winner-review-stranger-ocean-predator-diver/2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/stranger-ocean-predator-diver-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/dive-with-an-ocean-predator-the-stranger-megalodon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/introducing-ocean-predator-diver-series-stranger-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpaper.com/?p=8987",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpaper.com/?p=9803",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchisthis.com/?p=1107",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpaper.com/?p=6907",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://wristreview.com/not-strange-at-all-a-unique-timepiece-collection-by-stranger-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/megalodon-automatic-limited-edition-predator-black.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1774500",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpaper.com/tag/stranger-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpaper.com/?p=9289",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://astanatimes.com/2016/12/kazakh-businessmen-develop-countrys-first-watch-brand/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://leanpub.com/watches",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
