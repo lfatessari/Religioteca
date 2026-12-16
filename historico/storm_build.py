@@ -185,3 +185,43 @@ for x in [('Slim-X XL Lazer Blue','47159/B','https://www.jamesmoorejewellers.co.
 ('Tuscany Rose Gold','','https://i.ebayimg.com/images/g/oDMAAOSwtuVa9Vno/s-l1600.jpg','Feminino, aço banhado rosé, quartzo, 50 m.'),
 ('Aqua-Pro Silver – edição especial','47281/S','https://www.ebay.de/p/2255657611','Aço, mostrador prateado, data, ponteiros luminescentes. Visto só em anúncio do eBay (link da página).')]:
     if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
+SW='https://stormwatches.com/cdn/shop/'
+def upd(n,c=None,u=None,e=None):
+    i=idx[n]; nn,cc,uu,ee=R[i]
+    if u: ee=ee.replace(' Foto: página do produto na First Class Watches.','')
+    R[i]=(nn,c or cc,u or uu,(e if e is not None else ee))
+upd('Starletti Ice',None,SW+'products/starletti_ice-min.jpg?v=1663667017')
+upd('Starletti Gold Lazer Green',None,SW+'files/STARLETTI_GOLD_LAZER_GREEN.jpg?v=1727776676')
+upd('Darth Lazer Blue','47001/B',SW+'products/darth_lazer_blue_6.jpg?v=1658449783','Edição especial. Quartzo Miyota com discos giratórios, aço, 43,5 mm, 50 m.')
+upd('Crusader Lazer Blue',None,SW+'products/crusader_lazer_blue_1.jpg?v=1658448980')
+upd('Slim-X XL Lazer Blue',None,SW+'products/slim_x_xl_lazer_blue_2.jpg?v=1658522490','Quartzo japonês, aço, 40 mm, data, 50 m.')
+upd('Slim-X XL Slate Lazer Blue','47159/SL/B',SW+'products/slim_x_xl_slate_blue.jpg?v=1663674293','Quartzo japonês, aço escovado, 40 mm, data, 50 m.')
+upd('Styro Slate Blue',None,SW+'products/styro_slate_blue_1.jpg?v=1658523603')
+upd('Darth Slate Blue',None,SW+'files/DARTH_SLATE_BLUE.jpg?v=1694601004','Edição especial. Discos giratórios, 43,5 mm, aço preto, mostrador azul, 50 m.')
+upd('Cristola Gold Green',None,SW+'files/CRISTOLA_GOLD_GREEN.jpg?v=1772556565')
+upd('Crusader Slate Blue',None,SW+'products/crusader_slate_blue_1.jpg')
+upd('Starletti Lazer Aqua',None,SW+'files/STARLETTI_LAZER_AQUA.jpg')
+upd('Hydromatic Lazer Blue',None,SW+'files/HYDROMATIC_LAZER_BLUE_02.jpg')
+upd('Styro Lazer Blue',None,SW+'products/styro_lazer_blue.jpg')
+for x in [('Hydromatic Slate','47569/SL',SW+'files/HYDROMATIC_SLATE_RED.jpg?v=1770118821','Automático, fundo transparente, aço com IP slate, 43,8 mm, data, 50 m.'),
+('Hydromatic Grey','',SW+'files/HYDROMATIC_GREY.jpg','Automático.'),
+('Nemex Lazer Blue','','https://stormwatches.com/products/nemex-lazer-blue','Quartzo Miyota, aço escovado, 40 mm, vidro fotocromático, 50 m. Foto: página do produto no site oficial.'),
+('Sareli Lazer Blue','','https://stormwatches.com/products/sareli-lazer-blue','Feminino, quartzo japonês, aço, 30 × 36 mm, 5 ATM. Foto: página do produto no site oficial.'),
+('Boy Star Slate Lazer Red – colaboração Boy London, edição limitada de 2.000 peças','','http://stormwatches.com/cdn/shop/products/boy_star_slate_lazer_red.jpg?v=1658447230','Malha de aço escovado, mostrador lazer vermelho, certificado numerado.'),
+('Boy Star Slate – colaboração Boy London, edição limitada de 2.000 peças','','https://stormwatches.com/products/boy-star-slate','Quartzo, aço, 45 × 51 mm, malha de aço, 50 m, certificado numerado. Foto: página do produto no site oficial.'),
+('Starletti Lazer Blue','',SW+'products/starletti_lazer_blue-min.jpg?v=1663667049','38 × 30 mm, quartzo, aço.'),
+('Darth Slate Red – edição especial','',SW+'products/DARTH_SLATE_RED-min.jpg','Discos giratórios, aço preto, mostrador vermelho.'),
+('Slim-X XL Lazer Green','',SW+'products/slim_x_xl_lazer_green_1.jpg','40 mm, aço.'),
+('Slim-X XL Gold Blue','',SW+'products/slim-x_xl_gold_blue.jpg','40 mm, aço dourado.'),
+('Styro Turquoise','',SW+'products/styro_turquoise.jpg','Malha de aço.'),
+('Cristola Lazer Aqua','',SW+'products/CRISTOLA_LAZER_AQUA.jpg','Feminino, 32 mm.'),
+('Cristola Purple','',SW+'files/CRISTOLA_PURPLE_01.jpg','Feminino, 32 mm.'),
+('Groovy V2 Gold Teal','','https://res.cloudinary.com/wolfandbadger/image/upload/products/groovy-v-two-gold-teal__f6cff9ed0994ebda8891633fa66fac0b','Feminino, quartzo, aço com IP dourado 21K, 22 × 22 mm.')]:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
+for x in [('Darth Black – edição especial','','https://stormwatches.com/products/darth-black','Discos giratórios, 43,5 mm, aço, quartzo japonês, 50 m. Foto: página do produto no site oficial.'),
+('Darko Black','47321/BK',SW+'files/DARKO_01-min.jpg?v=1763642939','43 mm, aço com IP slate, quartzo japonês, data, 50 m.'),
+('Crystaco Rose Gold','','https://stormwatches.com/products/crystaco-rose-gold','Feminino, madrepérola, cristais Swarovski flutuantes, 39 mm, IP rosé, 50 m. Foto: página do produto no site oficial.'),
+('Ola Rose Gold Purple','47272/P/IP','https://ca.shadestation.com/media/product_images/Storm-Watch-Ola_RoseGoldPurple-front.jpg','Feminino, 32 mm, aço IP rosé, mostrador roxo, quartzo, 50 m.'),
+('Trixie Purple Rose Gold','','https://www.hurleys.co.uk/storm-womens-purple-dial-rose-gold-trixie-watch','Feminino, 20 × 43 mm, aço IP rosé, vidro lazer. Foto: página do produto.'),
+('Slim-X Rose Gold','47158/RG/IP','https://www.shadestation.co.uk/media/product_images/STORM-Watch-47158-RG-front.jpg','Feminino, 30 mm, aço IP rosé, mostrador branco, data, 50 m.')]:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
