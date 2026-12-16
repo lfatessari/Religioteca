@@ -34,6 +34,9 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Stella": "não é marca de relógios: o nome é dos mostradores lacados 'Stella' da Rolex (lacas da Stella S.A.); a fase Marcas (14/11/2026) já não achou site, Instagram nem loja; usuário decide se a linha fica (16/12/2026, v1328)",
+    "Stéphane Pierre": "marca nova (2026) com 2 versões do L'Impétrant (15 peças zircônio/ouro rosa e 50 titânio); stephanepierre.com PROVENANCE_REQUIRED, fora das buscas, Firecrawl sem créditos; só ~10 fontes de imprensa existem (Monochrome, SJX, Watchonista, Hodinkee JP, Watch Advice, blogs) — não cabe no mínimo de 15 nem no catálogo fechado sem o site oficial; gravar quando o site abrir (16/12/2026, v1328)",
+    "Stephen Silver": "joalheria/varejista de Menlo Park/Redwood City (Califórnia), não fabricante; as edições 'for Stephen Silver' (Louis Erard × Alain Silberstein La Semaine e Le Régulateur, 2022) pertencem às marcas parceiras; usuário decide se a linha fica (16/12/2026, v1328)",
     "St. Gallen": "marca não identificada: 3 buscas só trazem lojas na cidade de St. Gallen, o Swatch 'What If St. Gallen' e o Laco 'St. Gallen'; sem site nem fonte de modelos (16/12/2026, v1325)",
     "Starkiin": "marca não identificada: 3 buscas (nome, Instagram @starkiin, relógio/reloj/montre) sem nenhum resultado da marca (16/12/2026, v1325)",
     "Steelcraft": "marca não identificada: buscas por 'Steelcraft watches'/@steelcraftwatches só trazem matérias gerais de tool watches e a Tool Watch Co. (16/12/2026, v1325)",
