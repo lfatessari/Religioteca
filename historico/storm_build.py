@@ -225,3 +225,30 @@ for x in [('Darth Black – edição especial','','https://stormwatches.com/prod
 ('Trixie Purple Rose Gold','','https://www.hurleys.co.uk/storm-womens-purple-dial-rose-gold-trixie-watch','Feminino, 20 × 43 mm, aço IP rosé, vidro lazer. Foto: página do produto.'),
 ('Slim-X Rose Gold','47158/RG/IP','https://www.shadestation.co.uk/media/product_images/STORM-Watch-47158-RG-front.jpg','Feminino, 30 mm, aço IP rosé, mostrador branco, data, 50 m.')]:
     if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
+upd('V2 Navigator IP Matt Grey',None,'http://thesecretgarden.uk.com/cdn/shop/products/storm_406ade71-8476-4075-ad8d-a8105f4b8ae8_1200x1200.jpg?v=1679400079','Edição especial. 47 mm, aço IP cinza fosco, quartzo japonês, dois fusos, data, bússola, termômetro.')
+for x in [('Cycloid Ana-Digi','','https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj25qUXxdKjhfAe0VWdumHljQq_Bz8_7Jlc6mcruj0sIz4Ny_c9LtOzaVs6s5G0r-rSHESmoTJGpO40GEWFRAitFjSA9fxlkdPT0bvhHf6_SQPaP8Bvby2Y2UeVl7imG7NrI6igowCG_ga/s1600/1434658498433.jpg','Analógico-digital, quartzo, caixa quadrada girada 45°, aço escovado; 1996.'),
+('Slimrim Brown','','https://www.thefashionspot.com/?p=341965','Pulseira com efeito réptil; coleção 2013. Visto só citado em artigo (link da página).'),
+('Slimrim Rose Gold','','https://www.thefashionspot.com/?p=341965','Rosé; coleção 2013. Visto só citado em artigo (link da página).'),
+('MK4 Circuit Slate – edição especial','','https://usa.watchpro.com/2016/02/MK4_CIRCUIT_GROUP-640x360.jpg','Unissex, aço escovado com IP slate, tela LED, 2016.'),
+('Camera V7 Slate Red – edição especial','47553/SL/R','http://thesecretgarden.uk.com/cdn/shop/files/W87424_L_3_1200x1200.jpg?v=1762870591','Quartzo, aço com IP slate, 43,5 × 56 mm, luneta-obturador giratória (Camera original de 1995).'),
+('Circuit MK2','','https://www.geeky-gadgets.com/wp-content/uploads/2008/10/storm_mk2_circuit2.jpg','Tela LED vermelha (hora e data), aço, 50 m; 2008; cores slate, azul e vermelho.'),
+('Circuit MK2 Black Green LED – edição especial','','https://ozbargain.com.au/node/70998','Caixa toda preta, LEDs verdes; 2012. Visto só em oferta (link da página).'),
+('Chrono Terrain – edição limitada de 3.000 peças','','https://www.ablogtowatch.com/wp-content/uploads/2010/10/Strom-Chrono-Terrain-2.jpg','43 mm, cronógrafo de quartzo japonês, dois fusos, data, 50 m; 2010.'),
+('Mekon','','https://www.ablogtowatch.com/wp-content/uploads/2012/04/Storm-Mekon.jpg','2012.'),
+('Caspa','','https://www.ablogtowatch.com/wp-content/uploads/2010/08/Storm-Caspa-watch-7.jpg','2010.')]:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
+i=idx['V2 Navigator Slate Red']; nn,c,u,e=R[i]; R[i]=(nn,c,'https://wp-aws-media.s3-accelerate.amazonaws.com/2022/11/STORM_V2_NAVIGATOR_SLATE_RED_HERO.jpg',e.replace(' Foto: página do produto.',''))
+upd('Orlena Lazer Green','47563/GN')
+upd('Starletti Lazer Blue','47313/LB')
+upd('Slimrim Brown','47199/BR','https://i.ebayimg.com/images/g/woMAAeSwlMVq~~Px/s-l1600.jpg','Feminino, aço marrom, quartzo, data, 3 ATM; coleção 2013.')
+upd('Fibon-X Slate Red',None,'https://i.ebayimg.com/images/g/ls4AAeSwgQNqpAOC/s-l1600.jpg')
+upd('Dualaton Blue',None,'https://www.uhren-zubehoer.de/images/product_images/original_images/DUALATON_BLUE_ANGLE_1.jpg','Edição especial. 47 mm, aço escovado, quartzo, dois fusos, data, 5 ATM.')
+for x in [('Alvara Gold Green','47343/GD/GN','https://www.ebay.de/itm/198815849549','Feminino, aço dourado. Visto só em anúncio do eBay (link da página).'),
+('Navitrek Rubber Slate Blue','47538/SL/B','https://www.uhren-zubehoer.de/Storm-London-watches/Storm-London-Men-Watches/Storm-Dualaton-Blue-47539-B-Men-Watch.html','Visto só no menu da loja Uhren-Zubehör (link da página).'),
+('Globe-X Black Dualtime – edição limitada','47441/BK','https://www.ebay.de/p/14034118751','Mostrador preto, 46 mm, aço, quartzo, dois fusos, 5 ATM. Visto só em página de produto do eBay (link da página).'),
+('Remi V2 Mesh Lazer Blue','47460/LB','https://i.ebayimg.com/images/g/qTwAAOSwwi1m0G~f/s-l1600.jpg','Discos giratórios, malha milanesa, quartzo, 5 ATM.'),
+('Remi V2 Mesh Slate','47460/SL','https://i.ebayimg.com/images/g/9BQAAOSwApleBf5c/s-l1600.jpg','41 mm, aço preto escovado, malha milanesa preta, quartzo, 5 ATM.'),
+('Solarex Lazer Blue','47403/LB','https://www.ebay.de/itm/147264940657','42 mm. Visto só no título de anúncio do eBay (link da página).'),
+('Voltor Lazer Blue','47283/LB','https://www.ebay.de/itm/137236822516','Visto só no título de anúncio do eBay (link da página).'),
+('Trexon Lazer Blue','47309/LB','https://www.ebay.de/itm/147264916668','Visto só no título de anúncio do eBay (link da página).')]:
+    if x[0] not in idx: R.append(x); idx[x[0]]=len(R)-1
