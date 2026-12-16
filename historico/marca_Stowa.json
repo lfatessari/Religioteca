@@ -1,0 +1,607 @@
+{
+ "marca": "Stowa",
+ "usa_codigos": false,
+ "logo": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "site_bloqueado": "Parcial – stowa.de: a home, as páginas 2 a 5 da loja (watches_s2…s5), pilot_s2, marine_1_s2 e fichas de produto digitadas não abrem pela leitura automática (PROVENANCE_REQUIRED); páginas que aparecem na busca abrem; revisitar com navegador",
+ "observacoes": "Bateria de relógios em 16/12/2026: 150 relógios, 119 fontes em 3 passadas; VERMELHA (loja com 78 modelos configuráveis — movimento automático/corda manual, com/sem data, com/sem logo, pulseiras — e só a 1ª página da lista geral foi lida; muitas edições limitadas antigas e modelos históricos desde 1927 só citados ou vistos em anúncios). Sem código padrão na loja (códigos de configuração como FL10-12-1-0-20-N aparecem só em lojas). Vários relógios ficaram com o link da página do produto em C porque a foto não apareceu na leitura. Dados da aba Marcas conferidos com o que foi aberto: nada a corrigir.",
+ "fontes": [
+  {
+   "url": "https://www.stowa.de/en",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.stowa.de/flieger-classic-sport",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/flieger-vintage-series",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.stowa.de/marine-classic-series",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.stowa.de/flieger-classic-sunray-blue-green",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://watchcharts.com/watches/brand/stowa",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.chronext.com/stowa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yourwatchhub.com/stowa",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://delraywatch.com/stowa-1/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/historical-watches",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.stowa.de/sports-watches",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.stowa.de/history-since-1927",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stowa",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.stowa.de/watches",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.stowa.de/pilot",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.stowa.de/marine_1",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.stowa.de/bauhaus_1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/fieldwatch_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/chronographs",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.stowa.de/sports",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.stowa.de/classic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/flieger-classic-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/flieger-verus-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/flieger-verus-black-forest-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/partitio_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/antea-classic-ks_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/flieger-original_1_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/chrono-black-forest-moon-en",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/fieldwatch-terra-en",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/flieger-bronze-vintage-36-handwound-top-grade-with-logo-with-date-antique-strap-black",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.stowa.de/flieger-classic-sport-handwound-top-grade-without-date-pilot-strap-old-style-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/chronographs-and-timekeeping",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.stowa.de/marine-watches",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.stowa.de/Home",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/wkc_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/stowa-watches/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://monochrome-watches.com/stowa",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-trilogy-of-olympic-medal-inspired-stowa-flieger-olympus-watches-gold-silver-bronze-specs-price",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-stowa-flieger-vintage-series-steel-case-old-radium-dials-pilot-watches-specs-price",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.montredo.com/products/stowa-flieger-bronze-vintage-automatic-black-36mm-46639",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/awards",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://swisswatches-magazine.com/stowa-partitio-green-limited",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesbysjx.com/2017/03/09",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/tag/stowa-seatime-prodiver/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/stowa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchisthis.com/stowa-prodiver-blue-limited/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/223-12747_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/stowa-seatime-automatic-date",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://exquisitetimepieces.com/stowa-flieger-date-automatic-210000080320.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/stowa/watch-13129193",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/stowa/watch-32630838",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chronomaster.co.uk/watches/stowa-seatime-diver-automatic-eta-2924+-+2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/stowa-tempora-big-eye-steel-pre-owned-pre1703",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/pre-owned/fligerclassic_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://righttime.com/rt/pre-owned/marineclassic_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2014/04/18/stowa-flieger-to1-testaf-pilot-watch-45-or-46mm-matt-titanium-case-automatic-movement/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/07/01/stowa-antea-kleine-sekunde-mit-schwarzem-zifferblatt-antea-small-seconds-model-in-classic-black-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/01/02/stowa-marine-original-with-durowe-7440-hand-wound-movement-and-silver-dial/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/01/02/stowa-chronograph-automatic-eta-valjoux-7753-movement-stainless-steel-case-silver-coated-bronze-dial/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2012/01/02/stowa-antea-390-day-date-39mm-stainless-steel-case-eta-2836-2-automatic-movement/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2021/10/26/stowa-partitio-blue-limited/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2017/03/05/stowa-90th-anniversary-special-edition-watches-flieger-klassik-36-old-radium-and-marine-automatik-blue-limited/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/06/29/stowa-flieger-watch-automatic-type-b-re-edition-of-the-historic-stowa-flieger-watch-with-the-baumuster-b-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/stowa/flieger/ikarus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbase.com/stowa/flieger/flieger-sport-date",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/pilot-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchreport.com/?p=27835",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/review/review-stowa-flieger-classic-40-ikarus/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://red-dot.org/project/stowa-flieger-verus-gmt-chronograph-52192",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=88276",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-stowa-verus-gmt-chronograph-black-forest-limited-edition-valjoux-7754-specs-price",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/?p=67098",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=33789",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearpatrol.com/2019/10/04/stowa-verus-grau-pilot-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/stowa-flieger-update-2024/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stowa.de/abt_1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/blogs/chronicle/introducing-the-stowa-x-worn-wound-partitio-blau-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/en-gb/products/stowa-x-worn-wound-antea-ks",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/stowa-celebrates-an-anniversary-with-a-flieger-that-mixes-the-old-and-new/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/stowa-continues-their-95th-anniversary-celebration-with-the-prodiver-vintage-95/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/stowa-flieger-blue-limited-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/introducing-stowa-rana/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.infinitywatches.cz/en/products/stowa-prodiver-mauritius-limited",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/stowa-celebrates-90-years-history-durowe/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/dreizeigeruhr/stowa-flieger-36-ohne-logo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://theflyingengineer.com/listing/stowa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/stowa-marine-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/stowa-2020-prodiver-titanium-lime",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.oakleighwatches.co.uk/product/stowa-watch-seatime-prodiver-automatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.manufactum.dk/stowa-partitio-a84781",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://japanese-microbrands.com/en/products/stowa-partitio-green-limited",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/stowa-24-h-and-gmt-models/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1508048/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/review-of-the-stowa-marine-original-limited-edition-ii/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watchvault.com.au/products/stowa-marine-original-le-2009",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/stowa-marine-classic-and-marine-bronze-vintage-arabic-blue-lume-luminous-dial-introducing-price/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://watchesbysjx.com/2016/03/introducing-the-stowa-marine-singapore-edition-singapura-red-hill.html",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://milled.com/stowa/new-marine-blue-lume-RIcNH5n4sKNoA76c",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/stowa/watch-2250461",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/uhrenmarken/stowa/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://swisswatches-magazine.com/brand/stowa",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/b/Stowa-Wristwatches/bn_2702602",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://www.stowa.de/retailer",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-stowa-uhren-chrono-abt-24h-limited-edition-chronograph-sellita-sw510-specs-price-pics",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/stowa-chrono-wrc-stage-1-automatic-chronograph-for-the-world-rally-championship-introducing-price/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://yourwatchhub.com/stowa/stowa-tempora-big-eye",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/introducing-the-stowa-partitio-vintage-limited-black/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.impress.co.jp/docs/news/1308029.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1586139",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/stowa-introduces-a-new-bronze-marine-with-a-unique-handset/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.stowa.de/classic-watches",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/hands-on-the-stowa-antea-back-to-bauhaus/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprozine.com/page-c.collection.detail/stowa-flieger-limited-edition/ti-1412056/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/the-stowa-partitio-review",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/tag/partitio/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://hourstriker.com/news/stowa-flieger-olymp",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/brands/stowa/sponsored-stowa-commemorates-the-paralympics-athletes-with-the-flieger-olymp-silver",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/stowa-partitio-review/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/?p=157004",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
