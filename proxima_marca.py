@@ -34,6 +34,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Swisstek": "marca de Kunal Naik (Phoenix/Gilbert, Arizona), ativa por volta de 2010-2011; swisstekwatches.com fora do ar; só 2 fontes (Haute Living 2010: Slim-Tek SK21904G; aBlogtoWatch: sorteio do Jet-Setter, 2011); 4 buscas sem mais nada (17/12/2026, v1346)",
     "Sundays Watch Club": "sundayswatchclub.com PROVENANCE_REQUIRED e fora das buscas; Firecrawl sem créditos; só a ficha do Microbrand Atlas (marca dada como inativa); nenhuma fonte de modelos (17/12/2026, v1339) — refazer com Firecrawl",
     "Street Core 219": "streetcore219.com PROVENANCE_REQUIRED, Firecrawl sem créditos e nenhuma busca trouxe a marca (só Fossil, Swatch e outras 'Street'); sem fonte de modelos (16/12/2026, v1333) — refazer com Firecrawl",
     "Stella": "não é marca de relógios: o nome é dos mostradores lacados 'Stella' da Rolex (lacas da Stella S.A.); a fase Marcas (14/11/2026) já não achou site, Instagram nem loja; usuário decide se a linha fica (16/12/2026, v1328)",
