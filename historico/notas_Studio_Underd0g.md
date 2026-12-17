@@ -1,0 +1,10 @@
+# Studio Underd0g (linha 1876) — grande (muitas edições especiais/colabs)
+Site oficial real: underd0g.com (G atual studiounderd0g.com -> PROVENANCE_REQUIRED). Maidenhead (oficial: "The D0ghouse, Maidenhead"); fundador Richard Benc.
+Códigos: handles do site = referência (01WMB, 02NIBU...). usa_codigos = true.
+01SERIES = ST-1901B (Seagull, column wheel), 38.5 mm Gen3. 02SERIES 37.5 mm manual. 03SERIES monopusher 38.5. 04SERIES calendário automático ST-2115B, 37/38.5.
+Falta K (logo).
+## Achados (resumo)
+Oficial atual: 01WMB Watermel0n, 01DST Desert Sky, 01GPB Go0fy Panda, 01MCBR Mint Ch0c Chip (Gen3, ST-1901B, 38.5); 02NIBU Nightshade, 02RLB Red L0lly, 02PLCB Pink Lem0nade, 02SBMI Steffany Blue (Gen2, SW200-2 M Power+, 37.5); 03SAB Salm0n (SW510 M); 04CLCH Cloud10, 04ASEM Arabian Sky, 04SDNA Shepherd's Delight, 04OVCA 0vercast (ST-2115B auto, 37/38.5).
+Especiais (página oficial, códigos do nome do arquivo): 03KIB Chan3ad (Seddiqi, 100, 2026), 02MAHE Mantis, 03PFB Pizza Party 2.0 (T+T), 02ALLIANCE Alliance 02 (bolso, Christopher Ward), 03CHB Champagne & Caviar (Massena LAB, 200), 02MAOX Manhattan (Fears), 02MIG Mim0sa (Fears), 02GIG Gimlet (Fears), Unoriginals (Av0cado/Guacam0le, 800 cada), SB05 Sunfl0wer (Sartory Billard), Uneggspected (Wristcheck: B0iled 200, Fried 200, R0tten 90 = 01REB), 01HAHA Half N Half (Mary's Meals), 03SAB-S Smoked Salm0n, Project Passion (Moser, 03 Passi0n Fruit, 100 sets), 02BEBR-O BWD Field, 02FSBE-A 02 Eastern Arabic (Perpétuel), Pizza Party 1.0 (T+T: Pepper0ni, Hawaiian 01HPBE, Classic 01PIT), 01BLBL Blueberry (EveryWatch), 01WMB-A Watermel0n Perpétuel (50, 2023), 01SCBE Strawberries & Cream, 01PUG Pumpkin (Mary's Meals), 01AUB Aubergine (Fratello, 50, 2022).
+T+T 2026: Classic Cheese, Burnt Pepper0ni. Perpétuel: Pink Lem0nade 02 (50), Midnight 02. 02 Gen1 (2023, SW210-1, 37mm): Pink Lem0nade, Steffany Blue, Full Mo0n, Midnight. 01 Gen1 (2021 Kickstarter, $450): Desert Sky, Go0fy Panda, Watermel0n (+Mint Ch0c Chip). Guava (D0ghouse, monte você mesmo, £700).
+Dados: fundada 2020 (Kickstarter mar/2021) por Richard Benc em Brighton; montagem em Maidenhead (The D0ghouse, oficial). C atual Londres -> errado.
