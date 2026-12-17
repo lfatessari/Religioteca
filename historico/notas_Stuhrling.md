@@ -5,3 +5,4 @@
 - Seções feitas: 1, 2 (parcial). Falta: demais coleções (aviator, symphony, monaco, tourbillon, women-*, skeleton, gmt, dress, chronographs, alexander, best-sellers), aquadiver?page=2, bc-all page 2+, lojas, ebay, everywatch, imprensa.
 - 17/12 02:00: 28 fontes, 264 relógios. Páginas ?page=N das coleções deram PROVENANCE_REQUIRED (não vieram de busca). all-products tem 3.093 produtos/129 páginas; bc-all 4.443/89 → VERMELHA com certeza.
 - Linha Alexander (Swiss Made, códigos A###) está no site oficial da Stuhrling: entra como "Alexander ..." na Stuhrling.
+- 17/12 ~02:15: 1ª passada encerrada (60 fontes, 277 relógios; últimas fontes sem novidade). Começa 2ª passada (vermelha): buscas site:stuhrling.com/products com termos novos.
