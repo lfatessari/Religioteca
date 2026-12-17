@@ -1,0 +1,922 @@
+{
+ "marca": "Suunto",
+ "usa_codigos": false,
+ "logo": "https://us.suunto.com/cdn/shop/files/suunto_logo_2col_pos_rgb.png?v=1778235673",
+ "site_bloqueado": "Parcial – suunto.com e us.suunto.com/collections/all pediram permissão (PROVENANCE_REQUIRED) no acesso direto; as páginas de família do suunto.com carregam cores, preços e códigos por JavaScript; grades das coleções 'all' da Ásia-Pacífico (385 produtos) não vieram na leitura automática; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://us.suunto.com/pages/suunto-product-service-status",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/user-guides",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/heritage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/all-watches-header-menu",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/sports-watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/sports-watches?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/outlet",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/outdoor-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/Sports-Watches/suunto-race/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/sports-watches/suunto-race-3s/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/Sports-Watches/suunto-vertical/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-us/products/sports-watches/suunto-9-peak-pro",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/Sports-Watches/suunto-run/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/en-us/products/sports-watches/Suunto-Core/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/Sports-Watches/suunto-5-peak/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-in/suunto-collections/suunto-9-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/en-ca/Products/dive-computers-and-instruments/suunto-ocean/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/collections/all-products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-titanium-charcoal",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-birch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-midnight",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s-powder-gray",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s-gravel-gray",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s-powder-pink",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s-power-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-s-utmb-world-series",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-titanium-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-feather-gray",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-titanium-trail",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-coral-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-race-2-wave-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-run-frost-gray",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-run-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-run-coral-orange",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-run-lime-with-silicone-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vertical-2-pine-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vertical-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vertical-black-lime",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vertical-solar-canyon",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vertical-black-sand",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-pearl-gold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-titanium-slate",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-forest-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-titanium-sand",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-pro-ocean-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-baro-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-9-peak-moss-gray",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/Suunto-Core-Black-Red",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-core-black-yellow",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-core-brushed-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-core-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-gb/Products/sports-watches/suunto-5-peak/suunto-5-peak-ochre/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-gb/Products/sports-watches/Suunto-Core/Suunto-Core-Lime-Crush/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-gr/Products/sports-watches/Suunto-Core/Suunto-Core-Alu-Brown",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-us/Products/Dive-Computers-and-Instruments/suunto-ocean/suunto-ocean-sand/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-peak-sapphire",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-peak-sapphire-blue-hr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-sport-sapphire-hr",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-sport-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-peak-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit3-vertical-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://apac.suunto.com/products/suunto-ambit3-sport-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-traverse-graphite",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-traverse-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-traverse-amber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-ca/Products/sports-watches/Suunto-Traverse/Suunto-Traverse-White/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-gb/Products/sports-watches/Suunto-Traverse/Suunto-Traverse-Slate",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-dk/Products/sports-watches/suunto-7/suunto-7-graphite/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.rei.com/product/731231/suunto-vector-wristop-computer-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a24443/suunto-x-lander-military/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://openers.jp/en/watch-and-jewelry/7971",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.campsaver.com/suunto-m5-men-s-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.campsaver.com/suunto-3-fitness-robust-and-smart-fitness-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.opticsplanet.com/suunto-traverse-gps-outdoor-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchmaxx.com/watch/suunto-SS020673000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rei.com/product/107744/suunto-spartan-ultra-titanium-gps-heart-rate-monitor-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://andrewskurka.com/suunto-gps-watch-differences-generations-models/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/collections/all?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/en-ph/collections/all?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.suunto.com/News/suunto-9-and-suunto-3-fitness-grow-with-new-designs/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-us/News/suunto-bolsters-award-winning-sports-watches-with-all-new-premium-models",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-7-matte-black-titanium",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-7-sandstone-rosegold",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.opticsplanet.com/suunto-spartan-sport-wrist-hr-baro-multisport-gps-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/blogs/news/titanium-model-punctuates-expanded-suunto-9-watch-lineup",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-watch-spartan-sport-wrist-hr-baro-stealth-ss023404000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://the5krunner.com/2017/10/15/suunto-spartan-baro-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/en-tw/collections/sports-watches?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d5-black-lime",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d5-all-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d5-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-5-peak-cave-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-5-peak-ridge-sand-multicolor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-5-peak-dark-heather",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit2-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-ambit-black",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-ambit2-sapphire-ss019182000-watch-st-064",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://apac.suunto.com/blogs/news/new-colors-for-suunto-m2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.opticsplanet.com/suunto-ambit2-graphite-watch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/suunto/ss019183000.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchnation.com/collections/suunto-sale.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchnation.com/collections/summer-time-sale-suunto.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-watch-kailash-slate-ss021239000-st-116",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-watch-kailash-silver-ss021240000-st-117",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-watch-essential-ceramic-copper-black-tx-ss022440000-st-137",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/suunto-watch-essential-stone-ss021218000-st-113",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/unisex-essential-ceramic-leather-digital-dial-suunto-snt-ss022437000",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/collections/all?page=3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/unisex-kailash-slate-silicone-digital-dial-suunto-snt-ss021239000",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tiso.com/collections/suunto.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/collections/all-products?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://righttime.com/rt/suunto/yellow.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-jm/Products/sports-watches/Suunto-Vector/Suunto-Vector-Khaki/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/Products/sports-watches/Suunto-Vector/Suunto-Vector-Red/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/Products/sports-watches/Suunto-Vector/Suunto-Vector-Black/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/Products/sports-watches/Suunto-Vector/Suunto-Vector-XBlack/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-vector-hr-white",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://apac.suunto.com/blogs/news/new-vector-variant-vector-in-black-lime",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.campsaver.com/suunto-vector-watch-with-electronic-compass-altimeter-barometer.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/suunto/yellow_a.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/en-my/collections/dive-computers?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/en-my/collections/dive-computers?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://apac.suunto.com/collections/all?page=13",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-zoop-novo",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://varuste.net/en/p67752/suunto-zoop-novo",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/News/Suunto-brings-out-completely-revised-big-display-dive-computers",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d9tx-titanium",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d9tx-elastomer",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-dx-black-titanium",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.campsaver.com/suunto-spartan-trainer-wrist-hr-sports-watch.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/suunto/x9mi.htm",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.trailspace.com/gear/suunto/x10/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/Support/sports-watches-support/suunto-x10/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/?p=214",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.scuba.com/collections/suunto",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gooutdoors.co.uk/products/suunto-spartan-trainer-wrist-hr-blue-053392",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gooutdoors.co.uk/products/suunto-spartan-trainer-wrist-hr-steel-black-325752",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://suunto.com/News/suunto-cuts-weight-with-spartan-trainer-wrist-hr",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/smart-watches.oembed?page=9",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.outdoorgb.com/p/suunto_x9i/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://varuste.net/en/p29726/suunto-x10",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://diveshoponline.co.uk/product-category/diving/dive-computers-instruments-gauges-accessories/dive-computers/suunto-dive-computers",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesandstuff.blogspot.com/search/label/Suunto",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d4i-novo-sun",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d4i-novo-ocean",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/products/suunto-d6i-novo-stone",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/nb-no/Products/dive-computers-and-instruments/Suunto-D4i-Novo/Suunto-D4i-Novo-Lime/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-dk/Products/dive-computers-and-instruments/Suunto-D4i-Novo/suunto-d4i-novo-copper/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-dk/Products/dive-computers-and-instruments/Suunto-D4i-Novo/Suunto-D4i-Novo-White/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/en-dk/Products/dive-computers-and-instruments/Suunto-D4i-Novo/suunto-d4i-novo-light-gold/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.suunto.com/nb-no/Products/dive-computers-and-instruments/Suunto-D4i-Novo/Suunto-D4i-Novo-Black/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://apac.suunto.com/collections/sports-watches?page=5",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-t6c-user-guide",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-gekko-user-guide",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-spartan-sport",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-x10-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-t6-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-quest-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-mosquito-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-zoop-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-vyper-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-x6hr-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-x3hr-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-x6m-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-d6-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-g6-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-g3-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-x-lander-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-stinger-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-spartan-ultra-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-elementum-terra-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-elementum-aqua-user-guide",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://us.suunto.com/pages/suunto-elementum-ventus-user-guide",
+   "passada": 3,
+   "novos": 0
+  }
+ ],
+ "correcoes": {
+  "I": "Em 1936, o engenheiro e orientista finlandês Tuomas Vohlonen patenteou a bússola de líquido, com a agulha imersa em fluido para estabilizá-la enquanto o usuário corria pela floresta. Dessa invenção nasceu a Suunto, que se tornou uma das maiores especialistas em instrumentos de precisão para esportes e exploração.\n\nA marca levou esse conhecimento ao pulso: em 1997 lançou o Spyder, primeiro computador de mergulho do tamanho de um relógio, e em 1998 o Vector, primeiro computador de pulso para atividades ao ar livre com altímetro, barômetro e bússola. Vieram depois o relógio de treino t6 e o computador de mergulho D9 (2004), o Core (2007), a linha de luxo Elementum (2009), os relógios GPS Ambit (2012) e Spartan (2016), o DX, primeiro computador de mergulho de pulso compatível com rebreather (2013), o Suunto 9 (2018), o D5 (2019) e o Suunto 7 (2020), primeiro smartwatch da marca.\n\nHoje a linha reúne relógios GPS de aventura e treino, como Race, Vertical, Run e Core, e computadores de mergulho de pulso, como Ocean, D5 e EON. São instrumentos esportivos digitais, não relojoaria mecânica tradicional."
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.suunto.com/heritage",
+   "https://andrewskurka.com/suunto-gps-watch-differences-generations-models/",
+   "https://us.suunto.com/pages/user-guides"
+  ]
+ },
+ "observacoes": "Passada única 17/12/2026: 215 relógios e computadores de mergulho de pulso (cada cor é uma linha; códigos SS0… quando o site ou as lojas mostram), 180 fontes em 3 passadas. Marca VERMELHA: a loja oficial tem cerca de 385 produtos (metade esgotados/arquivo) e as grades não abriram na leitura automática; faltam cores de Suunto 3/5/7/9, Spartan, Ambit, Core e vários computadores de mergulho, e 62 linhas antigas estão só com o link da página (manual ou loja), sem foto. K: logo oficial da loja us.suunto.com (suunto_logo_2col_pos_rgb.png). Corrigido I: saiu o aviso '[⚠️ ATENÇÃO… Verificar dados atuais]' e entrou a linha do tempo da página Heritage do site oficial (Spyder 1997, Vector 1998, t6 e D9 2004, Core 2007, Elementum 2009, Ambit 2012, DX 2013, Spartan 2016, Suunto 9 2018, D5 2019, Suunto 7 2020). Ainda a verificar: C=Vantaa (a página Heritage não cita a cidade). Códigos duvidosos: SS021844000 aparece nas fotos do Ambit3 Vertical Black e do Traverse Amber (não usado); Race S Titanium Graphite = SS051104000 na Watch Nation e SS051039000 no nome da foto oficial."
+}
