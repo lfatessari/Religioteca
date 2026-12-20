@@ -27718,7 +27718,7 @@
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
  "adiadas_obs": {},
  "em_execucao": "2026-12-20T06:43:33Z",
- "ultimo_sinal": "2026-12-20T06:50:51Z",
+ "ultimo_sinal": "2026-12-20T06:53:51Z",
  "em_andamento": {
   "marcas": [
    "Szanto"
@@ -27739,7 +27739,7 @@
    "8",
    "9"
   ],
-  "passada": 1,
-  "obs": "1ª passada encerrada (80 fontes, 81 relógios); vermelha; falta 2ª passada (10+ fontes novas)"
+  "passada": 3,
+  "obs": "pesquisa completa (3 passadas, 106 fontes, 89 relógios); gravando v1354"
  }
 }
