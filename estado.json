@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1843,
-  "ultima_versao": 1351,
+  "proxima_linha_marcas": 1862,
+  "ultima_versao": 1352,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27542,6 +27542,43 @@
       },
       "lacunas": "H, I, K",
       "obs": "Specht & Sohne retomada do em_andamento da v1350: 335 relógios da loja oficial (API WooCommerce, 4 páginas pelo Firecrawl) + 16 da linha SP de lojas de terceiros. Pendências Akhor (itens 121–125) já estavam aplicadas na v1323. Ainda aguardam: Statera Watch Co., Stefan Johansson Vaxjo, Stewart Dawson, Stil Timepieces, Stolas, Système Formel."
+    },
+    {
+      "versao": 1352,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Statera Watch Co.",
+        "Stefan Johansson Vaxjo",
+        "Stewart Dawson"
+      ],
+      "linhas_marcas": [
+        1853,
+        1856,
+        1862
+      ],
+      "relogios": {
+        "Statera Watch Co.": 12,
+        "Stefan Johansson Vaxjo": 47,
+        "Stewart Dawson": 26
+      },
+      "fontes": {
+        "Statera Watch Co.": 16,
+        "Stefan Johansson Vaxjo": 23,
+        "Stewart Dawson": 16
+      },
+      "vermelho": false,
+      "grande": false,
+      "correcoes": {
+        "Statera Watch Co.": "G",
+        "Stewart Dawson": "J"
+      },
+      "lacunas": {
+        "Statera Watch Co.": "K",
+        "Stefan Johansson Vaxjo": "H,K",
+        "Stewart Dawson": "G,K"
+      },
+      "firecrawl": "com créditos (~25 créditos)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27650,23 +27687,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T04:42:53Z",
-  "ultimo_sinal": "2026-12-20T04:48:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Statera Watch Co.",
-      "Stefan Johansson Vaxjo",
-      "Stewart Dawson"
-    ],
-    "linha_marcas": 1853,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
