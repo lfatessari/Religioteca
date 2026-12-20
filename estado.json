@@ -27875,7 +27875,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T10:40:57Z",
-  "ultimo_sinal": "2026-12-20T10:42:29Z",
+  "ultimo_sinal": "2026-12-20T10:46:38Z",
   "em_andamento": {
     "marcas": [
       "TAOS"
@@ -27885,7 +27885,17 @@
     "relogios": "historico/parcial_TAOS_relogios.txt",
     "fontes": "historico/parcial_TAOS_fontes.txt",
     "notas": "historico/notas_TAOS.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b"
+    ],
     "passada": 1
   }
 }
