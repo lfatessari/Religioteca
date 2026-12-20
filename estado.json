@@ -28045,7 +28045,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T17:42:53Z",
-  "ultimo_sinal": "2026-12-20T17:49:47Z",
+  "ultimo_sinal": "2026-12-20T17:54:01Z",
   "em_andamento": {
     "marcas": [
       "Tecnotempo"
@@ -28063,7 +28063,12 @@
       "5",
       "6",
       "7",
-      "8"
+      "8",
+      "9",
+      "10",
+      "10b",
+      "passada2",
+      "passada3"
     ],
     "passada": 2,
     "obs": "Tecnotempo grande, sozinha; Teleport adiada; Tedoro para a próxima"
