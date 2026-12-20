@@ -28118,5 +28118,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T20:41:02Z",
-  "ultimo_sinal": "2026-12-20T20:41:02Z"
+  "ultimo_sinal": "2026-12-20T20:41:32Z",
+  "em_andamento": {
+    "marcas": [
+      "Tendence"
+    ],
+    "linha_marcas": 1923,
+    "grande": true,
+    "relogios": "historico/parcial_Tendence_relogios.txt",
+    "fontes": "historico/parcial_Tendence_fontes.txt",
+    "notas": "historico/notas_Tendence.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Tendence é grande (catálogo extenso, Watchonista paginado, catálogos do Japão): feita sozinha; Ten Eleven Nine e Tennet ficam para a próxima."
+  }
 }
