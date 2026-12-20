@@ -22,3 +22,12 @@ righttime.com/rt/pre-owned/sothis_098003_a.htm (0) e sothis_098003.htm (0)
 catawiki.com/en/l/81096631-sothis-men-2000-2010 (1), lotsearch.de/...23822744 (0), drouot.com/en/l/18943335 (1), estatefreshaustin.com/products/estatefreshaustincom-2092 (1)
 relojes-especiales.com/threads/sothis-chronograph-spirit-of-moon-prestige.102797/ (0), relojes-especiales.com/threads/reloj-sothis.64006 (0)
 Não abriram/sem dado: everywatch watch-1585316, -12790846, -13000690 (login), chairish 24818463 (página errada), ebay.de/itm/187656183516 (erro), christies.com.cn lot-1909685 (página errada).
+
+## v1350 (20/12/2026 ~03h UTC) — Firecrawl com créditos
+- sothis.de hoje: domínio à venda (Firecrawl). Site oficial arquivado (Internet Archive, via Firecrawl): sothis-watches.com (2013–2017, CH) e sothis.de (2002–2012).
+- sothis-watches.com home: Horus, Spirit of the Moon, Worldtime, Big Bridge II + Museum (Central, Central B, Classico, Grand Date, Isis, Lady Bridge, Pharo, Platin, Quantième, SOM Gold, Triga, Val 23, Val 23 Gravur, WTC, Goldene Unruh).
+- Horus: silver 022011, black 021011, ivory 024014 (7754, 44 mm). SoM: silver 012011, black 011011, grey 013012 (7751, 43 mm). Worldtime: yellow 035021, white 036021, black 031021 (7754, 44 mm). Big Bridge II: black/carbon 041031, white 046011, yellow 045015 (DD 2020, 37x50).
+- Fotos: web.archive.org/web/2015im_/http://www.sothis-watches.com/includes/img.aspx?k=<base64 de ?bild1=/data/watches/<x>/<arq>.jpg&maxbreite=800&maxhoehe=550&qualitaet=90> ; museu: /data/museum/bilder_gross/<nome>_gross.jpg&maxbreite=950&maxhoehe=680 (CDX confirmou).
+- História oficial: fundada em 1990 por Wolfgang & Karina Steinkrüger; Goldene Unruh 1998 (Spirit of the Moon); W.S. morreu mar/2012; Sothis Ltd. comprou os ativos dez/2012; produção para a Suíça, relançamento jul/2013.
+- sothis.de 2008 (CDX): Big Bridge, Big Bridge 2, Janus, Libra, Stardust, Formula, Grand Prix, Horus, Pegasus, Spirit of Moon, SoM Ikarus, SoM Osiris, SoM Prestige, World Time Chrono 2, museu; e/liste.htm (2005).
+Fontes Firecrawl: sothis.de (à venda), web.archive sothis-watches.com home, horus, spirit-of-the-moon, worldtime, big-bridge2, museum, central, history, CDX data, CDX includes, CDX sothis.de.
