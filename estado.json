@@ -28220,19 +28220,27 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T23:42:42Z",
-  "ultimo_sinal": "2026-12-20T23:43:10Z",
+  "ultimo_sinal": "2026-12-20T23:49:16Z",
   "em_andamento": {
     "marcas": [
-      "Terra Cielo Mare",
-      "Terranova Watches",
-      "Tesouro Timepiece"
+      "Terra Cielo Mare"
     ],
     "linha_marcas": 1927,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_Terra Cielo Mare_relogios.txt",
+    "fontes": "historico/parcial_Terra Cielo Mare_fontes.txt",
+    "notas": "historico/notas_Terra Cielo Mare.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "TCM grande: sozinha. Terranova e Tesouro ficam p/ próxima."
   }
 }
