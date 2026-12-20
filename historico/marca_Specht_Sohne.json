@@ -1,0 +1,212 @@
+{
+ "marca": "Specht & Sohne",
+ "usa_codigos": false,
+ "logo": "https://spechtandsohne.com/wp-content/uploads/2024/06/cropped-Logo_Black_Transparent_Wxx_Dots.png",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 20/12/2026 (v1351): 351 linhas. 335 da loja oficial spechtandsohne.com (API WooCommerce, 4 páginas pelo Firecrawl; tirados acessórios, bonés, um produto 'Test' e 7 repetições de Black Friday/'US Only'; corrigido o erro de digitação 'Inverson' → 'Inverso') e 16 da linha vendida em lojas de terceiros com códigos SP (Jewelry Addicts, Walmart, eBay, WatchPatrol). Marca pintada de vermelho: a linha da Amazon/AliExpress usa referências SP0002 a SP0039, mas só SP0002, 6, 7, 8, 12, 13, 15, 17, 18, 27, 31, 32, 34 e 39 apareceram; muitos anúncios genéricos (desertcart, Walmart, eBay) não dão nome nem código. 14 fotos do site oficial têm nome de arquivo de imagem gerada por IA ('Gemini_Generated_Image', 'ChatGPT-Image') — anotado na E dessas linhas. Ref. SP0017 (Amazon) = coleção Royal Chronometer; SP0028 'Reversible' = Inverso; 'DuoFace' (fórum Relojes Especiales) deve ser o DuoVista. Ainda a verificar: B/C (China/Shenzhen) — o site oficial está em nome da Revolution Industries LLC, Las Vegas (EUA), e os anúncios dizem fabricação na China; a Jewelry Addicts diz 'fundada em 2017 em Glashütte, Alemanha', o que nenhuma outra fonte confirma. O site oficial direto deu PROVENANCE_REQUIRED nesta execução (a página inicial foi lida na v1350 pelo Firecrawl).",
+ "fontes": [
+  {
+   "url": "https://spechtandsohne.com/wp-json/wc/store/v1/products?per_page=100",
+   "passada": 1,
+   "novos": 100
+  },
+  {
+   "url": "https://spechtandsohne.com/wp-json/wc/store/v1/products?per_page=100&page=2",
+   "passada": 1,
+   "novos": 93
+  },
+  {
+   "url": "https://spechtandsohne.com/wp-json/wc/store/v1/products?per_page=100&page=3",
+   "passada": 1,
+   "novos": 96
+  },
+  {
+   "url": "https://spechtandsohne.com/wp-json/wc/store/v1/products?per_page=100&page=4",
+   "passada": 1,
+   "novos": 46
+  },
+  {
+   "url": "https://jwlraddicts.com/specht-sohne-sp0007-integrated-bracelet-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/specht-sohne-honeycomb-dial-automatic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=84493",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=84476",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=84456",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/?p=94408",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/str/spechtandsohneoutlet",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2074355",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/2017213",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.vn/products/771757941-specht-and-söhne-watches-for-men-37mm-miyota-8215-automatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.lk/products/605923505-watches-for-men-38mm-rare-elegant-automatic-mechanical-watch-stainless",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.lk/products/525954307-specht-and-sohne-automatic-watches-for-men-rubber-strap-miyota",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/458330975-tacto-specht-and-sohne-automatic-watches-for-men-rubber-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/another_watch/posts/nwa-specht-sohne-222-1070416",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/jonathanRstafford/posts/name-that-homage-ep2-488230",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Watchwindup/posts/wruw-2024-09-25-aaiffceh-562615",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/137479215613",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.uy/products/540791700",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nz/products/634551733-specht-and-sohnewatches-for-men-38mm-rare-elegant-automatic-mechanical",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/specht-sohne-sp0008-luxury-sports-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jwlraddicts.com/specht-sohne-00015-gmt-automatic-watch-37mm-nh34a",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jwlraddicts.com/specht-sohne-watches",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.walmart.com/ip/2024-Specht-S-hne-Top-Brand-Luxury-Men-s-Automatic-Wristwatch-Miyota-8215-Movt-Sapphire-Square-Steel-Waterproof-Reloj-Hombre/14973565930",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/2025-Specht-Sons-41MM-Square-Cubic-5711-Men-s-Watch-Mechanical-Watches-Rose-Gold-Stainless-Steel-Sapphire-Crystal-Waterproof/16471418884",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.com.cy/products/466738693",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hotukdeals.com/deals/2026-new-luxury-specht-sohne-jump-hour-watches-automatic-mechanical-watch-for-men-sapphire-crystal-stainless-steel-wristwatch-5021950",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hotukdeals.com/deals/specht-sohne-new-classic-5167-mens-watch-orange-color-sapphire-crystal-with-code-5021828",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/homenaje-chino-pero-chulo.577013/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/specht-sohne-nombre-alem%C3%A1n-reloj-chino-y-calidad-que-sorprende.601318/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/Specht-Sohne-Sports-Watches-For-Men-Orange-Top-Brand-Luxury-Rubber-Wrist-Watch-Fashion-Chronograph-Wristwatch-Relogio-Masculino/7026253039",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/306161444682",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.daraz.com.np/products/i434873951.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/157308478854",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/167529038256",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/405945610173",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/227028351790",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
