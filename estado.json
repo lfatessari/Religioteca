@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1912,
-  "ultima_versao": 1363,
+  "proxima_linha_marcas": 1913,
+  "ultima_versao": 1364,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27903,6 +27903,38 @@
       ],
       "firecrawl": "tinha créditos no início; esgotaram após ~87 páginas do site oficial (renovam 21/12 13:43 UTC)",
       "obs": "Catálogo oficial tem 2.247 referências; só 838 lidas (Firecrawl sem créditos). Pendências Akhor 121–125 já aplicadas (v1323). Technos e Tecnotempo ficam para a próxima execução (Technomarine é grande)."
+    },
+    {
+      "versao": 1364,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Technos",
+          "linha": 1913,
+          "relogios": 391,
+          "fontes": 106,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              66,
+              349
+            ],
+            "2": [
+              21,
+              19
+            ],
+            "3": [
+              19,
+              28
+            ]
+          },
+          "dados": "K não achado",
+          "site_bloqueado": true
+        }
+      ],
+      "obs": "Site technos.com.br bloqueado (PROVENANCE_REQUIRED/robots); Firecrawl sem créditos; ~312 linhas com link do anúncio em C."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28011,30 +28043,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T16:43:15Z",
-  "ultimo_sinal": "2026-12-20T17:25:04Z",
-  "em_andamento": {
-    "marcas": [
-      "Technos"
-    ],
-    "linha_marcas": 1913,
-    "grande": true,
-    "relogios": "historico/parcial_Technos_relogios.json",
-    "fontes": "historico/parcial_Technos_fontes.txt",
-    "notas": "historico/notas_Technos.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
