@@ -27638,10 +27638,13 @@
     ],
     "linha_marcas": 1843,
     "grande": true,
-    "relogios": "",
-    "fontes": "",
+    "relogios": "historico/parcial_Specht_Sohne_relogios.txt",
+    "fontes": "historico/parcial_Specht_Sohne_fontes.txt",
     "notas": "historico/notas_Specht_Sohne.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
     "passada": 1,
     "obs": "v1350: Sothis (1838, 57 relógios; site oficial arquivado no Internet Archive via Firecrawl) e Sovrano (1839, 9 relógios; só site oficial) gravadas. Próxima: Specht & Sohne (1843, GRANDE: 100+ produtos na loja WooCommerce, página 1 salva em historico/parcial_Specht_Sohne_wcstore_p1.json; abrir page=2.. pelo Firecrawl). Ainda aguardavam o Firecrawl (que voltou a ter créditos em 20/12): Specht & Sohne, Statera Watch Co., Stefan Johansson Vaxjo, Stewart Dawson, Stil Timepieces, Stolas, Système Formel.",
     "marcas_aguardando_firecrawl": [
@@ -27655,5 +27658,5 @@
     ]
   },
   "em_execucao": "2026-12-20T03:42:52Z",
-  "ultimo_sinal": "2026-12-20T03:42:52Z"
+  "ultimo_sinal": "2026-12-20T03:44:57Z"
 }
