@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1901,
-  "ultima_versao": 1356,
+  "proxima_linha_marcas": 1903,
+  "ultima_versao": 1357,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27742,6 +27742,29 @@
       ],
       "firecrawl": "sem créditos",
       "obs": "Tactum Solis adiada (só 6 fontes; 4 modelos no site oficial). Sites takanowatch.jp e talidara.com/tactumsolis.com: PROVENANCE_REQUIRED na 1ª tentativa; talidara.com e tactumsolis.com abriram depois via busca. Pendências Akhor já aplicadas (v1323)."
+    },
+    {
+      "versao": 1357,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Talley & Twine",
+          "linha": 1902,
+          "relogios": 33,
+          "fontes": 40,
+          "vermelho": false
+        },
+        {
+          "marca": "TAN ZE HUA",
+          "linha": 1903,
+          "relogios": 20,
+          "fontes": 25,
+          "vermelho": false,
+          "dados": "K"
+        }
+      ],
+      "obs": "TAOS (1904, peças únicas = grande) fica sozinha para a próxima execução; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27850,25 +27873,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T09:43:20Z",
-  "ultimo_sinal": "2026-12-20T09:53:17Z",
-  "em_andamento": {
-    "marcas": [
-      "Talley & Twine",
-      "TAN ZE HUA"
-    ],
-    "linha_marcas": 1902,
-    "grande": false,
-    "relogios": "historico/parcial_talley_relogios.txt",
-    "fontes": "historico/parcial_talley_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "talley:completo",
-      "tzh:completo",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "TAOS (1904) é de peças únicas = grande, fica para a próxima execução sozinha"
-  }
+  "adiadas_obs": {}
 }
