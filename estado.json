@@ -27980,7 +27980,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T15:42:53Z",
-  "ultimo_sinal": "2026-12-20T15:49:21Z",
+  "ultimo_sinal": "2026-12-20T16:00:27Z",
   "em_andamento": {
     "marcas": [
       "Technomarine"
@@ -27992,9 +27992,20 @@
     "notas": "historico/notas_Technomarine.md",
     "secoes_feitas": [
       "1",
-      "2"
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b",
+      "2a passada",
+      "3a passada"
     ],
     "passada": 1,
-    "obs": "Technos e Tecnotempo ficam para a próxima execução (Technomarine é grande)"
+    "obs": "Pesquisa concluída; gravando v1363. Technos e Tecnotempo ficam para a próxima execução."
   }
 }

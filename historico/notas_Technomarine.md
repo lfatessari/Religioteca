@@ -7,3 +7,8 @@
 - Faltam ~1.409 referências do catálogo oficial (páginas não alcançadas) + linhas antigas (anos 1997–2010, era Franco Frattini) => marca VERMELHA.
 - Logo: https://www.technomarine.com/img/logos/logo_header.svg (K vazio → lote). Instagram oficial instagram.com/technomarine (H atual @technomarine ok). Rodapé: grupo Invicta (links Invicta, S.Coifman; YouTube InvictaWatchGroup).
 - Seções feitas: 1, 2 (parcial: catálogo). Falta: 2c, 3, 5, 6, 7, 8, 9, 10, 10b, 2ª passada.
+- 16:00 UTC: pesquisa encerrada. 3 passadas: P1 133 fontes (930 relógios), P2 20 fontes (21), P3 15 fontes (24). Total 975 linhas.
+- 2ª/3ª passadas: GPHG, RightTime, 1stDibs, Proantic, Italist, Drouot, EveryWatch (restrito), eBay, Europa Star (2004/2005/2012), WorldTempus (2008–2012), Haute Living, WatchPatrol, Catawiki, Aguttes, MyNewsdesk.
+- Parada: créditos do Firecrawl esgotados (catálogo oficial incompleto); buscas por referências soltas (TM-122020 etc.) só trouxeram homônimos (iates Tecnomar).
+- 19 referências vistas só como "relacionadas" no eBay, sem nome: TM-122020, 122019, 122018, 122015, 121172, 225111, 225106, 225110, 225107, 226022, 226014, 125013, 125002, 120025, 121182, 122013, 621011, 121164, 122009 (não gravadas).
+- Ring watches "Tempo Anello" TM-8926001..007 (My Gift Stop) não gravados (relógios-anel).

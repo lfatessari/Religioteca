@@ -1,0 +1,852 @@
+{
+ "marca": "Technomarine",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios (20/12/2026): 975 linhas em 3 passadas (838 do catálogo oficial technomarine.com + 137 de lojas, leilões e imprensa). Marca VERMELHA: o catálogo oficial tem 2.247 referências (paginador do site: 141 páginas de 16), mas só 838 puderam ser lidas — o site oficial não abre pela leitura comum (PROVENANCE_REQUIRED), foi aberto pelo Firecrawl e os créditos acabaram no meio (faltam ~1.400 referências atuais); a linha antiga (1997–2012: TechnoDiamond, Raft, TechnoSquare, Magnum, Maori, Marvel, Cruise Original, BlackReef etc.) só aparece em anúncios e artigos, quase sempre sem referência. Só anotado (nada corrigido): fundada em 1997 pelo francês Franck Dubarry (Jura Watches; World of Watches; Europa Star — uma matéria de 2004 fala em primeiros modelos de 1998); Dubarry vendeu a marca semanas antes da crise de 2007 e hoje ela pertence ao grupo Invicta, de Miami (Europa Star, 2018; rodapé do site oficial com Invicta e S.Coifman). C 'Genebra': a sede original era Genebra (com Hong Kong e Miami em 2005); a sede atual não foi confirmada (Jura Watches cita Los Angeles, sem data). Em 2003 vendeu 180.000 relógios (Europa Star, 2004).",
+ "fontes": [
+  {
+   "url": "https://www.technomarine.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=52",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?per_page=2000&page=1",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?limit=500&page=3",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=84",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=5",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=6",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=47",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=42",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=27",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=7",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=55",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=58",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=36",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=8",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=38",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=52&page=2",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=6&page=2",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=6&page=3",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=8&page=2",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=8&page=3",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=8&page=4",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=8&page=5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=84&page=2",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=84&page=3",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=84&page=4",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=48",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=31",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=9",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=26",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=102",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=11",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=12",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=13",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=14",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=28",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=15",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=16",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=51",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=30",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=49",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=39",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=17",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=18",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=25",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=24",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=64",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=86",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=106",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=50",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=59",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=21",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=34",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=23",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=20",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=37",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=22",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=46",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=116",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=105",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=82",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=88",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=104",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=93",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=3",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=56",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=2",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=1",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=45",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=35",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=85",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=19",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=103",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=92",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=33",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=63",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.technomarine.com/watches?sid[]=32",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=4",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=5",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=6",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=8",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=9",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technomarine.com/watches?page=12",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/technomarine-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/pages/technomarine-watches-history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/technomarine-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/technomarine-watch-black-reef-514002",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchcharts.com/watches/brand/technomarine",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://everywatch.com/technomarine/cruise/watch-32408204",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/technomarine-watch-used",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/technomarine-diamond-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/technomarine-technosquare-122-ctw-diamond-stainless-steel-wristwatch/id-j_11922232",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.europastar.com/1004090364.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/magazine/features/2029410-technomarine-44-the-maoris-and-spidergirl.html",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://europastar.com/magazine/watch-galleries/1002382618-tmy-ceramic-by-technomarine.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://help.worldofwatches.com/articles/8360-technomarine",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/pages/technomarine",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lyst.com/designer/technomarine/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.shadestation.co.uk/TechnoMarine-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.overstock.com/Jewelry-Watches/Technomarine-Mens-TM-224018-Manta-Quartz-Gold-Black-Dial-Watch/43719963/product.html",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://mygiftstop.com/collections/technomarine-watches",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.walmart.com/c/brand/technomarine-women-s-watches",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://precisionwatches.com/pre-owned/technomarine/chronomat-44/dtc55c/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vspconsignment.com/en-au/products/technomarine-white-ceramic-diamond-chronograph-watch-2-25369-4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/356736698701",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/146359485196",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.therealreal.com/products/details/watches/strap/techno-marine-techno-diamond-watch-5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/387233456105",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/156899682334",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-cruise-chronograph-silicone-black-dial-technomarine-tm-118039-techno-118039",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.worldofwatches.com/mens-cruise-original-chronograph-white-silicone-antique-silver-dial-technomarine-techno-115055",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/technomarine/110048_a.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/technomarine-cruise-original-quartz-tm-115366.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095585-technomarine-blackwatch.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004096385-technomarine-blackreef-ti-ultimate.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095927-technomarine-cruise-ceramic-chroma.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/swisstime/1004095930-technomarine-uf6-magnum-small-second.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://oceanictime.blogspot.com/2010/03/technomarine-royalmarine.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/technomarine-new-cruise-sport-watch-collection-7585.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ebay.com/p/15068208552",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/157442070132",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/5053980394",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/p/10078075906",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/28058973316",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/p/14060763963",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ebay.com/itm/266992948886",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/388903414861",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.walmart.com/ip/Technomarine-Men-s-Cruise-Original-Chronograph-Watch-115353/942099961",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ebay.com/itm/388199346318",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gphg.org/en/watches/xs-magnum-square-hummer",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/technodiamond-chrono-ceramique",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/technomarine/xsmsh.htm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/technomarine-technodiamond-dtc55c/id-j_5746521",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/technomarine-hummer-quartz-wristwatch/id-j_3618503",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.proantic.com/en/print/fiche_objet?id=977412",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://fr.worldtempus.com/article/technomarine-a-must-have-612.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://italist.com/products/preloved-technomarine-watch-silver-2107509899",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://italist.com/products/preloved-technomarine-watch-bronze-1330737291",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://italist.com/products/preloved-technomarine-watch-gold-1320546443",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://italist.com/products/preloved-technomarine-watch-silver-1325953163",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://italist.com/products/preloved-technomarine-watch-gold-1322840203",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gazette-drouot.com/en/lots/14014267-technomarine",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/technomarine/watch-13105484",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/156943751203",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/366160703117",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/magazine/highlights/1000901604-technomarine-is-back-in-the-headlines.html",
+   "passada": 2,
+   "novos": 8
+  },
+  {
+   "url": "https://www.europastar.com/magazine/highlights/1000609929-technomarine-is-alive-and-well.html",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://www.europastar.com/news/1000881696-technomarine.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/magazine/highlights/1004084988-sports-watches-by-price-part-1.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/technomarine-cruise-original-lipstick-10556.html",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://en.worldtempus.com/article/technomarine-cruise-original-new-colours-11173.html",
+   "passada": 3,
+   "novos": 2
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/technomarine-uf6-chronograph-grande-date-12940.html",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://en.worldtempus.com/article/technomarine-cruise-steel-camouflage-8819.html",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://en.worldtempus.com/article/technomarine-uf6-magnum-deep-blue-10969.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/technomarine-new-cruise-dream-collection-13311.html",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://fr.worldtempus.com/article/technomarine-ultimate-luxury-for-the-diving-watch-608.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://hauteliving.com/?p=127245",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/technomarine/tmym24.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.righttime.com/rt/technomarine/tmym208008.htm",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/TechnoMarine/Cruise-Magnum/108019",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1690343",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/101592354-technomarine-technolady-2020",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aguttes.com/en/lot/142589/23672428-technomarine-no-06077627-vers-2010-chronographe-bracelet-de",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mynewsdesk.com/sg/downunderwatches/pressreleases/technomarine-star-cruise-collection-chronograph-tm-115045-unisex-watch-charismatic-fluency-inhabits-a-unique-personality-1608163",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
