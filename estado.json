@@ -27759,5 +27759,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T07:42:54Z",
-  "ultimo_sinal": "2026-12-20T07:42:54Z"
+  "ultimo_sinal": "2026-12-20T07:43:49Z",
+  "em_andamento": {
+    "marcas": [
+      "Tacs"
+    ],
+    "linha_marcas": 1897,
+    "grande": true,
+    "relogios": "historico/parcial_Tacs_relogios.txt",
+    "fontes": "historico/parcial_Tacs_fontes.txt",
+    "notas": "historico/notas_Tacs.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Tacs considerada grande (dezenas de referências TS1xxx–TS25xx); Tactum Solis e Takano ficam para a próxima. Firecrawl sem créditos; sites oficiais deram PROVENANCE_REQUIRED."
+  }
 }
