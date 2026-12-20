@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1839,
-  "ultima_versao": 1350,
+  "proxima_linha_marcas": 1843,
+  "ultima_versao": 1351,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27523,6 +27523,25 @@
       },
       "vermelho": false,
       "obs": "Sothis: site oficial arquivado (Internet Archive) via Firecrawl; I, J corrigidas; K. Sovrano: exceção só site oficial; J corrigida."
+    },
+    {
+      "versao": 1351,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Specht & Sohne"
+      ],
+      "linha_marcas": 1843,
+      "relogios": 351,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 40,
+      "passadas": {
+        "1": 29,
+        "2": 11
+      },
+      "lacunas": "H, I, K",
+      "obs": "Specht & Sohne retomada do em_andamento da v1350: 335 relógios da loja oficial (API WooCommerce, 4 páginas pelo Firecrawl) + 16 da linha SP de lojas de terceiros. Pendências Akhor (itens 121–125) já estavam aplicadas na v1323. Ainda aguardam: Statera Watch Co., Stefan Johansson Vaxjo, Stewart Dawson, Stil Timepieces, Stolas, Système Formel."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27631,41 +27650,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_andamento": {
-    "marcas": [
-      "Specht & Sohne"
-    ],
-    "linha_marcas": 1843,
-    "grande": true,
-    "relogios": "historico/parcial_Specht_Sohne_relogios.txt",
-    "fontes": "historico/parcial_Specht_Sohne_fontes.txt",
-    "notas": "historico/notas_Specht_Sohne.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "v1350: Sothis (1838, 57 relógios; site oficial arquivado no Internet Archive via Firecrawl) e Sovrano (1839, 9 relógios; só site oficial) gravadas. Próxima: Specht & Sohne (1843, GRANDE: 100+ produtos na loja WooCommerce, página 1 salva em historico/parcial_Specht_Sohne_wcstore_p1.json; abrir page=2.. pelo Firecrawl). Ainda aguardavam o Firecrawl (que voltou a ter créditos em 20/12): Specht & Sohne, Statera Watch Co., Stefan Johansson Vaxjo, Stewart Dawson, Stil Timepieces, Stolas, Système Formel.",
-    "marcas_aguardando_firecrawl": [
-      "Specht & Sohne",
-      "Statera Watch Co.",
-      "Stefan Johansson Vaxjo",
-      "Stewart Dawson",
-      "Stil Timepieces",
-      "Stolas",
-      "Système Formel"
-    ]
-  },
-  "em_execucao": "2026-12-20T03:42:52Z",
-  "ultimo_sinal": "2026-12-20T03:50:26Z"
+  "adiadas_obs": {}
 }
