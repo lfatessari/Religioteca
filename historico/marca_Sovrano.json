@@ -1,0 +1,40 @@
+{
+ "marca": "Sovrano",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://sovranowatches.com.br/products.json?limit=250",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://sovranowatches.com.br/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sovranowatches.com.br/collections/all",
+   "passada": 1,
+   "novos": 0
+  }
+ ],
+ "so_site_oficial": {
+  "dominio": "sovranowatches.com.br",
+  "motivo": "Marca brasileira nova (Principato em 2025, Eredità em pré-venda desde dez/2026). Três buscas na web (nome + Eredità/Principato, 'Sovrano Watches', 'Sovrano Principato' cronógrafo 12 lados) e as buscas da v1319 não trouxeram nenhuma loja, imprensa ou anúncio da marca; só resultados homônimos (joalheria italiana '67 Sovrani', outras marcas)."
+ },
+ "correcoes": {
+  "J": "Eredità 40 mm — Nero, Turchese e Moka; aço 316L (Moka com banho IP dourado), 40 mm, quartzo TMI VH31 de segundos contínuos, mostrador com Textura Lunar em impressão 3D, safira, 5 ATM, peças numeradas; R$ 1.699,99 na pré-venda (normal R$ 1.899,99)\n\nEredità 34 mm — Bianco (IP rosé), Turchese e Moka (IP dourado); 34 mm e 8 mm de espessura, quartzo Miyota 2035; R$ 1.299,99 na pré-venda (normal R$ 1.499,99)\n\nPrincipato — cronógrafo 44 mm de 12 lados em aço 316L, Miyota 0S20, safira, 5 ATM; Azul, Branco e Preto; R$ 1.099,99"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://sovranowatches.com.br/",
+   "https://sovranowatches.com.br/collections/all"
+  ]
+ },
+ "observacoes": "Relógios gravados na v1350 só com o site oficial (exceção 'só site oficial', pedido de 23/11/2026): nenhuma fonte de fora achada (3 buscas). Lido pelo Firecrawl (a WebFetch dava PROVENANCE_REQUIRED). Corrigido: J (só Principato → Eredità 40 mm, Eredità 34 mm e Principato, com preços do site em 20/12/2026). Só anotado: o site traz como fundador 'João Pedro Lopreti' (dados estruturados da página) — confirma o João da história; Gregory continua sem sobrenome. Os preços da Eredità são de pré-venda (entregas a partir de 18/01/2027); F e E não mudam."
+}
