@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1864,
- "ultima_versao": 1353,
+ "proxima_linha_marcas": 1896,
+ "ultima_versao": 1354,
  "historico": [
   {
    "data": "2026-10-16",
@@ -27608,6 +27608,47 @@
    ],
    "firecrawl": "com créditos no início (~20 créditos), acabaram durante a execução",
    "obs": "Szanto (linha 1896) deixada para a próxima execução, sozinha: szantowatches.com é domínio estacionado e a marca tem muitas séries (grande). Pendências Akhor 121–125 já aplicadas na v1323."
+  },
+  {
+   "versao": 1354,
+   "data": "2026-12-20",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Szanto"
+   ],
+   "linhas_marcas": [
+    1896
+   ],
+   "relogios": {
+    "Szanto": 89
+   },
+   "fontes": {
+    "Szanto": 106
+   },
+   "vermelho": true,
+   "grande": true,
+   "passadas": {
+    "1": [
+     80,
+     85
+    ],
+    "2": [
+     16,
+     8
+    ],
+    "3": [
+     10,
+     0
+    ]
+   },
+   "correcoes": {
+    "Szanto": "D,G,I"
+   },
+   "lacunas": {
+    "Szanto": "nada (C e K sem fonte; M explica)"
+   },
+   "firecrawl": "sem créditos",
+   "obs": "szantotime.com (site real) não abriu: PROVENANCE_REQUIRED. Pendências Akhor 121–125 já estavam aplicadas (v1323)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -27716,30 +27757,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-20T06:43:33Z",
- "ultimo_sinal": "2026-12-20T07:11:42Z",
- "em_andamento": {
-  "marcas": [
-   "Szanto"
-  ],
-  "linha_marcas": 1896,
-  "grande": true,
-  "relogios": "historico/parcial_Szanto_relogios.txt",
-  "fontes": "historico/parcial_Szanto_fontes.txt",
-  "notas": "historico/notas_Szanto.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9"
-  ],
-  "passada": 3,
-  "obs": "pesquisa completa (3 passadas, 106 fontes, 89 relógios); gravando v1354"
- }
+ "adiadas_obs": {}
 }
