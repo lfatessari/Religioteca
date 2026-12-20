@@ -8,3 +8,5 @@
 - Site oficial atual parece ser tacs-image.jp / tacs-image.com (Monochrome 2016, Holiday 2026); ambos PROVENANCE_REQUIRED. G (tacs-watch.com) duvidoso → anotar em M.
 - Fundador Yoshiaki "Yoshi" Motegi (SJX, Monochrome). TACS = Taste, Attractiveness, Creativity and Style. Apresentada na Baselworld ~2010. Imprensa chama de marca japonesa; preços do Kickstarter em HKD. B/C (Hong Kong) sem certeza → anotar.
 - Instagram: não achado ainda.
+- Fim da 1ª passada (últimas 6 fontes sem novidade). Fundada em 2010 (digitaljournal: "Based in Hong Kong, TACS is a Japanese watch brand"). Instagram tacsstyle só em 1 fonte (digitaljournal) → não gravar em H.
+- VERMELHA: dezenas de modelos de quartzo antigos (2010–2019) sem código/foto: S&P, Daily Icon, Mini Kraft M, LP M, Mask Player M, Double Channel, Channel Box, Channel Cute, TFO D, Soap/Soap M, Nature S/L, Dice, Mirror, PLP original, Lens original, Pixel outras cores... 2ª passada: buscar esses.
