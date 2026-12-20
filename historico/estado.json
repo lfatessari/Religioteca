@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1862,
-  "ultima_versao": 1352,
+  "proxima_linha_marcas": 1864,
+  "ultima_versao": 1353,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27579,6 +27579,35 @@
         "Stewart Dawson": "G,K"
       },
       "firecrawl": "com créditos (~25 créditos)"
+    },
+    {
+      "versao": 1353,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Stil Timepieces"
+      ],
+      "linhas_marcas": [
+        1863
+      ],
+      "relogios": {
+        "Stil Timepieces": 3
+      },
+      "fontes": {
+        "Stil Timepieces": 13
+      },
+      "catalogo_fechado": true,
+      "vermelho": false,
+      "grande": false,
+      "lacunas": {
+        "Stil Timepieces": "H",
+        "Stolas": "B"
+      },
+      "adiadas": [
+        "Stolas"
+      ],
+      "firecrawl": "com créditos no início (~20 créditos), acabaram durante a execução",
+      "obs": "Szanto (linha 1896) deixada para a próxima execução, sozinha: szantowatches.com é domínio estacionado e a marca tem muitas séries (grande). Pendências Akhor 121–125 já aplicadas na v1323."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
