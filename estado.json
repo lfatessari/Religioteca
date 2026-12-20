@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1911,
-  "ultima_versao": 1362,
+  "proxima_linha_marcas": 1912,
+  "ultima_versao": 1363,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27870,6 +27870,39 @@
         "Technik"
       ],
       "obs": "Pendências Akhor (itens 121–125) já estavam aplicadas na v1323. Technik adiada (homônimas TECHNIK 4X/@technik4x, Technik 3, Technic; nada liga ao @technikwatches). Technomarine (grande) fica sozinha para a próxima execução. Firecrawl com poucos créditos (3 usados)."
+    },
+    {
+      "versao": 1363,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Technomarine",
+          "linha": 1912,
+          "relogios": 975,
+          "fontes": 168,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              133,
+              930
+            ],
+            "2": [
+              20,
+              21
+            ],
+            "3": [
+              15,
+              24
+            ]
+          },
+          "dados": "K (logo)",
+          "correcoes": "nenhuma (só anotado em M)"
+        }
+      ],
+      "firecrawl": "tinha créditos no início; esgotaram após ~87 páginas do site oficial (renovam 21/12 13:43 UTC)",
+      "obs": "Catálogo oficial tem 2.247 referências; só 838 lidas (Firecrawl sem créditos). Pendências Akhor 121–125 já aplicadas (v1323). Technos e Tecnotempo ficam para a próxima execução (Technomarine é grande)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27978,34 +28011,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T15:42:53Z",
-  "ultimo_sinal": "2026-12-20T16:00:27Z",
-  "em_andamento": {
-    "marcas": [
-      "Technomarine"
-    ],
-    "linha_marcas": 1912,
-    "grande": true,
-    "relogios": "historico/parcial_Technomarine_relogios.txt",
-    "fontes": "historico/parcial_Technomarine_fontes.txt",
-    "notas": "historico/notas_Technomarine.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída; gravando v1363. Technos e Tecnotempo ficam para a próxima execução."
-  }
+  "adiadas_obs": {}
 }

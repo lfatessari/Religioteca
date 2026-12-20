@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1907,
-  "ultima_versao": 1359,
+  "proxima_linha_marcas": 1912,
+  "ultima_versao": 1363,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27811,6 +27811,98 @@
         "Taranis"
       ],
       "obs": "Sites oficiais só abriram depois de aparecerem em busca 'extended'; Firecrawl sem créditos; Taranis adiada (2 fontes)"
+    },
+    {
+      "versao": 1360,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Tavannes",
+          "linha": 1908,
+          "relogios": 94,
+          "fontes": 76,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3,
+          "dados": "GK",
+          "site_bloqueado": true
+        }
+      ],
+      "obs": "Site tavannes-watch.swiss com client_error/limite; 35 refs modernas só por título de busca; Firecrawl sem créditos; TB Buti e Techne ficam para a próxima"
+    },
+    {
+      "versao": 1361,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Techne",
+          "linha": 1910,
+          "relogios": 90,
+          "fontes": 98,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3,
+          "dados": "C (K não achado); B corrigido USA→Suécia"
+        }
+      ],
+      "obs": "Techne revelou-se grande (séries antigas 245–477 com dezenas de códigos): fez sozinha; TB Buti e Technik ficam para a próxima. Firecrawl com poucos créditos (6 usados)."
+    },
+    {
+      "versao": 1362,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "TB Buti",
+          "linha": 1909,
+          "relogios": 56,
+          "fontes": 43,
+          "vermelho": true,
+          "grande": false,
+          "passadas": 2,
+          "correcoes": "D,J",
+          "dados": "G,H,K não achados"
+        }
+      ],
+      "adiadas": [
+        "Technik"
+      ],
+      "obs": "Pendências Akhor (itens 121–125) já estavam aplicadas na v1323. Technik adiada (homônimas TECHNIK 4X/@technik4x, Technik 3, Technic; nada liga ao @technikwatches). Technomarine (grande) fica sozinha para a próxima execução. Firecrawl com poucos créditos (3 usados)."
+    },
+    {
+      "versao": 1363,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Technomarine",
+          "linha": 1912,
+          "relogios": 975,
+          "fontes": 168,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              133,
+              930
+            ],
+            "2": [
+              20,
+              21
+            ],
+            "3": [
+              15,
+              24
+            ]
+          },
+          "dados": "K (logo)",
+          "correcoes": "nenhuma (só anotado em M)"
+        }
+      ],
+      "firecrawl": "tinha créditos no início; esgotaram após ~87 páginas do site oficial (renovam 21/12 13:43 UTC)",
+      "obs": "Catálogo oficial tem 2.247 referências; só 838 lidas (Firecrawl sem créditos). Pendências Akhor 121–125 já aplicadas (v1323). Technos e Tecnotempo ficam para a próxima execução (Technomarine é grande)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
