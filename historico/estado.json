@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1901,
-  "ultima_versao": 1356,
+  "proxima_linha_marcas": 1904,
+  "ultima_versao": 1358,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27742,6 +27742,47 @@
       ],
       "firecrawl": "sem créditos",
       "obs": "Tactum Solis adiada (só 6 fontes; 4 modelos no site oficial). Sites takanowatch.jp e talidara.com/tactumsolis.com: PROVENANCE_REQUIRED na 1ª tentativa; talidara.com e tactumsolis.com abriram depois via busca. Pendências Akhor já aplicadas (v1323)."
+    },
+    {
+      "versao": 1357,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Talley & Twine",
+          "linha": 1902,
+          "relogios": 33,
+          "fontes": 40,
+          "vermelho": false
+        },
+        {
+          "marca": "TAN ZE HUA",
+          "linha": 1903,
+          "relogios": 20,
+          "fontes": 25,
+          "vermelho": false,
+          "dados": "K"
+        }
+      ],
+      "obs": "TAOS (1904, peças únicas = grande) fica sozinha para a próxima execução; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1358,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "TAOS",
+          "linha": 1904,
+          "relogios": 14,
+          "fontes": 43,
+          "vermelho": false,
+          "grande": true,
+          "dados": "BCGK",
+          "correcoes": "D,I,J"
+        }
+      ],
+      "obs": "Site taoswatches.com PROVENANCE_REQUIRED; Firecrawl sem créditos; pendências Akhor já aplicadas; Tapferkeit e Taranis ficam para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
