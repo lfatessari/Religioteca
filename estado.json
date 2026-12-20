@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1923,
- "ultima_versao": 1368,
+ "proxima_linha_marcas": 1925,
+ "ultima_versao": 1369,
  "historico": [
   {
    "data": "2026-10-16",
@@ -28032,6 +28032,55 @@
     "C": "Genebra → Lugano (correção)"
    },
    "obs": "Ten Eleven Nine e Tennet ficam para a próxima (Tendence grande, sozinha)."
+  },
+  {
+   "versao": 1369,
+   "data": "2026-12-20",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Ten Eleven Nine",
+    "Tennet"
+   ],
+   "linhas_marcas": [
+    1924,
+    1925
+   ],
+   "relogios": {
+    "Ten Eleven Nine": 6,
+    "Tennet": 6
+   },
+   "fontes": {
+    "Ten Eleven Nine": 21,
+    "Tennet": 23
+   },
+   "vermelho": false,
+   "grande": false,
+   "catalogo_fechado": {
+    "Ten Eleven Nine": "tenelevennine.com + microbrandatlas.com + oracleoftime.com"
+   },
+   "lacunas": {
+    "Ten Eleven Nine": [
+     "H",
+     "K"
+    ],
+    "Tennet": [
+     "G",
+     "K"
+    ]
+   },
+   "correcoes": {
+    "Ten Eleven Nine": [
+     "J"
+    ],
+    "Tennet": [
+     "H",
+     "D",
+     "J",
+     "I"
+    ]
+   },
+   "firecrawl": "sem créditos",
+   "obs": "Tense Watches (provavelmente grande) fica para a próxima, sozinha. tenelevennine.com e tensewatch.com: PROVENANCE_REQUIRED na tentativa direta; tenelevennine.com abriu depois via busca. Pendências Akhor já aplicadas (v1323)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -28140,21 +28189,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-20T21:43:24Z",
- "ultimo_sinal": "2026-12-20T21:48:52Z",
- "em_andamento": {
-  "marcas": [
-   "Ten Eleven Nine",
-   "Tennet"
-  ],
-  "linha_marcas": 1924,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "Pesquisa das duas concluída; gravação v1369 em andamento. Tense Watches (provavelmente grande) fica para a próxima."
- }
+ "adiadas_obs": {}
 }
