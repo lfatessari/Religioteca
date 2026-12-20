@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1910,
-  "ultima_versao": 1361,
+  "proxima_linha_marcas": 1911,
+  "ultima_versao": 1362,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27848,6 +27848,28 @@
         }
       ],
       "obs": "Techne revelou-se grande (séries antigas 245–477 com dezenas de códigos): fez sozinha; TB Buti e Technik ficam para a próxima. Firecrawl com poucos créditos (6 usados)."
+    },
+    {
+      "versao": 1362,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "TB Buti",
+          "linha": 1909,
+          "relogios": 56,
+          "fontes": 43,
+          "vermelho": true,
+          "grande": false,
+          "passadas": 2,
+          "correcoes": "D,J",
+          "dados": "G,H,K não achados"
+        }
+      ],
+      "adiadas": [
+        "Technik"
+      ],
+      "obs": "Pendências Akhor (itens 121–125) já estavam aplicadas na v1323. Technik adiada (homônimas TECHNIK 4X/@technik4x, Technik 3, Technic; nada liga ao @technikwatches). Technomarine (grande) fica sozinha para a próxima execução. Firecrawl com poucos créditos (3 usados)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27956,35 +27978,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T14:42:54Z",
-  "ultimo_sinal": "2026-12-20T14:52:49Z",
-  "em_andamento": {
-    "marcas": [
-      "TB Buti",
-      "Technik"
-    ],
-    "linha_marcas": 1909,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a_passada"
-    ],
-    "passada": 1,
-    "obs": "Technomarine (3ª do plano) é grande: fica para a próxima execução sozinha"
-  }
+  "adiadas_obs": {}
 }
