@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1914,
-  "ultima_versao": 1365,
+  "proxima_linha_marcas": 1918,
+  "ultima_versao": 1366,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27956,6 +27956,28 @@
         "Teleport"
       ],
       "obs": "Tecnotempo sem site oficial: tudo de anúncios (Catawiki/Watch-Store, Preloved, Finn, Ricardo, tutti); C, G, K não achados. Teleport adiada (sem site nem anúncios). Tedoro fica para a próxima (Tecnotempo grande foi sozinha). Pendências Akhor já aplicadas (v1323). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1366,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Tedoro": {
+          "relogios": 8,
+          "fontes": 18,
+          "vermelho": false
+        },
+        "Tempest": {
+          "relogios": 7,
+          "fontes": 24,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Temporal Goods (só estojos)"
+      ],
+      "lote": "historico/passada_unica/lote_1366.json",
+      "obs": "Pendências dos posts (Akhor 121–125) já estavam aplicadas; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28064,21 +28086,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T18:40:53Z",
-  "ultimo_sinal": "2026-12-20T19:06:11Z",
-  "em_andamento": {
-    "marcas": [
-      "Tedoro",
-      "Tempest",
-      "Temporal Goods"
-    ],
-    "linha_marcas": 1915,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1366.md",
-    "secoes_feitas": [],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

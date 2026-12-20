@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1912,
-  "ultima_versao": 1363,
+  "proxima_linha_marcas": 1918,
+  "ultima_versao": 1366,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27903,6 +27903,81 @@
       ],
       "firecrawl": "tinha créditos no início; esgotaram após ~87 páginas do site oficial (renovam 21/12 13:43 UTC)",
       "obs": "Catálogo oficial tem 2.247 referências; só 838 lidas (Firecrawl sem créditos). Pendências Akhor 121–125 já aplicadas (v1323). Technos e Tecnotempo ficam para a próxima execução (Technomarine é grande)."
+    },
+    {
+      "versao": 1364,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Technos",
+          "linha": 1913,
+          "relogios": 391,
+          "fontes": 106,
+          "vermelho": true,
+          "grande": true,
+          "passadas": {
+            "1": [
+              66,
+              349
+            ],
+            "2": [
+              21,
+              19
+            ],
+            "3": [
+              19,
+              28
+            ]
+          },
+          "dados": "K não achado",
+          "site_bloqueado": true
+        }
+      ],
+      "obs": "Site technos.com.br bloqueado (PROVENANCE_REQUIRED/robots); Firecrawl sem créditos; ~312 linhas com link do anúncio em C."
+    },
+    {
+      "versao": 1365,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tecnotempo"
+      ],
+      "linhas_relogios": 126,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": 56,
+        "2": 24,
+        "3": 12
+      },
+      "adiadas": [
+        "Teleport"
+      ],
+      "obs": "Tecnotempo sem site oficial: tudo de anúncios (Catawiki/Watch-Store, Preloved, Finn, Ricardo, tutti); C, G, K não achados. Teleport adiada (sem site nem anúncios). Tedoro fica para a próxima (Tecnotempo grande foi sozinha). Pendências Akhor já aplicadas (v1323). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1366,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Tedoro": {
+          "relogios": 8,
+          "fontes": 18,
+          "vermelho": false
+        },
+        "Tempest": {
+          "relogios": 7,
+          "fontes": 24,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Temporal Goods (só estojos)"
+      ],
+      "lote": "historico/passada_unica/lote_1366.json",
+      "obs": "Pendências dos posts (Akhor 121–125) já estavam aplicadas; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
