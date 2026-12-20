@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1925,
-  "ultima_versao": 1369,
+  "proxima_linha_marcas": 1926,
+  "ultima_versao": 1370,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28081,6 +28081,35 @@
       },
       "firecrawl": "sem créditos",
       "obs": "Tense Watches (provavelmente grande) fica para a próxima, sozinha. tenelevennine.com e tensewatch.com: PROVENANCE_REQUIRED na tentativa direta; tenelevennine.com abriu depois via busca. Pendências Akhor já aplicadas (v1323)."
+    },
+    {
+      "versao": 1370,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tense Watches"
+      ],
+      "linhas_marcas": [
+        1926
+      ],
+      "relogios": 452,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 110,
+      "passadas": {
+        "1": [
+          98,
+          449
+        ],
+        "2": [
+          12,
+          3
+        ]
+      },
+      "lacunas": {
+        "Tense Watches": "H (+K pelo marca.json)"
+      },
+      "obs": "Tense grande, sozinha. Terra Cielo Mare e Terranova Watches ficam para a próxima; pré-pesquisa da Terranova em historico/notas_Terranova Watches.md (site diz Belo Horizonte, não Rio). Pendências Akhor (121–125) já estavam aplicadas (v1323). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28189,34 +28218,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T22:42:44Z",
-  "ultimo_sinal": "2026-12-20T23:18:33Z",
-  "em_andamento": {
-    "marcas": [
-      "Tense Watches"
-    ],
-    "linha_marcas": 1926,
-    "grande": true,
-    "relogios": "historico/parcial_Tense Watches_relogios.txt (formato V|handle|variante|arquivo|v; S=ficha; L=só listagem)",
-    "fontes": "historico/parcial_Tense Watches_fontes.txt",
-    "notas": "historico/notas_Tense Watches.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Tense é grande (101 produtos, variantes de madeira, personalização): sozinha. Terra Cielo Mare e Terranova ficam para a próxima; pré-pesquisa da Terranova em historico/notas_Terranova Watches.md."
-  }
+  "adiadas_obs": {}
 }
