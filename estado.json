@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1913,
-  "ultima_versao": 1364,
+  "proxima_linha_marcas": 1914,
+  "ultima_versao": 1365,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27935,6 +27935,27 @@
         }
       ],
       "obs": "Site technos.com.br bloqueado (PROVENANCE_REQUIRED/robots); Firecrawl sem créditos; ~312 linhas com link do anúncio em C."
+    },
+    {
+      "versao": 1365,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tecnotempo"
+      ],
+      "linhas_relogios": 126,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": 56,
+        "2": 24,
+        "3": 12
+      },
+      "adiadas": [
+        "Teleport"
+      ],
+      "obs": "Tecnotempo sem site oficial: tudo de anúncios (Catawiki/Watch-Store, Preloved, Finn, Ricardo, tutti); C, G, K não achados. Teleport adiada (sem site nem anúncios). Tedoro fica para a próxima (Tecnotempo grande foi sozinha). Pendências Akhor já aplicadas (v1323). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28043,34 +28064,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T17:42:53Z",
-  "ultimo_sinal": "2026-12-20T18:13:34Z",
-  "em_andamento": {
-    "marcas": [
-      "Tecnotempo"
-    ],
-    "linha_marcas": 1914,
-    "grande": true,
-    "relogios": "historico/parcial_Tecnotempo_relogios.txt",
-    "fontes": "historico/parcial_Tecnotempo_fontes.txt",
-    "notas": "historico/notas_Tecnotempo.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 2,
-    "obs": "Tecnotempo grande, sozinha; Teleport adiada; Tedoro para a próxima"
-  }
+  "adiadas_obs": {}
 }
