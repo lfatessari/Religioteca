@@ -1,0 +1,511 @@
+{
+ "marca": "Techne",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios (20/12/2026): 90 linhas, em 3 passadas (marca vermelha: além das linhas gravadas há muitas outras combinações de pulseira/caixa com código próprio nas séries antigas 245–477 que não aparecem em nenhuma fonte aberta; o site antigo technewatches.com/*.php e a Chrono24 não abriram). Os códigos atuais do site (TE-2462.22 etc.) substituíram os antigos de 6 dígitos (246.021 etc.); quando a correspondência é clara, a linha leva o código atual e cita o antigo em E. Linha Marine Offshore (2025) vendida no Japão pela distribuidora Beyond Cool (Makuake; o site da campanha diz que TECHNE é marca registrada da Woodshores AB). Corrigido B: 'USA' → 'Suécia' (site oficial technewatches.com: empresa Woodshores AB, Artillerigatan 58, Landskrona, Suécia; relógios 'curated in Sweden' e enviados da Suécia; a marca nasceu em 2007 na Suíça, Neuchâtel/Grandson, com Francis Jacquerye, ex-Longines — página Our Story). Ainda a verificar: a Microbrand Atlas ainda dá a sede em Neuchâtel; o site antigo (story.html) diz lançamento em 2009 e a página atual diz marca registrada em 2007. F (1.500) bate com os preços atuais do site (US$ 79 a 474); E/F não mudam. K não preenchido: o cabeçalho do site usa o nome em texto (só há o favicon icon.png).",
+ "correcoes": {
+  "B": "Suécia"
+ },
+ "correcoes_fontes": {
+  "B": [
+   "https://www.technewatches.com/pages/about",
+   "https://technewatches.com"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://technewatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 40
+  },
+  {
+   "url": "https://technewatches.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technewatches.com/pages/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://payhip.com/woodshores/collection/technewatches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://payhip.com/woodshores/collection/ateliertechne",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://payhip.com/b/D0OYL",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://payhip.com/b/cRfVL",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/techne/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/techne/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/new-from-techne-the-merlin-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-techne-goshawk-ref-411/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2010/08/22/techne-sparrow-hawk-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thetimebum.com/?p=886",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-sparrowhawk-373-053-watch-373-053",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-sparrowhawk-373-162-watch-373-162",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-sparrowhawk-373-161-watch-373-161",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.endclothing.com/ca/techne-instruments-296-merlin-watch-te-296-032.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://drop.com/buy/techn-harrier-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchsreviews.blogspot.com/2013/01/techne-instruments-sparrowhawk-pvd.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/collections/techne-pilot-watches/products.json?limit=250",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://longislandwatch.com/techne-sparrowhawk-ii-chronograph-477.061/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-goshawk-411-051-pilot-watch-411.051/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-harrier-386-123-pilot-watch-386.123/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-harrier-363-162-watch-363.162/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-harrier-367-172-pilot-watch-367.172/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-hummingbird-222-116-watch-222.116/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-hummingbird-222-113-watch-222-113",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-harrier-392-162-pilot-watch-392-162",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-harrier-392-051-pilot-watch-392-051",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-harrier-pilot-363-042-watch-363-042",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-harrier-pilot-363-051-watch-363-051",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-merlin-246-022-watch-snd568/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/techne-harrier-ref-392-and-362-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/review-the-techne-harrier-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/introducing-the-techne-harrier",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-techne-sparrowhawk-ii/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/introducing-the-newest-techne-sparrowhawk-ii",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.wristwatchreview.com/techne-conjures-up-a-new-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/techne-instruments-harrier-datequartz-pre-owned-pre2294",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-375-harrier-watch_techne-instruments_f9059753",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-373-sparrowhawk-watch_techne-instruments_d76ca011",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-388-harrier-watch_techne-instruments_cd3eaa4c",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-245-merlin-watch_techne-instruments_33d8a387",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/6e48718d_techn-eacute-instruments-296-merlin-watch_techne-instruments",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/9dbc6c56_techn-eacute-instruments-246-merlin-watch_techne-instruments",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-367-harrier-watch_techne-instruments_fe662e19",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/eec2d29b_techn-eacute-instruments-368-harrier-watch_techne-instruments",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://clothbase.com/items/b3500ec2_techn-eacute-instruments-373-sparrowhawk-watch_techne-instruments",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/techne-instruments-373-sparrowhawk-watch_techne-instruments_6bd1e945",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/6590129a_techne-instruments-388-harrier-watch_techne-instruments",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.steepandcheap.com/techne-harrier-388-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mudah.my/techne-instruments-merlin-296-watch-116315909.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.technewatches.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-goshawk-411-022-pilot-watch-411-022",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-goshawk-411-052-pilot-watch-411-052",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-goshawk-411-053-pilot-watch-411-053",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-goshawk-411-152-pilot-watch-411.152",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-sparrowhawk-ii-chronograph-477-053",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/category/brands/techne",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/techne-automatic-goshawk-411",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.faire.com/brand/b_e3xt3zcedy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pressreader.com/malaysia/the-star-malaysia-star2/20190710/281612421966008",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gessato.com/the-merlin-collection-by-techne/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/2pop_SoCal/collection/techne-merlin-quartz-1214094",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/techne-merlin-249-053-watch-249.053/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-merlin-280-053-watch-280-053",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-merlin-249-061-watch-249-061",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-harrier-375-042-pilot-watch-375.042/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-harrier-375-062-pilot-watch-375-062",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/techne-harrier-388-123-pilot-watch-388.123/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thewatchlibrary.co/products/harrier-386-gb-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/techne-merlin-246-061-watch-246-061",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.backcountry.com/techne-merlin-246-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.steepandcheap.com/techne-merlin-246-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchlibrary.co/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://technewatches.com/techne-harrier-368181.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://techne.wdsh.rs/techne-sunbird.php",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.prlog.org/12584024-techn-instruments-launches-the-harrier-carbon-series-watch-designed-for-air-traffic-controllers.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/brands/techne-instruments",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://microbrandatlas.com/brand/techne-instruments",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listings/brand/techne?q=Sparrowhawk+Chrono",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techne.wdsh.rs/techne-specials.php",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://techne.wdsh.rs/techne-merlin-twintime.php",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techne.wdsh.rs/techne-merlin.php",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techne.wdsh.rs/techne-merlin-246051.php",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techne.wdsh.rs/story.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://technewatches.tumblr.com/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://technewatches.tumblr.com/page/2",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://technewatches.com/techne-harrier-386121.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://item.rakuten.co.jp/beams-outlet/cj8954/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://jp.mercari.com/item/m64141079129",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wear.jp/item/12187394/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wear.jp/item/24324255/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wear.jp/item/8108420/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.makuake.com/project/techne/",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.insanityworks.org/randomtangent/2015/9/7/my-first-pilot-watch-techn-goshawk",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://coolmaterial.com/fashion/techne-watches/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://dappered.com/2013/05/win-it-the-techne-harrier-automatic/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
