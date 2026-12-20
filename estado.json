@@ -27652,7 +27652,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T04:42:53Z",
-  "ultimo_sinal": "2026-12-20T04:43:36Z",
+  "ultimo_sinal": "2026-12-20T04:48:16Z",
   "em_andamento": {
     "marcas": [
       "Statera Watch Co.",
@@ -27664,7 +27664,9 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída; gravando"
+    ],
     "passada": 1
   }
 }
