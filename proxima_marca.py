@@ -34,6 +34,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Temporal Goods": "não é marca de relógios: só faz o Rigid Case, estojo de viagem para um relógio (EUA, 2022; aBlogtoWatch, Por Homme, Uncrate, WatchClicker); nenhum relógio de pulso (20/12/2026, v1366)",
     "Teleport": "marca americana de relógios de moda (Nova York); sem site oficial (teleportwatches.com só citado pela Gear Patrol, fora das buscas), sem loja nem anúncios; só 4 matérias sobre o cronógrafo Actively Black x Teleport usado por Obama (Quill & Pad 2022/2023, Gear Patrol, Wrist Enthusiast) — refazer se aparecer site/loja (20/12/2026, v1365)",
     "Technik": "sem identidade confirmada: nenhuma fonte liga uma marca ao @technikwatches da coluna H; homônimas TECHNIK 4X (Tavannes, @technik4x), Technik 3 (smartwatch) e Technic Watches — não gravar modelos de homônima (20/12/2026, v1362)",
     "Taranis": "microbrand britânica (Nevez GMT, Triad Diver); taraniswatch.com PROVENANCE_REQUIRED e fora das buscas, Amazon UK e The Watch Forum recusaram, Firecrawl sem créditos; só 2 fontes abertas (Trustpilot, WatchCrunch) — refazer com Firecrawl (20/12/2026, v1359)",
