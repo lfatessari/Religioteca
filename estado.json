@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1896,
-  "ultima_versao": 1354,
+  "proxima_linha_marcas": 1897,
+  "ultima_versao": 1355,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27649,6 +27649,44 @@
       },
       "firecrawl": "sem créditos",
       "obs": "szantotime.com (site real) não abriu: PROVENANCE_REQUIRED. Pendências Akhor 121–125 já estavam aplicadas (v1323)."
+    },
+    {
+      "versao": 1355,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tacs"
+      ],
+      "linhas_marcas": [
+        1897
+      ],
+      "relogios": {
+        "Tacs": 100
+      },
+      "fontes": {
+        "Tacs": 114
+      },
+      "passadas": {
+        "1": [
+          89,
+          64
+        ],
+        "2": [
+          15,
+          34
+        ],
+        "3": [
+          10,
+          1
+        ]
+      },
+      "vermelho": true,
+      "grande": true,
+      "lacunas": {
+        "Tacs": "H,K"
+      },
+      "firecrawl": "sem créditos",
+      "obs": "Tactum Solis e Takano ficam para a próxima (Tacs grande, sozinha). Sites tacs-watch.com/tacs-image.com: PROVENANCE_REQUIRED/robots; a lista de 53 itens da tacs-watch.com/en/8-watches abriu depois via busca (pág. 2 não). Pendências Akhor já aplicadas (v1323); documento do Projeto não lido (sem ferramenta Projects)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27757,36 +27795,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T07:42:54Z",
-  "ultimo_sinal": "2026-12-20T08:03:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Tacs"
-    ],
-    "linha_marcas": 1897,
-    "grande": true,
-    "relogios": "historico/parcial_Tacs_relogios.txt",
-    "fontes": "historico/parcial_Tacs_fontes.txt",
-    "notas": "historico/notas_Tacs.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada",
-      "gravando"
-    ],
-    "passada": 2,
-    "obs": "Tacs considerada grande (dezenas de referências TS1xxx–TS25xx); Tactum Solis e Takano ficam para a próxima. Firecrawl sem créditos; sites oficiais deram PROVENANCE_REQUIRED."
-  }
+  "adiadas_obs": {}
 }
