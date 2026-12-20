@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1907,
-  "ultima_versao": 1359,
+  "proxima_linha_marcas": 1908,
+  "ultima_versao": 1360,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27811,6 +27811,25 @@
         "Taranis"
       ],
       "obs": "Sites oficiais só abriram depois de aparecerem em busca 'extended'; Firecrawl sem créditos; Taranis adiada (2 fontes)"
+    },
+    {
+      "versao": 1360,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Tavannes",
+          "linha": 1908,
+          "relogios": 94,
+          "fontes": 76,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3,
+          "dados": "GK",
+          "site_bloqueado": true
+        }
+      ],
+      "obs": "Site tavannes-watch.swiss com client_error/limite; 35 refs modernas só por título de busca; Firecrawl sem créditos; TB Buti e Techne ficam para a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27919,31 +27938,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T12:40:44Z",
-  "ultimo_sinal": "2026-12-20T13:21:47Z",
-  "em_andamento": {
-    "marcas": [
-      "Tavannes"
-    ],
-    "linha_marcas": 1908,
-    "grande": true,
-    "relogios": "historico/parcial_Tavannes_relogios.txt",
-    "fontes": "historico/parcial_Tavannes_fontes.txt",
-    "notas": "historico/notas_Tavannes.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "2a passada"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
