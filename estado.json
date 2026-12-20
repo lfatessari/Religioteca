@@ -28191,19 +28191,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-20T22:42:44Z",
-  "ultimo_sinal": "2026-12-20T22:43:36Z",
+  "ultimo_sinal": "2026-12-20T22:48:45Z",
   "em_andamento": {
     "marcas": [
-      "Tense Watches",
-      "Terra Cielo Mare",
-      "Terranova Watches"
+      "Tense Watches"
     ],
     "linha_marcas": 1926,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_Tense Watches_relogios.txt",
+    "fontes": "historico/parcial_Tense Watches_fontes.txt",
+    "notas": "historico/notas_Tense Watches.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "Tense é grande (101 produtos, variantes de madeira, personalização): sozinha. Terra Cielo Mare e Terranova ficam para a próxima; pré-pesquisa da Terranova em historico/notas_Terranova Watches.md."
   }
 }
