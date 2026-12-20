@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1897,
-  "ultima_versao": 1355,
+  "proxima_linha_marcas": 1901,
+  "ultima_versao": 1356,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27687,6 +27687,61 @@
       },
       "firecrawl": "sem créditos",
       "obs": "Tactum Solis e Takano ficam para a próxima (Tacs grande, sozinha). Sites tacs-watch.com/tacs-image.com: PROVENANCE_REQUIRED/robots; a lista de 53 itens da tacs-watch.com/en/8-watches abriu depois via busca (pág. 2 não). Pendências Akhor já aplicadas (v1323); documento do Projeto não lido (sem ferramenta Projects)."
+    },
+    {
+      "versao": 1356,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Takano",
+        "Talidara"
+      ],
+      "linhas_marcas": [
+        1900,
+        1901
+      ],
+      "relogios": {
+        "Takano": 20,
+        "Talidara": 1
+      },
+      "fontes": {
+        "Takano": 54,
+        "Talidara": 12
+      },
+      "vermelho": {
+        "Takano": true,
+        "Talidara": false
+      },
+      "grande": false,
+      "passadas": {
+        "Takano": {
+          "1": [
+            32,
+            11
+          ],
+          "2": [
+            11,
+            9
+          ],
+          "3": [
+            11,
+            0
+          ]
+        }
+      },
+      "catalogo_fechado": {
+        "Talidara": "talidara.com + ablogtowatch.com + uncrate.com"
+      },
+      "lacunas": {
+        "Tactum Solis": "I,K",
+        "Takano": "nada (H e K sem fonte)",
+        "Talidara": "B"
+      },
+      "adiadas": [
+        "Tactum Solis"
+      ],
+      "firecrawl": "sem créditos",
+      "obs": "Tactum Solis adiada (só 6 fontes; 4 modelos no site oficial). Sites takanowatch.jp e talidara.com/tactumsolis.com: PROVENANCE_REQUIRED na 1ª tentativa; talidara.com e tactumsolis.com abriram depois via busca. Pendências Akhor já aplicadas (v1323)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27795,31 +27850,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T08:42:55Z",
-  "ultimo_sinal": "2026-12-20T08:54:35Z",
-  "em_andamento": {
-    "marcas": [
-      "Tactum Solis",
-      "Takano",
-      "Talidara"
-    ],
-    "linha_marcas": 1898,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Gravando v1356 (Takano 20 relógios vermelha, Talidara 1; Tactum Solis adiada, dados no lote)."
-  }
+  "adiadas_obs": {}
 }
