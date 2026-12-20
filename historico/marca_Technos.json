@@ -1,0 +1,542 @@
+{
+ "marca": "Technos",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – technos.com.br (página inicial recusada pela leitura automática; listagens bloqueadas pelo robots.txt) e sale.technos.com.br (erro); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios (20/12/2026): 391 linhas em 3 passadas (99 fontes), quase todas de lojas brasileiras (Magazine Luiza, Casas Bahia, Ponto Frio, Extra, Dafiti, Kabum) e, para os antigos, de revendas e arquivos (eBay, Timeline Watch, Timeanagram, 1stDibs, Analog Shift, FiveFortyFive). Marca VERMELHA: o site oficial technos.com.br não abriu para leitura automática (página inicial recusada; listagens bloqueadas pelo robots; sale.technos.com.br com erro), o Firecrawl estava sem créditos e o Mercado Livre recusou todas as páginas; o catálogo atual tem centenas de referências a mais (cada busca do Magazine Luiza tinha até 25 páginas e só a 1ª de cada pôde ser lida) e a linha antiga suíça (anos 1950–1980: Sky Diver, The King, Borazon, Sky Light, Orrery etc.) só aparece em anúncios, quase sempre sem referência. Cerca de 310 linhas estão com o link do anúncio na coluna C, sem foto (as buscas do Magazine Luiza não mostram o endereço das fotos); vale revisitar com o site oficial ou o Firecrawl. Relógios suíços antigos e alguns modelos com códigos T…/TAM…/TGM… (mercado japonês, época Heiwado) entraram como Technos. Só anotado (nada corrigido): a fundação foi em 1900, em Welschenrohr (Suíça), por Melchior Gunzinger (M. Gunzinger-Hug); a marca Technos foi registrada em 1924 por Joseph Gunzinger; no Brasil desde 1956 (Centauro Importadora, RS; o NeoFeed diz 1958, com Mário Goettems); fábrica em Manaus; direitos mundiais com a Technos da Amazonia Swiss SARL, de Neuchâtel (Wikipedia e Chronopedia, confirmados por Forbes e IstoÉ). A cidade-sede (São Paulo) não foi confirmada nas fontes abertas. Edições especiais achadas: Connect Sports Flamengo (2022, 3.000 peças) e a 2ª versão com mostradores assinados por Zico; Skydiver Automático 500M reeditado em julho de 2026 em edição limitada de 1.000 peças (euqueroinvestir), sem referência publicada, não gravado como linha.",
+ "fontes": [
+  {
+   "url": "https://www.magazineluiza.com.br/busca/relogio+technos/",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/technos/",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/technos+skydiver/",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/technos+legacy/",
+   "passada": 1,
+   "novos": 29
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+technos+golf/",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/relogio+automatico+technos/",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/relogio+technos+masculino+quartzo/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/relogio+technos+masculino+slim/",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Technos_(watches)",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neofeed.com.br/finde/o-choque-de-gestao-que-permitiu-a-technos-superar-a-crise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://forbes.com.br/forbes-money/2023/04/do-prejuizo-aos-milhoes-a-virada-de-negocios-da-technos/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://istoedinheiro.com.br/technos-da-a-volta-por-cima-com-relogios-inteligentes-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://euqueroinvestir.com/estiloelazer/technos-skydiver-novos-relogios-automaticos",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-golf-2115laq-2m/p/1579466293",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-skydiver-wt2050aen-1p-prata-masculino/p/1581612785",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-racer-premium-2315lbc-t1y/p/1576741521",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-analogico-masculino-2115kqb-8l/p/1520229180",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-dourado-preto-quadrado-social-calendario-2115kobs-1p/p/1564825619",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-anadigi-dourado-bj3496aa-1d/p/1582270465",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-ts-digitech-prata-yxdad1431ad-2p/p/1576966555",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-skymaster-prata-6p27dut-1p/p/1576670574",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-ts-digitech-prata-yxdad1431aa-1p/p/1576966963",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-masculino-analogico-technos-racer-2115kne-1y-prata/p/55039326",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-automatico-dourado-8205om-1p/p/1572474070",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-masculino-automatico-bicolor-8205pb-2p-relogio-technos-masculino-acqua-bicolor-8205pb-2p/p/1572450889",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-prata-feminino-technos-brilho-203aaf-1k/p/1573165985",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/kit-relogio-technos-masculino-2115ucd-k1r/p/1583003920",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-feminino-connect-duo-p01ae-4p-rose-full/p/14261727",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-technos-feminino-mini-dourado-2035nag-1p/p/1582171675",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/relogio-masculino-technos-connect-smartwatch-m1ac-5p-aco-prata/p/14423245",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.casasbahia.com.br/smartwatch-masculino-technos-connect-sports-tsportsaa-8p-bluetooth-tela-full-touch-lcd-preto/p/55039324",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.dafiti.com.br/technos/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.dafiti.com.br/special-price/bolsas-e-acessorios-masculinos/technos/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.dafiti.com.br/bolsas-e-acessorios-femininos/relogios/technos._Incolor/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.dafiti.com.br/bolsas-e-acessorios-masculinos/relogios/technos._Incolor/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/technos-sky-diver-automatic-vintage",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fivefortyfive.nz/products/technos-1970squartzskydiver",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.analogshift.com/products/technos-supercompressor-as00239",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeanagram.com/products/57549",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.1stdibs.com/jewelry/watches/wrist-watches/technos-stainless-steel-skydiver-orange-dial-automatic-wristwatch-ref-10709/id-j_3597873",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchcrunch.com/mikaeshin/posts/my-watches-from-technos-a-brazilian-brand-18791",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/technos-skydiver-cuarzo.221970/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/306465144712",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/b/Technos-Diver-Wristwatches/31387/bn_99542855",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://www.hardware.com.br/?p=215623",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mobiletime.com.br/?p=743931",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everywatch.com/technos/sky-diver/watch-12493765",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+technos+2117/",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+technos+2115mpp/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+skymaster/",
+   "passada": 1,
+   "novos": 26
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/kit+relogio+digital+technos/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/technos+digitech/",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+technos+esqueleto/",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/2117lfj/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/relogio+technos/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://m.magazineluiza.com.br/busca/technos/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.tupi.fm/entretenimento/apos-sucesso-de-vendas-technos-lanca-2a-versao-de-smartwatch-do-flamengo-agora-com-assinatura-de-zico/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://canaltech.com.br/smartwatch/technos-lanca-relogio-do-flamengo-com-mostradores-assinados-pelo-zico-228507/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maquinadoesporte.com.br/futebol/flamengo-e-technos-fecham-parceria-e-lancam-smartwatch-inedito/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kabum.com.br/produto/951828/relogio-smartwatch-technos-flamengo-preto-unissex-tmaxag-7r",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/technos-sky-diver-vintage-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeline.watch/watch/1968-technos-sky-diver-ref-1163",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeanagram.com/products/7500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/technos/watch-695614",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/technos/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/b/Technos-Watches/31387/bn_80622010",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.pontofrio.com.br/technos-feminino-trend-dourado-2035ndq-1k/p/1576747999",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-dress-bicolor-2035nfv-1k/p/1582764453",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-feminino-style-dourado-2035mzu-1x/p/1582171669",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-rose-2035ndp-1j/p/1576748032",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-crystal-preto-2036mtu-1p-2036mtu-1p/p/1572450513",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-feminino-dress-bicolor-2035nbv-1j/p/1583006033",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-ceramic-saphire-dourado-2035mzl-1b-2035mzl-1b/p/1572450436",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-elos-rose-2036mtn-1j/p/1582773307",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-feminino-crystal-dourado-751aa-1d-751aa-1d/p/1572450695",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-feminino-crystal-preto-751ab-1p-751ab-1p/p/1572450572",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-riviera-2350am-1a-dourado/p/1581560417",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-grandtech-dourado-js15eoa-1p/p/1576680265",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-riviera-rose-2015cex-1m/p/1582810629",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-riviera-prata-2350ao-0a/p/1582842507",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-feminino-riviera-dourado-2015cew-1a/p/1582810618",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-skydiver-bicolor-wt2050al-t1p/p/1582171681",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-acqua-prata-2415ek-1k/p/1576680263",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-acqua-preto-2415ed-1p/p/1573100455",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-ceramic-sapphire-2015cek-2b/p/1572914737",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-feminino-slim-rose-vj20aa-1m/p/1582773315",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://forbes.com.br/forbeslife/2025/05/infomercial-technos-tradicao-em-movimento/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-masculino-steel-dourado-2015cfh-0p/p/1582808748",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/kit-technos-masculino-steel-preto-2115nax-k0p-2115nax-k0p/p/1576682554",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-masculino-ts-digiana-dourado-y0908aaa-1p/p/1563347531",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-golf-2115lap-1p-dourado/p/1581539347",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-racer-prata-2115uag-1p-relogio-technos-masculino-racer-basico-prata-2115uag-1p/p/1572419975",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-automatico-g3265zhaa-1p/p/1579468593",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-skydiver-bicolor-wt2050axn-1p/p/1576747993",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pontofrio.com.br/relogio-technos-masculino-skymaster-prata-6p27dut-1p/p/1573100459",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/kit+pulso+technos",
+   "passada": 3,
+   "novos": 10
+  },
+  {
+   "url": "https://www.magazineluiza.com.br/busca/relogio+retangular+dourado",
+   "passada": 3,
+   "novos": 7
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-masculino-2115laq-2m/p/1569801442",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.extra.com.br/relogio-technos-masculino-2115laq-2m/p/1576670640",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://wikiwand.com/en/Technos_(watches)",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://chronopedia.club/Technos",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeline.watch/?p=7913",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timeline.watch/?p=8462",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.timeline.watch/watch/technos-alarm/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://brucesworldofwatches.blogspot.com/2023/03/technos-introduces-atomium-watch.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004101110-technos.html",
+   "passada": 3,
+   "novos": 1
+  }
+ ]
+}
