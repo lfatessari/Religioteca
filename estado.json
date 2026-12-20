@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1908,
-  "ultima_versao": 1360,
+  "proxima_linha_marcas": 1910,
+  "ultima_versao": 1361,
   "historico": [
     {
       "data": "2026-10-16",
@@ -27830,6 +27830,24 @@
         }
       ],
       "obs": "Site tavannes-watch.swiss com client_error/limite; 35 refs modernas só por título de busca; Firecrawl sem créditos; TB Buti e Techne ficam para a próxima"
+    },
+    {
+      "versao": 1361,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Techne",
+          "linha": 1910,
+          "relogios": 90,
+          "fontes": 98,
+          "vermelho": true,
+          "grande": true,
+          "passadas": 3,
+          "dados": "C (K não achado); B corrigido USA→Suécia"
+        }
+      ],
+      "obs": "Techne revelou-se grande (séries antigas 245–477 com dezenas de códigos): fez sozinha; TB Buti e Technik ficam para a próxima. Firecrawl com poucos créditos (6 usados)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -27938,23 +27956,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T13:42:48Z",
-  "ultimo_sinal": "2026-12-20T13:57:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Techne"
-    ],
-    "linha_marcas": 1910,
-    "grande": true,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa (3 passadas)",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "Techne revelou-se grande (dezenas de referências antigas): sozinha; TB Buti e Technik ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }
