@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1922,
-  "ultima_versao": 1367,
+  "proxima_linha_marcas": 1923,
+  "ultima_versao": 1368,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28008,6 +28008,30 @@
           "J"
         ]
       }
+    },
+    {
+      "versao": 1368,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tendence"
+      ],
+      "linha_marcas": 1923,
+      "relogios": 214,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 127,
+      "passadas": {
+        "1": 99,
+        "2": 16,
+        "3": 12
+      },
+      "site_bloqueado": false,
+      "dados_marcas": {
+        "K": "logo tendence.jp",
+        "C": "Genebra → Lugano (correção)"
+      },
+      "obs": "Ten Eleven Nine e Tennet ficam para a próxima (Tendence grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28116,30 +28140,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T20:41:02Z",
-  "ultimo_sinal": "2026-12-20T21:17:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Tendence"
-    ],
-    "linha_marcas": 1923,
-    "grande": true,
-    "relogios": "historico/parcial_Tendence_relogios.txt",
-    "fontes": "historico/parcial_Tendence_fontes.txt",
-    "notas": "historico/notas_Tendence.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 2,
-    "obs": "Tendence é grande (catálogo extenso, Watchonista paginado, catálogos do Japão): feita sozinha; Ten Eleven Nine e Tennet ficam para a próxima. Dados em historico/build_Tendence.py (gera os relógios)."
-  }
+  "adiadas_obs": {}
 }
