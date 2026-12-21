@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1926,
-  "ultima_versao": 1370,
+  "proxima_linha_marcas": 1927,
+  "ultima_versao": 1371,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28110,6 +28110,47 @@
         "Tense Watches": "H (+K pelo marca.json)"
       },
       "obs": "Tense grande, sozinha. Terra Cielo Mare e Terranova Watches ficam para a próxima; pré-pesquisa da Terranova em historico/notas_Terranova Watches.md (site diz Belo Horizonte, não Rio). Pendências Akhor (121–125) já estavam aplicadas (v1323). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1371,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Terra Cielo Mare"
+      ],
+      "linhas_marcas": [
+        1927
+      ],
+      "relogios": 97,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 89,
+      "passadas": {
+        "1": [
+          66,
+          80
+        ],
+        "2": [
+          10,
+          9
+        ],
+        "3": [
+          13,
+          1
+        ]
+      },
+      "lacunas": {
+        "Terra Cielo Mare": "K não achado (site fora do ar)"
+      },
+      "correcoes": {
+        "Terra Cielo Mare": [
+          "C",
+          "I"
+        ]
+      },
+      "site_bloqueado": true,
+      "firecrawl": "sem créditos",
+      "obs": "TCM grande, sozinha. Terranova Watches e Tesouro Timepiece ficam para a próxima (pré-pesquisa da Terranova em historico/notas_Terranova Watches.md). Pendências Akhor 121–125 já aplicadas (v1323)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28218,35 +28259,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-20T23:42:42Z",
-  "ultimo_sinal": "2026-12-21T00:14:13Z",
-  "em_andamento": {
-    "marcas": [
-      "Terra Cielo Mare"
-    ],
-    "linha_marcas": 1927,
-    "grande": true,
-    "relogios": "historico/parcial_Terra Cielo Mare_relogios.txt",
-    "fontes": "historico/parcial_Terra Cielo Mare_fontes.txt",
-    "notas": "historico/notas_Terra Cielo Mare.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11b-p2",
-      "11b-p3"
-    ],
-    "passada": 3,
-    "obs": "TCM grande: sozinha. Terranova e Tesouro ficam p/ próxima."
-  }
+  "adiadas_obs": {}
 }
