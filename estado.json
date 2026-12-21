@@ -28666,7 +28666,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T13:43:13Z",
-  "ultimo_sinal": "2026-12-21T13:44:04Z",
+  "ultimo_sinal": "2026-12-21T13:47:35Z",
   "em_andamento": {
     "marcas": [
       "Timor Watch Company",
@@ -28677,8 +28677,12 @@
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "notas": "historico/notas_bateria_v1386.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
     "passada": 1
   }
 }
