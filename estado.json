@@ -28953,19 +28953,26 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T22:40:56Z",
-  "ultimo_sinal": "2026-12-21T22:40:56Z",
+  "ultimo_sinal": "2026-12-21T22:45:49Z",
   "em_andamento": {
     "marcas": [
-      "Tom Ford",
-      "Tonas Wood",
-      "Tool Watch Co"
+      "Tom Ford"
     ],
     "linha_marcas": 1968,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_tomford_relogios.txt",
+    "fontes": "historico/parcial_tomford_fontes.txt",
+    "notas": "historico/notas_tomford.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "Tom Ford é grande: só ela nesta bateria; Tonas Wood e Tool Watch Co ficam para a próxima"
   }
 }
