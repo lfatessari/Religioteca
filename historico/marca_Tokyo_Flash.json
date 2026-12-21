@@ -1,0 +1,576 @@
+{
+ "marca": "Tokyo Flash",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 21/12/2026 (Passada única): 134 modelos — 44 da loja atual (tokyoflash.com/collections/watches), 70 do Watch Museum do site oficial (modelos esgotados) e 20 modelos antigos (linhas Nekura, Pimp, Barcode, Kisai, 2004–2010) achados na imprensa e em lojas. Marca vermelha: o site antigo (2000–2018) tinha muitos modelos que não estão no Watch Museum atual e não aparecem nas fontes abertas. H corrigido: '@tokyoflash' → '@tokyoflashjapan' (link do Instagram no rodapé do site oficial). Sem foto lida (link da página do produto em C): 10 do Watch Museum e 6 da loja atual. Códigos GSTF são da loja Shade Station (anotados em E). Site oficial: a home, o blog (blog.tokyoflash.com) e as versões .oembed das coleções não abriram para leitura automática (PROVENANCE); as páginas de coleção e de produto abriram.",
+ "correcoes": {
+  "H": "@tokyoflashjapan"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://tokyoflash.com/products/console-acetate-led-watch",
+   "https://tokyoflash.com/pages/testimonials"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum.oembed?page=2",
+   "passada": 1,
+   "novos": 50
+  },
+  {
+   "url": "https://www.dialicious.com/en/tokyo_flash",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://il.shadestation.com/Tokyo-Flash-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tokyo-Flash/GSTF0287",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/thermohygro-analog-watch.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tokyoflash.com/products/console-acetate-led-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tokyoflash.com/pages/testimonials",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/jlr7-led-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tokyoflash.com/products/keisan-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/retsu-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/rpm-led-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tokyoflash.com/products/oto-sound-sensitive-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches",
+   "passada": 1,
+   "novos": 41
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.europastar.com/1004114463.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/category/brands/tokyoflash",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/2008/07/15/tokyoflash-blows-out-five-new-watches/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.core77.com/posts/17022/Yasushi-Kimuras-bewildering-array-of-watch-designs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.for-sale.co.uk/tokyo-flash",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.touchofmodern.com/sales/tokyo-flash/tokyo-flash-sequence-digital",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/2008/04/25/review-tokyoflash-star-performer-and-zero-g-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://techcrunch.com/2008/10/17/review-tokyoflash-s-mode-oberon-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://au.shadestation.com/designer-watches/Tokyo-Flash/GSTF0205",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://nz.shadestation.com/designer-watches/Tokyo-Flash/GSTF0213",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tokyo-Flash/GSTF0247",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nz.shadestation.com/designer-watches/Tokyo-Flash/GSTF0248",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.shadestation.com/designer-watches/Tokyo-Flash/GSTF0246",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tokyoflash.com/es/kisai-upload",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://technogreatideas.blogspot.com/2008/01/top-10-most-hard-to-read-tokyo-flash.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearlive.com/news/article/q307-tokyoflash-remakes-classic-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gizmodo.com/scramble-and-progression-tokyo-flash-watches-arent-tota-394741",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://coolmaterial.com/watches/tokyoflash-negative-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://the-gadgeteer.com/2006/03/24/tokyoflash_b_version_by_twelve_5_9",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearlive.com/news/article/tokyoflash_binary_watches_boystuff_02280818",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://techstyles.com.au/the-kisai-traffic-watch-from-tokyoflash/watches/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://the-gadgeteer.com/2010/04/27/tokyoflash-releases-the-kisai-broke-usb-rechargeable-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://the-gadgeteer.com/?p=5626",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://the-gadgeteer.com/2007/04/25",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.engadget.com/tag/TokyoflashKisai",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://stuff.tv/?p=189956",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://the-gadgeteer.com/?p=5746",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://the-gadgeteer.com/?p=5587",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/compass-analog-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/equalizer-high-frequency-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/drive-analog-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/stencil-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/eclipse-neo-analog-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/maze-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/adjust-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/quasar-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/kaidoku-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/maru-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/pimp-p2-ipb-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/katana-one-hand-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/kwh-revolving-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/blade-carbon-fiber-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/x-acetate-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/rotar-revolving-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/satellite-x-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/adjust-wood-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/q-version-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/online-wood-motion-sensor-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/spider-acetate-transparent-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/fusion-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/stencil-wood-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/tenmetsu-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/maze-wood-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/logo-binary-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/console-wood-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/mugen-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/shower-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/sequence-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/morse-2-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/pimp-p2-pusher-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/pimp-p2-lr-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/xtal-wood-mesh-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/quasar-silicone-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/satellite-x-acetate-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/clone-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/logo-wood-binary-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/sequence-wood-mesh-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/zero-g-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watches/products/kaidoku-wood-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/airo-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/voltmeter-analog-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/products/hydraulic-micro-motor-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum/products/model-2-nixie-tube-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum/products/rpm-wood-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum/products/rpm-gold-led-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum/products/spider-transparent-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/collections/watch-museum/products/on-air-acetate-lcd-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://coolhunting.com/style/pimp-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://newatlas.com/the-pimp-watch/3232",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://newatlas.com/the-equaliser-watch/4558",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watcharama.com/pimp-star-performer/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gizmodo.com/pimp-watch-redux-star-performer-17573",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://boingboing.net/2008/07/15/tokyoflash-nekura-wa.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://advancewatches.blogspot.com/2010/05/tokyoflash-nekura-watches-analog-dial.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://walyou.com/?p=37033",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gizmodo.com/tokyoflash-barcode-black-looks-large-and-awesome-272561",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/?p=66979",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/?p=55385",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://techcrunch.com/?p=76064",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/?p=7155",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://techcrunch.com/?p=27381",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://gizmodo.com/gizmodo-gallerys-kisai-tenmetsu-tokyoflash-watch-can-no-5105069",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/nekura-scramble",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.retrotogo.com/2008/07/nekura-tumbler.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/pages/contact-us",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/pages/help-faq",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://tokyoflash.com/pages/payment-shipping-options",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
