@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1931,
-  "ultima_versao": 1373,
+  "proxima_linha_marcas": 1932,
+  "ultima_versao": 1374,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28214,6 +28214,33 @@
         ]
       },
       "obs": "Camden (grande) parada antes; lista parcial salva em em_andamento."
+    },
+    {
+      "versao": 1374,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "The Camden Watch Company"
+      ],
+      "linhas_marcas": [
+        1932
+      ],
+      "relogios": 387,
+      "linhas_relogios": "191764-192150",
+      "vermelho": true,
+      "grande": true,
+      "fontes": {
+        "passada_1": 57,
+        "passada_2": 15
+      },
+      "lacunas": {
+        "The Camden Watch Company": [
+          "K (logo do Microbrand Atlas)"
+        ]
+      },
+      "site_bloqueado": "parcial",
+      "firecrawl": "sem créditos",
+      "obs": "339 linhas com link da página do produto em C (fotos não acessíveis). Próxima: The Electricianz."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28322,22 +28349,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_andamento": {
-    "marcas": [
-      "The Camden Watch Company"
-    ],
-    "linha_marcas": 1932,
-    "grande": true,
-    "relogios": "historico/parcial_The_Camden_Watch_Company_titulos.txt",
-    "fontes": "historico/parcial_The_Camden_Watch_Company_fontes.txt",
-    "notas": "historico/notas_The_Camden_Watch_Company.md",
-    "secoes_feitas": [
-      "1"
-    ],
-    "passada": 1,
-    "obs": "Marca grande (~7 páginas × 48 relógios no site oficial). Lista parcial de títulos/slugs já salva (sem fotos). Fazer sozinha; páginas 2,3,4,6,7 de /collections/watches precisam vir de busca (deram PROVENANCE_REQUIRED). Firecrawl estava sem créditos em 20/12/2026. Depois dela: The Electricianz (provavelmente grande também)."
-  },
-  "em_execucao": "2026-12-21T02:40:41Z",
-  "ultimo_sinal": "2026-12-21T03:16:24Z"
+  "adiadas_obs": {}
 }
