@@ -1,0 +1,372 @@
+{
+ "marca": "The Camden Watch Company",
+ "usa_codigos": false,
+ "logo": "https://iqqobdhdaiavmynhkwop.supabase.co/storage/v1/object/public/brand-logos/39c78049-04aa-4ef4-840c-15f461d62744-atlas-approved-20261005-r2-fdb477d864ce.png",
+ "site_bloqueado": "Parcial – camdenwatchcompany.com: home, products.json e fichas de produto dão PROVENANCE_REQUIRED na leitura automática e as coleções vêm sem fotos; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 21/12/2026: 387 linhas. 349 vêm das coleções do site oficial (dez/2026: No.24, No.27, GMT, Moonphase, Witchcraft, Till Death, No.29, No.88, SMALL No.88, No.253, No.274 quartzo/automático/Open Heart/Skeleton, edições Memento Mori, Midnight, 1843, Celestial, Dandy, Northern, Crest, Camden Giving 250, Rebecca Vincent, Thy Barber, KPP, Chef, relógio de bolso) e 38 de imprensa, WatchPolice, Microbrand Atlas e loja do Royal Museums Greenwich (edições antigas: 5 anos, Tom Sayers, Chap, Purple, Punk Rock, Black Mother of Pearl, Kickstarter 2017, GMT Greenwich Edition, ROG 350). As páginas de coleção do site não mostram fotos na leitura automática e as fichas de produto não abrem (PROVENANCE_REQUIRED); por isso 339 linhas têm na coluna C o link da página do produto, e não a foto (rever com navegador). Firecrawl sem créditos. Marca VERMELHA: há mais modelos antigos/esgotados (WatchPolice rastreia 304 modelos; páginas 2 de all-no-27, all-no-29, all-no-88 e special-editions 2–3 não vieram em busca). K = logo do Microbrand Atlas (microbrandatlas.com/brand/camden). Só anotado: o guia de tamanhos oficial dá No.24 27 mm, No.27 37 mm, SMALL No.88 36 mm, No.88 39 mm, No.253 41 mm, No.29 43 mm; o No.274 automático usa Sellita SW200-1 (38 mm) e o No.29 automático, Miyota 8215 na 1ª série (2017) e NH35 depois. A J atual lista poucos modelos (No.24, No.27 GMT, No.274, relógio de bolso) — não alterada.",
+ "fontes": [
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/watches",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/watches?page=5",
+   "passada": 1,
+   "novos": 48
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/special-editions",
+   "passada": 1,
+   "novos": 31
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-products?page=1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/pages/explore-the-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpolice.com/brands/camden-watch-company",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://teddybaldassarre.com/en-ca/pages/brand-reviews/camden-watch-company",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stanleyjamesjewellery.co.uk/products/no-29-type-ii-automatic-steel-and-tan",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stanleyjamesjewellery.co.uk/products/camden-watches-automatic-steel-oxblood-tan",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://stanleyjamesjewellery.co.uk/products/camden-watches-no-27-gmt-steel-and-tan",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stanleyjamesjewellery.co.uk/products/camden-watches-no-29-automatic-tan",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/memento-mori",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-24-watches",
+   "passada": 1,
+   "novos": 27
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-88-watches",
+   "passada": 1,
+   "novos": 31
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-253-watches",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-27-watches",
+   "passada": 1,
+   "novos": 28
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-29-watches",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-no-274-swiss-made-watches",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/watches?page=3",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/for-him?page=4&limit=48",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/for-him?page=5&limit=48",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/for-him?page=6&limit=48",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all?page=6",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/all-products?page=5",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/other-products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/newest-products",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/the-northern-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/no-29",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/no-29-automatic-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/automatic-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/no-274-automatic-swiss-made-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/green-watches-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/rose-gold-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/steel-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/pages/size-guide",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/no-27-camden-chap-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/camden-x-thy-barber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.camdenwatchcompany.com/collections/no-29?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.rmg.co.uk/products/the-camden-watch-company-gmt-watch-greenwich-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.rmg.co.uk/products/the-camden-watch-company-royal-observatory-greenwich-350-celebration-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.rmg.co.uk/collections/watches/products/the-camden-watch-company-gmt-steel-and-mesh-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.rmg.co.uk/collections/shop-by-theme/products/buy-the-camden-watch-company-gmt-steel-watch-with-tan-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.rmg.co.uk/products/the-camden-watch-company-gmt-watch-rose-gold-and-oxblood",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/camden-watch-company/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2019/12/07/the-camden-watch-company-five-year-anniversary-collection-no-29-and-type-ii-no-27/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://masterhorologer.com/2021/07/26/camden-watch-company-no-88-tom-sayers-type-ii/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.thejewelrymagazine.com/independent-brand-the-camden-watch-company-teams-up-with-the-chap-magazine-to-create-special-collection-watch/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://london-tv.co.uk/the-camden-watch-company-add-two-limited-edition-watches-to-five-year-edition-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://opulencemag.co.uk/2023/08/04/the-camden-watch-company-introduce-the-no-27-oxblood/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://opulencemag.co.uk/2024/06/11/fathers-day-gifting-with-the-camden-watch-co/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fabukmagazine.com/the-camden-watch-company-launch-their-first-swiss-made-automatic-timepiece/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/cj_suaverino/reviews/the-camden-watch-company-no-88-momento-mori-ox-blood-special-edition-review-43341",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://microbrandatlas.com/brand/camden",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.county.wedding/grooms-news/25507/the-camden-watch-company-has-unveiled-a-new-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/the-camden-watch-company-enters-its-purple-patch/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://masterhorologer.com/2019/12/07/the-camden-watch-company-punk-rock-watch/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2020/07/09/the-camden-watch-company-no-24-black-mother-of-pearl/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2020/12/17/the-camden-watch-company-no-29-type-ii-automatic-limited-edition/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2017/10/10/the-camden-watch-company-no-29-automatic-crowd-funding-stainless-steel-watches-miyota-8215-movement/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2020/02/22/the-camden-watch-company-no-29-crest-edition-new-limited-edition-celebrates-the-camden-borough-coat-of-arms/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2021/07/26/camden-watch-company-no-29-with-racing-green-dial/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shortlist.com/style/camden-watch-companys-new-timepiece-is-inspired-by-one-of-londons-wildest-duels",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004089612.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thechap.co.uk/?p=21410",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thedailybrit.co.uk/?p=32057",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://benswatchclub.squarespace.com/blog/camden-watch-company-review",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.behance.net/gallery/57647743/The-Camden-Watch-Company-Automatic-Watch-Collection",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://stanleyjamesjewellery.co.uk/products/camden-watches-no-29-automatic-steel-navy-and-oxblood",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.stanleyjamesjewellery.co.uk/products/camden-watches-no-274-automatic-memento-mori-tan-black",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.newswire.com/news/market-boom-for-british-inspired-brands-londons-dedicated-watch-brand-20045129",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
