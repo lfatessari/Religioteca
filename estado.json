@@ -28822,7 +28822,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T18:43:11Z",
-  "ultimo_sinal": "2026-12-21T18:44:28Z",
+  "ultimo_sinal": "2026-12-21T18:50:56Z",
   "em_andamento": {
     "marcas": [
       "TK Alexander",
@@ -28834,9 +28834,20 @@
     "fontes": "historico/parcial_Tockr_fontes.txt",
     "notas": "historico/notas_Tockr.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b",
+      "2a passada"
     ],
     "passada": 1,
-    "obs": "Todd Snyder (1963) a dimensionar; TK Alexander com só 1 fonte (aBlogtoWatch patrocinado), site tk-alexander.de PROVENANCE_REQUIRED; Firecrawl sem créditos"
+    "obs": "Todd Snyder (1963) a dimensionar; TK Alexander com só 1 fonte (aBlogtoWatch patrocinado), site tk-alexander.de PROVENANCE_REQUIRED; Firecrawl sem créditos | Pesquisa da Tockr concluída (33 relógios, 53 fontes, vermelha); TK Alexander adiada; Todd Snyder fica para a próxima (provavelmente grande). Gravação v1391 em andamento."
   }
 }
