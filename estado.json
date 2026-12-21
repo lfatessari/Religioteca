@@ -28868,5 +28868,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T19:42:49Z",
-  "ultimo_sinal": "2026-12-21T19:42:49Z"
+  "ultimo_sinal": "2026-12-21T19:43:46Z",
+  "em_andamento": {
+    "marcas": [
+      "Todd Snyder"
+    ],
+    "linha_marcas": 1963,
+    "grande": false,
+    "relogios": "historico/parcial_Todd_Snyder_relogios.txt",
+    "fontes": "historico/parcial_Todd_Snyder_fontes.txt",
+    "notas": "historico/notas_Todd_Snyder.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Tokyo Flash tratada como grande (catálogo de centenas de designs desde 2000): fica para a próxima execução, sozinha."
+  }
 }
