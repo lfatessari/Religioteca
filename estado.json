@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1933,
-  "ultima_versao": 1375,
+  "proxima_linha_marcas": 1936,
+  "ultima_versao": 1376,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28256,6 +28256,39 @@
       "grande": true,
       "site_bloqueado": true,
       "obs": "Tratada como grande (sozinha). Corrigido J. K não achado. The Western Brothers e Theorein ficam para a próxima execução."
+    },
+    {
+      "versao": 1376,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Theorema"
+      ],
+      "linhas_marcas": [
+        1936
+      ],
+      "relogios": 260,
+      "linhas_relogios": "192191-192450",
+      "vermelho": true,
+      "grande": true,
+      "fontes": {
+        "passada_1": 258,
+        "passada_2": 13,
+        "passada_3": 12
+      },
+      "adiadas": [
+        "The Western Brothers",
+        "Theorein"
+      ],
+      "lacunas": {
+        "Theorema": [
+          "H",
+          "K não existem (só @tufina_watches e logo da Tufina)"
+        ]
+      },
+      "site_bloqueado": "parcial",
+      "firecrawl": "sem créditos",
+      "obs": "Loja oficial tufinawatches.com; 67 linhas com link da página em C. Pionier excluída."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28364,35 +28397,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T04:42:47Z",
-  "ultimo_sinal": "2026-12-21T05:21:14Z",
-  "em_andamento": {
-    "marcas": [
-      "Theorema"
-    ],
-    "linha_marcas": 1936,
-    "grande": true,
-    "relogios": "historico/parcial_Theorema_relogios.txt",
-    "fontes": "historico/parcial_Theorema_fontes.txt",
-    "notas": "historico/notas_Theorema.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 1,
-    "obs": "The Western Brothers e Theorein: sem fontes para os modelos -> ADIADAS nesta execução (v1376). Fotos em historico/parcial_Theorema_imgs.txt (handle|foto|tam|mov|wr). Falta 2a passada (vermelha). Pesquisa concluída; dados_Theorema.txt e marca_Theorema.json em historico/, gravação em andamento."
-  }
+  "adiadas_obs": {}
 }
