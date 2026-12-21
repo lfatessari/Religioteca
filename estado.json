@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1945,
-  "ultima_versao": 1380,
+  "ultima_versao": 1381,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28401,6 +28401,16 @@
         1945
       ],
       "obs": "Tiffany & Co. (grande) fica para a próxima execução"
+    },
+    {
+      "versao": 1381,
+      "data": "2026-12-21",
+      "tipo": "posts",
+      "marcas": [
+        "Akrivia",
+        "Rexhep Rexhepi"
+      ],
+      "obs": "itens 126 a 130: I, J e M da Akrivia; 8 linhas Rexhep Rexhepi apagadas da Akrivia (já existiam na Rexhep Rexhepi); AK-01 (2013); coluna E de 9 linhas"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28511,7 +28521,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T09:42:53Z",
-  "ultimo_sinal": "2026-12-21T09:55:09Z",
+  "ultimo_sinal": "2026-12-21T09:56:54Z",
   "em_andamento": {
     "marcas": [
       "Tiffany & Co."
@@ -28530,6 +28540,6 @@
       "9"
     ],
     "passada": 1,
-    "obs": "pendências dos posts da Akrivia em gravação (v1381)"
+    "obs": "pendências da Akrivia gravadas na v1381"
   }
 }
