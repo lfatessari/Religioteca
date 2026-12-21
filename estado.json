@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1939,
-  "ultima_versao": 1377,
+  "proxima_linha_marcas": 1941,
+  "ultima_versao": 1378,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28331,6 +28331,42 @@
       },
       "firecrawl": "sem créditos",
       "obs": "Sites oficiais deram PROVENANCE_REQUIRED na 1ª tentativa direta; abriram depois via busca. Nome real 'The Unemployed Philosophers Guild' (coluna A diz 'Guide'; anotado em M). Pendências Akhor já aplicadas (v1323); documento do Projeto não lido (sem ferramenta Projects)."
+    },
+    {
+      "versao": 1378,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Thomas Aubert",
+        "Thomas Mercer"
+      ],
+      "linhas_marcas": [
+        1940,
+        1941
+      ],
+      "relogios": 18,
+      "linhas_relogios": "192518-192535",
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Thomas Aubert": 16,
+        "Thomas Mercer": 43
+      },
+      "lacunas": {
+        "Thomas Aubert": [
+          "E",
+          "F",
+          "G",
+          "K não existem (só Instagram; Séléné não foi vendido)"
+        ]
+      },
+      "correcoes": {
+        "Thomas Mercer": {
+          "H": "@thomasmercerchronometers -> @thomasmerceruk"
+        }
+      },
+      "firecrawl": "não usado",
+      "obs": "Thomas Mercer: só cronômetros de marinha/relógios de mesa (sem relógios de pulso). Thomas Aubert: só o Séléné (também na Aubert & Ramel). Thomas Prescher (grande, peças únicas) adiada para a próxima execução; notas em historico/notas_Thomas_Prescher.md. Sites oficiais prescher.ch e thomasmercer.com deram PROVENANCE_REQUIRED direto. Pendências Akhor já aplicadas antes (v1323)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28439,24 +28475,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T06:40:55Z",
-  "ultimo_sinal": "2026-12-21T07:11:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Thomas Aubert",
-      "Thomas Mercer"
-    ],
-    "linha_marcas": 1940,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação"
-    ],
-    "passada": 1,
-    "obs": "Thomas Prescher (grande, peças únicas) fica para a próxima execução; notas em historico/notas_Thomas_Prescher.md"
-  }
+  "adiadas_obs": {}
 }
