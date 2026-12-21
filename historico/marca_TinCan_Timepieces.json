@@ -1,0 +1,87 @@
+{
+ "marca": "TinCan Timepieces",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1386 (passada única): 62 relógios (cada cor/versão uma linha) de 15 fontes. O site oficial tincantime.com (Shopify, aberto pelo Firecrawl) lista 22 produtos de relógio; o sitemap de produtos bate com a lista (nenhum produto escondido). Fora do site só há o blog da WIS Straps, a página GovServ (posts do Facebook da marca) e 2 anúncios do eBay da própria marca (SS-1 de 2025, US$ 249). A marca não usa códigos de referência; os SKUs da SubTimer Ceramic ficaram na coluna E. Fundada pelo submarinista da Marinha dos EUA Scotty (dono e CEO) com uma enfermeira anestesista (página do The Nurse Anesthetist's Watch); sede nas Golden Isles, Brunswick, Geórgia.",
+ "fontes": [
+  {
+   "url": "https://www.tincantime.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 62
+  },
+  {
+   "url": "https://www.tincantime.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/sitemap_products_1.xml?from=1&to=99999999999",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wisstraps.com/blogs/watch-blogs/tincan-timepieces-built-by-a-submariner-for-the-community-that-inspired-it",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.govserv.org/US/Brunswick/252947274569383/Tin-Can-Timepieces-LLC.",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/157249357449",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/157249344666",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/pages/swcs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/products/the-585",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/collections/the-anchor-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/collections/the-subtimer",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/collections/the-ss-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tincantime.com/collections/the-nuclear-heritage-watch",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
