@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1943,
-  "ultima_versao": 1379,
+  "proxima_linha_marcas": 1945,
+  "ultima_versao": 1380,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28382,6 +28382,25 @@
       "site_bloqueado": true,
       "fontes": 55,
       "dados_marcas": "K (logo)"
+    },
+    {
+      "versao": 1380,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Thorn"
+      ],
+      "adiadas": [
+        "Thorr"
+      ],
+      "relogios": 52,
+      "vermelho": true,
+      "fontes": 48,
+      "linhas_marcas": [
+        1944,
+        1945
+      ],
+      "obs": "Tiffany & Co. (grande) fica para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

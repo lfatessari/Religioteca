@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1943,
-  "ultima_versao": 1379,
+  "proxima_linha_marcas": 1945,
+  "ultima_versao": 1380,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28382,6 +28382,25 @@
       "site_bloqueado": true,
       "fontes": 55,
       "dados_marcas": "K (logo)"
+    },
+    {
+      "versao": 1380,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Thorn"
+      ],
+      "adiadas": [
+        "Thorr"
+      ],
+      "relogios": 52,
+      "vermelho": true,
+      "fontes": 48,
+      "linhas_marcas": [
+        1944,
+        1945
+      ],
+      "obs": "Tiffany & Co. (grande) fica para a próxima execução"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28490,29 +28509,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T08:43:32Z",
-  "ultimo_sinal": "2026-12-21T09:25:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Thorn",
-      "Thorr"
-    ],
-    "linha_marcas": 1944,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8"
-    ],
-    "passada": 3,
-    "obs": "Tiffany & Co. (grande) fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
