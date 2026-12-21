@@ -28754,7 +28754,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T16:40:59Z",
-  "ultimo_sinal": "2026-12-21T16:41:36Z",
+  "ultimo_sinal": "2026-12-21T16:45:21Z",
   "em_andamento": {
     "marcas": [
       "Titoni"
@@ -28764,7 +28764,13 @@
     "relogios": "historico/parcial_Titoni_relogios.txt",
     "fontes": "historico/parcial_Titoni_fontes.txt",
     "notas": "historico/notas_Titoni.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7(parcial)"
+    ],
     "passada": 1,
     "falta_dados": {
       "Titoni": [
