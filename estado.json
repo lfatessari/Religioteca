@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1950,
-  "ultima_versao": 1384,
+  "proxima_linha_marcas": 1951,
+  "ultima_versao": 1385,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28524,6 +28524,38 @@
       },
       "firecrawl": "sem créditos",
       "obs": "Timex (1951, grande) fica sozinha na próxima execução; pendências Akrivia já aplicadas na v1381"
+    },
+    {
+      "versao": 1385,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Timex"
+      ],
+      "linhas_marcas": [
+        1951
+      ],
+      "relogios": 1018,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": [
+          65,
+          741
+        ],
+        "2": [
+          15,
+          153
+        ],
+        "3": [
+          12,
+          124
+        ]
+      },
+      "dados_marcas": "K (logo)",
+      "firecrawl": "sem créditos",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam aplicadas desde a v1381; nada a aplicar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28632,30 +28664,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T12:43:06Z",
-  "ultimo_sinal": "2026-12-21T13:33:35Z",
-  "em_andamento": {
-    "marcas": [
-      "Timex"
-    ],
-    "linha_marcas": 1951,
-    "grande": true,
-    "relogios": "historico/parcial_Timex_relogios.txt",
-    "fontes": "historico/parcial_Timex_fontes.txt",
-    "notas": "historico/notas_Timex.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
