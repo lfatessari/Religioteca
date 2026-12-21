@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1945,
-  "ultima_versao": 1381,
+  "proxima_linha_marcas": 1946,
+  "ultima_versao": 1382,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28411,6 +28411,41 @@
         "Rexhep Rexhepi"
       ],
       "obs": "itens 126 a 130: I, J e M da Akrivia; 8 linhas Rexhep Rexhepi apagadas da Akrivia (já existiam na Rexhep Rexhepi); AK-01 (2013); coluna E de 9 linhas"
+    },
+    {
+      "versao": 1382,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tiffany & Co."
+      ],
+      "linhas_marcas": [
+        1946
+      ],
+      "relogios": 149,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 111,
+      "passadas": {
+        "1": [
+          79,
+          121
+        ],
+        "2": [
+          20,
+          15
+        ],
+        "3": [
+          12,
+          18
+        ]
+      },
+      "lacunas": {
+        "Tiffany & Co.": [
+          "K"
+        ]
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28519,29 +28554,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T09:42:53Z",
-  "ultimo_sinal": "2026-12-21T10:05:36Z",
-  "em_andamento": {
-    "marcas": [
-      "Tiffany & Co."
-    ],
-    "linha_marcas": 1946,
-    "grande": true,
-    "relogios": "historico/parcial_Tiffany_relogios.txt",
-    "fontes": "historico/parcial_Tiffany_fontes.txt",
-    "notas": "historico/notas_Tiffany.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "pesquisa terminada; gravando v1382"
-  }
+  "adiadas_obs": {}
 }
