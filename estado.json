@@ -28511,5 +28511,18 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T09:42:53Z",
-  "ultimo_sinal": "2026-12-21T09:42:53Z"
+  "ultimo_sinal": "2026-12-21T09:45:52Z",
+  "em_andamento": {
+    "marcas": [
+      "Tiffany & Co."
+    ],
+    "linha_marcas": 1946,
+    "grande": true,
+    "relogios": "historico/parcial_Tiffany_relogios.txt",
+    "fontes": "historico/parcial_Tiffany_fontes.txt",
+    "notas": "historico/notas_Tiffany.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "pendências dos posts da Akrivia em gravação (v1381)"
+  }
 }
