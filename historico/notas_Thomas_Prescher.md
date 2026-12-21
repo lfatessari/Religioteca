@@ -6,3 +6,6 @@ Modelos achados:
 - Triple Axis Tourbillon Regulator - TP.TAT.R (25 peças, ouro rosa 43mm, ônix, CHF 525.000 s/ IVA, 2008) https://cms.gphg.org/uploads/gphg2010_thomas_prescher_10_0711_triple_axis_tourbillon_01_9beae1ba7d.jpg
 - Triple Axis Tourbillon Regulator Sport (2009), Mysterious Automatic Double Axis Tourbillon (2010) https://i0.wp.com/masterhorologer.com/wp-content/uploads/2023/03/Thomas-Prescher-Mysterious-Automatic-Double-Axis-Tourbillon.jpg , Qatar (2009), Sculptura Una (2009), Central Perpetual Calendar QP1 (2009), Tempusvivendi (2010; várias peças únicas), Nemo Sailor (2012, bronze+aço), Nemo Captain Triple Axis (ouro vermelho+paládio), Nemo Sub I (2014), Nemo Repeater, Desiderata, Mysterious Project (2022), pocket watch double axis 2003.
 Links ainda não abertos (vieram de busca): monochrome nemo-sailor launch, nemo-repeater, ablogtowatch nemo-sub, nemo captain, phillips CH080120/51 e 193936, watchprosite digests, independentintimeus, techcrunch floating tourbillon, hypebeast 2010, luxuriousmagazine nemo captain.
+
+## Execução de 21/12/2026 (manhã) — concluída, v1379
+Gravados 29 relógios (marca grande, vermelha). Passada 1: 41 fontes; passada 2: 14 fontes (3 relógios novos). Logo da AHCI. Site prescher.ch bloqueado (coluna L).
