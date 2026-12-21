@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1959,
-  "ultima_versao": 1389,
+  "proxima_linha_marcas": 1960,
+  "ultima_versao": 1390,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28680,6 +28680,38 @@
       },
       "firecrawl": "com créditos no início (5 páginas do site oficial); acabaram às ~16:44 UTC",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Titus e TK Alexander ficam para a próxima execução."
+    },
+    {
+      "versao": 1390,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titus"
+      ],
+      "linhas_marcas": [
+        1960
+      ],
+      "relogios": 359,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 152,
+      "passadas": {
+        "1": [
+          118,
+          335
+        ],
+        "2": [
+          20,
+          18
+        ],
+        "3": [
+          14,
+          3
+        ]
+      },
+      "lacunas": {},
+      "firecrawl": "sem créditos (acabaram em 21/12; renovam em 22/12)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. TK Alexander e Tockr ficam para a próxima execução. 113 relógios sem foto (link da página)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28788,29 +28820,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T17:42:46Z",
-  "ultimo_sinal": "2026-12-21T18:22:54Z",
-  "em_andamento": {
-    "marcas": [
-      "Titus"
-    ],
-    "linha_marcas": 1960,
-    "grande": true,
-    "relogios": "historico/parcial_Titus_relogios.txt",
-    "fontes": "historico/parcial_Titus_fontes.txt",
-    "notas": "historico/notas_Titus.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "Titus grande, sozinha; TK Alexander e Tockr ficam para a próxima. Pesquisa concluída; gravação em andamento."
-  }
+  "adiadas_obs": {}
 }
