@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1954,
-  "ultima_versao": 1386,
+  "proxima_linha_marcas": 1956,
+  "ultima_versao": 1387,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28584,6 +28584,25 @@
         "TinCan Timepieces": "CGHK"
       },
       "firecrawl": "com créditos (~20 créditos usados)"
+    },
+    {
+      "versao": 1387,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tiret",
+        "Tismo Genève"
+      ],
+      "relogios": {
+        "Tiret": 54,
+        "Tismo Genève": 10
+      },
+      "fontes": {
+        "Tiret": 43,
+        "Tismo Genève": 16
+      },
+      "vermelho": false,
+      "obs": "Titan (grande) fica para a próxima execução; pendências Akrivia (itens 126-130) já estavam na v1381"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28692,34 +28711,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T14:40:56Z",
-  "ultimo_sinal": "2026-12-21T15:10:24Z",
-  "em_andamento": {
-    "marcas": [
-      "Tiret",
-      "Tismo Genève"
-    ],
-    "linha_marcas": 1955,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Gravando v1387 (Tiret 54, Tismo 10); Titan (grande) fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
