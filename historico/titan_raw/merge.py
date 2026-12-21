@@ -25,7 +25,7 @@ with open('../dados_Titan.txt','w') as f:
         e=[]
         if extra: e.append(extra)
         if not img:
-            img=purl; e.append('Foto não carregou na listagem; a coluna C traz o link da página do produto.')
+            img=purl; e.append('Sem foto na fonte; a coluna C traz o link da página do produto.')
         if price and purl.startswith('https://www.titan.co.in'): e.append(f'Preço no site oficial em dez/2026: ₹ {price}.')
         f.write(f"{nm}|{code}|{img}|{' '.join(e)}\n")
 json.dump(fontes,open('fontes.json','w'),indent=0)
