@@ -34,6 +34,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Tokyo Street": "sem site oficial nem perfil @tokyostreetwatches achados; a única Tokyo Street achada é uma marca japonesa de LED de 2008–2009 (aBlogtoWatch, Gizmodo), sem certeza de ser a mesma (21/12/2026, v1394)",
+    "Tolentino": "só uma fonte (Forbes Itália BrandVoice 2022: Undici/11, Cercola, Cesare Angrisani); sem site oficial, loja ou Kickstarter achados (21/12/2026, v1394)",
     "TK Alexander": "marca de Schramberg (Alemanha), FREEDIMENSION de 2021; site tk-alexander.de bloqueado por robots e Firecrawl sem créditos; só 2 fontes de fora (aBlogtoWatch patrocinado, fórum Hablemos de Relojes) — refazer com navegador ou créditos (21/12/2026, v1391)",
     "Timus": "Kickstarter 'TIMUS - Infinite Designs With One Watch Movement' (Singapura) cancelado pelo criador em 09/11/2019; site timuswatches.com não existe mais (DNS); só 2 fontes de fora (aBlogtoWatch patrocinado, Kaminsky Blog) sobre o M7 Timeverse/Classic, nenhuma loja ou anúncio de relógio entregue — provavelmente nunca produzido (21/12/2026, v1386)",
     "TimeCore": "só um modelo (Eclipse, Kickstarter 2022, 3 versões) em duas fontes de fora (aBlogtoWatch patrocinado, Master Horologer); site oficial timecorewatches.com e LinkedIn bloqueados por robots, Kickstarter sem permissão, Firecrawl sem créditos — refazer com navegador ou com créditos (21/12/2026, v1383)",
