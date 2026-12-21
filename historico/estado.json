@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1959,
-  "ultima_versao": 1389,
+  "proxima_linha_marcas": 1962,
+  "ultima_versao": 1391,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28680,6 +28680,84 @@
       },
       "firecrawl": "com créditos no início (5 páginas do site oficial); acabaram às ~16:44 UTC",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Titus e TK Alexander ficam para a próxima execução."
+    },
+    {
+      "versao": 1390,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titus"
+      ],
+      "linhas_marcas": [
+        1960
+      ],
+      "relogios": 359,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 152,
+      "passadas": {
+        "1": [
+          118,
+          335
+        ],
+        "2": [
+          20,
+          18
+        ],
+        "3": [
+          14,
+          3
+        ]
+      },
+      "lacunas": {},
+      "firecrawl": "sem créditos (acabaram em 21/12; renovam em 22/12)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. TK Alexander e Tockr ficam para a próxima execução. 113 relógios sem foto (link da página)."
+    },
+    {
+      "versao": 1391,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tockr"
+      ],
+      "linhas_marcas": [
+        1961,
+        1962
+      ],
+      "relogios": 33,
+      "vermelho": true,
+      "grande": false,
+      "fontes": 53,
+      "passadas": {
+        "1": [
+          41,
+          40
+        ],
+        "2": [
+          12,
+          2
+        ]
+      },
+      "lacunas": {
+        "TK Alexander": [
+          "B",
+          "C",
+          "G"
+        ],
+        "Tockr": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Tockr": [
+          "C"
+        ]
+      },
+      "adiadas": [
+        "TK Alexander"
+      ],
+      "firecrawl": "sem créditos (renovam em 22/12)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Todd Snyder (1963) fica para a próxima execução (colaborações Timex: provavelmente grande). tockr.com e tk-alexander.de não abriram (PROVENANCE/robots)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
