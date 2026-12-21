@@ -1,0 +1,163 @@
+{
+ "marca": "Timeless Watch",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Marca identificada como a Timeless Swiss Watch Sàrl (Lausanne), criada por Maël Oberkampf, linha HMS (site oficial timeless-watch.ch; FHS, Europa Star, GPHG). Atenção: a The Timeless Watches (thetimelesswatches.net, restauração de movimentos) e a linha HMS da Baltic são homônimas e ficaram de fora. H corrigido: @timelesswatch → @timeless.swiss.watch (rodapé do site oficial). J corrigido: 'Coleções clássicas' → linhas HMS 001, 002 e 003 com preços. Só anotado: D 'design clássico acessível' é genérica (a marca faz relógios neo-vintage suíços com calibre STP 1-11); E=2 e F=1500 não batem com os preços reais (CHF 1.350–1.650, cerca de R$ 8.800–10.700, o que daria E=3 ou 4). K não preenchido: o cabeçalho do site oficial não mostrou o arquivo do logo.",
+ "correcoes": {
+  "H": "@timeless.swiss.watch",
+  "J": "HMS 001 (2020) — primeiro modelo, 41,5 mm, automático STP 1-11, 250 peças; reeditado em 2025 nas versões Azur e Terra; CHF 1.350–1.550\n\nHMS 002 (2020) — mostrador antracite, 250 peças; cerca de € 1.230\n\nHMS 003 (2023) — mostrador em dois tons, 41,5 × 12,8 mm, 44 h, 50 m, séries de 40 peças por cor; concorrente do GPHG 2023; CHF 1.450–1.650\n\nHMS 003 LN1 (2023) — colaboração Label Noir em PVD preto, 20 peças; CHF 2.450"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://timeless-watch.ch/contact/"
+  ],
+  "J": [
+   "https://timeless-watch.ch/product/001-azure/",
+   "https://timeless-watch.ch/product/bk-a-bl/",
+   "https://gphg.org/en/watches/hms-003",
+   "https://www.europastar.com/time-keeper/1004113905-timeless-x-label-noir-custom-hms-003-limited.html",
+   "https://www.fhs.swiss/eng/2020_11_05_03_Timeless.html"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://thetimelesswatches.net/pages/aboutus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fhs.swiss/eng/2020_11_05_03_Timeless.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.europastar.com/the-watch-files/new-watch-brands/1004092277-timeless-the-new-brand-with-a-retro-futurist.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2020/11/24/timeless-hms-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/hms-003",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchonista.com/watches/timeless-swiss-watch-hms-003/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-timeless-hms",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/hands-on-the-peculiar-timeless-hms/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004113905-timeless-x-label-noir-custom-hms-003-limited.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeless-watch.ch/timeless/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeless-watch.ch/contact/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeless-watch.ch/product/br-a-bl/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://timeless-watch.ch/product/bl-a-bl/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://timeless-watch.ch/product/bk-a-bl/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeless-watch.ch/product/001-azure/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeless-watch.ch/product/003-ln1/?modele=003+LN1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-003-automatic-white-41-5mm-45571",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.montredo.com/fr/products/timeless-watch-hms-003-automatic-green-41-5mm-2-45569",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-001-automatic-blue-42mm-48763",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-001-automatic-terracotta-42mm-48764",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-002-automatic-multicolored-41-5mm-45573",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-003-automatic-blue-41-5mm-2-45565",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-003-automatic-brown-41-5mm-2-45567",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/timeless-watch-hms-003-automatic-black-41-5mm-45572",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infinitywatches.cz/en/products/timeless-hms-001",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://theswisscollector.com/en/timeless/3384-7004-timeless-hms-001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infinitywatches.cz/en/products/timeless-hms-003",
+   "passada": 1,
+   "novos": 1
+  }
+ ]
+}
