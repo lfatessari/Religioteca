@@ -28399,5 +28399,19 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T05:42:59Z",
-  "ultimo_sinal": "2026-12-21T05:42:59Z"
+  "ultimo_sinal": "2026-12-21T05:43:34Z",
+  "em_andamento": {
+    "marcas": [
+      "The Sacred Crafts",
+      "The Sustainable Watch Company",
+      "The Unemployed Philosophers Guide"
+    ],
+    "linha_marcas": 1937,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
