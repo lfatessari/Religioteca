@@ -28790,7 +28790,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T17:42:46Z",
-  "ultimo_sinal": "2026-12-21T17:43:14Z",
+  "ultimo_sinal": "2026-12-21T17:48:00Z",
   "em_andamento": {
     "marcas": [
       "Titus"
@@ -28800,7 +28800,11 @@
     "relogios": "historico/parcial_Titus_relogios.txt",
     "fontes": "historico/parcial_Titus_fontes.txt",
     "notas": "historico/notas_Titus.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
     "passada": 1,
     "obs": "Titus grande, sozinha; TK Alexander e Tockr ficam para a próxima."
   }
