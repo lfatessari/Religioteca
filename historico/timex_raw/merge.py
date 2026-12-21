@@ -13,7 +13,9 @@ for f in sorted(glob.glob('/home/claude/trabalho/raw/r*.txt')):
             url=P[pre]+i[len(pre):] if i else ''
         k=re.sub(r'[^A-Z0-9]','',c.upper()) or t
         if k in seen:
-            if not seen[k][2] and url: seen[k][2]=url
+            img=lambda u: any(x in u.lower() for x in ('.jpg','.png','.webp','.avif','.jpeg'))
+            if url and (not seen[k][2] or (not img(seen[k][2]) and img(url))): seen[k][2]=url
+            if ee and not seen[k][3]: seen[k][3]=ee
             continue
         seen[k]=[c,t,url,ee];order.append(k);n+=1
     stats.append((f.split('/')[-1],n))
