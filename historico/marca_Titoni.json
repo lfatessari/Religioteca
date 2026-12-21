@@ -1,0 +1,672 @@
+{
+ "marca": "Titoni",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1389 (passada única), em 3 passadas: 306 relógios de 132 fontes. Marca pintada de vermelho: a Titoni existe desde 1919 (Felco, depois Felca, nome Titoni desde 1952) e fez centenas de referências antigas (Airmaster, Cosmo King, Space Star, Seascoper, Race King, Cosmo 88/2000/3000, Desert Router, Maharajah) que quase não aparecem na internet com número e foto. Entraram: o catálogo atual inteiro do site oficial titoni.ch (211 relógios, com preço do site dos EUA), modelos de anos recentes vistos na The Watch Pages e nas lojas uhrenschmuck24 e Exquisite Timepieces, peças da história no site oficial e na Europa Star (fichas de feiras de 1969 a 1997) e cerca de 45 vintage de lojas e anúncios. 42 relógios ficaram sem foto (coluna C com o link da página). Firecrawl abriu o site oficial e acabou os créditos no meio da pesquisa. Ainda a verificar na I (não alterada): o site oficial diz que a marca nasceu como Felco, adotou o nome Titoni em 1952, está na 4ª geração (Marc e Olivier Schluep desde 2022) e lançou o calibre próprio T10 em 2019; a Wikipedia cita a primeira encomenda do órgão estatal de importação da China em 1960. H: o rodapé do site oficial liga instagram.com/titoni.swiss (planilha tem @titoniwatches), já anotado antes.",
+ "fontes": [
+  {
+   "url": "https://www.titoni.ch/int/en/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.titoni.ch/int/en/all-watches/",
+   "passada": 1,
+   "novos": 211
+  },
+  {
+   "url": "https://www.titoni.ch/cn/en/all-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.titoni.ch/us/en/all-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/brands/titoni",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://thewatchpages.com/watches/titoni-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-cosmo-878-s-st-612",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-slenderline-12",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/titoni.html",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://uhrenschmuck24.ch/en/marken/titoni.html?p=2",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/titoni.html?p=5",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/titoni.html?p=7",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/watch-brands/titoni.html",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.royalcoster.com/collections/titoni?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.royalcoster.com/products/titoni-watch-14",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.ae/collections/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/titoni/space_star.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.righttime.com/rt/titoni/83538_s-099.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/titoni.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/titoni/line-1919.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://titoni.ch/en/collection/gents-watches/space-star/detail//83538-s-st-580.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://titoni.ch/en/collection/watchfinder/detail/at/83538-s-580.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.titoni.ch/en/collection/gents-watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/titoni.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004103772-titoni-cosmo-king.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://insight-luxury.com/en/2025/09/29/royal-globetrotters-titoni-presents-cosmo-king-and-cosmo-queen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/highlight_titoni_520.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/titoni/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83733-s-561",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83733-sy-651",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-cosmo-797-sy-db-019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83733-sy-556",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83743-sy-582",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-heritage-94020-s-680",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-cosmo-818-s-st-622",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83709-s-500",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-83743-s-682",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/fr/marques/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kibblewatches.co.uk/products/1960s-titoni-automatic-airmaster-eta-2462",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.therevolverclub.com/collections/all/products/titoni-airmaster-21-jewels-manual-winding-watch-1960s-titoflex-case-34mm-dial-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.therevolverclub.com/products/titoni-airmaster-manual",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.therevolverclub.com/a/s/products/titoni-airmaster-1960s-dress-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://antiques-atlas.com/antique/gents_1950s_titoni_airmaster_rotomatic_wrist_watch_a5135/as170a5135",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.vintagewatchroom.com/product-page/1950-s-titoni-airmaster-automatic-mens-dress-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewristwatcher.co.uk/products/titoni-airmaster-25-rotomatic-copy",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156797707231",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/286466030837",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/el/l/100122758-titoni-airmaster-2020",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/category/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/titoni-goes-higher-end-and-sporty-with-the-new-luxe-tourbillon-ceramic-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/titoni-seascoper-300-ice-blue-dlc-nicolas-hojac-limited-edition-hands-on-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-titoni-seascoper-300-black-edition-and-seascoper-300-color-block-edition-orange-hands-on-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/introducing-the-titoni-airmaster-glacier-turquoise-live-pics-price-specs/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/time-keeper/1004113608-titoni-presents-two-new-seascoper-300-limited.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/taucheruhren/titoni-seascoper-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-titoni-seascoper-300-color-block-limited-edition-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://luxe.digital/news/titoni-luxe-tourbillon-ceramic/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hourstriker.com/news/titoni-seascoper-300-dlc-ice-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/hands-on-the-titoni-airmaster-delivers-classic-vibes-and-a-dial-in-glacier-turquoise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/titoni.html?p=3",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.uhrenschmuck24.ch/en/marken/titoni.html?p=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dfs.com/en/guam/brand/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/best-chronograph-watches/products/titoni-94020-s-st-680-master-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/b/Titoni-Watches-Parts-Accessories/260324/bn_77213611",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://m.shilladfs.com/estore/kr/en/b/titoni",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/uhrenmarken/titoni/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/brand-index/1004083296-titoni.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-cosmo-828-s-612",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-cosmo-828-s-st-606",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-seascoper-600-carbon-tech-83600-cbk-t1-256",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-seascoper-600-carbon-tech-83600-c-bk-256",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-seascoper-300-color-block-edition-83300-b-bk-r-715",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-space-star-83638-s-st-608",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-space-star-23538-s-580",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-master-series-83188-s-735",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchpages.com/watches/titoni-airmaster-93709-s-385",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.therevolverclub.com/products/titoni-space-star-009-rare",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.therevolverclub.com/a/s/products/titoni-space-star-1964",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004101103-felca-titoni-space-star.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://omegaforums.net/threads/grandfathers-titoni-space-star-907-375.158979",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/335781969245",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/235457165530",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/196864808482",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://auction.catawiki.com/kavels/16146659-titoni-airmaster-rotomatic-date-automatic-mens-vintage-wrist-watch-circa-1950s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/titoni/space-star.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=87845",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004092348.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/296950401074",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.titoni.ch/at/en/the-history-of-titoni/",
+   "passada": 2,
+   "novos": 8
+  },
+  {
+   "url": "https://fratellowatches.com/titoni-a-long-standing-brand-holds-treasures-untold-for-the-european-market",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Titoni",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.velvetboxsociety.com/titoniwatches.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/FlatteryCamp/posts/felco-felca-titoni-a-long-winded-collector-s-story-34343",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/ChronoGuy/posts/let-s-talk-about-titoni-5104",
+   "passada": 2,
+   "novos": 5
+  },
+  {
+   "url": "https://www.ethoswatches.com/the-watch-guide/?p=12922",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004090865.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/highlight_es219_titoni.pdf",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004106138-felca-titoni.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.net/brands/taucheruhren/titoni-die-legendaere-seascoper-kollektion",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ebay.de/itm/177010215480",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/156924671590",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/176603866496",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebth.com/items/8597803-titoni-airmaster-rotomatic-analog-wristwatch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/100951305-titoni-master-series-n0072850-men-2010-2020",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/titoni-seascoper-dive-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/first-look-titoni-airmaster-pilot-chronometer-us-army-commissioned-mil-spec-price-specs-live-pics",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.titoni.ch/en/collection/watchfinder/detail/83600-s-be-255.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ww2.titoni.ch/en/collection/watchfinder/detail/be/83600-s-bo-255.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/swisstime/1004102083-titoni-chronographe-cosmo-2000.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004098318-titoni-cosmo-2000.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004098381-titoni.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/es_218_highlight_titoni.pdf",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/highlight_titoni.pdf",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/1004089522.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.titoni.ch/en/collection/watchfinder/detail/us/878-s-606.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.europastar.com/1004113855.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://wip.europastar.com/swisstime/1004102564-titoni.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/highlight_titoni_217.pdf",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/IMG/pdf/highlight_titoni_319.pdf",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/highlights/1004093037-titoni-cosmo-the-genuine-classic.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/magazine/spotlights/1004089438-titoni-master-series.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004090242.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004092462.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1002199367.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/joey.a/posts/few-old-watches-246006",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-titoni-space-star-83538-s-580.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/product-titoni-space-star-23538-s-st-580.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/brands/cosmo.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/27014777316",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.exquisitetimepieces.com/collections/watches-under-2000/products/titoni-83019-s-638-heritage",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004114780.html",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}

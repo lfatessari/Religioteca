@@ -28754,7 +28754,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T16:40:59Z",
-  "ultimo_sinal": "2026-12-21T16:50:28Z",
+  "ultimo_sinal": "2026-12-21T16:55:28Z",
   "em_andamento": {
     "marcas": [
       "Titoni"
@@ -28769,19 +28769,23 @@
       "2",
       "2c",
       "3",
+      "4",
       "5",
       "6",
       "7",
       "8",
       "9",
-      "10"
+      "10",
+      "10b",
+      "passada2",
+      "passada3"
     ],
-    "passada": 1,
+    "passada": 3,
     "falta_dados": {
       "Titoni": [
         "K"
       ]
     },
-    "obs": "Firecrawl sem créditos desde ~16:44 UTC; extras em historico/titoni_raw/extras.txt; passada 1 encerrada, falta passada 2 (vintage)"
+    "obs": "Pesquisa encerrada; gravação em andamento (dados_Titoni.txt e marca_Titoni.json em historico/)"
   }
 }
