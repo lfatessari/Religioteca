@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1962,
-  "ultima_versao": 1391,
+  "proxima_linha_marcas": 1963,
+  "ultima_versao": 1392,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28758,6 +28758,18 @@
       ],
       "firecrawl": "sem créditos (renovam em 22/12)",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Todd Snyder (1963) fica para a próxima execução (colaborações Timex: provavelmente grande). tockr.com e tk-alexander.de não abriram (PROVENANCE/robots)."
+    },
+    {
+      "versao": 1392,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Todd Snyder"
+      ],
+      "relogios": 51,
+      "fontes": 89,
+      "vermelho": false,
+      "obs": "Tokyo Flash (grande) fica sozinha para a próxima execução; Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28866,32 +28878,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T19:42:49Z",
-  "ultimo_sinal": "2026-12-21T19:52:20Z",
-  "em_andamento": {
-    "marcas": [
-      "Todd Snyder"
-    ],
-    "linha_marcas": 1963,
-    "grande": false,
-    "relogios": "historico/parcial_Todd_Snyder_relogios.txt",
-    "fontes": "historico/parcial_Todd_Snyder_fontes.txt",
-    "notas": "historico/notas_Todd_Snyder.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Tokyo Flash tratada como grande (catálogo de centenas de designs desde 2000): fica para a próxima execução, sozinha."
-  }
+  "adiadas_obs": {}
 }
