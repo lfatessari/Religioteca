@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1956,
-  "ultima_versao": 1387,
+  "proxima_linha_marcas": 1958,
+  "ultima_versao": 1388,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28603,6 +28603,47 @@
       },
       "vermelho": false,
       "obs": "Titan (grande) fica para a próxima execução; pendências Akrivia (itens 126-130) já estavam na v1381"
+    },
+    {
+      "versao": 1388,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titan"
+      ],
+      "linhas_marcas": [
+        1958
+      ],
+      "relogios": 2387,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 85,
+      "passadas": {
+        "1": [
+          61,
+          2356
+        ],
+        "2": [
+          11,
+          12
+        ],
+        "3": [
+          13,
+          3
+        ]
+      },
+      "lacunas": {
+        "Titan": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Titan": [
+          "J"
+        ]
+      },
+      "firecrawl": "com créditos no início; acabaram no meio da pesquisa (~15:56 UTC)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Titoni e Titus ficam para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28711,34 +28752,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T15:42:58Z",
-  "ultimo_sinal": "2026-12-21T16:18:39Z",
-  "em_andamento": {
-    "marcas": [
-      "Titan"
-    ],
-    "linha_marcas": 1958,
-    "grande": true,
-    "relogios": "historico/parcial_Titan_relogios.txt",
-    "fontes": "historico/parcial_Titan_fontes.txt",
-    "notas": "historico/notas_Titan.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9"
-    ],
-    "passada": 3,
-    "falta": {
-      "Titan": [
-        "K"
-      ]
-    },
-    "obs": "Pesquisa encerrada (3 passadas, 85 fontes, 2387 relógios); gravação v1388 em andamento."
-  }
+  "adiadas_obs": {}
 }
