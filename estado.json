@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1936,
-  "ultima_versao": 1376,
+  "proxima_linha_marcas": 1939,
+  "ultima_versao": 1377,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28289,6 +28289,48 @@
       "site_bloqueado": "parcial",
       "firecrawl": "sem créditos",
       "obs": "Loja oficial tufinawatches.com; 67 linhas com link da página em C. Pionier excluída."
+    },
+    {
+      "versao": 1377,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "The Sacred Crafts",
+        "The Sustainable Watch Company",
+        "The Unemployed Philosophers Guide"
+      ],
+      "linhas_marcas": [
+        1937,
+        1938,
+        1939
+      ],
+      "relogios": 67,
+      "linhas_relogios": "192451-192517",
+      "vermelho": {
+        "The Unemployed Philosophers Guide": true
+      },
+      "grande": false,
+      "fontes": {
+        "The Sacred Crafts": 37,
+        "The Sustainable Watch Company": 26,
+        "The Unemployed Philosophers Guide": {
+          "passada_1": 19,
+          "passada_2": 14,
+          "passada_3": 10
+        }
+      },
+      "lacunas": {
+        "The Sacred Crafts": [
+          "H",
+          "K"
+        ],
+        "The Sustainable Watch Company": [
+          "H",
+          "K"
+        ]
+      },
+      "firecrawl": "sem créditos",
+      "obs": "Sites oficiais deram PROVENANCE_REQUIRED na 1ª tentativa direta; abriram depois via busca. Nome real 'The Unemployed Philosophers Guild' (coluna A diz 'Guide'; anotado em M). Pendências Akhor já aplicadas (v1323); documento do Projeto não lido (sem ferramenta Projects)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28397,24 +28439,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T05:42:59Z",
-  "ultimo_sinal": "2026-12-21T06:10:47Z",
-  "em_andamento": {
-    "marcas": [
-      "The Sacred Crafts",
-      "The Sustainable Watch Company",
-      "The Unemployed Philosophers Guide"
-    ],
-    "linha_marcas": 1937,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa completa",
-      "gravacao"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
