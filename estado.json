@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1963,
-  "ultima_versao": 1392,
+  "proxima_linha_marcas": 1964,
+  "ultima_versao": 1393,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28770,6 +28770,41 @@
       "fontes": 89,
       "vermelho": false,
       "obs": "Tokyo Flash (grande) fica sozinha para a próxima execução; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1393,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tokyo Flash"
+      ],
+      "linhas_marcas": [
+        1964
+      ],
+      "relogios": 134,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 111,
+      "passadas": {
+        "1": [
+          91,
+          132
+        ],
+        "2": [
+          20,
+          2
+        ]
+      },
+      "lacunas": {
+        "Tokyo Flash": []
+      },
+      "correcoes": {
+        "Tokyo Flash": [
+          "H"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam em 22/12)",
+      "obs": "Pendências da Akrivia (126-130) já estavam na v1381. C (cidade) ficou a confirmar (só Europa Star diz Tóquio). Tokyo Street e Toledano & Chan ficam para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28878,31 +28913,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T20:42:58Z",
-  "ultimo_sinal": "2026-12-21T21:20:28Z",
-  "em_andamento": {
-    "marcas": [
-      "Tokyo Flash"
-    ],
-    "linha_marcas": 1964,
-    "grande": true,
-    "relogios": "historico/parcial_Tokyo_Flash_relogios.txt",
-    "fontes": "historico/parcial_Tokyo_Flash_fontes.txt",
-    "notas": "historico/notas_Tokyo_Flash.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
