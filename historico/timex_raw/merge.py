@@ -1,5 +1,5 @@
 import glob,re
-P={'':'https://cdn.shopify.com/s/files/1/0573/1198/5747/files/','C:':'https://cdn.shopify.com/s/files/1/0608/0505/4564/files/','U:':'https://cdn.shopify.com/s/files/1/0663/2842/8761/files/','W:':'https://cdn.shopify.com/s/files/1/0712/8570/2900/files/','E:':'https://cdn.shopify.com/s/files/1/0570/9771/5766/files/','I:':'https://cdn.shopify.com/s/files/1/0787/5375/9521/','V:':'https://i0.wp.com/www.vintagetimexwatches.com/wp-content/uploads/','N:':'https://cdn.shopify.com/s/files/1/0951/3720/2517/files/'}
+P={'':'https://cdn.shopify.com/s/files/1/0573/1198/5747/files/','C:':'https://cdn.shopify.com/s/files/1/0608/0505/4564/files/','U:':'https://cdn.shopify.com/s/files/1/0663/2842/8761/files/','W:':'https://cdn.shopify.com/s/files/1/0712/8570/2900/files/','E:':'https://cdn.shopify.com/s/files/1/0570/9771/5766/files/','I:':'https://cdn.shopify.com/s/files/1/0787/5375/9521/','V:':'https://i0.wp.com/www.vintagetimexwatches.com/wp-content/uploads/','S:':'https://cdn.shopify.com/s/files/1/0074/5432/6835/files/','N:':'https://cdn.shopify.com/s/files/1/0951/3720/2517/files/'}
 seen={};order=[];stats=[]
 for f in sorted(glob.glob('/home/claude/trabalho/raw/r*.txt')):
     n=0

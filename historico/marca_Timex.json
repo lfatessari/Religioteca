@@ -1,0 +1,472 @@
+{
+ "marca": "Timex",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1385 (passada única), em 3 passadas: 1.018 relógios de 92 fontes. Marca pintada de vermelho: o catálogo atual tem cerca de 840 produtos (com pulseiras) só no site dos EUA, e a Timex tem milhares de referências antigas desde os anos 1950 (Marlin, Mercury, Viscount, Sprite, Electric, personagens, promocionais). Entraram o catálogo atual das lojas oficiais (EUA, Canadá, Reino Unido, Europa e Índia), colaborações, reedições e 274 vintage com o código de catálogo de 9 dígitos (modelo + ano), quase todos do acervo vintagetimexwatches.com. Ficaram de fora: o resto do arquivo vintage e muitas referências digitais Ironman/Indiglo antigas. Site oficial (timex.com) não abriu direto para leitura automática (PROVENANCE_REQUIRED); as páginas de coleção vieram pela busca.",
+ "fontes": [
+  {
+   "url": "https://timex.com/collections/all?page=1",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://timex.com/collections/automatic-watches.oembed?page=3",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://timex.com/collections/green-watches.oembed",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://timex.com/collections/green-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://timex.com/collections/mens-chronograph-watches-b.oembed",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://timex.com/collections/mens-vintage-inspired-watches.oembed?page=4",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://timex.com/collections/wedding-watch-gifts.oembed?page=11",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://timex.com/collections/peanuts-sports-x-timex-watches.oembed",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://timex.ca/collections/black-watches.oembed",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://timex.ca/collections/mens-military-inspired-watches-0.oembed?page=2",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://timex.ca/collections/expedition-pioneer.oembed",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/timex-weekender.oembed",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/timex-easy-reader.oembed",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/timex-expedition.oembed",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://timex.co.uk/collections/harry-potter-x-timex.oembed",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.ca/collections/waterbury-ace.oembed",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.ca/collections/ice-blue-watches.oembed",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.co.uk/collections/womens-blue-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/timex.oembed?page=4",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/timex-bestsellers.oembed?page=3",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/timex-bestsellers.oembed?page=5",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/timex-marlin.oembed?page=2",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://timex.ca/collections/email-offer.oembed?page=25",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://timex.ca/collections/email-offer.oembed?page=21",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://timex.ca/collections/womens-small-watches-0.oembed",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://timex.co.uk/collections/exclusive-sale.oembed",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.eu/collections/exclusive-sale.oembed?page=2",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.eu/collections/mens-valentines-day-sale.oembed?page=6",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://timex.eu/collections/womens-blue-watches.oembed?page=2",
+   "passada": 1,
+   "novos": 11
+  },
+  {
+   "url": "https://www.watchnation.com/es/collections/timex-kids-time.oembed",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/timex-collections.oembed",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.ca/collections/fathers-day-watch-gifts.oembed?page=9",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.co.uk/collections/fathers-day-watch-gifts.oembed?page=12",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://timex.ca/collections/gifts-over-150.oembed?page=6",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/trend.oembed?page=6",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/offers-old-1.oembed",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/dimepiece.oembed",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/jet.oembed",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://timex.com/collections/ironman-watches",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://timex.com/collections/kids-watches",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.com/collections/giorgio-galli-watches?xs=1",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.com/collections/ironman-womens",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.com/collections/shop-all-collaborations?page=1",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://timex.co.uk/collections/shop-all-collaborations?page=2",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/t/lcd/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/?p=152",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://en.wikibooks.org/wiki/Budget_Watch_Collecting/Timex_date_codes",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=7051",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/best-timex-watch-releases-2026/",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=7537",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/timex-atelier/",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://wornandwound.com/todd-snyder-and-timex-team-up-again-to-celebrate-the-historic-liquor-store/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/timex-todd-snyder-dylan-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/jcrew-timex-roundabout-launch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2016/7/todd-snyder-timex-mod-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gearpatrol.com/2019/02/04/todd-snyder-timex-mid-century/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/marlin",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/marlin/page/3",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/marlin/page/6",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://vintagetimexwatches.com/marlin/1960s-marlin",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Timex_Ironman",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/timex-ironman-8-lap-40th-anniversary/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://notebookcheck.net/Timex-unveils-new-Ironman-anniversary-watches-including-three-Japan-only-designs.1440370.0.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.fratellowatches.com/last-years-q-timex-welcomes-a-brother-to-the-fold-the-timex-m79-automatic/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a34743058/q-timex-history-interview/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/viscount",
+   "passada": 2,
+   "novos": 24
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/mercury",
+   "passada": 2,
+   "novos": 24
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/mercury/page/2/",
+   "passada": 2,
+   "novos": 24
+  },
+  {
+   "url": "https://vintagetimexwatches.com/t/1960s-watches",
+   "passada": 2,
+   "novos": 24
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/page/8",
+   "passada": 2,
+   "novos": 23
+  },
+  {
+   "url": "https://timex.ca/collections/mens-valentines-day-sale.oembed?page=7",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://timex.co.uk/collections/email-offer.oembed?page=16",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/mens-best-sellers.oembed?page=14",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://shop.timexindia.com/collections/offers-old-1.oembed?page=2",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/timex-bestsellers.oembed?page=7",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://timex.com/blogs/the-timex-blog/timex-x-hodinkee-a-limited-edition-q-timex-reissue-1979",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://uncrate.com/timex-ironman-8-lap-limited-edition-for-hodinkee",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://hypebeast.com/2020/10/timex-hodinkee-q-timex-limited-edition",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://professionalwatches.com/timex-q-timex-hodinkee-limited-edition/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watchesofswitzerland.com/collections/hodinkee-limited-editions",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://vintagetimexwatches.com/c/sprite",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://vintagetimexwatches.com/c/sprite/page/2",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/sprite/page/3",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://www.vintagetimexwatches.com/c/sprite/page/5",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://vintagetimexwatches.com/t/character-watch",
+   "passada": 3,
+   "novos": 17
+  },
+  {
+   "url": "https://www.watchnation.com/it/collections/timex-sale.oembed?page=2",
+   "passada": 3,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watches.com/collections/timex-watches/brass.oembed",
+   "passada": 3,
+   "novos": 6
+  },
+  {
+   "url": "https://timex.ca/collections/mens-dress-watches.oembed?page=9",
+   "passada": 3,
+   "novos": 6
+  },
+  {
+   "url": "https://www.watchnation.com/collections/timex-fathers-day.oembed?page=2",
+   "passada": 3,
+   "novos": 6
+  },
+  {
+   "url": "https://timex.ca/collections/green-watches.oembed?page=2",
+   "passada": 3,
+   "novos": 5
+  },
+  {
+   "url": "https://cdnlogo.com/logo/timex_46311.html",
+   "passada": 3,
+   "novos": 5
+  },
+  {
+   "url": "https://logotyp.us/logo/timex/",
+   "passada": 3,
+   "novos": 5
+  }
+ ]
+}
