@@ -28694,7 +28694,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T14:40:56Z",
-  "ultimo_sinal": "2026-12-21T14:41:41Z",
+  "ultimo_sinal": "2026-12-21T14:46:41Z",
   "em_andamento": {
     "marcas": [
       "Tiret",
@@ -28705,7 +28705,15 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "8",
+      "9"
+    ],
     "passada": 1,
     "obs": "Titan (1958) é grande: fica para a próxima execução"
   }
