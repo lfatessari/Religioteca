@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1951,
-  "ultima_versao": 1385,
+  "proxima_linha_marcas": 1954,
+  "ultima_versao": 1386,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28556,6 +28556,34 @@
       "dados_marcas": "K (logo)",
       "firecrawl": "sem créditos",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam aplicadas desde a v1381; nada a aplicar."
+    },
+    {
+      "versao": 1386,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Timor Watch Company",
+        "TinCan Timepieces"
+      ],
+      "adiadas": [
+        "Timus"
+      ],
+      "linhas_marcas": [
+        1952,
+        1953,
+        1954
+      ],
+      "relogios": 70,
+      "fontes": {
+        "Timor Watch Company": 19,
+        "TinCan Timepieces": 15
+      },
+      "lacunas": {
+        "Timor Watch Company": "HK",
+        "Timus": "BC",
+        "TinCan Timepieces": "CGHK"
+      },
+      "firecrawl": "com créditos (~20 créditos usados)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28664,31 +28692,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T13:43:13Z",
-  "ultimo_sinal": "2026-12-21T14:15:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Timor Watch Company",
-      "Timus",
-      "TinCan Timepieces"
-    ],
-    "linha_marcas": 1952,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1386.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
