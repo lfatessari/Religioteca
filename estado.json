@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1927,
- "ultima_versao": 1371,
+ "proxima_linha_marcas": 1930,
+ "ultima_versao": 1372,
  "historico": [
   {
    "data": "2026-10-16",
@@ -28151,6 +28151,50 @@
    "site_bloqueado": true,
    "firecrawl": "sem créditos",
    "obs": "TCM grande, sozinha. Terranova Watches e Tesouro Timepiece ficam para a próxima (pré-pesquisa da Terranova em historico/notas_Terranova Watches.md). Pendências Akhor 121–125 já aplicadas (v1323)."
+  },
+  {
+   "versao": 1372,
+   "data": "2026-12-21",
+   "tipo": "passada_unica",
+   "marcas": [
+    "Terranova Watches",
+    "Tesouro Timepiece",
+    "Tesse Watches"
+   ],
+   "linhas_marcas": [
+    1928,
+    1929,
+    1930
+   ],
+   "relogios": 58,
+   "por_marca": {
+    "Terranova Watches": 19,
+    "Tesouro Timepiece": 21,
+    "Tesse Watches": 18
+   },
+   "vermelho": false,
+   "grande": false,
+   "fontes": {
+    "Terranova Watches": 15,
+    "Tesouro Timepiece": 19,
+    "Tesse Watches": 15
+   },
+   "lacunas": {
+    "Terranova Watches": "H I (K não achado)",
+    "Tesouro Timepiece": "H I K",
+    "Tesse Watches": "K"
+   },
+   "correcoes": {
+    "Terranova Watches": [
+     "C",
+     "D"
+    ],
+    "Tesouro Timepiece": [
+     "C"
+    ]
+   },
+   "firecrawl": "sem créditos",
+   "obs": "Pendências Akhor 121–125 já aplicadas (v1323). WebFetch só pelo ajudante web-fetch."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -28259,24 +28303,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-21T00:43:07Z",
- "ultimo_sinal": "2026-12-21T01:10:57Z",
- "em_andamento": {
-  "marcas": [
-   "Terranova Watches",
-   "Tesouro Timepiece",
-   "Tesse Watches"
-  ],
-  "linha_marcas": 1928,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "pesquisa completa",
-   "gravando"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
