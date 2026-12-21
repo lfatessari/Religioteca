@@ -34,6 +34,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Thorr": "sem nenhuma fonte da marca do Instagram @thorrwatches: buscas só trazem o cronógrafo 'Thorr' da MDM Genève (Wristler, ref. 2503.395.340, anos 1990), anúncio EveryWatch sob login e chronosect.com/en/thorr (robots); sem site, loja ou imprensa; possível homônimo — refazer com navegador/Instagram (21/12/2026, v1380)",
     "The Western Brothers": "sem nenhuma fonte da marca: buscas ('The Western Brothers watches', 'thewesternbrothers watch', 'Western Brothers watch brand vintage American Instagram') só trazem homônimos (Western Watch Co., West End Watch Co., filmes e séries); sem site, loja ou anúncio (21/12/2026, v1376)",
     "Theorein": "identidade confusa e só 3 fontes: Delray Watch (Saltarello Chronograph 703-40, vendido; diz marca grega de Atenas, 'Theorein One' sem foto) e 2 leilões Catawiki do mesmo cronógrafo Kelek ref. 2956 (anos 1990, Valjoux 7750); sem site nem Instagram — refazer se aparecer site/loja (21/12/2026, v1376)",
     "Tempus Sideris": "sem relógio vendido: só duas campanhas no Kickstarter do projeto TELLUS (criador Matteo), ambas sem atingir a meta (PledgeBox; BackerKit, abr–mai/2026); sem site, loja ou anúncio — refazer se o relógio chegar a ser vendido (20/12/2026, v1367)",
