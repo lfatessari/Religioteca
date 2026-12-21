@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1963,
-  "ultima_versao": 1392,
+  "proxima_linha_marcas": 1967,
+  "ultima_versao": 1394,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28770,6 +28770,79 @@
       "fontes": 89,
       "vermelho": false,
       "obs": "Tokyo Flash (grande) fica sozinha para a próxima execução; Firecrawl sem créditos."
+    },
+    {
+      "versao": 1393,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tokyo Flash"
+      ],
+      "linhas_marcas": [
+        1964
+      ],
+      "relogios": 134,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 111,
+      "passadas": {
+        "1": [
+          91,
+          132
+        ],
+        "2": [
+          20,
+          2
+        ]
+      },
+      "lacunas": {
+        "Tokyo Flash": []
+      },
+      "correcoes": {
+        "Tokyo Flash": [
+          "H"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam em 22/12)",
+      "obs": "Pendências da Akrivia (126-130) já estavam na v1381. C (cidade) ficou a confirmar (só Europa Star diz Tóquio). Tokyo Street e Toledano & Chan ficam para a próxima execução."
+    },
+    {
+      "versao": 1394,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Toledano & Chan"
+      ],
+      "linhas_marcas": [
+        1966
+      ],
+      "relogios": 8,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 26,
+      "passadas": {
+        "1": [
+          26,
+          8
+        ]
+      },
+      "adiadas": [
+        "Tokyo Street",
+        "Tolentino"
+      ],
+      "lacunas": {
+        "Toledano & Chan": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Toledano & Chan": [
+          "I",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos",
+      "obs": "site oficial toledanoandchan.com não abriu (PROVENANCE); itens 126–130 da Akrivia já estavam aplicados (v1381)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

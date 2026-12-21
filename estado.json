@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1964,
-  "ultima_versao": 1393,
+  "proxima_linha_marcas": 1967,
+  "ultima_versao": 1394,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28805,6 +28805,44 @@
       },
       "firecrawl": "sem créditos (renovam em 22/12)",
       "obs": "Pendências da Akrivia (126-130) já estavam na v1381. C (cidade) ficou a confirmar (só Europa Star diz Tóquio). Tokyo Street e Toledano & Chan ficam para a próxima execução."
+    },
+    {
+      "versao": 1394,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Toledano & Chan"
+      ],
+      "linhas_marcas": [
+        1966
+      ],
+      "relogios": 8,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 26,
+      "passadas": {
+        "1": [
+          26,
+          8
+        ]
+      },
+      "adiadas": [
+        "Tokyo Street",
+        "Tolentino"
+      ],
+      "lacunas": {
+        "Toledano & Chan": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Toledano & Chan": [
+          "I",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos",
+      "obs": "site oficial toledanoandchan.com não abriu (PROVENANCE); itens 126–130 da Akrivia já estavam aplicados (v1381)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28913,22 +28951,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T21:42:45Z",
-  "ultimo_sinal": "2026-12-21T22:08:38Z",
-  "em_andamento": {
-    "marcas": [
-      "Tokyo Street",
-      "Toledano & Chan",
-      "Tolentino"
-    ],
-    "linha_marcas": 1965,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Pesquisa pronta (Toledano & Chan 8 relógios; Tokyo Street e Tolentino adiadas); gravação v1394 em andamento"
-  }
+  "adiadas_obs": {}
 }
