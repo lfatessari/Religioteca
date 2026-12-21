@@ -1,0 +1,465 @@
+{
+ "marca": "The Electricianz",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Site bloqueado – the-electricianz.com PROVENANCE_REQUIRED na leitura automática (e Firecrawl sem créditos); revisitar com navegador",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 21/12/2026: 40 linhas (estreia de 2017, linhas Electric Code/Electric Art de náilon, Steel Z, Blue/Brown/Dark Z, Hybrid automática de 2021, MecaLine automática, XO de 2024 e edições limitadas). O site oficial não abriu na leitura automática; os modelos vieram de lojas (watches.com, Jura, Red Army Watches, Sportique, Endless Pens, The Watch Gallery), imprensa (aBlogtoWatch, WatchPro, Masterhorologer, Gadgeteer) e das avaliações da loja oficial (Loox). Vários relógios têm na coluna C o link da página do produto, porque as lojas não mostravam a foto na leitura automática. Corrigido J (antes: 'Cable Z, Mokka Z, Bamboo Z, Steel Z'): 'Mokka Z' é MokaZ e 'Bamboo Z' não apareceu em nenhuma fonte. K (logo) continua vazio: nenhuma imagem do logotipo foi achada fora do site oficial. Fundador e CEO: Laurent Rufenacht (Studio Divine, Biel, também por trás da SevenFriday), diretor criativo Arnaud Duval; estreia em out/2017 (aBlogtoWatch, WatchPro). Bionic Z Couture (30 peças) e Neon Z Arty Edition vistos só nas avaliações da loja oficial/anúncio.",
+ "correcoes": {
+  "J": "The Ammeter, The Dresscode e The MokaZ (estreia, 2017), Blackout, S.NOW, Cable Z, Carbon Z, Neon Z, Bionic Z, Nomad Z, Steel Z, Stone Z, Soprano Z, CaZino, Dark Z, Brown Z, Blue Z, Hybrid (E-Code, E-Blue, E-Gun, E-Circuit), MecaLine (Red Alert, Copper X, Label Noir) e XO (Lunar, Shadow, Terra)"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://ablogtowatch.com/electricianz-watches-brand-debut",
+   "https://www.watchpro.com/?p=51861",
+   "https://ablogtowatch.com/the-electricianz-hybrid-mechanical-time-display",
+   "https://masterhorologer.com/2024/11/22/the-electricianz-xo-collection/",
+   "https://ablogtowatch.com/the-electricianz-reveals-its-latest-mecaline-watch-collection",
+   "https://www.watches.com/collections/the-electricianz-watches"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://the-electricianz.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/the-electricianz-watches",
+   "passada": 1,
+   "novos": 15
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/collections/electricianz-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/electricianz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/pages/electricianz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cwsellors.co.uk/collections/electricianz-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://whamond.com/collections/electricianz-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/electricianz-watches-brand-debut",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ablogtowatch.com/electricianz-s-now-watch",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/the-electricianz/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ethoswatches.com/the-watch-guide/?p=34230",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=37532",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/collections/the-electricianz",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.watches.com/products/the-electricianz-neon-z-white-limited-edition-zz-a1a-08-clw",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/collections/all/products/the-electricianz-dark-z-black-zz-a3c-05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/electricianz-watches/dial-colour-black",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/electricianz-watches/dial-colour-blue",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/electricianz-watches/dial-colour-grey",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/electricianz-watch-electric-code-steelz-zz-a3c-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jurawatches.co.uk/products/electricianz-watch-electric-code-sopranoz-zz-a3c-03",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/electricianz-watch-electric-code-cazino-zz-a3c-04",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/electricianz-watche-electric-code-dezert-zz-a2c-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/electricianz-watch-the-copper-x-edition-zz-d1c-02-clc",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/products/electricianz-watch-the-crypto-edition-zz-c1c-02-crd",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jurawatches.co.uk/blogs/watch-news/the-electricianz-hybrid-mechanical-time-display",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2024/11/22/the-electricianz-xo-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/label-noir/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/electricianz-neon-z-graffiti-watch-hands-on-the-future-of-high-end-quartz",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/the-electricianz-the-carbonz-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=51861",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpro.com/?p=40158",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=66383",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://the-gadgeteer.com/2021/09/15/the-electricianz-blue-z-watch-review-a-watch-fit-for-a-blade-runner/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/in-review-the-electricianz-stone-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/the-electricianz-hybrid-mechanical-time-display-series-has-enhanced-mechanical-movements/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/the-electricianz-sketch-limited-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/electricianz-neon-z-black-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-xo-lunar",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-blackout",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-ammeter",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-dresscode",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-nomadz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/collections/limited-editions?page=4",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/the-electricianz-carbon-z-black-zz-a1a-03",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/the-electricianz-carbonz-42mm-black-leather-zz-a1a-05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/the-electricianz-the-blue-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/the-electricianz-xo-shadow-limited-edition-zz-d2c-02-crd",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/products/the-electricianz-xo-lunar-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/discount-eligible-brands/products/the-electricianz-the-label-noir-edition-rubber",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/the-electricianz-the-sketch-limited-edition-men-watch-45mm-grey-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/the-electricianz-carbon-z-rubber-45mm-black-rubber-strap-nylon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchgallery.fr/en/products/the-electricianz-the-carbon-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.touchofmodern.com/sales/electricianz/the-electricianz-dezert-quartz-zz-a2c-01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://loox.io/s/4J-Dy-iQTi",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://marketplace.watchcharts.com/listing_description/35668469",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-the-electricianz-x-label-noir-edition-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/the-electricianz-reveals-its-latest-mecaline-watch-collection",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpro.com/?p=62833",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/the-electricianz-brown-z-zz-a4c-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://endlesspens.com/products/the-electricianz-watch-45mm-the-brown-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sportique.com/products/the-electricianz-electric-code-watch-brown-z-metal-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/electricianz-watches/dial-colour-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://jurawatches.co.uk/collections/electricianz-watches/dial-colour-silver",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/the-electricianz-bionic-z-42mm-white-rubber",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.endlesspens.com/products/the-electricianz-watch-45mm-the-ammeter",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.endlesspens.com/products/the-electricianz-watch-the-mokaz-nato",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://endlesspens.com/products/the-electricianz-watch-the-carbonz-nato",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thewatchgallery.fr/en/products/the-electricianz-g63-amg-elz",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://expertswatches.com/products/new-the-electricianz-hybrid-automatic-e-circuit-bronze-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/collections/mens-watches/products/the-electricianz-hybrid-automatic-e-blue-zz-b1c-03-clb",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/now-funding-the-electricianz-hybrid",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/the-electricianz-e-code-43mm-case-grey-calfskin-leather-hybrid",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://endlesspens.com/products/the-electricianz-watch-43mm-the-hybrid-e-code",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/electricianz-hybrid-automatic-e-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.galaxus.ch/en/s8/product/the-electricianz-the-crypto-edition-45-mm-wristwatches-47534057",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com/products/the-electricianz-hybrid-e-code",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/the-electricianz-hybrid-mechanical-time-display",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://usa.watchpro.com/?p=59868",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europastar.com/1004093000.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpro.com/?p=68641",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.geeky-gadgets.com/the-electricianz-hybrid-mechanical-time-display-launches-on-kickstarter-24-08-2021/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/blog/these-hybrid-mechanical-watches-have-10micro-leds-illuminate-dark/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.jewellermagazine.com/Article/10597/The-Electricianz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/electricianz-steel-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://starbuy.com.au/products/electricianz-mens-watch-zz-a3c-01-mb",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://endlesspens.com/products/the-electricianz-watch-45mm-the-dark-z",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://redarmywatches.com.my/products/electricianz-hybrid-automatic-e-gun",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cwsellors.co.uk/pages/electricianz",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
