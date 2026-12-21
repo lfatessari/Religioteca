@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1958,
-  "ultima_versao": 1388,
+  "proxima_linha_marcas": 1959,
+  "ultima_versao": 1389,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28644,6 +28644,42 @@
       },
       "firecrawl": "com créditos no início; acabaram no meio da pesquisa (~15:56 UTC)",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Titoni e Titus ficam para a próxima execução."
+    },
+    {
+      "versao": 1389,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titoni"
+      ],
+      "linhas_marcas": [
+        1959
+      ],
+      "relogios": 306,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 132,
+      "passadas": {
+        "1": [
+          89,
+          277
+        ],
+        "2": [
+          20,
+          22
+        ],
+        "3": [
+          23,
+          8
+        ]
+      },
+      "lacunas": {
+        "Titoni": [
+          "K"
+        ]
+      },
+      "firecrawl": "com créditos no início (5 páginas do site oficial); acabaram às ~16:44 UTC",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Titus e TK Alexander ficam para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28752,40 +28788,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T16:40:59Z",
-  "ultimo_sinal": "2026-12-21T17:11:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Titoni"
-    ],
-    "linha_marcas": 1959,
-    "grande": true,
-    "relogios": "historico/parcial_Titoni_relogios.txt",
-    "fontes": "historico/parcial_Titoni_fontes.txt",
-    "notas": "historico/notas_Titoni.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 3,
-    "falta_dados": {
-      "Titoni": [
-        "K"
-      ]
-    },
-    "obs": "Pesquisa encerrada; gravação em andamento (dados_Titoni.txt e marca_Titoni.json em historico/)"
-  }
+  "adiadas_obs": {}
 }

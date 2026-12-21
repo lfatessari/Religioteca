@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1945,
-  "ultima_versao": 1380,
+  "proxima_linha_marcas": 1959,
+  "ultima_versao": 1389,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28401,6 +28401,285 @@
         1945
       ],
       "obs": "Tiffany & Co. (grande) fica para a próxima execução"
+    },
+    {
+      "versao": 1381,
+      "data": "2026-12-21",
+      "tipo": "posts",
+      "marcas": [
+        "Akrivia",
+        "Rexhep Rexhepi"
+      ],
+      "obs": "itens 126 a 130: I, J e M da Akrivia; 8 linhas Rexhep Rexhepi apagadas da Akrivia (já existiam na Rexhep Rexhepi); AK-01 (2013); coluna E de 9 linhas"
+    },
+    {
+      "versao": 1382,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tiffany & Co."
+      ],
+      "linhas_marcas": [
+        1946
+      ],
+      "relogios": 149,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 111,
+      "passadas": {
+        "1": [
+          79,
+          121
+        ],
+        "2": [
+          20,
+          15
+        ],
+        "3": [
+          12,
+          18
+        ]
+      },
+      "lacunas": {
+        "Tiffany & Co.": [
+          "K"
+        ]
+      },
+      "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1383,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "TimeChangers"
+      ],
+      "adiadas": [
+        "TimeCore"
+      ],
+      "linhas_marcas": [
+        1947,
+        1948
+      ],
+      "relogios": 3,
+      "vermelho": false,
+      "fontes": 20,
+      "lacunas": {
+        "TimeChangers": [
+          "G",
+          "K"
+        ],
+        "TimeCore": [
+          "G"
+        ]
+      },
+      "correcoes": {
+        "TimeChangers": [
+          "C",
+          "D",
+          "I",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos",
+      "obs": "Timefactors (1949) parece grande: fica sozinha na próxima execução; pendências Akrivia (126–130) já estavam aplicadas na v1381"
+    },
+    {
+      "versao": 1384,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Timefactors",
+        "Timeless Watch"
+      ],
+      "linhas_marcas": [
+        1949,
+        1950
+      ],
+      "relogios": 25,
+      "relogios_por_marca": {
+        "Timefactors": 11,
+        "Timeless Watch": 14
+      },
+      "vermelho": false,
+      "fontes": {
+        "Timefactors": 38,
+        "Timeless Watch": 27
+      },
+      "lacunas": {
+        "Timeless Watch": [
+          "B",
+          "C",
+          "G"
+        ]
+      },
+      "correcoes": {
+        "Timefactors": [
+          "J"
+        ],
+        "Timeless Watch": [
+          "H",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos",
+      "obs": "Timex (1951, grande) fica sozinha na próxima execução; pendências Akrivia já aplicadas na v1381"
+    },
+    {
+      "versao": 1385,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Timex"
+      ],
+      "linhas_marcas": [
+        1951
+      ],
+      "relogios": 1018,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 92,
+      "passadas": {
+        "1": [
+          65,
+          741
+        ],
+        "2": [
+          15,
+          153
+        ],
+        "3": [
+          12,
+          124
+        ]
+      },
+      "dados_marcas": "K (logo)",
+      "firecrawl": "sem créditos",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam aplicadas desde a v1381; nada a aplicar."
+    },
+    {
+      "versao": 1386,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Timor Watch Company",
+        "TinCan Timepieces"
+      ],
+      "adiadas": [
+        "Timus"
+      ],
+      "linhas_marcas": [
+        1952,
+        1953,
+        1954
+      ],
+      "relogios": 70,
+      "fontes": {
+        "Timor Watch Company": 19,
+        "TinCan Timepieces": 15
+      },
+      "lacunas": {
+        "Timor Watch Company": "HK",
+        "Timus": "BC",
+        "TinCan Timepieces": "CGHK"
+      },
+      "firecrawl": "com créditos (~20 créditos usados)"
+    },
+    {
+      "versao": 1387,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tiret",
+        "Tismo Genève"
+      ],
+      "relogios": {
+        "Tiret": 54,
+        "Tismo Genève": 10
+      },
+      "fontes": {
+        "Tiret": 43,
+        "Tismo Genève": 16
+      },
+      "vermelho": false,
+      "obs": "Titan (grande) fica para a próxima execução; pendências Akrivia (itens 126-130) já estavam na v1381"
+    },
+    {
+      "versao": 1388,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titan"
+      ],
+      "linhas_marcas": [
+        1958
+      ],
+      "relogios": 2387,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 85,
+      "passadas": {
+        "1": [
+          61,
+          2356
+        ],
+        "2": [
+          11,
+          12
+        ],
+        "3": [
+          13,
+          3
+        ]
+      },
+      "lacunas": {
+        "Titan": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Titan": [
+          "J"
+        ]
+      },
+      "firecrawl": "com créditos no início; acabaram no meio da pesquisa (~15:56 UTC)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Titoni e Titus ficam para a próxima execução."
+    },
+    {
+      "versao": 1389,
+      "data": "2026-12-21",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Titoni"
+      ],
+      "linhas_marcas": [
+        1959
+      ],
+      "relogios": 306,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 132,
+      "passadas": {
+        "1": [
+          89,
+          277
+        ],
+        "2": [
+          20,
+          22
+        ],
+        "3": [
+          23,
+          8
+        ]
+      },
+      "lacunas": {
+        "Titoni": [
+          "K"
+        ]
+      },
+      "firecrawl": "com créditos no início (5 páginas do site oficial); acabaram às ~16:44 UTC",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381. Titus e TK Alexander ficam para a próxima execução."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
