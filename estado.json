@@ -28713,5 +28713,22 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-21T15:42:58Z",
-  "ultimo_sinal": "2026-12-21T15:42:58Z"
+  "ultimo_sinal": "2026-12-21T15:43:41Z",
+  "em_andamento": {
+    "marcas": [
+      "Titan"
+    ],
+    "linha_marcas": 1958,
+    "grande": true,
+    "relogios": "historico/parcial_Titan_relogios.txt",
+    "fontes": "historico/parcial_Titan_fontes.txt",
+    "notas": "historico/notas_Titan.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "falta": {
+      "Titan": [
+        "K"
+      ]
+    }
+  }
 }
