@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1932,
- "ultima_versao": 1374,
+ "proxima_linha_marcas": 1933,
+ "ultima_versao": 1375,
  "historico": [
   {
    "data": "2026-10-16",
@@ -28241,6 +28241,21 @@
    "site_bloqueado": "parcial",
    "firecrawl": "sem créditos",
    "obs": "339 linhas com link da página do produto em C (fotos não acessíveis). Próxima: The Electricianz."
+  },
+  {
+   "versao": 1375,
+   "data": "2026-12-21",
+   "tipo": "passada_unica",
+   "marcas": [
+    "The Electricianz"
+   ],
+   "linha_marcas": 1933,
+   "relogios": 40,
+   "fontes": 88,
+   "vermelho": false,
+   "grande": true,
+   "site_bloqueado": true,
+   "obs": "Tratada como grande (sozinha). Corrigido J. K não achado. The Western Brothers e Theorein ficam para a próxima execução."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -28349,33 +28364,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-21T03:43:11Z",
- "ultimo_sinal": "2026-12-21T04:09:19Z",
- "em_andamento": {
-  "marcas": [
-   "The Electricianz"
-  ],
-  "linha_marcas": 1933,
-  "grande": true,
-  "relogios": "historico/parcial_The_Electricianz_relogios.txt",
-  "fontes": "historico/parcial_The_Electricianz_fontes.txt",
-  "notas": "historico/notas_The_Electricianz.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "10b"
-  ],
-  "passada": 1,
-  "obs": "Electricianz tratada como grande: sozinha; The Western Brothers e Theorein ficam para a próxima execução. Pesquisa concluída (88 fontes, 40 relógios); gravação em andamento."
- }
+ "adiadas_obs": {}
 }
