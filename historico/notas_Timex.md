@@ -3,5 +3,5 @@
 - Site oficial direto: PROVENANCE_REQUIRED (products.json). Firecrawl sem créditos.
 - Fonte boa: coleções .oembed de timex.com/.ca/.co.uk e lojas Shopify (WatchNation, Watches of Switzerland), vindas de busca.
 - raw/r*.txt (CODE|título|imagem com prefixo), merge.py. Fontes por arquivo em raw/fontes.txt.
-- Feito: r01-r12 (41 fontes, 581 relógios).
+- Feito: r01-r16 (57 fontes, 660 relógios).
 - Falta: Ironman/digitais, femininos, Command, Atelier/Giorgio Galli, vintage (Marlin 60s, Electric, Viscount), imprensa, Chrono24/EveryWatch, 2ª passada.

@@ -6,7 +6,7 @@ for f in sorted(glob.glob('/home/claude/trabalho/raw/r*.txt')):
     for l in open(f):
         l=l.strip()
         if not l or l.count('|')<2: continue
-        c,t,i=l.split('|',2)
+        p=l.split('|');c,t,i=p[0],p[1],p[2];ee=p[3] if len(p)>3 else ''
         if i.startswith('http'): url=i
         else:
             m=re.match(r'^([A-Z]:)',i); pre=m.group(1) if m else ''
@@ -15,9 +15,9 @@ for f in sorted(glob.glob('/home/claude/trabalho/raw/r*.txt')):
         if k in seen:
             if not seen[k][2] and url: seen[k][2]=url
             continue
-        seen[k]=[c,t,url];order.append(k);n+=1
+        seen[k]=[c,t,url,ee];order.append(k);n+=1
     stats.append((f.split('/')[-1],n))
 print(stats,len(order))
 with open('/home/claude/trabalho/parcial_Timex_relogios.txt','w') as o:
     for k in order:
-        c,t,u=seen[k]; o.write(f'{t}|{c}|{u}|\n')
+        c,t,u,ee=seen[k]; o.write(f'{t}|{c}|{u}|{ee}\n')
