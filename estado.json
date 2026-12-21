@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1930,
-  "ultima_versao": 1372,
+  "proxima_linha_marcas": 1931,
+  "ultima_versao": 1373,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28195,6 +28195,25 @@
       },
       "firecrawl": "sem créditos",
       "obs": "Pendências Akhor 121–125 já aplicadas (v1323). WebFetch só pelo ajudante web-fetch."
+    },
+    {
+      "versao": 1373,
+      "data": "2026-12-20",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Thacker Merali"
+      ],
+      "relogios": 4,
+      "fontes": 9,
+      "catalogo_fechado": true,
+      "vermelho": false,
+      "lacunas": {
+        "Thacker Merali": [
+          "H",
+          "K"
+        ]
+      },
+      "obs": "Camden (grande) parada antes; lista parcial salva em em_andamento."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28304,20 +28323,19 @@
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
-  "em_execucao": "2026-12-21T01:42:46Z",
-  "ultimo_sinal": "2026-12-21T02:07:53Z",
   "em_andamento": {
     "marcas": [
-      "Thacker Merali",
       "The Camden Watch Company"
     ],
-    "linha_marcas": 1931,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "linha_marcas": 1932,
+    "grande": true,
+    "relogios": "historico/parcial_The_Camden_Watch_Company_titulos.txt",
+    "fontes": "historico/parcial_The_Camden_Watch_Company_fontes.txt",
+    "notas": "historico/notas_The_Camden_Watch_Company.md",
+    "secoes_feitas": [
+      "1"
+    ],
     "passada": 1,
-    "obs": "The Electricianz (1933) julgada grande: fica para a próxima execução. Firecrawl sem créditos; site oficial direto deu PROVENANCE_REQUIRED."
+    "obs": "Marca grande (~7 páginas × 48 relógios no site oficial). Lista parcial de títulos/slugs já salva (sem fotos). Fazer sozinha; páginas 2,3,4,6,7 de /collections/watches precisam vir de busca (deram PROVENANCE_REQUIRED). Firecrawl estava sem créditos em 20/12/2026. Depois dela: The Electricianz (provavelmente grande também)."
   }
 }
