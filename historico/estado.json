@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1992,
-  "ultima_versao": 1405,
+  "proxima_linha_marcas": 1997,
+  "ultima_versao": 1409,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29195,6 +29195,128 @@
       "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
       "lote": "historico/passada_unica/lote_1405.json",
       "obs": "Triwa (1993) fica para a próxima execução: marca provavelmente grande. Sites oficiais trintec.com e tritonwatch.ch não reabertos (recusados na v1404). Pendências da Akrivia (126-130) já estavam na v1381."
+    },
+    {
+      "versao": 1406,
+      "data": "2026-12-22",
+      "tipo": "posts",
+      "marcas": [
+        "Akrone"
+      ],
+      "itens": "131-137",
+      "obs": "I, J, F (3508) e M da Akrone; aba Relógios: 6 linhas novas, E preenchida em 14 linhas, referência no nome de 11 linhas. Script historico/posts/pendencias_1406.py. Documento do Projeto não atualizado (ferramenta Projects indisponível nesta execução)."
+    },
+    {
+      "versao": 1407,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Triwa"
+      ],
+      "linhas_marcas": [
+        1993
+      ],
+      "relogios": 202,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 178,
+      "passadas": {
+        "1": [
+          144,
+          150
+        ],
+        "2": [
+          14,
+          23
+        ],
+        "3": [
+          20,
+          21
+        ]
+      },
+      "correcoes": {
+        "Triwa": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "Triwa": []
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Triwa grande e vermelha, feita sozinha; Trotha e Troubadour Watches ficam para a próxima. Site oficial triwa.com mostra só os modelos atuais; páginas antigas carregam só o modelo genérico."
+    },
+    {
+      "versao": 1408,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Troubadour Watches",
+        "True North Watch Company"
+      ],
+      "linhas_marcas": [
+        1995,
+        1996
+      ],
+      "relogios": {
+        "Troubadour Watches": 5,
+        "True North Watch Company": 62
+      },
+      "vermelho": false,
+      "grande": {
+        "True North Watch Company": true
+      },
+      "fontes": {
+        "Troubadour Watches": 10,
+        "True North Watch Company": 29
+      },
+      "catalogo_fechado": {
+        "Troubadour Watches": [
+          "microbrandatlas.com",
+          "zimorama.com"
+        ]
+      },
+      "adiadas": [
+        "Trotha"
+      ],
+      "lacunas": {
+        "Trotha": [
+          "M"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Sites oficiais deram PROVENANCE_REQUIRED no acesso direto; abertos depois pelos links de busca. True North revelou-se grande no meio (62 relógios, 29 fontes); 35 modelos antigos com C = página do arquivo (fotos do site mostram pessoas)."
+    },
+    {
+      "versao": 1409,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tsao Baltimore"
+      ],
+      "linhas_marcas": [
+        1997
+      ],
+      "relogios": {
+        "Tsao Baltimore": 42
+      },
+      "vermelho": false,
+      "grande": {
+        "Tsao Baltimore": false
+      },
+      "fontes": {
+        "Tsao Baltimore": 44
+      },
+      "site_bloqueado": {
+        "Tsao Baltimore": "tsaobaltimore.com PROVENANCE_REQUIRED"
+      },
+      "correcoes": {
+        "Tsao Baltimore": [
+          "J"
+        ]
+      },
+      "lacunas": {},
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Tsar Bomba (2ª da lista) dimensionada como grande (dezenas de variantes TB8204 em lojas: editorialist pág. 2-4, firstclasswatches): parou antes dela; fica sozinha na próxima execução. Pendências dos posts da Akrone (itens 131-137) já estavam aplicadas na v1406."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
