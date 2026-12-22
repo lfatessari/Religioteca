@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1984,
-  "ultima_versao": 1401,
+  "proxima_linha_marcas": 1989,
+  "ultima_versao": 1402,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29070,6 +29070,35 @@
       "lacunas": {},
       "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
       "obs": "Pendências da Akrivia (itens 126–130) já estavam na v1381. Sites oficiais recusaram a abertura direta; usados os links das buscas. towsonwatch.com nunca abriu (coluna L)."
+    },
+    {
+      "versao": 1402,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Trematic"
+      ],
+      "linhas": "1985-1989",
+      "relogios": {
+        "Trematic": 30
+      },
+      "fontes": {
+        "Trematic": 45
+      },
+      "vermelho": false,
+      "site_bloqueado": [
+        "trematicwatch.com",
+        "treibertimepieces.com",
+        "trenyo.com",
+        "trifoglioitalia.com"
+      ],
+      "adiadas": [
+        "Treiber Timepieces",
+        "Trenyo",
+        "Trigaulx"
+      ],
+      "lote": "historico/passada_unica/lote_1402.json",
+      "obs": "Trematic: D, I e J corrigidas (aBlogtoWatch, Dialicious, Masterhorologer), L registrado. Treiber, Trenyo e Trigaulx adiadas (sites PROVENANCE_REQUIRED, Firecrawl sem créditos, poucas fontes). Trifoglio Italia pré-pesquisada (~20 fontes, notas em historico/notas_Trifoglio_Italia.md) e deixada sozinha para a próxima execução (catálogo de dezenas de referências). Pendências 126-130 da Akrivia já estavam aplicadas (v1381)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29178,30 +29207,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T05:42:47Z",
-  "ultimo_sinal": "2026-12-22T06:13:00Z",
-  "em_andamento": {
-    "marcas": [
-      "Trematic"
-    ],
-    "linha_marcas": 1985,
-    "grande": false,
-    "relogios": "historico/parcial_Trematic_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Trematic.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 1,
-    "obs": "Treiber Timepieces e Trenyo adiadas (v1402). Trematic pronta para gravar (dados/marca em /home/claude/trabalho)."
-  }
+  "adiadas_obs": {}
 }
