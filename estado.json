@@ -29267,7 +29267,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T08:42:55Z",
-  "ultimo_sinal": "2026-12-22T08:43:29Z",
+  "ultimo_sinal": "2026-12-22T08:53:43Z",
   "em_andamento": {
     "marcas": [
       "Trintec",
@@ -29278,7 +29278,10 @@
     "relogios": "historico/parcial_Trintec_relogios.txt",
     "fontes": "historico/parcial_Trintec_fontes.txt",
     "notas": "historico/notas_Trintec.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída",
+      "gravação v1405 em curso"
+    ],
     "passada": 1,
     "obs": "Triwa (1993) deixada para a próxima: provável marca grande."
   }
