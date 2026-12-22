@@ -1,0 +1,6 @@
+# Ugolini Meccanica Watches — notas (22/12/2026, v1416) — ADIADA
+- ugolinimeccanicawatches.com: PROVENANCE_REQUIRED (direto e products.json); não aparece em busca site:; Firecrawl sem créditos.
+- 11 fontes de fora abertas: Catawiki XPL (100310942, 100065446), Forza (100328268, 100220969), Forca/Forza peça única (86792761, it), Hira (108867094 não abriu), notebookcheck.net e .it (EVT-01), finn.no 445931718 (Corsaro 16/30, 41,5 mm), 445562487, 442277851, 447557943 (Forza). Barnebys bloqueado (robots); Kicktraq redirecionou para http.
+- Modelos: Forza (43 mm, alumínio anodizado CNC, mostrador de fibra de carbono, NH35/NH36, 100 m), XPL (39/40 mm, alumínio cinza claro, NH36, mostrador verde/cinza), Corsaro (41,5 mm, Miyota 9015 pela coluna J, numerado x/30), Hira (2026, só título), EVT-01 (módulo Casio F-91W em alumínio CNC, safira, 100 m; Glossy Violet 20 peças, Grey e Bronze 30 ou 50 peças; Kickstarter out/2025, entregas mar/2026), EVT-01 Silver Edition (coluna J).
+- Marca: "duo de relojoeiros italianos", feitos/acabados em Roma (notebookcheck, catawiki "Made in Rome") — a coluna C diz Milão: anotar em M para conferir.
+- Fotos: finn.no og:image (ex.: images.finncdn.no/dynamic/1280w/2026/1/vertical-5/13/8/445/931/718_3aed784c-9c85-4e12-b1f8-6867af48c672.jpg Corsaro), notebookcheck EVT-01-Kickstarter.png.
