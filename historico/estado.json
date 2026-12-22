@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2004,
-  "ultima_versao": 1413,
+  "proxima_linha_marcas": 2025,
+  "ultima_versao": 1420,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29484,6 +29484,321 @@
         "Tulloch": "tulloch.com"
       },
       "obs": "Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1414,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tuul",
+        "TWCO",
+        "Twistiti"
+      ],
+      "linhas_marcas": [
+        2006,
+        2008,
+        2009
+      ],
+      "relogios": {
+        "Tuul": 4,
+        "TWCO": 6,
+        "Twistiti": 9
+      },
+      "vermelho": false,
+      "grande": {
+        "Tuul": false,
+        "TWCO": false,
+        "Twistiti": false
+      },
+      "fontes": {
+        "Tuul": 9,
+        "TWCO": 21,
+        "Twistiti": 17
+      },
+      "catalogo_fechado": {
+        "Tuul": true
+      },
+      "correcoes": {
+        "Tuul": [
+          "D",
+          "I",
+          "J"
+        ],
+        "TWCO": [
+          "D",
+          "H",
+          "I",
+          "J"
+        ],
+        "Twistiti": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Twistiti": []
+      },
+      "site_bloqueado": {
+        "Twistiti": "twistiti.com 404"
+      },
+      "firecrawl": "10 créditos usados; acabaram (renovam 23/12)",
+      "obs": "Pendências dos posts 131-137 (Akrone) já estavam aplicadas na v1406; nada a fazer. Sites oficiais: WebFetch direta deu PROVENANCE_REQUIRED; abertos pelo Firecrawl."
+    },
+    {
+      "versao": 1415,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "TX TechnoLuxury",
+        "Typsim",
+        "Ubiq"
+      ],
+      "linhas_marcas": [
+        2010,
+        2011,
+        2012
+      ],
+      "relogios": {
+        "TX TechnoLuxury": 40,
+        "Typsim": 13,
+        "Ubiq": 9
+      },
+      "vermelho": {
+        "TX TechnoLuxury": true
+      },
+      "grande": {
+        "TX TechnoLuxury": true,
+        "Typsim": false,
+        "Ubiq": false
+      },
+      "fontes": {
+        "TX TechnoLuxury": 73,
+        "Typsim": 22,
+        "Ubiq": 17
+      },
+      "passadas_TX": {
+        "1": [
+          50,
+          29
+        ],
+        "2": [
+          12,
+          8
+        ],
+        "3": [
+          11,
+          3
+        ]
+      },
+      "correcoes": {
+        "Ubiq": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "TX TechnoLuxury": [
+          "K"
+        ],
+        "Ubiq": []
+      },
+      "site_bloqueado": {
+        "Ubiq": "ubiqwatches.com"
+      },
+      "firecrawl": "sem créditos (renova 23/12)",
+      "obs": "TX revelou-se grande no meio da pesquisa (skill §0b: terminar as três). Pendências da Akrone (131-137) já aplicadas na v1406. Sites oficiais typsim.com e ubiqwatches.com: PROVENANCE_REQUIRED; Typsim lida pelo espelho typsim.squarespace.com."
+    },
+    {
+      "versao": 1416,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ultramarine"
+      ],
+      "linhas_marcas": [
+        2018
+      ],
+      "relogios": {
+        "Ultramarine": 12
+      },
+      "vermelho": false,
+      "grande": {
+        "Ultramarine": false
+      },
+      "fontes": {
+        "Ultramarine": 17
+      },
+      "adiadas": [
+        "Ublast",
+        "Ugly Watch Co",
+        "Ugolini Meccanica Watches",
+        "Ukiyo",
+        "unbranded.watch"
+      ],
+      "lacunas": [
+        "Ublast",
+        "Ukiyo",
+        "unbranded.watch"
+      ],
+      "obs": "sites oficiais com PROVENANCE_REQUIRED e Firecrawl sem créditos; Undone (grande) fica para a próxima"
+    },
+    {
+      "versao": 1417,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Undone"
+      ],
+      "linhas_marcas": [
+        2021
+      ],
+      "relogios": {
+        "Undone": 167
+      },
+      "vermelho": true,
+      "grande": {
+        "Undone": true
+      },
+      "fontes": {
+        "Undone": 98
+      },
+      "passadas": {
+        "1": [
+          64,
+          null
+        ],
+        "2": [
+          15,
+          null
+        ],
+        "3": [
+          19,
+          null
+        ]
+      },
+      "correcoes": {
+        "Undone": [
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Undone": "undone.com PROVENANCE_REQUIRED direto; aberto por links de busca"
+      },
+      "obs": "Undone grande: sozinha. Unidesign Watch Co. e Uniform Wares ficam para a próxima. Pendências do post da Akrone (itens 131-137) já estavam na planilha v1416; nada a aplicar. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1418,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unidesign Watch Co."
+      ],
+      "linhas_marcas": [
+        2022
+      ],
+      "relogios": {
+        "Unidesign Watch Co.": 8
+      },
+      "vermelho": false,
+      "grande": {
+        "Unidesign Watch Co.": false
+      },
+      "fontes": {
+        "Unidesign Watch Co.": 16
+      },
+      "lacunas": {
+        "Unidesign Watch Co.": [
+          "B"
+        ]
+      },
+      "site_bloqueado": {
+        "Unidesign Watch Co.": "unidesignwatch.com (PROVENANCE)"
+      },
+      "obs": "Pendências Akrone (itens 131–137) já estavam aplicadas na v1406. Uniform Wares tratada como grande (fica sozinha na próxima). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1419,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Uniform Wares"
+      ],
+      "linhas_marcas": [
+        2023
+      ],
+      "relogios": {
+        "Uniform Wares": 79
+      },
+      "vermelho": true,
+      "grande": {
+        "Uniform Wares": true
+      },
+      "fontes": {
+        "Uniform Wares": 112
+      },
+      "passadas": {
+        "1": [
+          83,
+          69
+        ],
+        "2": [
+          18,
+          19
+        ],
+        "3": [
+          11,
+          6
+        ]
+      },
+      "correcoes": {
+        "Uniform Wares": [
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Uniform Wares": "uniformwares.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "obs": "Uniform Wares grande: sozinha. Pendências Akrone (131–137) já aplicadas na v1406. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1420,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unimatic"
+      ],
+      "linhas_marcas": [
+        2025
+      ],
+      "relogios": {
+        "Unimatic": 218
+      },
+      "vermelho": true,
+      "grande": {
+        "Unimatic": true
+      },
+      "fontes": {
+        "Unimatic": 154
+      },
+      "passadas": {
+        "1": [
+          40,
+          202
+        ],
+        "2": [
+          16,
+          7
+        ],
+        "3": [
+          98,
+          4
+        ]
+      },
+      "site_bloqueado": {
+        "Unimatic": "unimaticwatches.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "adiadas": [
+        "Unikatuhren"
+      ],
+      "obs": "Unikatuhren adiada (sem fontes); Unimatic grande sozinha; Uniq fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos. 46 relógios com link de página no lugar da foto."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

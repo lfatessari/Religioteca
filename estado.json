@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2023,
-  "ultima_versao": 1419,
+  "proxima_linha_marcas": 2025,
+  "ultima_versao": 1420,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29757,6 +29757,48 @@
         "Uniform Wares": "uniformwares.com PROVENANCE_REQUIRED; sem Firecrawl"
       },
       "obs": "Uniform Wares grande: sozinha. Pendências Akrone (131–137) já aplicadas na v1406. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1420,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unimatic"
+      ],
+      "linhas_marcas": [
+        2025
+      ],
+      "relogios": {
+        "Unimatic": 218
+      },
+      "vermelho": true,
+      "grande": {
+        "Unimatic": true
+      },
+      "fontes": {
+        "Unimatic": 154
+      },
+      "passadas": {
+        "1": [
+          40,
+          202
+        ],
+        "2": [
+          16,
+          7
+        ],
+        "3": [
+          98,
+          4
+        ]
+      },
+      "site_bloqueado": {
+        "Unimatic": "unimaticwatches.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "adiadas": [
+        "Unikatuhren"
+      ],
+      "obs": "Unikatuhren adiada (sem fontes); Unimatic grande sozinha; Uniq fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos. 46 relógios com link de página no lugar da foto."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29865,33 +29907,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T22:42:59Z",
-  "ultimo_sinal": "2026-12-22T23:21:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Unimatic"
-    ],
-    "linha_marcas": 2025,
-    "grande": true,
-    "relogios": "historico/uni.py (dicionário R)",
-    "fontes": "historico/parcial_Unimatic_fontes.txt",
-    "notas": "historico/notas_Unimatic.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 2,
-    "obs": "Unikatuhren adiada (sem fontes); Unimatic grande sozinha; Uniq fica para a próxima"
-  }
+  "adiadas_obs": {}
 }

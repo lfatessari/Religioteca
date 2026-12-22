@@ -279,3 +279,24 @@ add('U5S-AN','','','Caixa de aço com DLC de 36 mm, automático Sellita SW200-1 
 add('U5S-A','','','Caixa de aço escovado de 36 mm, mostrador cinza, automático Sellita SW200-1 b. 300 peças, 2024.')
 add('U3-RUF-G','Modello Tre – colaboração RUF × Highsnobiety (85º aniversário da RUF), edição limitada de 100 peças','','Cronógrafo meca-quartz Seiko VK64A. Caixa de aço 316 de 40 mm.')
 add('U5S-ML','','http://www.watchgecko.com/cdn/shop/articles/U5S-ML-U5S-ML24.jpg?v=1701852199','')
+add('U4-BLB','Modello Quattro All Black DLC – edição limitada de 99 peças','https://monochrome-watches.com/wp-content/uploads/2025/10/Unimatic-Modello-Quattro-U4-BLB-all-black-DLC-2.jpg','Caixa de aço 316L com DLC preto de 40 × 13,7 mm, automático Seiko NH35A. 2025.')
+add('U5S-TA2','Modello Cinque "10.15" – colaboração The Armoury (10 anos da Unimatic e 15 da The Armoury), edição limitada de 120 peças','https://www.gearpatrol.com/wp-content/uploads/sites/2/2025/10/unimatic-armoury-1015.webp?w=1920','Caixa de aço escovado de 36 mm, 300 m, automático Sellita SW200-1 b. 2025.')
+add('U4-GMT-MMC','Modello Quattro GMT – colaboração Morgan Motor Company','https://monochrome-watches.com/unimatic-modello-quattro-u4-blb-all-black-dlc-automatic-price-introducing/','Visto só no título de um link de matéria na Monochrome (link da página).')
+add('U3-MMC','Modello Tre – colaboração Morgan Motor Company, edição limitada','https://masterhorologer.com/2023/11/09/royal-enfield-x-unimatic-modello-quattro-u4-re-limited-edition/','Visto só no título de uma matéria de 21/12/2026 listada na MasterHorologer (link da página).')
+add('U4-RE','Modello Quattro – colaboração Royal Enfield, edição limitada de 122 peças','https://masterhorologer.com/wp-content/uploads/2024/01/Royal-Enfield-x-UNIMATIC-Modello-Quattro-U4-RE-Limited-Edition-1.jpg','Caixa de aço 316L jateado de 40 mm, 300 m, automático Seiko NH35A, 41 h. 2023.')
+R['U4-RE'][1]='https://masterhorologer.com/wp-content/uploads/2024/01/Royal-Enfield-x-UNIMATIC-Modello-Quattro-U4-RE-Limited-Edition-1.jpg'
+R['U4-RE'][0]='Modello Quattro – colaboração Royal Enfield, edição limitada de 122 peças'
+add('U1-ML6','','','Caixa de 40 mm, automático Seiko NH35A, 41 h. Lançado em março de 2020.')
+R['U1-ML6'][1]='https://cms.gphg.org/uploads/H_Oab_Dd_G2lkaxz_Jh7_Lcvu_907ceab7b9.jpg'
+add('U1S-MN','','https://silodrome.com/wp-content/uploads/2023/05/Unimatic-U1S-MN-Watch.jpeg','Aço 316, automático Sellita SW200-1. Edição de 400 peças, 2023.')
+R['U1S-MN'][0]='Modello Uno – edição limitada de 400 peças'
+GPb='https://www.gearpatrol.com/wp-content/uploads/sites/2/2024/05/'
+R['U1S-8BB'][1]=GPb+'Unimatic-Modello-Uno-U1S-8BB-jpg.webp?w=1600'
+R['U2S-8BB'][1]=GPb+'unimatic-Modello-Due-U2S-8BB-jpg.webp?w=1600'
+R['U4S-8BB'][1]=GPb+'Unimatic-Modello-Quattro-U4S-8BB-jpg.webp?w=1600'
+R['U1-PD3-B'][1]='https://monochrome-watches.com/wp-content/uploads/2025/08/Unimatic-Modello-Uno-Prodiver-U1-PD3-B-steel-dive-watch-300m-4.jpg'
+R['U1S-T-PD6-B'][1]='https://monochrome-watches.com/app/uploads/2025/08/Unimatic-Modelo-Uno-Prodiver-U1S-T-PD6-B-600m-titanium-dive-watch-1.jpg'
+R['U1-FM'][2]='Aço, 40 mm, automático Seiko NH35A. Edição de 400 peças.'
+R['U1-EMN'][2]='Mostrador preto fosco, pulseira Horween preta, 300 m.'
+R['U3-ULVN'][2]='Cronógrafo meca-quartz Seiko VK64A. Caixa de aço 316L de 40 mm, 300 m. Duas versões: DLC preto (99 peças) e aço "reverse panda" (150 peças). 2023.'
+R['U4-TA'][2]='Série Esercito Italiano. Caixa de aço 316 jateado preto de 40 mm, automático Seiko NH35A. 2022.'
