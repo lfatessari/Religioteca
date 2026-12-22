@@ -12,6 +12,7 @@ import sys, re, unicodedata, collections, openpyxl
 
 # nome na aba Marcas -> nome usado na aba Relógios
 APELIDOS = {
+    "Uniq": "Tsikolia",  # mesma marca: UNIQ é o nome antigo da Tsikolia (2011–2015; Wikipedia, cbw.ge); os 5 modelos UNIQ já estão sob "Tsikolia"; 22/12/2026 (v1421)
     "Nuun Official": "Nuncier",  # mesma marca: Nuun é o nome antigo da Nuncier (aBlogtoWatch 15/10/2026); gravar os modelos só sob "Nuncier"; 05/12/2026 (v1108)
     "Victorinox Swiss Army": "Victorinox",
     "Zeno-Watch Basel": "Zeno Watch-Basel",
