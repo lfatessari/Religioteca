@@ -1,0 +1,83 @@
+{
+ "marca": "Ttanti Watches",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "catalogo_fechado": {
+  "oficial": "https://ttantiwatches.com/wp-json/wc/store/products?per_page=50",
+  "confirmacoes": [
+   "https://www.kickstarter.com/projects/ttanti/travelers-collection",
+   "https://thecollectors.club/brands/ttanti-watches"
+  ]
+ },
+ "correcoes": {
+  "D": "Relógios de madeira nativa da Patagônia (lenga, aromo e roble) com caixa de aço e quartzo suíço Ronda 715."
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://ttantiwatches.com/wp-json/wc/store/products?per_page=50",
+   "https://ttantiwatches.com/nosotros/"
+  ]
+ },
+ "observacoes": "D corrigida: 'Relógios de campo minimalistas a quartzo suíço Ronda 715' → relógios de madeira nativa da Patagônia com caixa de aço e Ronda 715 (loja oficial). Catálogo fechado: a loja oficial tem 3 modelos (Magallanes, Darwin, Chatwin) em branco e preto = 6 relógios, igual à campanha do Kickstarter de dez/2015 ('Travelers Collection', 'six watches', Santiago, 108 apoiadores, US$ 32.537) e ao TheCollectors.Club. Fundadores citados só pelo primeiro nome (Max e Angel) em nathanlustig.com; desenho de Rodrigo Bravo (site oficial).",
+ "fontes": [
+  {
+   "url": "https://ttantiwatches.com/wp-json/wc/store/products?per_page=50",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://ttantiwatches.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ttantiwatches.com/nosotros/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ttantiwatches.com/blog/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.nathanlustig.com/introducing-ttanti-patagonian-wood-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trazeetravel.com/ttanti-travelers-collection-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://theweekendedition.com.au/gold-coast/?p=23665",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/travelers-collection-patagonia-inspired-wood-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/ttanti/travelers-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecollectors.club/brands/ttanti-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbandit.com/?p=75784",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
