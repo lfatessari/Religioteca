@@ -27,3 +27,4 @@ Oficial tb8212 (Ceramic Black/White/Red, imgs 8212-2.webp, 8212-4.png, 8212-1.pn
 Blogs oficiais (21/01/2026): fundador e CEO Steven Lan; fundada em 2017 (blog ru); Dark Matter by Rafa Márquez (Sellita SW500, 63h, meteorito; 400 unidades pelo menu). Lojas no México (Puebla, Veracruz, Interlomas).
 El Palacio de Hierro: Dark Matter 1 TB860101 (img palacio). azfinetime tb8603-01 falhou.
 PLANO: Firecrawl 13:43 -> tsarbomba.com/products.json (pág 1..), timeshop24 págs 2-4. Depois montar dados.
+Lote 4: +jamtangan coleções (JS, vazio), azfinetime tb8214w, allumandsidaway 8214A; itens_tsar_bomba.py com 156 relógios. C: buscas 'Steven Lan' e Guangzhou sem resultado.

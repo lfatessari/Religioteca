@@ -29427,14 +29427,14 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T12:43:01Z",
-  "ultimo_sinal": "2026-12-22T12:53:35Z",
+  "ultimo_sinal": "2026-12-22T12:56:34Z",
   "em_andamento": {
     "marcas": [
       "Tsar Bomba"
     ],
     "linha_marcas": 1998,
     "grande": true,
-    "relogios": "historico/parcial_Tsar_Bomba_relogios.txt",
+    "relogios": "historico/itens_tsar_bomba.py",
     "fontes": "historico/parcial_Tsar_Bomba_fontes.txt",
     "notas": "historico/notas_tsar_bomba.md",
     "secoes_feitas": [
