@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1988,
-  "ultima_versao": 1403,
+  "proxima_linha_marcas": 1990,
+  "ultima_versao": 1404,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29117,6 +29117,46 @@
       "vermelho": false,
       "grande": true,
       "obs": "Site oficial aberto por links de WebSearch (modo extended). Firecrawl sem créditos. Trilobe e Trintec ficam para a próxima execução. Pendências 126-130 da Akrivia já aplicadas (v1381)."
+    },
+    {
+      "versao": 1404,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Trilobe"
+      ],
+      "linhas_marcas": [
+        1990
+      ],
+      "relogios": 97,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 51,
+      "passadas": {
+        "1": [
+          51,
+          97
+        ]
+      },
+      "lacunas": {
+        "Trilobe": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Trilobe": [
+          "I",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "site_bloqueado": [
+        "trilobe.com",
+        "trintec.com",
+        "tritonwatch.ch"
+      ],
+      "lote": "historico/passada_unica/lote_1404.json",
+      "obs": "Trilobe grande (76 refs na The Watch Pages, 76 à venda na Exquisite), feita sozinha; Trintec e Triton Watches ficam para a próxima. Sites oficiais deram PROVENANCE_REQUIRED. Pendências da Akrivia (126-130) já estavam na v1381."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29225,35 +29265,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T07:42:51Z",
-  "ultimo_sinal": "2026-12-22T07:54:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Trilobe"
-    ],
-    "linha_marcas": 1990,
-    "grande": true,
-    "relogios": "historico/parcial_Trilobe_relogios.txt",
-    "fontes": "historico/parcial_Trilobe_fontes.txt",
-    "notas": "historico/notas_Trilobe.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11"
-    ],
-    "passada": 1,
-    "obs": "Trilobe grande (76 só na Exquisite Timepieces): feita sozinha; Trintec e Triton Watches ficam para a próxima. Sites oficiais trilobe.com, trintec.com, tritonwatch.ch deram PROVENANCE_REQUIRED; Firecrawl sem créditos (renovam 22/12 13:43 UTC)."
-  }
+  "adiadas_obs": {}
 }
