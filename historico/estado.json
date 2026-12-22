@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1973,
-  "ultima_versao": 1397,
+  "proxima_linha_marcas": 1977,
+  "ultima_versao": 1399,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28930,6 +28930,81 @@
       },
       "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
       "obs": "Torgoen grande, feita sozinha; Tornado e Tornek-Rayville ficam para a próxima. Site oficial direto deu PROVENANCE_REQUIRED; lido pelos links da busca. Pendências da Akrivia já estavam na v1381."
+    },
+    {
+      "data": "2026-12-22",
+      "versao": 1398,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tornado"
+      ],
+      "linhas_marcas": [
+        1974
+      ],
+      "relogios": 151,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 80,
+      "passadas": {
+        "1": [
+          45,
+          136
+        ],
+        "2": [
+          21,
+          14
+        ],
+        "3": [
+          14,
+          2
+        ]
+      },
+      "lacunas": {
+        "Tornado": []
+      },
+      "correcoes": {},
+      "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
+      "obs": "Tornado grande (~150 variações entre loja dos EUA, loja saudita e lojas do Golfo), feita sozinha e pintada de vermelho. Tornek-Rayville e Törner Labs ficam para a próxima; já há notas parciais em historico/notas_Tornek-Rayville.md (site real é tornek-rayville.us) e historico/notas_Torner_Labs.md (só site oficial; candidata à exceção so_site_oficial). Pendências da Akrivia já estavam na v1381."
+    },
+    {
+      "data": "2026-12-22",
+      "versao": 1399,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tornek-Rayville",
+        "Törner Labs"
+      ],
+      "adiadas": [
+        "Torrini"
+      ],
+      "linhas_marcas": [
+        1975,
+        1976,
+        1977
+      ],
+      "relogios": 34,
+      "relogios_por_marca": {
+        "Tornek-Rayville": 17,
+        "Törner Labs": 17
+      },
+      "vermelho": false,
+      "fontes": {
+        "Tornek-Rayville": 42,
+        "Törner Labs": 18
+      },
+      "so_site_oficial": [
+        "Törner Labs"
+      ],
+      "correcoes": {
+        "Tornek-Rayville": [
+          "G"
+        ]
+      },
+      "lacunas": {
+        "Tornek-Rayville": []
+      },
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia já estavam na v1381. Torrini adiada: nenhum relógio de pulso achado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

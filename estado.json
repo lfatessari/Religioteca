@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1974,
-  "ultima_versao": 1398,
+  "proxima_linha_marcas": 1977,
+  "ultima_versao": 1399,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28965,6 +28965,46 @@
       "correcoes": {},
       "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
       "obs": "Tornado grande (~150 variações entre loja dos EUA, loja saudita e lojas do Golfo), feita sozinha e pintada de vermelho. Tornek-Rayville e Törner Labs ficam para a próxima; já há notas parciais em historico/notas_Tornek-Rayville.md (site real é tornek-rayville.us) e historico/notas_Torner_Labs.md (só site oficial; candidata à exceção so_site_oficial). Pendências da Akrivia já estavam na v1381."
+    },
+    {
+      "data": "2026-12-22",
+      "versao": 1399,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tornek-Rayville",
+        "Törner Labs"
+      ],
+      "adiadas": [
+        "Torrini"
+      ],
+      "linhas_marcas": [
+        1975,
+        1976,
+        1977
+      ],
+      "relogios": 34,
+      "relogios_por_marca": {
+        "Tornek-Rayville": 17,
+        "Törner Labs": 17
+      },
+      "vermelho": false,
+      "fontes": {
+        "Tornek-Rayville": 42,
+        "Törner Labs": 18
+      },
+      "so_site_oficial": [
+        "Törner Labs"
+      ],
+      "correcoes": {
+        "Tornek-Rayville": [
+          "G"
+        ]
+      },
+      "lacunas": {
+        "Tornek-Rayville": []
+      },
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia já estavam na v1381. Torrini adiada: nenhum relógio de pulso achado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29073,24 +29113,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T02:42:14Z",
-  "ultimo_sinal": "2026-12-22T03:13:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Tornek-Rayville",
-      "Törner Labs",
-      "Torrini"
-    ],
-    "linha_marcas": 1975,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravando v1399"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
