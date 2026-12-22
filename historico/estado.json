@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1988,
-  "ultima_versao": 1403,
+  "proxima_linha_marcas": 1992,
+  "ultima_versao": 1405,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29117,6 +29117,84 @@
       "vermelho": false,
       "grande": true,
       "obs": "Site oficial aberto por links de WebSearch (modo extended). Firecrawl sem créditos. Trilobe e Trintec ficam para a próxima execução. Pendências 126-130 da Akrivia já aplicadas (v1381)."
+    },
+    {
+      "versao": 1404,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Trilobe"
+      ],
+      "linhas_marcas": [
+        1990
+      ],
+      "relogios": 97,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 51,
+      "passadas": {
+        "1": [
+          51,
+          97
+        ]
+      },
+      "lacunas": {
+        "Trilobe": [
+          "K"
+        ]
+      },
+      "correcoes": {
+        "Trilobe": [
+          "I",
+          "J"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "site_bloqueado": [
+        "trilobe.com",
+        "trintec.com",
+        "tritonwatch.ch"
+      ],
+      "lote": "historico/passada_unica/lote_1404.json",
+      "obs": "Trilobe grande (76 refs na The Watch Pages, 76 à venda na Exquisite), feita sozinha; Trintec e Triton Watches ficam para a próxima. Sites oficiais deram PROVENANCE_REQUIRED. Pendências da Akrivia (126-130) já estavam na v1381."
+    },
+    {
+      "versao": 1405,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Trintec",
+        "Triton Watches"
+      ],
+      "linhas_marcas": [
+        1991,
+        1992
+      ],
+      "relogios": 55,
+      "relogios_por_marca": {
+        "Trintec": 47,
+        "Triton Watches": 8
+      },
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Trintec": 79,
+        "Triton Watches": 32
+      },
+      "correcoes": {
+        "Trintec": [
+          "C"
+        ]
+      },
+      "lacunas": {
+        "Trintec": [
+          "K"
+        ],
+        "Triton Watches": []
+      },
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "lote": "historico/passada_unica/lote_1405.json",
+      "obs": "Triwa (1993) fica para a próxima execução: marca provavelmente grande. Sites oficiais trintec.com e tritonwatch.ch não reabertos (recusados na v1404). Pendências da Akrivia (126-130) já estavam na v1381."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

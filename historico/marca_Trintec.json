@@ -1,0 +1,416 @@
+{
+ "marca": "Trintec",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "C": "Ajax (Ontário)"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://www.faire.com/brand/b_vvjx9ddxen",
+   "https://www.thecoolector.com/?p=139035"
+  ]
+ },
+ "observacoes": "Passada única 22/12/2026 (v1405): 47 relógios (Zulu-01, -03, -05, -07 Pro, CoPilot, NAV-01, NAV-03, COM-01, COM-02 e as edições 9060/9060SE/9061SE). Corrigido C: Halifax (Nova Escócia) → Ajax (Ontário) (página da marca na Faire e The Coolector: fábrica em Ajax). Ainda a verificar: H — o rodapé do site oficial liga instagram.com/trintec (anotado em 14/11), não @trintecindustries; I tem '[⚠️ verificar dados atuais]' e não cita a fundação em 1984 (primeiro relógio, o altímetro 9060, em 1990; fundador Brendon Nunes — blog da Trintec e Watchpaper). Fora da lista: relógios de parede/mesa e porta-copos. Site oficial trintec.com não aberto (já recusado antes); Long Island Watch trintec-1 bloqueada por robots.",
+ "fontes": [
+  {
+   "url": "https://longislandwatch.com/trintec-pilot-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38846.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38853.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38851.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38848.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38840.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38858.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://aeroexpo.online/prod/trintec/product-184372-38871.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.flightstore.co.uk/trintec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.clearprop.com.au/trintec/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aircraftspruce.com/catalog/pspages/zulu03altimeter.php",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.touchofmodern.com/sales/trintec-caa5ca13-226e-4257-b024-b7651506eddc/zulu-01-chronograph-green",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/trintec-zulu-03-altimeter-full-review-of-the-first-aircraft-instrument-watch-live-photos-specs-price",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/watch-review-trintec-zulu-07-pro/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/tag/trintec",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://trintecwatches.blogspot.com",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.thecoolector.com/?p=139035",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/trintec-aviator-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://seriouswatches.com/products/trintec-copilot-automatic-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://pilotshq.com/products/trintec-zulu-pro-automatic-pilot-aviation-watch-black-z07-pro-b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://keepthetime.com/product/trintec-zulu-01-copilot-automatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://theoutdoorstrader.com/threads/fs-ft-trintec-zulu-07-pro-watch-stainless-automatic.2656550/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-01b-gmt-watch-zulu-01b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-01-stainless-steel-watch-zulu-01",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-05-gmt-watch-zulu-05-gmt",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-01-ch-s-chronograph-zulu-01-ch-s",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-05-gmtalm-alarm-watch-zulu-05-gmtalm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-05-ch-chronograph-zulu-05-ch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-01-ch-b-chronograph-zulu-01-ch-b",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-03-altimeter-watch-9060vw",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-07-pro-ss-watch-zulu-07-pro-ss",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-07-pro-b-watch-zulu-07-pro-b",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-03-cockpit-clock-watch-snd511",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-03-cockpit-clock-watch-9067vw",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-03-directional-gyro-watch-9062vw",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-zulu-03-directional-gyro-watch-snd449",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://longislandwatch.com/products/trintec-nav-01wo-chronograph-nav-01wo",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_7swjgdz93v",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_ws3addhs8p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_qzdrkmsrvk",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_eprh8fuh9e",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_cg4rhuv7v8",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://aeroexpo.online/prod/trintec/product-184372-38877.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://aircraftspruce.ca/catalog/pspages/zulu03clockstyle.php",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/tag/trintec/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.faire.com/brand/b_vvjx9ddxen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.faire.com/product/p_z4ryt2rwnj",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_bbfn6tpd6v",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_hsk9kjhnge",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_usdsn9wq45",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_ec6uzzykw3",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_4anajt2yev",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_f95butnp2h",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_zr9fkdn3u2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec-184372.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/trintec-zulu-com-01-hands-on-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/trintec-copilot-gmt-chronograph-hands-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38843.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-77449.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38855.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38872.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38875.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38878.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.aeroexpo.online/prod/trintec/product-184372-38879.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/trintec-pioneers-in-aviation-inspired-watches-that-is",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpaper.com/?p=4835",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpaper.com/?p=6423",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpaper.com/?p=7970",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/135466474744",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/146299554878",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_mdkvmzyq8p",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.faire.com/product/p_d25sk9tf4t",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.faire.com/product/p_59nc9xusbe",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thetimebum.com/?p=259",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://keepthetime.com/?p=10627",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/draft-trintec-zulu-03",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://marketplace.aviationweek.com/company/trintec-industries-inc",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/shop/trintec",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aircraftspruce.ca/catalog/pnpages/13-13579.php",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

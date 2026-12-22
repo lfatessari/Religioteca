@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1990,
-  "ultima_versao": 1404,
+  "proxima_linha_marcas": 1992,
+  "ultima_versao": 1405,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29157,6 +29157,44 @@
       ],
       "lote": "historico/passada_unica/lote_1404.json",
       "obs": "Trilobe grande (76 refs na The Watch Pages, 76 à venda na Exquisite), feita sozinha; Trintec e Triton Watches ficam para a próxima. Sites oficiais deram PROVENANCE_REQUIRED. Pendências da Akrivia (126-130) já estavam na v1381."
+    },
+    {
+      "versao": 1405,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Trintec",
+        "Triton Watches"
+      ],
+      "linhas_marcas": [
+        1991,
+        1992
+      ],
+      "relogios": 55,
+      "relogios_por_marca": {
+        "Trintec": 47,
+        "Triton Watches": 8
+      },
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Trintec": 79,
+        "Triton Watches": 32
+      },
+      "correcoes": {
+        "Trintec": [
+          "C"
+        ]
+      },
+      "lacunas": {
+        "Trintec": [
+          "K"
+        ],
+        "Triton Watches": []
+      },
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "lote": "historico/passada_unica/lote_1405.json",
+      "obs": "Triwa (1993) fica para a próxima execução: marca provavelmente grande. Sites oficiais trintec.com e tritonwatch.ch não reabertos (recusados na v1404). Pendências da Akrivia (126-130) já estavam na v1381."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29265,24 +29303,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T08:42:55Z",
-  "ultimo_sinal": "2026-12-22T09:12:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Trintec",
-      "Triton Watches"
-    ],
-    "linha_marcas": 1991,
-    "grande": false,
-    "relogios": "historico/parcial_Trintec_relogios.txt",
-    "fontes": "historico/parcial_Trintec_fontes.txt",
-    "notas": "historico/notas_Trintec.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação v1405 em curso"
-    ],
-    "passada": 1,
-    "obs": "Triwa (1993) deixada para a próxima: provável marca grande."
-  }
+  "adiadas_obs": {}
 }
