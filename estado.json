@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1968,
-  "ultima_versao": 1395,
+  "proxima_linha_marcas": 1972,
+  "ultima_versao": 1396,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28859,6 +28859,42 @@
       "grande": true,
       "fontes": 84,
       "obs": "Pendências da Akrivia (itens 126-130) já estavam aplicadas na v1381. Tonas Wood e Tool Watch Co ficaram para a próxima (Tom Ford é grande). Firecrawl sem créditos; site oficial tomford.com recusado."
+    },
+    {
+      "data": "2026-12-21",
+      "versao": "1396",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tonas Wood",
+        "Tool Watch Co",
+        "Tophill"
+      ],
+      "linhas_marcas": [
+        1969,
+        1971,
+        1972
+      ],
+      "relogios": 61,
+      "relogios_por_marca": {
+        "Tonas Wood": 19,
+        "Tool Watch Co": 20,
+        "Tophill": 22
+      },
+      "vermelho": false,
+      "fontes": {
+        "Tonas Wood": 18,
+        "Tool Watch Co": 24,
+        "Tophill": 31
+      },
+      "lacunas": {
+        "Tonas Wood": [
+          "H",
+          "K"
+        ],
+        "Tophill": []
+      },
+      "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Sites oficiais lidos só pelos links da busca (direto deu PROVENANCE_REQUIRED)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -28967,23 +29003,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-21T23:40:39Z",
-  "ultimo_sinal": "2026-12-22T00:11:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Tonas Wood",
-      "Tool Watch Co",
-      "Tophill"
-    ],
-    "linha_marcas": 1969,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; dados e marca.json em historico/"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

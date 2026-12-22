@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1968,
-  "ultima_versao": 1395,
+  "proxima_linha_marcas": 1972,
+  "ultima_versao": 1396,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28859,6 +28859,42 @@
       "grande": true,
       "fontes": 84,
       "obs": "Pendências da Akrivia (itens 126-130) já estavam aplicadas na v1381. Tonas Wood e Tool Watch Co ficaram para a próxima (Tom Ford é grande). Firecrawl sem créditos; site oficial tomford.com recusado."
+    },
+    {
+      "data": "2026-12-21",
+      "versao": "1396",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tonas Wood",
+        "Tool Watch Co",
+        "Tophill"
+      ],
+      "linhas_marcas": [
+        1969,
+        1971,
+        1972
+      ],
+      "relogios": 61,
+      "relogios_por_marca": {
+        "Tonas Wood": 19,
+        "Tool Watch Co": 20,
+        "Tophill": 22
+      },
+      "vermelho": false,
+      "fontes": {
+        "Tonas Wood": 18,
+        "Tool Watch Co": 24,
+        "Tophill": 31
+      },
+      "lacunas": {
+        "Tonas Wood": [
+          "H",
+          "K"
+        ],
+        "Tophill": []
+      },
+      "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Sites oficiais lidos só pelos links da busca (direto deu PROVENANCE_REQUIRED)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
