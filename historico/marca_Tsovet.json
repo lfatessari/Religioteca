@@ -1,0 +1,531 @@
+{
+ "marca": "Tsovet",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "C": "Newport Beach",
+  "I": "A Tsovet foi fundada em 2008, em Los Angeles, por David Bonaventura, que antes tinha ajudado a criar a marca de relógios Vestal. A proposta era unir desenho americano, fabricação na Ásia e movimentos suíços. Hoje a sede fica em Newport Beach, na Califórnia.\n\nOs primeiros relógios, como o quadrado SVT-AT76 e o SVT-CS79, se inspiravam nos instrumentos de aviação dos anos 1940 e 1950, com caixas grandes de aço 316L, pulseiras de couro italiano e quartzo suíço Ronda. Depois vieram o relógio de campo SVT-FW44 (2011), o mergulhador SVT-DW44, a linha JPT, com quartzo japonês Miyota e preços menores, e versões automáticas com calibres ETA, como a edição de 25 peças do AT76 e os SMT-FW44 e SMT-RS40.\n\nNa fase atual, a loja oficial vende relógios com códigos TS-4001 a TS-4006: os mergulhadores automáticos JMT-DW42 Global Explorer e Global Explorer II, o SVT Automatic, o SMT-ML53 Bluewater (Miyota 9015, 240 m), o SMT-DW42 GMT Kinematic e o cronógrafo solar SLR-FW42 Helios.\n\n[⚠️ a confirmar: lançamento em Nova York em julho de 2008, com 4 modelos em 16 cores, e parceria desde 2012 com o estúdio britânico Horology Design e o designer suíço Jacques Fournier — fatos só da Wikipedia]",
+  "J": "JMT-DW42 Global Explorer e Global Explorer II, SVT Automatic, SMT-ML53 Bluewater, SMT-DW42 GMT Kinematic, SLR-FW42 Helios Solar Chronograph; antigos: SVT-AT76, SVT-FW44, SVT-DW44, SVT-LX73, SVT-RS40, SMT-FW44, JPT-NT42, JPT-PW36"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://en.wikipedia.org/wiki/Tsovet_Time_Instruments",
+   "https://hiconsumption.com/watches/tsovet-svt-fw44-watch-review/",
+   "https://www.thegentlemanracer.com/2014/04/style-tsovet-watches.html",
+   "https://wristwatchreview.com/tsovet-svt-rs40"
+  ],
+  "I": [
+   "https://en.wikipedia.org/wiki/Tsovet_Time_Instruments",
+   "https://www.opumo.com/magazine/tsovet-watches-new-collection/",
+   "https://montre24.com/brand/Tsovet/Tsovetwatch/",
+   "https://hiconsumption.com/watches/tsovet-svt-fw44-watch-review/",
+   "https://djcatnap.com/tsovet-watches/",
+   "https://ablogtowatch.com/tsovet-svt-at76-watch-review",
+   "https://wornandwound.com/review/review-tsovet-svt-fw44/",
+   "https://www.gearpatrol.com/watches/a33221/tsovet-limited-edition-svt-at76-2/",
+   "https://www.tsovet.com/products.json?limit=250",
+   "https://www.tsovet.com/products/smt-ml53-ts-4003-11"
+  ],
+  "J": [
+   "https://www.tsovet.com/products.json?limit=250",
+   "https://tsovet.com"
+  ]
+ },
+ "observacoes": "Relógios pesquisados em 22/12/2026: 106 linhas (54 da loja oficial atual, TS-4001 a TS-4006, mais 52 da linha antiga de 2008 a 2020). Marca VERMELHA: a linha antiga teve dezenas de combinações de cor com códigos (formato de 2 letras + 6 dígitos, ex.: FW331003-02M) que não aparecem com foto em nenhuma fonte aberta; a página da marca no EveryWatch pede verificação humana e a Chrono24 não tem página da marca. Corrigido: C 'Califórnia' → 'Newport Beach' (sede; Wikipedia, HiConsumption, The Gentleman Racer, Wristwatch Review); I reescrita (a anterior era genérica, citava titânio e tinha aviso de verificar): fundação em 2008 em Los Angeles por David Bonaventura (Wikipedia, Opumo, Montre24); J 'JPT, SVT, Ashland, Rally' → linhas reais do site oficial e as antigas (Ashland e Rally não foram encontrados em nenhuma fonte). Só anotado: F = 3000 parece um pouco alto para os preços atuais da loja (US$ 350 a 550). Linhas com nome tirado só de arquivo de foto ou título de anúncio estão avisadas em E (SVT-CV74, SVT-LV73, SVT-SL3, SVT-GR44, 'Who Dares Wins' Cape Noctem).",
+ "fontes": [
+  {
+   "url": "https://www.tsovet.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 54
+  },
+  {
+   "url": "https://tsovet.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Tsovet_Time_Instruments",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/tsovet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/tsovet-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/svt-ls47-series/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://il.shadestation.com/Tsovet-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tsovet/LX111010",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tsovet/LX531010",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/tsovet-svt-at76-watch-review",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://hypebeast.com/tags/tsovet",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://coolmaterial.com/watches/new-tsovet-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.opumo.com/magazine/tsovet-watches-new-collection/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://gessato.com/tsovet-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.endclothing.com/es/tsovet-jpt-pw36-pw331910-40.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.endclothing.com/nz/tsovet-jpt-nt42-nt331010.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://endclothing.com/ie/tsovet-svt-cn38-cn110198.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.backcountry.com/tsovet-svt-sc38-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/p/622510995",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/205687828668",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0575/6233/3373/files/TS4002-JP-AU-3H-WD-8215-VOL1.02_EN_Online.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uncrate.com/article/tsovet-jpt-pw36-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shortlist.com/news/the-classic-pocket-watch-style-tsovet-svt-cv43",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2011/2/tsovet-svt-fw44-field-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/watches/tsovet-svt-dw44-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/watches/tsovet-svt-px87/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://om.co/2012/07/04/tsovet-svt-rs40-nice-looking-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/tsovet-svt-rs40",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thegentlemanracer.com/2014/04/style-tsovet-watches.html",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.tsovet.com/products/svt-ts-4002-01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/products/smt-ml53-ts-4003-11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/products/global-explorer-ts-4001-11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/products/smt-dw42-gmt-japan-hybrid-automatic-kinematic-ts-4004-55",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/products/slr-fw42-japan-solar-powered-chronograph-ts-4005-11",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/products/jmt-dw24-global-explorer-ii-ts-4006-22",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/tsovet-mens-watch-svt-ax87-ax331003.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/tsovet-mens-watch-svt-ax87-ax311003.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/tsovet-mens-watch-svt-at76.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.co.uk/p/661713088",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/365538073815",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/187058611112",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://endclothing.com/tw/tsovet-jpt-nt42-nt331540-40.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchreport.com/tag/tsovet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/?p=9547",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hiconsumption.com/watches/tsovet-svt-fw44-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sportique.com/products/tsovet-svt-fw44-matte-black-watch-black-steel",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thegentlemanracer.com/2019/06/tsovet-svt-fw44.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/review/review-tsovet-svt-fw44/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.retrotogo.com/?p=7412",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.backcountry.com/tsovet-svt-rs40-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.steepandcheap.com/tsovet-svt-de40-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nl/products/48431632",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/197127922067",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/116646890191",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://coolmaterial.com/watches/tsovet-svt-at76/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/style/the-tsovet-svt-cv43-is-inspired-by-pocket-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/tsovet-ar221002-01m.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thecoolector.com/tsovet-fred-segal-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.revolve.com/mobile/tsovet-svtls47-in-gunmetalgreycamel/dp/TSOV-MW4",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2015/12/fred-segal-tsovet-lax-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearculture.com/goods/tsovet-x-fred-segal-lax-svt-cn38-3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hbx.com/men/brands/tsovet/black-jpt-nt42-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hbx.com/men/brands/tsovet/silver-dark-brown-svt-qs40-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tsovet/AR331010-02",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/tsovet-mens-watch-svt-ax87-ax331003-1.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-winner-review-tsovet-smt-fw44",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/watches1/FW331510-40",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2014/10/tsovet-2014-fall-winter-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://clothbase.com/items/tsovet-jpt-co36_tsovet_ca21a6a6",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.clothbase.com/items/tsovet-jpt-co36_tsovet_bb7acb33",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thecoolector.com/?p=89580",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/?p=79241",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/watches/bright-colored-tsovet-watches-perfect-for-summer/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.nz/products/48431634",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/tsovet",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.chrono24.com/tsovet/index.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://manualshive.com/en/manual/tsovet/svt-lx73/1178401?page=26",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/watches1/FW110111-01",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/tsovet-svt-fw44-timing-gauge-watch-review-video-review/3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.shadestation.com/designer-watches/Tsovet/AR331010-02",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.com.cy/products/48431632",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsovet.com/llms-full.txt",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/brands/tsovet.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/tsovet-grr221010-7750",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/tsovet-watches/44mm",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watches.com/collections/tsovet-watches/products/tsovet-slr-fw42-solar-power-chronograph-gray-ts-4005-44",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2014/4/tsovet-2014-spring-summer-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://jp.shadestation.com/designer-watches/Tsovet/AT311510",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://watches.com/products/tsovet-slr-fw42-solar-power-chronograph-blue-ts-4005-22",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.endclothing.com/us/tsovet-jpt-nt42-nt331010.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.shadestation.co.uk/designer-watches/Tsovet/NM111010-01",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/products/tsovet-slr-fw42-solar-power-chronograph-orange-ts-4005-55",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://acquiremag.com/style/tsovet-summer-2016/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://djcatnap.com/tsovet-watches/",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ebay.com/b/TSOVET-Analog-Wristwatches/31387/bn_80610466",
+   "passada": 2,
+   "novos": 6
+  },
+  {
+   "url": "https://montre24.com/brand/Tsovet/Tsovetwatch/",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a103291/affordable-watch-review-tsovet-jpt-pw36/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a33221/tsovet-limited-edition-svt-at76-2/",
+   "passada": 2,
+   "novos": 1
+  }
+ ]
+}
