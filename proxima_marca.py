@@ -34,6 +34,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Torrini": "joalheria florentina (desde 1369); nenhum relógio de pulso Torrini achado: torrini.com não abriu (PROVENANCE_REQUIRED), ICE, Wikipedia e 1stDibs só mostram joias e prataria (22/12/2026, v1399)",
     "Tokyo Street": "sem site oficial nem perfil @tokyostreetwatches achados; a única Tokyo Street achada é uma marca japonesa de LED de 2008–2009 (aBlogtoWatch, Gizmodo), sem certeza de ser a mesma (21/12/2026, v1394)",
     "Tolentino": "só uma fonte (Forbes Itália BrandVoice 2022: Undici/11, Cercola, Cesare Angrisani); sem site oficial, loja ou Kickstarter achados (21/12/2026, v1394)",
     "TK Alexander": "marca de Schramberg (Alemanha), FREEDIMENSION de 2021; site tk-alexander.de bloqueado por robots e Firecrawl sem créditos; só 2 fontes de fora (aBlogtoWatch patrocinado, fórum Hablemos de Relojes) — refazer com navegador ou créditos (21/12/2026, v1391)",
