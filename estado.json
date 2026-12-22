@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1998,
-  "ultima_versao": 1410,
+  "proxima_linha_marcas": 1999,
+  "ultima_versao": 1411,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29363,6 +29363,26 @@
       },
       "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
       "obs": "Tsar Bomba grande e vermelha, feita sozinha. Faltaram o catálogo completo do site oficial e as páginas 2-4 da Timeshop24 (130 produtos). Pendências da Akrone (itens 131-137) já estavam na v1406; documento do Projeto não atualizado (ferramenta Projects indisponível)."
+    },
+    {
+      "versao": 1411,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tsikolia"
+      ],
+      "linha_marcas": 1999,
+      "relogios": 171,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 59,
+      "correcoes": [
+        "D",
+        "H",
+        "I",
+        "J"
+      ],
+      "obs": "Tsikolia grande (site com 217 SKUs); Tsovet e Ttanti Watches ficam para a próxima. Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29471,29 +29491,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T13:43:03Z",
-  "ultimo_sinal": "2026-12-22T14:08:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Tsikolia"
-    ],
-    "linha_marcas": 1999,
-    "grande": true,
-    "relogios": "historico/parcial_Tsikolia_relogios.txt",
-    "fontes": "historico/parcial_Tsikolia_fontes.txt",
-    "notas": "historico/notas_tsikolia.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Tsikolia é grande (13 páginas de relógios no site oficial); Tsovet e Ttanti Watches ficam para a próxima execução."
-  }
+  "adiadas_obs": {}
 }
