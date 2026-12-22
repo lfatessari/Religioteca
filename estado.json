@@ -29305,7 +29305,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T09:42:35Z",
-  "ultimo_sinal": "2026-12-22T10:01:18Z",
+  "ultimo_sinal": "2026-12-22T10:07:40Z",
   "em_andamento": {
     "marcas": [
       "Triwa"
@@ -29330,7 +29330,7 @@
       "10b",
       "passada2"
     ],
-    "passada": 2,
-    "obs": "Pendências Akrone (itens 131-137) em gravação como v1406 nesta execução."
+    "passada": 3,
+    "obs": "Pesquisa da Triwa concluída (3 passadas, 178 fontes, 202 relógios); gravação v1406 (Akrone) e v1407 (Triwa) em curso."
   }
 }

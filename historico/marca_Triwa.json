@@ -1,0 +1,913 @@
+{
+ "marca": "Triwa",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "I": "TRIWA é sigla para \"Transforming the Industry of Watches\" — e a marca sueca levou esse nome a sério. Fundada em Estocolmo em 2007 por quatro amigos, começou com relógios de design escandinavo minimalista e cores criativas a preços acessíveis, mas foi um projeto de propósito que a colocou no mapa global.\n\nA coleção Humanium Metal é feita com aço proveniente de armas de fogo ilegais apreendidas e destruídas em programas de desarmamento na América Central e na África. O metal é derretido e transformado nas caixas dos relógios, e parte da receita retorna às comunidades afetadas pela violência armada. O projeto rendeu prêmios internacionais e enorme visibilidade. A marca também lançou linhas com plástico reciclado do oceano e mantém forte compromisso ambiental, sempre com a estética limpa e colorida do design nórdico e movimentos de quartzo (com versões automáticas em edições especiais, como o Humanium automático e as colaborações com a fundição Skultuna).\n\nHoje a TRIWA ocupa um nicho de relógios de design escandinavo com propósito social, dirigindo-se a quem valoriza estética limpa, sustentabilidade e impacto real. Mais que acessório, entrega um gesto. [⚠️ verificar dados atuais]"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://triwa.com/collections/triwa-classics",
+   "https://triwa.com/pages/about-us",
+   "https://shop.undp.org/collections/all/products/humanium-metal-watch-automatic",
+   "https://wristwatchreview.com/its-back-to-the-foundry-for-the-triwa-skultuna-iii"
+  ]
+ },
+ "observacoes": "Relógios (v1407): 202 linhas, marca pintada de vermelho. O site oficial triwa.com só mostra os ~26 modelos atuais (sem código); as páginas antigas de produto continuam no ar mas carregam só o modelo genérico da loja, e o Firecrawl estava sem créditos. Os modelos antigos vieram de lojas (watch.co.uk, Watchia, Watchard, Masters in Time, HBX, lojas japonesas), do eBay e da imprensa. Ficaram de fora (a confirmar): códigos vistos só em listas resumidas da Yodobashi e da Fril sem foto nem página própria (ex.: NEST118, NEST119, NEST123, NEST124, NEST127, FAST112, FAST117, FAST119, FAST121, FAST123, KLST104, KLST105, KLST106, KLST107, KLST108, KLST114, AKST104, AKST105, SVST102-SS111512, NKST108-SS010101P); colaborações Sort of Black Gold, Tärnsjö Garveri e TRIWA by FRESH (China); linha Lansen/Klinga/Niben completa em todas as pulseiras. Corrigido em I: 'Fundada em Estocolmo' → 'em 2007 por quatro amigos' (site oficial: 'Born in Stockholm, 2007' e página About us: 4 fundadores) e 'movimentos de quartzo' → quartzo com versões automáticas em edições especiais (Humanium Automatic Miyota 9015 na loja do PNUD; Skultuna II e III automáticos). Só anotado: D fala só dos relógios de armas derretidas (linha Humanium); o forte da marca são os clássicos Nevil, Falken e Klinga. Ainda a verificar na I: 'América Central e na África' e 'prêmios internacionais'.",
+ "fontes": [
+  {
+   "url": "https://triwa.com/en-us/collections/all-watches",
+   "passada": 1,
+   "novos": 26
+  },
+  {
+   "url": "https://triwa.com/collections/all-products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.triwa.com/time-for-oceans",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/products/ocean-plastic-sea-shepherd",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/collections/triwa-classics",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-jp/collections/all",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/pages/vintage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-aska-design-quartz-watch-with-small-second-akst101ss010113.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/triwa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-stirling-brown-nevil-nest101-ron.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-smoky-nevil-gold-nest117-me021313.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-carbon-dandy-black.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-us/products/sort-of-black-chrono",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-us/products/ivory-lansen-chrono",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-au/products/stirling-lansen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.theiconic.com.au/triwa/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.shadestation.co.uk/Triwa-Watches.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hbx.com/brands/triwa/steel-brick-stirling-skala-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/brands/triwa.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-nevil-chrono-blue-silver-chrono-with-canvas-leather-strap-nest108cl06.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/triwa-nevil-chrono-rose-gold-chrono-on-tan-leather-strap-nest105.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-nevil-chrono-midnight-black-chronograph-nest111.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-nevil-chrono-ash-nevil-chrono-with-embossed-black-leather-strap-nest110gc010112.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-nevil-chrono-gold-chrono-on-mesh-strap-nest104me021313.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/triwa-falken-rose-gold-watch-with-beige-leather-strap-fast101cl010614.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-falken-rose-gold-minimalist-watch-with-small-second-fast101cl010214.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-falken-minimalist-watch-with-small-second-fast106wc010112.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watch.co.uk/triwa-klinga-ultra-thin-design-watch-with-day-date-klst101cd010212.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-klinga-ultra-thin-design-watch-with-day-date-klst103gc010113.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-lansen-chrono-grey-gold-chrono-with-date-grey-strap-lcst101cl010113.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-sort-of-black-chrono-gold-chronograph-with-black-hands-lcst109me021313.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-lansen-black-watch-with-black-leather-strap-last110.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-lansen-chrono-steel-ladies-chrono-with-imprinted-brown-leather-strap-lcst102-1.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-hvalen-dark-grey-watch-with-date-large-lumen-hvst101sc010112.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watch.co.uk/triwa-nevil-chrono-silver-brown-chrono-neac102-b.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-blue-chevron-lomin-loac112.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-duke-niben-navy-canvas-classic-nist104-cl060712.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-le-bleu-nevil-blue.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-kind-of-blue-lomin-loac103-rab.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-umber-lomin-loac105.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-midnight-lomin-black-loac102-b.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-purple-lomin-loac107.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-azure-niben-nist106-me021212-3.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-aqua-rubber-lomin-loac110-r.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-carbon-chrono-black-crpu109.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-supakitch-nevil.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-snow-aska-brown-classic-super-slim-kst102-ss010212.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-hurricane-niven.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-monocrome-nevil-neac114-rab.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-skultuna-brass-skul102-sa010113.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-midnight-niben-niac105.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-navy-niben-navy-classic-canvas-niac105-cl060712-rab.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-stirling-skala-ladies-stainless-wristwatch-skst103-dc010612.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-ivory-falken-steel-mesh-fast103-me021212.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/products/ssab-fossil-free-steel-brown-sewn.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-uk/products/fossil-free-steel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-us/products/slate-fossil-free",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-de/products/hu34d-recycled-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchcharts.com/articles/p/2989/triwa-humanium-39-review-a-watch-from-the-black-market-with-a-warranty",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://shop.undp.org/collections/all/products/humanium-metal-watch-automatic",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchesonline.com/triwa-x-skultuna-ii-automatic-skul104-sa010213",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/its-back-to-the-foundry-for-the-triwa-skultuna-iii",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-hu39d-humanium-hu39d-sl010112-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-hu39d-humanium-hu39d-sc010112-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-hu39d-humanium-hu39d-cl080912-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-hu39d-humanium-hu39d-sc010212-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ssab.com/en/news/2022/12/ssab-and-triwa-present-the-worlds-first-consumer-product-made-using-fossilfree-steel--a-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.acmi.net.au/products/triwa-time-for-oceans-watch-sand",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.acmi.net.au/products/triwa-time-for-oceans-watch-coral",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/triwa-introduces-a-watch-made-from-recycled-plastics-with-the-time-for-oceans-series/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/triwa-is-back-with-a-new-watch-made-from-recycled-ocean-plastic/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://shop.undp.org/products/recycled-plastic-watch-black-strap-and-dial",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hypebeast.com/2014/9/triwa-2014-fall-winter-collection",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://masterhorologer.com/2014/02/08/triwa-walter-lansen-chrono-with-brushed-gun-plated-stainless-steel-case-grey-sunray-dial-miyota-quartz-movement/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-hvst103sc010215.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-nest107.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-hvst104sc010213.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-nest111sc010112.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-nest110.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/triwa-nevil-chrono-rose-gold-chrono-on-mesh-bracelet-nest105me021414.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/blogs/triwa-blog/the-norrsken-collection-now-in-pre-sale",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://triwa.com/blogs/triwa-blog/triwa-is-launching-a-new-watch-in-collaboration-with-the-non-violence-foundation",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://pausemag.co.uk/2019/11/sergio-tacchini-taps-triwa-for-latest-collaboration/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.highsnobiety.com/p/triwa-stampd",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-klinga-nest113-sc010215-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-smoky-nevil-chronograph-nest114-cl110412-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-smoky-nevil-chronograph-nest114-me021212-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-smoky-nevil-chronograph-nest114-br021212-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-nevil-nest113-sco10215-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/triwa-klinga-klst101-cl010212-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-falken-fast101-cl010614-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/triwa-lansen-lcst101-cl010113-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/triwa-stirling-nevil-steel-mesh-analogue-wristwatch-chronograph-42-mm-wristwatches-5735011",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-topaz-minichrono-grey-crpu123.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-monocrome-brasco-chrono-daac114.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hbx.com/men/brands/triwa/walter-nevil-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hbx.com/men/brands/triwa/steel-blue-nevil-monochrome-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hbx.com/kr/men/brands/triwa/black-sewn-classic-walter-hvalen-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hbx.com/men/brands/triwa/black-sort-of-black-glow-chrono-sport-classic-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.revolve.com/triwa-nevil-in-le-blue/dp/TRIW-UA3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.massdrop.com/buy/triwa-nevil-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/products/skerry-kronan.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-jp/products/reef-kronan.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/products/night-nevil-black-leather",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/products/nevil-ocean-glacier-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/en-us/products/stirling-nevil",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/products/ocean-plastic-timer",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/products/ocean-plastic-sea-shepherd-blue-sst-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/products/blush-svalan",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://triwa.com/collections/time-for-oceans",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/collections/sea-shepherd",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/collections/womens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/collections/classics",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.triwa.com/all-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://trendhim.com/brands/triwa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hbx.com/men/brands/triwa/black-giza-classic-ash-nevil-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hbx.com/men/brands/triwa/stirling-steel-nevil-watch-w-steel-mesh-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.digitec.ch/en/s1/product/triwa-stirling-nevil-brown-nato-analogue-wristwatch-chronograph-42-mm-wristwatches-5735008",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://triwa.com/en-eu/products/ocean-plastic-sea-shepherd-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-greystone-chrono-grey-crpu107.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/eu/triwa-koralie-brasco-chrono.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-turtle-nevil-neac113.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-turtle-brasco-daac101.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-white-brasco-twist-daac112.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-white-russian-gold-brasco-daac103-g.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-black-russian-brasco-daac104.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-grey-dandy-dapu101.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-turtle-twist-brasco-chrono-beige.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-sky-lansen-chrono-lcst110-cl060812.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-shade-lansen-chrono-watch-lcst111-dc010112.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-raven-lanen-chrono-black-lcst114-sc010112.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-neac101.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-last106.htm",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.mastersintime.com/historical-fast103cl010212.htm",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.com/itm/176614804524",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/205172296344",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/itm/156941665212",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/shop/triwa",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://triwa.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/triwa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/triwa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://us.vestiairecollective.com/men-accessories/watches/triwa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/triwa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-duke-nevil-cognac-sewn-classic-neac118-sc010313.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/world/triwa-duke-brasco-chrono-dcac112-rip.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-stirling-steel-nevil-nest102-lq.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sportique.com/products/triwa-duke-spira-classic-watch-brown",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.sportique.com/products/triwa-hu-39d-gray-watch-black",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://drop.com/buy/triwa-ivory-falken-watch",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://drop.com/buy/triwa-ivory-spira-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/celebrating-an-anniversary-with-the-triwa-tio",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://woostore-ww-sb.erply.com/fi/product/caliroots-nevil-watch",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.buyma.com/brand/TRIWA-%E3%83%88%E3%83%AA%E3%83%AF.html",
+   "passada": 2,
+   "novos": 6
+  },
+  {
+   "url": "https://www.buyma.com/item/28996465/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://rank-king.jp/article/25368",
+   "passada": 2,
+   "novos": 7
+  },
+  {
+   "url": "https://fril.jp/brand/6342",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://wear.jp/item/18656282/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://watchard.com/triwa-aquatic-nikki-nkst104-ss110217-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-night-nikki-nkst108-ss110101-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-smoky-nikki-nkst103-ss010412-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-gleam-nikki-nkst101-sw212612p-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-smoky-nikki-nkst103-ms121212-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-ivory-elva-elst103-em021313-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-rose-elva-elst102-em021414-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-gleam-nikki-nkst101-bs121212-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-ivory-nikki-nkst102-bs121313-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-ivory-svalan-svst105-ms121313-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-noir-svalan-svst101-ss010114-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-grace-svalan-svst110-bs121212-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-rose-svalan-svst104-ss010614-watch",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://watchard.com/triwa-blush-svalan-svst102-ms121212-watch",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-ivory-spira-steel-mesh-spst102-me021212.html",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchia.com/en/triwa-ash-spira-dark-brown-classic-spst101-cl010413.html",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/5000003191/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tokyo-watchstyle.jp/en/collections/triwa.oembed",
+   "passada": 3,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ippojapanwatch.com/ja/collections/triwa",
+   "passada": 3,
+   "novos": 4
+  },
+  {
+   "url": "https://www.helveti.eu/spira/",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
