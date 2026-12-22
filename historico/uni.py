@@ -260,3 +260,22 @@ add('U1S-8O','','https://www.classicdriver.com/sites/default/files/styles/articl
 add('U3-8O','','https://www.classicdriver.com/sites/default/files/styles/article_full/public/article_images/u3-8o-worn-01.png.jpg','Série 8 "Olive Drab", 400 peças. 2023.')
 add('U1S-PD6-B','','','Caixa de aço de 40 mm (41,5 com o bezel), 600 m, automático Sellita SW200-1, 41 h. 300 peças. 2026.')
 add('U1S-PD6-RB','','','Mostrador azul royal. Caixa de aço de 40 mm (41,5 com o bezel), 600 m, automático Sellita SW200-1, 41 h. 300 peças. 2026.')
+add('U3S-HS','Modello Tre – colaboração Henry Singer, edição limitada de 36 peças','https://mrstateless.com/wp-content/uploads/2025/05/Unimatic_HenrySinger_ModelloTreU3SHS_1100x667_1.jpg','Cronógrafo automático Sellita SW510 BH b, 62 h. Caixa de aço de 40 × 15,2 mm. 2025.')
+MM='https://masterhorologer.com/wp-content/uploads/2024/10/MoMA-UNIMATIC-Modello-Cinque-Limited-Edition-1.jpg'
+for s,c in (('B','azul'),('R','vermelho'),('Y','amarelo')):
+    add('U5S-MOMA-'+s,f'Modello Cinque – colaboração MoMA Design Store (ponteiro de segundos {c}), edição limitada de 75 peças',MM,'Caixa de aço 316 de 36 mm, automático Sellita SW200-1 b, 41 h. 2024. Foto de grupo.')
+add('U3FB-TS','Modello Tre – colaboração Todd Snyder, edição limitada de 100 peças','','Cronógrafo meca-quartz VK64. Caixa monobloco de aço 316L de 40 mm. Foto não aproveitada: a da loja mostra outro modelo.')
+add('U3FB-ROPS','Modello Tre Chronograph – edição limitada','https://teddybaldassarre.com/products/u3fb-rops','Visto só no título da página do produto (link da página). Caixa de 40 mm, mostrador preto, ponteiros dourados, pulseira de borracha.')
+add('U5S-NS','Modello Cinque – colaboração Luca Nichetto (Nichetto Studio), edição limitada de 30 peças','https://www.designboom.com/wp-content/uploads/2026/01/multicolor-windows-luca-nichetto-watch-UNIMATIC-designboom-1800.jpg','Caixa de aço jateado, automático Sellita SW200-1, janelas coloridas nas horas. 2026.')
+add('U1-PD3-B','','https://wornandwound.com/library/uploads/2025/08/Unimatic-Prodivers-7.jpg','2025.')
+add('U1S-PD6-B','','https://www.europastar.com/local/cache-gd2/b4/0ae6686c12d160b2d82e9d3840d90a.jpg','')
+add('U3-AEG','Modello Tre Impronte – edição limitada de 250 peças','https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/08/U3-Aeb-16x9-Lead-1.webp','Mostrador alumínio. Cronógrafo meca-quartz Seiko VK64 modificado, caixa de 40 mm (41,5 com o bezel). 2026.')
+R['U3-AEB'][0]='Modello Tre Impronte – edição limitada de 250 peças'
+add('U5S-BL','','https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/02/Unimatic-Modello-Cinque-U5SBL-12.jpg','')
+add('U4S-T-HS','Modello Quattro Titanium GMT – colaboração Henry Singer, edição limitada de 100 peças','https://masterhorologer.com/wp-content/uploads/2023/03/UNIMATIC-x-HENRY-SINGER-Modello-Quattro-U4S-T-HS-1.jpg','Caixa de titânio de 40 mm, automático GMT ETA 2893-2. 2023.')
+R['U4S-T-HS'][1]='https://cdn.watchbase.com/watch/unimatic/modello-quattro/u4s-t-hs-93.jpg'
+add('U5S-TA','','https://cdn.watchbase.com/watch/unimatic/modello-cinque/u5s-ta-51.jpg','Automático Sellita SW200-1 b.')
+add('U5S-AN','','','Caixa de aço com DLC de 36 mm, automático Sellita SW200-1 b. 300 peças, 2024.')
+add('U5S-A','','','Caixa de aço escovado de 36 mm, mostrador cinza, automático Sellita SW200-1 b. 300 peças, 2024.')
+add('U3-RUF-G','Modello Tre – colaboração RUF × Highsnobiety (85º aniversário da RUF), edição limitada de 100 peças','','Cronógrafo meca-quartz Seiko VK64A. Caixa de aço 316 de 40 mm.')
+add('U5S-ML','','http://www.watchgecko.com/cdn/shop/articles/U5S-ML-U5S-ML24.jpg?v=1701852199','')
