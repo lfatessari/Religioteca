@@ -12,3 +12,8 @@ yodobashi.com/maker/5000006096 (48 de 54 itens, sem fotos: Veloce VL000SSBK/BG, 
 Não achado ainda: Philosopher Inox (NH38), Vault II, Spax-Jeyo, SetteVenti recente — precisam do site oficial.
 Sem relação: ebay 147126809554 (Philip Watch), exquisitetimepieces best-italian page 8; ebay 187450816964 deu erro.
 Total ~20 fontes reais. Falta: site oficial (Firecrawl/navegador), fotos das variantes Millimetro/M8/Veloce, página 2 da Yodobashi.
+
+## v1403 (22/12/2026) — gravada
+Site oficial abriu pelos links de busca (WebSearch extended: trifoglioitalia.com/, /category/watches, /product-page/...). Firecrawl sem créditos.
+Fontes novas: Rakuten gl-branding (MLIV 24, PH 19, SPAX 7; pág. 2 robots), Yodobashi (ML 27, VL 6, M8 15; pág. 2 PROVENANCE), Gadget Japan (MLIV000SSBK, fundação 2010), desertcart (ML111SSBK2M), eBay.de VL311SSBK, Drop Vault/M8/Voyager, site oficial (Philosopher Skull/Inox/BK, Veloce I/II, Spax-Jeyo, Radio City 40/II/36, SetteVenti, Voyager, Vault II), Kickstarter Veloce, Watchisthis, Microbrand Watch World.
+Auto-auditoria: blog inexistente; produtos escondidos via busca extended; J (Vault II, Philosopher Inox, M8, SetteVenti) todos achados; primeiro modelo = Sette Mari (2012). 119 relógios. Não vermelha (lacunas pequenas anotadas em M).
