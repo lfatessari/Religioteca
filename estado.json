@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2021,
-  "ultima_versao": 1417,
+  "proxima_linha_marcas": 2022,
+  "ultima_versao": 1418,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29683,6 +29683,36 @@
         "Undone": "undone.com PROVENANCE_REQUIRED direto; aberto por links de busca"
       },
       "obs": "Undone grande: sozinha. Unidesign Watch Co. e Uniform Wares ficam para a próxima. Pendências do post da Akrone (itens 131-137) já estavam na planilha v1416; nada a aplicar. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1418,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unidesign Watch Co."
+      ],
+      "linhas_marcas": [
+        2022
+      ],
+      "relogios": {
+        "Unidesign Watch Co.": 8
+      },
+      "vermelho": false,
+      "grande": {
+        "Unidesign Watch Co.": false
+      },
+      "fontes": {
+        "Unidesign Watch Co.": 16
+      },
+      "lacunas": {
+        "Unidesign Watch Co.": [
+          "B"
+        ]
+      },
+      "site_bloqueado": {
+        "Unidesign Watch Co.": "unidesignwatch.com (PROVENANCE)"
+      },
+      "obs": "Pendências Akrone (itens 131–137) já estavam aplicadas na v1406. Uniform Wares tratada como grande (fica sozinha na próxima). Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29791,21 +29821,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T20:40:44Z",
-  "ultimo_sinal": "2026-12-22T20:53:20Z",
-  "em_andamento": {
-    "marcas": [
-      "Unidesign Watch Co."
-    ],
-    "linha_marcas": 2022,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "plano": "proxima_completa: 3 de modelos (Unidesign falta BCK; Unikatuhren falta CGK)",
-    "obs": "Unidesign pesquisada (16 fontes, 8 relógios); gravação v1418 em andamento; Uniform Wares tratada como grande (próxima execução)"
-  }
+  "adiadas_obs": {}
 }
