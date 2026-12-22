@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1980,
-  "ultima_versao": 1400,
+  "proxima_linha_marcas": 1984,
+  "ultima_versao": 1401,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29032,6 +29032,44 @@
         "tourbywatches.com"
       ],
       "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED) e Firecrawl sem créditos; Tournaire: C, H e trecho da I corrigidos; pendências dos posts Akrivia (itens 126-130) já estavam aplicadas na v1381"
+    },
+    {
+      "versao": 1401,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Towson Watch Company",
+        "Trafford",
+        "Traska"
+      ],
+      "linhas_marcas": [
+        1981,
+        1982,
+        1984
+      ],
+      "relogios": 119,
+      "relogios_por_marca": {
+        "Towson Watch Company": 15,
+        "Trafford": 43,
+        "Traska": 61
+      },
+      "vermelho": false,
+      "fontes": {
+        "Towson Watch Company": 19,
+        "Trafford": 19,
+        "Traska": 51
+      },
+      "correcoes": {
+        "Trafford": [
+          "B"
+        ]
+      },
+      "site_bloqueado": [
+        "Towson Watch Company"
+      ],
+      "lacunas": {},
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia (itens 126–130) já estavam na v1381. Sites oficiais recusaram a abertura direta; usados os links das buscas. towsonwatch.com nunca abriu (coluna L)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29140,32 +29178,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T04:42:41Z",
-  "ultimo_sinal": "2026-12-22T05:23:07Z",
-  "em_andamento": {
-    "marcas": [
-      "Towson Watch Company",
-      "Trafford",
-      "Traska"
-    ],
-    "linha_marcas": 1981,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<Towson|Trafford|Traska>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída (Towson 15, Trafford 43, Traska 61); gravando v1401"
-  }
+  "adiadas_obs": {}
 }

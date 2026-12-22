@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1977,
-  "ultima_versao": 1399,
+  "proxima_linha_marcas": 1984,
+  "ultima_versao": 1401,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29005,6 +29005,71 @@
       },
       "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
       "obs": "Pendências da Akrivia já estavam na v1381. Torrini adiada: nenhum relógio de pulso achado."
+    },
+    {
+      "versao": 1400,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Torsten Nagengast",
+        "Tourby",
+        "Tournaire"
+      ],
+      "linhas": "1978-1980",
+      "relogios": {
+        "Torsten Nagengast": 15,
+        "Tourby": 24,
+        "Tournaire": 5
+      },
+      "fontes": {
+        "Torsten Nagengast": 18,
+        "Tourby": 46,
+        "Tournaire": 15
+      },
+      "vermelho": false,
+      "site_bloqueado": [
+        "torsten-nagengast.de",
+        "tourbywatches.com"
+      ],
+      "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED) e Firecrawl sem créditos; Tournaire: C, H e trecho da I corrigidos; pendências dos posts Akrivia (itens 126-130) já estavam aplicadas na v1381"
+    },
+    {
+      "versao": 1401,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Towson Watch Company",
+        "Trafford",
+        "Traska"
+      ],
+      "linhas_marcas": [
+        1981,
+        1982,
+        1984
+      ],
+      "relogios": 119,
+      "relogios_por_marca": {
+        "Towson Watch Company": 15,
+        "Trafford": 43,
+        "Traska": 61
+      },
+      "vermelho": false,
+      "fontes": {
+        "Towson Watch Company": 19,
+        "Trafford": 19,
+        "Traska": 51
+      },
+      "correcoes": {
+        "Trafford": [
+          "B"
+        ]
+      },
+      "site_bloqueado": [
+        "Towson Watch Company"
+      ],
+      "lacunas": {},
+      "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
+      "obs": "Pendências da Akrivia (itens 126–130) já estavam na v1381. Sites oficiais recusaram a abertura direta; usados os links das buscas. towsonwatch.com nunca abriu (coluna L)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
