@@ -1,0 +1,366 @@
+{
+ "marca": "Tsar Bomba",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 22/12/2026 (v1410), 164 linhas. Marca pintada de vermelho: os modelos têm dezenas de combinações trocáveis (aros, coroas e pulseiras; o Atomic TB8214 tem 30 combinações) e muitas cores; o catálogo completo do site oficial (lista de produtos) e as páginas 2 a 4 da Timeshop24 (130 produtos) não abriram nesta execução (leitura direta recusada; Firecrawl sem créditos até 13:43 UTC), e ficam para revisitar. Muitas linhas têm na coluna C só o link da página da loja (First Class Watches, Arizona Fine Time, Jamtangan), porque as fotos não apareceram na leitura. H corrigido: @tsarbomba_watch → @tsarbombawatches (link do rodapé do site oficial). Só anotado: o blog oficial (21/01/2026) cita Steven Lan como fundador e CEO e diz que a marca foi fundada em 2017; a I ainda não tem isso e continua com o aviso de verificar. Rodapé: escritório nos EUA (9721 Alesia St, South El Monte, Califórnia), WhatsApp com número da China (+86); vende em 186+ países; embaixador Rafael Márquez (Dark Matter by Rafa Márquez, 400 unidades). Edições limitadas: Neutron 300 peças (site oficial; a First Class Watches diz 500), Atomic SuperCar 500 peças.",
+ "correcoes": {
+  "H": "@tsarbombawatches"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.tsarbomba.com/pages/about-us",
+   "https://tsarbomba.com/products/tb8218cf"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://firstclasswatches.co.uk/tsar-bomba-c-8345",
+   "passada": 1,
+   "novos": 60
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/tsar-bomba-reactor-series-automatic-44mm-silver-red-dial-red-fkm-rubber-strap-tb8213a-04-p-161477/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/tsar-bomba-elemental-series-ceramic-automatic-435mm-black-dial-white-fkm-rubber-strap-tb8208c-07-p-161315/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aurifo.com/en/men-s-tsarbomba-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/products/tsar-bomba-reactor-tb8213a-06-1-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.centrepointstores.com/ae/en/buy-tsar-bomba-reactor-collection-mens-automatic-blue-dial-watch-tb8213a0312set/p/168608991",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.centrepointstores.com/kw/en/buy-tsar-bomba-mens-automatic-black-dial-watch-tb8208c-06/p/168608980",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.centrepointstores.com/ae/en/buy-tsar-bomba-mens-43mm-blue-automatic-silicone-strap-watch-tb8209a-03/p/TB8209A-03CP16062025",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.centrepointstores.com/kw/en/buy-tsar-bomba-mens-43mm-white-automatic-silicone-strap-watch-tb8208cf-40/p/168608984",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8218cf",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tsarbomba.com/en-kw/products/tb8218w",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8218?ref=pm20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8218combo-f",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://azfinetime.com/collections/tsar-bomba/products/tsar-bomba-tb8218scm-atomic-interchangeable-full-carbon-fiber-supercar-edition-5-in-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-dark-matter-automatic-watch-automatic-skeleton-53-54033",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-elemental-series-automatic-skeleton-50-54024",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/p/tsar-bomba-tb8218-1-2-cf03bk-bu-carbon-bezel-atomic-collection-interchangeable-watch-set-647541",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.tsarbomba.com/products/tb8213",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8210a-us",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8601",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8604",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tsarbomba.com/en-ae/blogs/press-relase",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/en-no",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://azfinetime.com/collections/tsar-bomba",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://azfinetime.com/collections/tsar-bomba-dark-matter-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/collections/tsar-bomba-dark-matter",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/collections/tsar-bomba-reactor",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/tsar-bomba-watches-offer-ingenius-interchangeability",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/the-tsar-bomba-parallax-expands-the-brands-dynamic-approach-to-watch-design/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/tsar-bomba-dark-matter-automatic-interchangeable-set-428mm-black-dial-black-red-fkm-rubber-straps-tb8601-01-p-161591/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsarbomba.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.luxe-infinity.com/en/horlogerie-joaillerie/tsar-bomba-une-marque-horlogere-atomique/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.firstclasswatches.co.uk/blog/?p=88646",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/pages/hong-kong-watch-clock-fair-2025",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8401cf",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsarbomba.com/ms-au/products/tb8219",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/collections/tsar-bomba-electron",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://azfinetime.com/products/tb8219l-06",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tsarbomba.com/blogs/news/tsar-bomba-and-the-feminine-pulse",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://steffans.co.uk/collections/tsar-bomba",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeshop24.com/watches/tsar-bomba.html",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://tsarbomba.com/products/tb8212",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.tsarbomba.com/products/tb8212cf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/en-my/collections/all/products/tb8216",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/blogs/news/tsar-bomba-the-beginning-of-a-new-era",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/ru/blogs/news/rafa-mrquez-tsarbomba-a-powerful-alliance",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.elpalaciodehierro.com/tsar-bomba-reloj-para-hombre-dark-matter-1-deportivo-negro-45132865.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://azfinetime.com/products/tb8214w",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.allumandsidaway.co.uk/collections/all/products/tsarbomba-stainless-steel-atomic-interchangeable-calendar-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamtangan.com/collections/tsar-bomba-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/en-se/products/tb8208t-eu",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsarbomba.com/pages/8204-8208series-de",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.graziellafinejewellery.com/en-us/collections/tsar-bomba-watches.oembed",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsarbomba.com/pt-gr/collections/promocao-desconto/products/tb8209d-eu",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tsarbomba.com/ms-mx/products/tb8208t",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-electron-automatic-skeleton-43-54047",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-electron-automatic-skeleton-43-54046",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-atomic-automatic-skeleton-50-54035",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-atomic-automatic-skeleton-50-54034",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montredo.com/products/tsar-bomba-dark-matter-interchangeable-automatic-watch-automatic-skeleton-53-54041",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/products/tsar-bomba-atomic-tb8218",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/products/tsar-bomba-atomic-tb8218-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.uhrinstinkt.de/en/products/tsar-bomba-atomic-set-tb8218-1-1",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.jamesmoorejewellers.co.uk/products/tsar-bomba-atomic-series-carbon-fibre-interchangeable-set-445mm-black-skeleton-dial-black-red-set-tb821812-cf-03rdbk-p-161540",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/177190174799",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/226399186208",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.catawiki.com/en/l/103814697-tsar-bomba-automatic-sapphire-open-heart-skeleton-new-men-2026",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/tsar_bomba",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://azfinetime.com/products/tb8219la-02",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
