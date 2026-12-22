@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1972,
-  "ultima_versao": 1396,
+  "proxima_linha_marcas": 1973,
+  "ultima_versao": 1397,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28895,6 +28895,41 @@
       },
       "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
       "obs": "Pendências da Akrivia (itens 126-130) já estavam na v1381; nada a aplicar. Sites oficiais lidos só pelos links da busca (direto deu PROVENANCE_REQUIRED)."
+    },
+    {
+      "data": "2026-12-22",
+      "versao": 1397,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Torgoen"
+      ],
+      "linhas_marcas": [
+        1973
+      ],
+      "relogios": 146,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 65,
+      "passadas": {
+        "1": [
+          48,
+          144
+        ],
+        "2": [
+          17,
+          5
+        ]
+      },
+      "lacunas": {
+        "Torgoen": []
+      },
+      "correcoes": {
+        "Torgoen": [
+          "H"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
+      "obs": "Torgoen grande, feita sozinha; Tornado e Tornek-Rayville ficam para a próxima. Site oficial direto deu PROVENANCE_REQUIRED; lido pelos links da busca. Pendências da Akrivia já estavam na v1381."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29003,34 +29038,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T00:42:38Z",
-  "ultimo_sinal": "2026-12-22T01:10:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Torgoen"
-    ],
-    "linha_marcas": 1973,
-    "grande": true,
-    "relogios": "historico/parcial_Torgoen_relogios.txt",
-    "fontes": "historico/parcial_Torgoen_fontes.txt",
-    "notas": "historico/notas_Torgoen.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2ª passada"
-    ],
-    "passada": 2,
-    "obs": "Torgoen é grande (dezenas de linhas T2..T53): feita sozinha; Tornado e Tornek-Rayville ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }
