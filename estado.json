@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2009,
-  "ultima_versao": 1414,
+  "proxima_linha_marcas": 2012,
+  "ultima_versao": 1415,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29542,6 +29542,69 @@
       },
       "firecrawl": "10 créditos usados; acabaram (renovam 23/12)",
       "obs": "Pendências dos posts 131-137 (Akrone) já estavam aplicadas na v1406; nada a fazer. Sites oficiais: WebFetch direta deu PROVENANCE_REQUIRED; abertos pelo Firecrawl."
+    },
+    {
+      "versao": 1415,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "TX TechnoLuxury",
+        "Typsim",
+        "Ubiq"
+      ],
+      "linhas_marcas": [
+        2010,
+        2011,
+        2012
+      ],
+      "relogios": {
+        "TX TechnoLuxury": 40,
+        "Typsim": 13,
+        "Ubiq": 9
+      },
+      "vermelho": {
+        "TX TechnoLuxury": true
+      },
+      "grande": {
+        "TX TechnoLuxury": true,
+        "Typsim": false,
+        "Ubiq": false
+      },
+      "fontes": {
+        "TX TechnoLuxury": 73,
+        "Typsim": 22,
+        "Ubiq": 17
+      },
+      "passadas_TX": {
+        "1": [
+          50,
+          29
+        ],
+        "2": [
+          12,
+          8
+        ],
+        "3": [
+          11,
+          3
+        ]
+      },
+      "correcoes": {
+        "Ubiq": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "TX TechnoLuxury": [
+          "K"
+        ],
+        "Ubiq": []
+      },
+      "site_bloqueado": {
+        "Ubiq": "ubiqwatches.com"
+      },
+      "firecrawl": "sem créditos (renova 23/12)",
+      "obs": "TX revelou-se grande no meio da pesquisa (skill §0b: terminar as três). Pendências da Akrone (131-137) já aplicadas na v1406. Sites oficiais typsim.com e ubiqwatches.com: PROVENANCE_REQUIRED; Typsim lida pelo espelho typsim.squarespace.com."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29650,37 +29713,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T17:45:39Z",
-  "ultimo_sinal": "2026-12-22T18:13:30Z",
-  "em_andamento": {
-    "marcas": [
-      "TX TechnoLuxury",
-      "Typsim",
-      "Ubiq"
-    ],
-    "linha_marcas": 2010,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1415.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11",
-      "11b"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída; dados e marca.json em historico/; gravação v1415 em andamento"
-  }
+  "adiadas_obs": {}
 }
