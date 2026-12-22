@@ -1,0 +1,340 @@
+{
+ "marca": "Tsikolia",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "correcoes": {
+  "D": "Relógios de design georgiano, com movimentos suíços e a linha Seven inspirada em carros esportivos",
+  "H": "@tsikoliawatches",
+  "I": "A Tsikolia é a marca de relógios do designer industrial georgiano Zviad Tsikolia, nascido em Tbilisi. Ele criou a empresa em 2011 com o nome UNIQ, e os primeiros modelos, em séries limitadas como o GAF, o M21 e o P-47 Thunderbolt, homenageavam carros, aviões e navios que marcaram a história. A embalagem do P-47 ganhou o prêmio Red Dot em 2014. Depois, a marca passou a levar o sobrenome do fundador.\n\nO carro-chefe é a linha Seven, inspirada nos carros esportivos britânicos, com o número 7 no mostrador e versões de quartzo suíço Ronda, automáticas (ETA 2824-2) e, em 2026, um cronógrafo automático com o calibre Valjoux 7750. Há também linhas femininas (Seven Mini, Seven 32 e 36 mm, Vogue e Kolkhi's) e o mergulhador GDF, criado para as Forças de Defesa da Geórgia.\n\nA marca também passou a montar relógios na própria Geórgia: o Marina Diver, batizado com o nome da esposa do designer, foi o primeiro automático montado no país, e o Supirveli (\"o primeiro\", em georgiano) é apresentado como o primeiro relógio feito inteiramente na Geórgia, em série de 30 peças por ano.",
+  "J": "Seven (Mini 16 mm, 32, 36, 40, 42 e 46 mm), Seven Automatic, Seven Automatic Chronograph, Supirveli, Marina Diver, Ori, Kolkhi's, Classic, Vogue e GDF; fase UNIQ: GAF, GAF44, M21 e P-47 Thunderbolt"
+ },
+ "correcoes_fontes": {
+  "D": [
+   "https://tsikolia.com",
+   "https://tsikolia.com/home/en/usd/TW7-46-1AG-M/0",
+   "https://tsikolia.com/home/en/usd/Watches~6"
+  ],
+  "H": [
+   "https://tsikolia.com"
+  ],
+  "I": [
+   "https://en.wikipedia.org/wiki/Zviad_Tsikolia",
+   "https://tsikolia.com/home/en/usd/page/about-us/1",
+   "https://www.tsikoliadesign.com/about",
+   "https://www.watchreviewblog.com/?p=8466",
+   "https://ablogtowatch.com/uniq-m21-watch-review",
+   "https://tsikolia.com/home/en/usd/TW7-46-1AG-M/0",
+   "https://tsikolia.com/home/en/usd/MARINA~20",
+   "https://tsikolia.com/home/en/usd/SUPIRVELI~62",
+   "https://tsikolia.com/home/en/usd/GAF-44~26",
+   "https://tsikolia.com/home/en/usd/SEVEN-AUTOMATIC-CHRONOGRAPH~69"
+  ],
+  "J": [
+   "https://tsikolia.com",
+   "https://tsikolia.com/home/en/usd/Watches~6",
+   "https://ablogtowatch.com/uniq-gaf-watch-review"
+  ]
+ },
+ "observacoes": "Relógios pesquisados em 22/12/2026 (v1411): 171 linhas, todas as coleções do site oficial (lido pelo Firecrawl) mais os modelos antigos da fase UNIQ. Variações que só mudam a pulseira (sufixos -M metal, -R borracha, -L couro) viram uma linha, com os códigos completos em E. Corrigido: D (era 'Marca autoral de relógios de produção mínima'); H @tsikolia → @tsikoliawatches (link do rodapé do site oficial); I reescrita (antes genérica e com aviso de verificar) com Wikipedia, About do site, tsikoliadesign.com, watchreviewblog e aBlogtoWatch: UNIQ fundada em 2011 por Zviad Tsikolia; Red Dot 2014 pela embalagem do P-47; Seven, Marina Diver, Supirveli e GDF pelo site oficial; J (era 'Peças autorais') com as coleções do site. Só anotado: F = 20000 parece alto; no site oficial os relógios custam de US$ 334 (GDF) a US$ 2.415 (Seven Automatic Chronograph). As fontes divergem sobre onde os relógios são feitos (Suíça nas matérias de 2018–2021; Marina, Ori e Supirveli montados na Geórgia pelo site). O 1º Marina de 2020 (100 peças de teste, CBW.ge) não foi identificado à parte. O Uniq Caterham Seven (2012) era conceito. A Ronius Watches, outra marca de Zviad Tsikolia, não entrou.",
+ "fontes": [
+  {
+   "url": "https://tsikolia.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/page/about-us/1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=2",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=3",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=4",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=5",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=7",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=6",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=8",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=9",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=10",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=12",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=11",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Watches~6?l_page=13",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/SUPIRVELI~62",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/SEVEN-AUTOMATIC-CHRONOGRAPH~69",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Kolkhi-s~49",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Kolkhi-s-For-Men~51",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Classic~70",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/gold-kolkhi~35",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/SEVEN-AUTOMATIC-CHRONOGRAPH~69?l_page=2",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Kolkhi-s~49?l_page=2",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/Classic~70?l_page=2",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/ORI~19",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/MARINA~20",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/GAF-44~26",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/VOGUE~25",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/GEL/P-47~24",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TW7-40-1BU-R/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TW7-40-1BU-M/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TWSP-46-3BK-HC/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TW3-42-1WT-L/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TWK-16-18GN-L/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TW7-32-1BK-M/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/usd/TW7-46-1AG-M/0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://tsikolia.com/home/en/USD/TW7-42-3EB-R",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://tsikolia.com/home/en/gel/Supirveli-BU",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-winner-review-uniq-p-47-chronograph",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/uniq-gaf-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/uniq-m21-watch-review",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/uniq/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/?p=8489",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/uniq-gaf44-watch-review-video-review/2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.reviews.io/product-reviews/store/r2a-watches1/UW-P47-BU4101",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/take-to-the-track-with-tsikolias-racing-inspired-seven-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Zviad_Tsikolia",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cbw.ge/business/zviad-tsikolia-plans-to-move-the-production-to-georgia",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cbw.ge/business/tsikolia-launches-new-series-of-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cbw.ge/business/tsikolia-watches-to-introduce-four-to-new-models-by-2022",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bm.ge/en/article/demand-for-tsikolia-brand-up-by-50-in-2021/99520",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.tsikoliadesign.com/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/2007/05/31/electronic-date-indicator-watch-by-zviad-tsikolia/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreviewblog.com/?p=8466",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sovanews.tv/2018/12/05/zviad-tsikoliya-fundamentalnost-i-logika-v-dizajne/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/uniq-caterham-seven-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/the-tsikolia-seven-gents-chronograph-watch-is-built-for-the-racetrack",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cbw.ge/business/zviad-tsikolia-starts-production-of-first-georgian-wristwatch-brand-marina",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://georgiatoday.ge/regions-of-georgia-new-series-from-ronius-watches/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
