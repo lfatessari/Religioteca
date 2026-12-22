@@ -1,0 +1,6 @@
+# Trenyo — notas (v1402, adiada)
+trenyo.com: PROVENANCE_REQUIRED; não aparece em site:; Firecrawl sem créditos.
+Fontes abertas (12): herando.de/watches/435237 (Year of the Fire Horse, peça única, 40 mm, G101, € 6.413, foto https://www.herando.de/images/watches/435237/45220482-pvnp7fnlul9qyhmg2q3mnbx0-Zoom.jpg?fmt=auto; lista também Koi Pond Unique Piece € 9.222, Tidal Freehand Guilloche € 5.352, Freehand Double Guilloche Dial with 925 silver € 5.557),
+watchpatrol 1691037 e 1690934 (Olympians, peça única, US$ 6.600), 1714392 e 1703648 (Lady Liberty, peça única, US$ 4.000, 07/2024), 1894544 (Metiers d'Art bas-relief com bracelete, 03/2025, US$ 2.400), 1664011 e 1660686 (Titans, ETA 2824-2, US$ 3.200; Hyperion e Themis em produção), 1982129 e 1969010 (Year of the Dragon, ouro 18k e platina, 42 mm, US$ 15.150, foto https://img.watchpatrol.net/UaYwmEN5DrmTWd0HpKfCPGGOdmzFlzPCXlN0OE8o5cw/rs:fill:600:600/plain/img/full/31b5a0c33e1b10311b9ac794c9dca94b8c253da6.jpg), 1744073 (não é trenyo).
+Herando night-club 398530 redireciona para herando.co.uk (não aberto). J da planilha (Atlas): Year of the Snake, Tidal, Scrolls, Two Tone Guilloche, Tiger and Dragon, Year of the Fire Horse.
+Faltam fontes (mín. 15) e fotos; refazer quando o site abrir (Firecrawl/navegador).

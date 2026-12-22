@@ -34,6 +34,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Treiber Timepieces": "treibertimepieces.com deu PROVENANCE_REQUIRED, não aparece em busca site: e Firecrawl sem créditos; fora do site só Fratello (página sem relógio) e Essential Watches (só T57BA, miniatura); 2 modelos conhecidos (T57BA Bel Air, T54SL Gullwing); candidata à exceção só-site-oficial quando o site abrir; notas em historico/notas_Treiber_Timepieces.md (22/12/2026, v1402)",
+    "Trenyo": "peças únicas gravadas à mão (Bulgária); trenyo.com deu PROVENANCE_REQUIRED, Firecrawl sem créditos; só 12 fontes (herando.de e anúncios WatchPatrol/Reddit, quase sem fotos): Fire Horse, Koi Pond, Tidal, Freehand Double Guilloche, Olympians, Lady Liberty, Titans, Year of the Dragon, Metiers d'Art; notas em historico/notas_Trenyo.md (22/12/2026, v1402)",
     "Torrini": "joalheria florentina (desde 1369); nenhum relógio de pulso Torrini achado: torrini.com não abriu (PROVENANCE_REQUIRED), ICE, Wikipedia e 1stDibs só mostram joias e prataria (22/12/2026, v1399)",
     "Tokyo Street": "sem site oficial nem perfil @tokyostreetwatches achados; a única Tokyo Street achada é uma marca japonesa de LED de 2008–2009 (aBlogtoWatch, Gizmodo), sem certeza de ser a mesma (21/12/2026, v1394)",
     "Tolentino": "só uma fonte (Forbes Itália BrandVoice 2022: Undici/11, Cercola, Cesare Angrisani); sem site oficial, loja ou Kickstarter achados (21/12/2026, v1394)",

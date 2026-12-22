@@ -29180,19 +29180,28 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T05:42:47Z",
-  "ultimo_sinal": "2026-12-22T05:43:29Z",
+  "ultimo_sinal": "2026-12-22T05:50:02Z",
   "em_andamento": {
     "marcas": [
-      "Treiber Timepieces",
-      "Trematic",
-      "Trenyo"
+      "Trematic"
     ],
     "linha_marcas": 1985,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "relogios": "historico/parcial_Trematic_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "notas": "historico/notas_Trematic.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "passada": 1,
+    "obs": "Treiber Timepieces e Trenyo adiadas (v1402). Trematic pronta para gravar (dados/marca em /home/claude/trabalho)."
   }
 }
