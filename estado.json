@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1973,
-  "ultima_versao": 1397,
+  "proxima_linha_marcas": 1974,
+  "ultima_versao": 1398,
   "historico": [
     {
       "data": "2026-10-16",
@@ -28930,6 +28930,41 @@
       },
       "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
       "obs": "Torgoen grande, feita sozinha; Tornado e Tornek-Rayville ficam para a próxima. Site oficial direto deu PROVENANCE_REQUIRED; lido pelos links da busca. Pendências da Akrivia já estavam na v1381."
+    },
+    {
+      "data": "2026-12-22",
+      "versao": 1398,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tornado"
+      ],
+      "linhas_marcas": [
+        1974
+      ],
+      "relogios": 151,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 80,
+      "passadas": {
+        "1": [
+          45,
+          136
+        ],
+        "2": [
+          21,
+          14
+        ],
+        "3": [
+          14,
+          2
+        ]
+      },
+      "lacunas": {
+        "Tornado": []
+      },
+      "correcoes": {},
+      "firecrawl": "sem créditos (renovam em 22/12 ~13:43 UTC)",
+      "obs": "Tornado grande (~150 variações entre loja dos EUA, loja saudita e lojas do Golfo), feita sozinha e pintada de vermelho. Tornek-Rayville e Törner Labs ficam para a próxima; já há notas parciais em historico/notas_Tornek-Rayville.md (site real é tornek-rayville.us) e historico/notas_Torner_Labs.md (só site oficial; candidata à exceção so_site_oficial). Pendências da Akrivia já estavam na v1381."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29038,32 +29073,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T01:42:26Z",
-  "ultimo_sinal": "2026-12-22T02:18:08Z",
-  "em_andamento": {
-    "marcas": [
-      "Tornado"
-    ],
-    "linha_marcas": 1974,
-    "grande": true,
-    "relogios": "historico/parcial_Tornado_relogios.txt",
-    "fontes": "historico/parcial_Tornado_fontes.txt",
-    "notas": "historico/notas_Tornado.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "10",
-      "2a_passada",
-      "3a_passada",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "Tornado grande (~128 produtos): sozinha. Tornek-Rayville e Törner Labs: notas parciais em historico/notas_Tornek-Rayville.md e historico/notas_Torner_Labs.md para a próxima execução."
-  }
+  "adiadas_obs": {}
 }
