@@ -29040,7 +29040,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T01:42:26Z",
-  "ultimo_sinal": "2026-12-22T01:52:30Z",
+  "ultimo_sinal": "2026-12-22T01:57:11Z",
   "em_andamento": {
     "marcas": [
       "Tornado"
@@ -29058,7 +29058,10 @@
       "5",
       "7",
       "8",
-      "10"
+      "10",
+      "2a_passada",
+      "3a_passada",
+      "gravando"
     ],
     "passada": 1,
     "obs": "Tornado grande (~128 produtos): sozinha. Tornek-Rayville e Törner Labs: notas parciais em historico/notas_Tornek-Rayville.md e historico/notas_Torner_Labs.md para a próxima execução."
