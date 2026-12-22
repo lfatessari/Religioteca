@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2022,
-  "ultima_versao": 1418,
+  "proxima_linha_marcas": 2023,
+  "ultima_versao": 1419,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29713,6 +29713,50 @@
         "Unidesign Watch Co.": "unidesignwatch.com (PROVENANCE)"
       },
       "obs": "Pendências Akrone (itens 131–137) já estavam aplicadas na v1406. Uniform Wares tratada como grande (fica sozinha na próxima). Firecrawl sem créditos."
+    },
+    {
+      "versao": 1419,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Uniform Wares"
+      ],
+      "linhas_marcas": [
+        2023
+      ],
+      "relogios": {
+        "Uniform Wares": 79
+      },
+      "vermelho": true,
+      "grande": {
+        "Uniform Wares": true
+      },
+      "fontes": {
+        "Uniform Wares": 112
+      },
+      "passadas": {
+        "1": [
+          83,
+          69
+        ],
+        "2": [
+          18,
+          19
+        ],
+        "3": [
+          11,
+          6
+        ]
+      },
+      "correcoes": {
+        "Uniform Wares": [
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Uniform Wares": "uniformwares.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "obs": "Uniform Wares grande: sozinha. Pendências Akrone (131–137) já aplicadas na v1406. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29821,34 +29865,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T21:42:51Z",
-  "ultimo_sinal": "2026-12-22T22:12:51Z",
-  "em_andamento": {
-    "marcas": [
-      "Uniform Wares"
-    ],
-    "linha_marcas": 2023,
-    "grande": true,
-    "relogios": "historico/parcial_Uniform_Wares_relogios.txt",
-    "fontes": "historico/parcial_Uniform_Wares_fontes.txt",
-    "notas": "historico/notas_Uniform_Wares.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2b",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "11b"
-    ],
-    "passada": 3
-  }
+  "adiadas_obs": {}
 }
