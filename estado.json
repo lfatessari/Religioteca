@@ -29040,19 +29040,21 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T01:42:26Z",
-  "ultimo_sinal": "2026-12-22T01:43:18Z",
+  "ultimo_sinal": "2026-12-22T01:46:42Z",
   "em_andamento": {
     "marcas": [
-      "Tornado",
-      "Tornek-Rayville",
-      "Törner Labs"
+      "Tornado"
     ],
     "linha_marcas": 1974,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_Tornado_relogios.txt",
+    "fontes": "historico/parcial_Tornado_fontes.txt",
+    "notas": "historico/notas_Tornado.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1,
+    "obs": "Tornado grande (~128 produtos): sozinha. Tornek-Rayville e Törner Labs: notas parciais em historico/notas_Tornek-Rayville.md e historico/notas_Torner_Labs.md para a próxima execução."
   }
 }
