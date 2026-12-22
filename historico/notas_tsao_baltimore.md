@@ -1,0 +1,5 @@
+# Tsao Baltimore — notas (v1409)
+Site oficial tsaobaltimore.com: PROVENANCE_REQUIRED (direto); não aparece em busca. Firecrawl sem créditos (até 13:43 UTC).
+Tsar Bomba: dimensionada como GRANDE (editorialist pág. 2-4, firstclasswatches TB8204 em várias cores) -> fica para a próxima execução sozinha; Tsikolia depois dela.
+Fontes abertas: reach.dog x3, watchpatrol brand es + listing 2011518 (legacy/torsk/1933064 falharam), ablogtowatch Torsk Pro, theslenderwrist, wristenthusiast L36, watchclicker legacy, timeandtide, thebanner x3, baltimoremagazine, technical.ly, thetimebum tag, ?p=11426, ?p=274, ?p=1811, metro-ruddy x3.
+Fatos: fundada 2017 por Alan Tsao em Baltimore; showroom/sede em Hampden (Union Collective); montagem em Maryland; comprou Maryland Watch Works (Hagerstown) no outono 2025; Kickstarter 1º modelo (Founder's Edition? bandeira de Maryland) ~US$115 mil; Torsk-Diver Kickstarter fev/2019; Legacy 2021; Legacy 36 2021/22; Balt-Pilot 2023; Old Bay 999 pç 2025; Orioles 500 pç 2025; Key Bridge 500 pç US$1500.
