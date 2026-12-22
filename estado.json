@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2020,
-  "ultima_versao": 1416,
+  "proxima_linha_marcas": 2021,
+  "ultima_versao": 1417,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29639,6 +29639,50 @@
         "unbranded.watch"
       ],
       "obs": "sites oficiais com PROVENANCE_REQUIRED e Firecrawl sem créditos; Undone (grande) fica para a próxima"
+    },
+    {
+      "versao": 1417,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Undone"
+      ],
+      "linhas_marcas": [
+        2021
+      ],
+      "relogios": {
+        "Undone": 167
+      },
+      "vermelho": true,
+      "grande": {
+        "Undone": true
+      },
+      "fontes": {
+        "Undone": 98
+      },
+      "passadas": {
+        "1": [
+          64,
+          null
+        ],
+        "2": [
+          15,
+          null
+        ],
+        "3": [
+          19,
+          null
+        ]
+      },
+      "correcoes": {
+        "Undone": [
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Undone": "undone.com PROVENANCE_REQUIRED direto; aberto por links de busca"
+      },
+      "obs": "Undone grande: sozinha. Unidesign Watch Co. e Uniform Wares ficam para a próxima. Pendências do post da Akrone (itens 131-137) já estavam na planilha v1416; nada a aplicar. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29747,27 +29791,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T19:42:51Z",
-  "ultimo_sinal": "2026-12-22T20:29:41Z",
-  "em_andamento": {
-    "marcas": [
-      "Undone"
-    ],
-    "linha_marcas": 2021,
-    "grande": true,
-    "relogios": "historico/parcial_Undone_relogios.txt",
-    "fontes": "historico/parcial_Undone_fontes.txt",
-    "notas": "historico/notas_Undone.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 3,
-    "obs": "Undone grande (customizável, muitas colaborações): sozinha; Unidesign Watch Co. e Uniform Wares ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }
