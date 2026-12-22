@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1993,
-  "ultima_versao": 1407,
+  "proxima_linha_marcas": 1996,
+  "ultima_versao": 1408,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29244,6 +29244,47 @@
       },
       "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
       "obs": "Triwa grande e vermelha, feita sozinha; Trotha e Troubadour Watches ficam para a próxima. Site oficial triwa.com mostra só os modelos atuais; páginas antigas carregam só o modelo genérico."
+    },
+    {
+      "versao": 1408,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Troubadour Watches",
+        "True North Watch Company"
+      ],
+      "linhas_marcas": [
+        1995,
+        1996
+      ],
+      "relogios": {
+        "Troubadour Watches": 5,
+        "True North Watch Company": 62
+      },
+      "vermelho": false,
+      "grande": {
+        "True North Watch Company": true
+      },
+      "fontes": {
+        "Troubadour Watches": 10,
+        "True North Watch Company": 29
+      },
+      "catalogo_fechado": {
+        "Troubadour Watches": [
+          "microbrandatlas.com",
+          "zimorama.com"
+        ]
+      },
+      "adiadas": [
+        "Trotha"
+      ],
+      "lacunas": {
+        "Trotha": [
+          "M"
+        ]
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Sites oficiais deram PROVENANCE_REQUIRED no acesso direto; abertos depois pelos links de busca. True North revelou-se grande no meio (62 relógios, 29 fontes); 35 modelos antigos com C = página do arquivo (fotos do site mostram pessoas)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29352,32 +29393,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T10:43:00Z",
-  "ultimo_sinal": "2026-12-22T11:09:31Z",
-  "em_andamento": {
-    "marcas": [
-      "Trotha",
-      "Troubadour Watches",
-      "True North Watch Company"
-    ],
-    "linha_marcas": 1994,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b",
-      "gravacao"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
