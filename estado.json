@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1992,
-  "ultima_versao": 1406,
+  "proxima_linha_marcas": 1993,
+  "ultima_versao": 1407,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29205,6 +29205,45 @@
       ],
       "itens": "131-137",
       "obs": "I, J, F (3508) e M da Akrone; aba Relógios: 6 linhas novas, E preenchida em 14 linhas, referência no nome de 11 linhas. Script historico/posts/pendencias_1406.py. Documento do Projeto não atualizado (ferramenta Projects indisponível nesta execução)."
+    },
+    {
+      "versao": 1407,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Triwa"
+      ],
+      "linhas_marcas": [
+        1993
+      ],
+      "relogios": 202,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 178,
+      "passadas": {
+        "1": [
+          144,
+          150
+        ],
+        "2": [
+          14,
+          23
+        ],
+        "3": [
+          20,
+          21
+        ]
+      },
+      "correcoes": {
+        "Triwa": [
+          "I"
+        ]
+      },
+      "lacunas": {
+        "Triwa": []
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Triwa grande e vermelha, feita sozinha; Trotha e Troubadour Watches ficam para a próxima. Site oficial triwa.com mostra só os modelos atuais; páginas antigas carregam só o modelo genérico."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29313,34 +29352,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T09:42:35Z",
-  "ultimo_sinal": "2026-12-22T10:35:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Triwa"
-    ],
-    "linha_marcas": 1993,
-    "grande": true,
-    "relogios": "historico/parcial_Triwa_relogios.txt",
-    "fontes": "historico/parcial_Triwa_fontes.txt",
-    "notas": "historico/notas_Triwa.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2"
-    ],
-    "passada": 3,
-    "obs": "Pesquisa da Triwa concluída (3 passadas, 178 fontes, 202 relógios); gravação v1406 (Akrone) e v1407 (Triwa) em curso."
-  }
+  "adiadas_obs": {}
 }
