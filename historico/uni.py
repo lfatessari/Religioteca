@@ -231,3 +231,32 @@ add('UT5-TANC','Modello Cinque Toolwatch – colaboração Nigel Cabourn × The 
 add('U1-ML6','','https://timeandtidewatches.com/wp-content/uploads/2020/03/uni1.png','')
 add('U1-SS','','https://timeandtidewatches.com/wp-content/uploads/2020/03/Screen-Shot-2020-03-26-at-8.06.49-pm-e1585214435726.png','')
 add('U2-NC','','https://timeandtidewatches.com/wp-content/uploads/2020/03/Screen-Shot-2020-03-26-at-8.07.12-pm-e1585214482868.png','')
+AB='https://www.ablogtowatch.com/wp-content/uploads/2026/10/UNIMATIC-Langhe-Moss-Fog-Truffle-2026-watches-5.jpg'
+cores={'NPB':'Moss','NPF':'Fog','NPT':'Truffle'}
+for p,nm,mm in (('U1S','Modello Uno','40'),('U2S','Modello Due','38'),('U4S','Modello Quattro','40'),('U5S','Modello Cinque','36')):
+    for s,c in cores.items():
+        add(f'{p}-{s}',f'{nm} Langhe "{c}" – edição limitada de 200 peças',AB,f'Coleção Langhe (2026). Caixa de aço de {mm} mm, automático suíço Sellita SW200-1 b. Foto de grupo da coleção.')
+GP='https://www.gearpatrol.com/wp-content/uploads/sites/2/2025/12/Unimatic-Italian-Alps-Collection-Lead.webp'
+add('UT5-AS','Modello Cinque Toolwatch "Italian Alps" – edição limitada de 300 peças',GP,'Alpine Sky. Caixa de 36 mm, quartzo VH31A, 300 m. Foto de grupo da coleção (2025).')
+add('UT5-GO','Modello Cinque Toolwatch "Italian Alps" – edição limitada de 300 peças',GP,'Glacier White. Caixa de 36 mm, quartzo VH31A, 300 m. Foto de grupo da coleção (2025).')
+R.pop('UT5-TANC',None)
+FT='https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Editorial-UT5-TANC-011.jpg'
+add('UT5-TANC-A','Modello Cinque Toolwatch – colaboração Nigel Cabourn × The Armoury, edição limitada de 150 peças',FT,'Caixa com Cerakote verde-floresta de 36 × 13,5 mm, quartzo Seiko VH31A, 300 m. 2026.')
+add('UT5-TANC-B','Modello Cinque Toolwatch – colaboração Nigel Cabourn × The Armoury, edição limitada de 150 peças',FT,'Caixa com Cerakote azul-marinho de 36 × 13,5 mm, quartzo Seiko VH31A, 300 m. 2026.')
+TS='https://mrstateless.com/wp-content/uploads/2025/11/Unimatic_ModelloQuattroU4GMTToddSnyder_1100x667_1.jpg'
+add('','Modello Quattro GMT – colaboração Todd Snyder, mostrador preto, edição limitada de 100 peças',TS,'Aço com revestimento preto, 40 × 12 mm, automático GMT Seiko NH34A. 2025. Referência não publicada.')
+R['#TS-CREME']=['Modello Quattro GMT – colaboração Todd Snyder, mostrador creme, edição limitada de 250 peças',TS,'Aço, 40 × 12 mm, automático GMT Seiko NH34A. 2025. Referência não publicada.',None]
+R['#TS-PRETO']=R.pop('')
+add('UT2-NST','','https://masterhorologer.com/wp-content/uploads/2026/03/UNIMATIC-x-Rocky-Mountain-Watches-Modello-Due-Toolwatch-Limited-Edition-1.jpg','Colaboração Rocky Mountain Watches × Natural Selection. Caixa de 38 × 12,7 mm, quartzo VH31A. 2026.')
+R['UT2-NST'][1]='https://masterhorologer.com/wp-content/uploads/2026/03/UNIMATIC-x-Rocky-Mountain-Watches-Modello-Due-Toolwatch-Limited-Edition-1.jpg'
+R['UT2-NST'][0]='Modello Due Toolwatch – colaboração Rocky Mountain Watches × Natural Selection, edição limitada de 100 peças'
+HK='https://wornandwound.com/library/uploads/2021/07/Hodinkee-Unimatic-LE-1.jpg'
+add('U1-HGMT','Modello Uno GMT – colaboração Hodinkee, edição limitada de 500 peças',HK,'Caixa de 41,5 mm, automático Sellita SW330-2, bezel bidirecional de 24 h. 2021.')
+add('U1-H','',HK,'Caixa de 41,5 × 11,8 mm, automático Sellita SW200, 300 m, bezel de 120 cliques. Edição de 500 peças, 2021. Foto de grupo da coleção.')
+add('U2-H','',HK,'Caixa de 38,5 mm, mostrador "California". Edição de 500 peças, 2021. Foto de grupo da coleção.')
+WW='https://wornandwound.com/library/uploads/2023/05/Unimatic-x-Huckberry-1.jpg'
+for c in ('U4S-HS','U4S-HM','U4S-HG'): add(c,'',WW,'Coleção Earthform (Sandstone, Lichen, Redwood) com a Huckberry, 75 peças de cada. Caixa de 40 × 12,4 mm, automático Sellita SW200. 2023. Foto de grupo da coleção.')
+add('U1S-8O','','https://www.classicdriver.com/sites/default/files/styles/article_full/public/article_images/u1s-8o-worn-01.png.jpg','Série 8 "Olive Drab", 400 peças, automático Sellita SW200-1 b. 2023.')
+add('U3-8O','','https://www.classicdriver.com/sites/default/files/styles/article_full/public/article_images/u3-8o-worn-01.png.jpg','Série 8 "Olive Drab", 400 peças. 2023.')
+add('U1S-PD6-B','','','Caixa de aço de 40 mm (41,5 com o bezel), 600 m, automático Sellita SW200-1, 41 h. 300 peças. 2026.')
+add('U1S-PD6-RB','','','Mostrador azul royal. Caixa de aço de 40 mm (41,5 com o bezel), 600 m, automático Sellita SW200-1, 41 h. 300 peças. 2026.')
