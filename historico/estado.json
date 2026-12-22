@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1997,
-  "ultima_versao": 1409,
+  "proxima_linha_marcas": 2004,
+  "ultima_versao": 1413,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29317,6 +29317,173 @@
       "lacunas": {},
       "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
       "obs": "Tsar Bomba (2ª da lista) dimensionada como grande (dezenas de variantes TB8204 em lojas: editorialist pág. 2-4, firstclasswatches): parou antes dela; fica sozinha na próxima execução. Pendências dos posts da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1410,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tsar Bomba"
+      ],
+      "linhas_marcas": [
+        1998
+      ],
+      "relogios": {
+        "Tsar Bomba": 164
+      },
+      "vermelho": true,
+      "grande": {
+        "Tsar Bomba": true
+      },
+      "fontes": {
+        "Tsar Bomba": 69
+      },
+      "passadas": {
+        "1": [
+          55,
+          153
+        ],
+        "2": [
+          14,
+          4
+        ]
+      },
+      "correcoes": {
+        "Tsar Bomba": [
+          "H"
+        ]
+      },
+      "lacunas": {
+        "Tsar Bomba": [
+          "M (C não achada)"
+        ]
+      },
+      "site_bloqueado": {
+        "Tsar Bomba": "tsarbomba.com: PROVENANCE_REQUIRED na leitura direta; fichas abertas pelos links de busca"
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Tsar Bomba grande e vermelha, feita sozinha. Faltaram o catálogo completo do site oficial e as páginas 2-4 da Timeshop24 (130 produtos). Pendências da Akrone (itens 131-137) já estavam na v1406; documento do Projeto não atualizado (ferramenta Projects indisponível)."
+    },
+    {
+      "versao": 1411,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tsikolia"
+      ],
+      "linha_marcas": 1999,
+      "relogios": 171,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 59,
+      "correcoes": [
+        "D",
+        "H",
+        "I",
+        "J"
+      ],
+      "obs": "Tsikolia grande (site com 217 SKUs); Tsovet e Ttanti Watches ficam para a próxima. Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1412,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tsovet"
+      ],
+      "linhas_marcas": [
+        2000
+      ],
+      "relogios": {
+        "Tsovet": 106
+      },
+      "vermelho": true,
+      "grande": {
+        "Tsovet": true
+      },
+      "fontes": {
+        "Tsovet": 98
+      },
+      "passadas": {
+        "1": [
+          81,
+          99
+        ],
+        "2": [
+          17,
+          16
+        ]
+      },
+      "correcoes": {
+        "Tsovet": [
+          "C",
+          "I",
+          "J"
+        ]
+      },
+      "obs": "Tsovet grande (linha antiga 2008-2020 extensa); Ttanti Watches e Tulloch ficam para a próxima. Itens 131-137 da Akrone já estavam aplicados (v1406)."
+    },
+    {
+      "versao": 1413,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ttanti Watches",
+        "Tulloch",
+        "Tuseno"
+      ],
+      "linhas_marcas": [
+        2001,
+        2003,
+        2004
+      ],
+      "relogios": {
+        "Ttanti Watches": 6,
+        "Tulloch": 2,
+        "Tuseno": 48
+      },
+      "vermelho": false,
+      "grande": {
+        "Ttanti Watches": false,
+        "Tulloch": false,
+        "Tuseno": false
+      },
+      "fontes": {
+        "Ttanti Watches": 11,
+        "Tulloch": 15,
+        "Tuseno": 25
+      },
+      "catalogo_fechado": [
+        "Ttanti Watches"
+      ],
+      "correcoes": {
+        "Ttanti Watches": [
+          "D"
+        ],
+        "Tulloch": [
+          "B",
+          "D",
+          "J"
+        ],
+        "Tuseno": [
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Tulloch": [
+          "C",
+          "G",
+          "K"
+        ],
+        "Tuseno": [
+          "K"
+        ]
+      },
+      "site_bloqueado": {
+        "Tulloch": "tulloch.com"
+      },
+      "obs": "Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

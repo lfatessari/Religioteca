@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2000,
-  "ultima_versao": 1412,
+  "proxima_linha_marcas": 2004,
+  "ultima_versao": 1413,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29422,6 +29422,68 @@
         ]
       },
       "obs": "Tsovet grande (linha antiga 2008-2020 extensa); Ttanti Watches e Tulloch ficam para a próxima. Itens 131-137 da Akrone já estavam aplicados (v1406)."
+    },
+    {
+      "versao": 1413,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ttanti Watches",
+        "Tulloch",
+        "Tuseno"
+      ],
+      "linhas_marcas": [
+        2001,
+        2003,
+        2004
+      ],
+      "relogios": {
+        "Ttanti Watches": 6,
+        "Tulloch": 2,
+        "Tuseno": 48
+      },
+      "vermelho": false,
+      "grande": {
+        "Ttanti Watches": false,
+        "Tulloch": false,
+        "Tuseno": false
+      },
+      "fontes": {
+        "Ttanti Watches": 11,
+        "Tulloch": 15,
+        "Tuseno": 25
+      },
+      "catalogo_fechado": [
+        "Ttanti Watches"
+      ],
+      "correcoes": {
+        "Ttanti Watches": [
+          "D"
+        ],
+        "Tulloch": [
+          "B",
+          "D",
+          "J"
+        ],
+        "Tuseno": [
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Tulloch": [
+          "C",
+          "G",
+          "K"
+        ],
+        "Tuseno": [
+          "K"
+        ]
+      },
+      "site_bloqueado": {
+        "Tulloch": "tulloch.com"
+      },
+      "obs": "Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29530,19 +29592,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T15:42:59Z",
-  "ultimo_sinal": "2026-12-22T16:20:42Z",
-  "em_andamento": {
-    "marcas": [
-      "Ttanti Watches",
-      "Tulloch",
-      "Tuseno"
-    ],
-    "linha_marcas": 2001,
-    "grande": false,
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "Pesquisa das 3 marcas concluída; gravação v1413 em andamento"
-  }
+  "adiadas_obs": {}
 }
