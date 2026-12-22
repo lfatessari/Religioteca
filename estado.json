@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1999,
-  "ultima_versao": 1411,
+  "proxima_linha_marcas": 2000,
+  "ultima_versao": 1412,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29383,6 +29383,45 @@
         "J"
       ],
       "obs": "Tsikolia grande (site com 217 SKUs); Tsovet e Ttanti Watches ficam para a próxima. Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1412,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tsovet"
+      ],
+      "linhas_marcas": [
+        2000
+      ],
+      "relogios": {
+        "Tsovet": 106
+      },
+      "vermelho": true,
+      "grande": {
+        "Tsovet": true
+      },
+      "fontes": {
+        "Tsovet": 98
+      },
+      "passadas": {
+        "1": [
+          81,
+          99
+        ],
+        "2": [
+          17,
+          16
+        ]
+      },
+      "correcoes": {
+        "Tsovet": [
+          "C",
+          "I",
+          "J"
+        ]
+      },
+      "obs": "Tsovet grande (linha antiga 2008-2020 extensa); Ttanti Watches e Tulloch ficam para a próxima. Itens 131-137 da Akrone já estavam aplicados (v1406)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29491,34 +29530,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T14:42:54Z",
-  "ultimo_sinal": "2026-12-22T15:15:08Z",
-  "em_andamento": {
-    "marcas": [
-      "Tsovet"
-    ],
-    "linha_marcas": 2000,
-    "grande": true,
-    "relogios": "historico/parcial_Tsovet_relogios.txt",
-    "fontes": "historico/parcial_Tsovet_fontes.txt",
-    "notas": "historico/notas_Tsovet.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "Tsovet grande (linha antiga extensa); Ttanti Watches e Tulloch ficam para a próxima"
-  }
+  "adiadas_obs": {}
 }
