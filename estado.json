@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2012,
-  "ultima_versao": 1415,
+  "proxima_linha_marcas": 2020,
+  "ultima_versao": 1416,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29605,6 +29605,40 @@
       },
       "firecrawl": "sem créditos (renova 23/12)",
       "obs": "TX revelou-se grande no meio da pesquisa (skill §0b: terminar as três). Pendências da Akrone (131-137) já aplicadas na v1406. Sites oficiais typsim.com e ubiqwatches.com: PROVENANCE_REQUIRED; Typsim lida pelo espelho typsim.squarespace.com."
+    },
+    {
+      "versao": 1416,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ultramarine"
+      ],
+      "linhas_marcas": [
+        2018
+      ],
+      "relogios": {
+        "Ultramarine": 12
+      },
+      "vermelho": false,
+      "grande": {
+        "Ultramarine": false
+      },
+      "fontes": {
+        "Ultramarine": 17
+      },
+      "adiadas": [
+        "Ublast",
+        "Ugly Watch Co",
+        "Ugolini Meccanica Watches",
+        "Ukiyo",
+        "unbranded.watch"
+      ],
+      "lacunas": [
+        "Ublast",
+        "Ukiyo",
+        "unbranded.watch"
+      ],
+      "obs": "sites oficiais com PROVENANCE_REQUIRED e Firecrawl sem créditos; Undone (grande) fica para a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29713,22 +29747,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T18:42:46Z",
-  "ultimo_sinal": "2026-12-22T19:12:55Z",
-  "em_andamento": {
-    "marcas": [
-      "Ultramarine"
-    ],
-    "linha_marcas": 2018,
-    "grande": false,
-    "relogios": "historico/parcial_Ultramarine_relogios.txt",
-    "fontes": "historico/marca_Ultramarine.json",
-    "notas": "historico/notas_*.md",
-    "secoes_feitas": [
-      "todas"
-    ],
-    "passada": 1,
-    "obs": "gravação v1416 em andamento; Ublast, Ugly Watch Co, Ugolini, Ukiyo e unbranded.watch adiadas"
-  }
+  "adiadas_obs": {}
 }
