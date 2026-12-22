@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1984,
-  "ultima_versao": 1401,
+  "proxima_linha_marcas": 1988,
+  "ultima_versao": 1403,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29070,6 +29070,53 @@
       "lacunas": {},
       "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
       "obs": "Pendências da Akrivia (itens 126–130) já estavam na v1381. Sites oficiais recusaram a abertura direta; usados os links das buscas. towsonwatch.com nunca abriu (coluna L)."
+    },
+    {
+      "versao": 1402,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Trematic"
+      ],
+      "linhas": "1985-1989",
+      "relogios": {
+        "Trematic": 30
+      },
+      "fontes": {
+        "Trematic": 45
+      },
+      "vermelho": false,
+      "site_bloqueado": [
+        "trematicwatch.com",
+        "treibertimepieces.com",
+        "trenyo.com",
+        "trifoglioitalia.com"
+      ],
+      "adiadas": [
+        "Treiber Timepieces",
+        "Trenyo",
+        "Trigaulx"
+      ],
+      "lote": "historico/passada_unica/lote_1402.json",
+      "obs": "Trematic: D, I e J corrigidas (aBlogtoWatch, Dialicious, Masterhorologer), L registrado. Treiber, Trenyo e Trigaulx adiadas (sites PROVENANCE_REQUIRED, Firecrawl sem créditos, poucas fontes). Trifoglio Italia pré-pesquisada (~20 fontes, notas em historico/notas_Trifoglio_Italia.md) e deixada sozinha para a próxima execução (catálogo de dezenas de referências). Pendências 126-130 da Akrivia já estavam aplicadas (v1381)."
+    },
+    {
+      "versao": 1403,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Trifoglio Italia"
+      ],
+      "linhas": "1988",
+      "relogios": {
+        "Trifoglio Italia": 119
+      },
+      "fontes": {
+        "Trifoglio Italia": 50
+      },
+      "vermelho": false,
+      "grande": true,
+      "obs": "Site oficial aberto por links de WebSearch (modo extended). Firecrawl sem créditos. Trilobe e Trintec ficam para a próxima execução. Pendências 126-130 da Akrivia já aplicadas (v1381)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

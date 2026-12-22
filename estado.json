@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1989,
-  "ultima_versao": 1402,
+  "proxima_linha_marcas": 1988,
+  "ultima_versao": 1403,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29099,6 +29099,24 @@
       ],
       "lote": "historico/passada_unica/lote_1402.json",
       "obs": "Trematic: D, I e J corrigidas (aBlogtoWatch, Dialicious, Masterhorologer), L registrado. Treiber, Trenyo e Trigaulx adiadas (sites PROVENANCE_REQUIRED, Firecrawl sem créditos, poucas fontes). Trifoglio Italia pré-pesquisada (~20 fontes, notas em historico/notas_Trifoglio_Italia.md) e deixada sozinha para a próxima execução (catálogo de dezenas de referências). Pendências 126-130 da Akrivia já estavam aplicadas (v1381)."
+    },
+    {
+      "versao": 1403,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Trifoglio Italia"
+      ],
+      "linhas": "1988",
+      "relogios": {
+        "Trifoglio Italia": 119
+      },
+      "fontes": {
+        "Trifoglio Italia": 50
+      },
+      "vermelho": false,
+      "grande": true,
+      "obs": "Site oficial aberto por links de WebSearch (modo extended). Firecrawl sem créditos. Trilobe e Trintec ficam para a próxima execução. Pendências 126-130 da Akrivia já aplicadas (v1381)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29207,33 +29225,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T06:42:33Z",
-  "ultimo_sinal": "2026-12-22T06:50:20Z",
-  "em_andamento": {
-    "marcas": [
-      "Trifoglio Italia"
-    ],
-    "linha_marcas": 1988,
-    "grande": false,
-    "relogios": "historico/parcial_Trifoglio_Italia_relogios.txt",
-    "fontes": "historico/parcial_Trifoglio_Italia_fontes.txt",
-    "notas": "historico/notas_Trifoglio_Italia.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Trilobe e Trintec ficam para a próxima (Trifoglio sozinha, catálogo grande)"
-  }
+  "adiadas_obs": {}
 }
