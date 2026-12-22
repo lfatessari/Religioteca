@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1997,
-  "ultima_versao": 1409,
+  "proxima_linha_marcas": 1998,
+  "ultima_versao": 1410,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29317,6 +29317,52 @@
       "lacunas": {},
       "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
       "obs": "Tsar Bomba (2ª da lista) dimensionada como grande (dezenas de variantes TB8204 em lojas: editorialist pág. 2-4, firstclasswatches): parou antes dela; fica sozinha na próxima execução. Pendências dos posts da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1410,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tsar Bomba"
+      ],
+      "linhas_marcas": [
+        1998
+      ],
+      "relogios": {
+        "Tsar Bomba": 164
+      },
+      "vermelho": true,
+      "grande": {
+        "Tsar Bomba": true
+      },
+      "fontes": {
+        "Tsar Bomba": 69
+      },
+      "passadas": {
+        "1": [
+          55,
+          153
+        ],
+        "2": [
+          14,
+          4
+        ]
+      },
+      "correcoes": {
+        "Tsar Bomba": [
+          "H"
+        ]
+      },
+      "lacunas": {
+        "Tsar Bomba": [
+          "M (C não achada)"
+        ]
+      },
+      "site_bloqueado": {
+        "Tsar Bomba": "tsarbomba.com: PROVENANCE_REQUIRED na leitura direta; fichas abertas pelos links de busca"
+      },
+      "firecrawl": "sem créditos (renovam 22/12 ~13:43 UTC)",
+      "obs": "Tsar Bomba grande e vermelha, feita sozinha. Faltaram o catálogo completo do site oficial e as páginas 2-4 da Timeshop24 (130 produtos). Pendências da Akrone (itens 131-137) já estavam na v1406; documento do Projeto não atualizado (ferramenta Projects indisponível)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29425,33 +29471,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T12:43:01Z",
-  "ultimo_sinal": "2026-12-22T13:21:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Tsar Bomba"
-    ],
-    "linha_marcas": 1998,
-    "grande": true,
-    "relogios": "historico/itens_tsar_bomba.py",
-    "fontes": "historico/parcial_Tsar_Bomba_fontes.txt",
-    "notas": "historico/notas_tsar_bomba.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "Pendências Akrone 131-137 já aplicadas na v1406 (puladas). Gravação v1410 em curso."
-  }
+  "adiadas_obs": {}
 }
