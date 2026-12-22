@@ -1,0 +1,5 @@
+# Bateria v1400: Torsten Nagengast, Tourby, Tournaire (linhas 1978-1980)
+- Sites oficiais: WebFetch PROVENANCE_REQUIRED nos 3; Firecrawl sem créditos (reset 13:43 UTC).
+## Tourby: Marine Enamel, Marine Arabic 43, Marine Roman 43, Pilot 45/Big Pilot 45, Pilot Automatic, Pilot Anniversary 15th, Pilot Anniversary Old Radium 40, Small Pilot/Aviator 38.5 (50 pcs 2012), Lawless 42 Red, Lawless Diver 42 Blue LE 50, Lawless B Blue 40 6220.2, Lawless GMT 40 Pepsi (25), Lawless Reduced 37, Old Military 40.5, Old Military Dark Vintage 40, Argentum 42, Art Deco SB 40, Delray x Tourby Aventurine LE
+## Nagengast: Racetimer Flyback 1960 (44), Unique Repeater 18k (1/1), Extreme X1, Extreme Firefly (1/1), Milestone, NoXcuse, Extreme X2 manual X2-00011, Aviator PRO, Seahunter PRO, Navigator 1939, Navigator2 Military Chrono, i16 Aviator Basic, WUS Rattrapante Challenger (75)
+## Tournaire: Portes du Temps (2006), Expression Paris (2011), Paris Forever (2012 Technotime TT791), bespoke Paris bezel (2017), Cogs of Time
