@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1977,
-  "ultima_versao": 1399,
+  "proxima_linha_marcas": 1980,
+  "ultima_versao": 1400,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29005,6 +29005,33 @@
       },
       "firecrawl": "não usado (sem créditos até 22/12 ~13:43 UTC)",
       "obs": "Pendências da Akrivia já estavam na v1381. Torrini adiada: nenhum relógio de pulso achado."
+    },
+    {
+      "versao": 1400,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Torsten Nagengast",
+        "Tourby",
+        "Tournaire"
+      ],
+      "linhas": "1978-1980",
+      "relogios": {
+        "Torsten Nagengast": 15,
+        "Tourby": 24,
+        "Tournaire": 5
+      },
+      "fontes": {
+        "Torsten Nagengast": 18,
+        "Tourby": 46,
+        "Tournaire": 15
+      },
+      "vermelho": false,
+      "site_bloqueado": [
+        "torsten-nagengast.de",
+        "tourbywatches.com"
+      ],
+      "obs": "sites oficiais não abriram (PROVENANCE_REQUIRED) e Firecrawl sem créditos; Tournaire: C, H e trecho da I corrigidos; pendências dos posts Akrivia (itens 126-130) já estavam aplicadas na v1381"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29113,24 +29140,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T03:42:42Z",
-  "ultimo_sinal": "2026-12-22T04:08:37Z",
-  "em_andamento": {
-    "marcas": [
-      "Torsten Nagengast",
-      "Tourby",
-      "Tournaire"
-    ],
-    "linha_marcas": 1978,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação em curso"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
