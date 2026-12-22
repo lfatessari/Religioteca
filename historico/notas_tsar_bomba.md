@@ -21,3 +21,9 @@ Imprensa: ablogtowatch 2024-06 (Reactor/Atomic), ablogtowatch 2026-10 (Parallax:
 FCW TB8601-01 ficha: 42.8mm, 13.7, Miyota 82S7, 50m; img images.firstclasswatches.co.uk/... (proxy).
 Vazias/falharam: editorialist (JS), shop.app, azfinetime DM (0), steffans (0), alibaba (vazio), barchart (vazio), catawiki (erro), azfinetime tb8603-02 (4xx).
 C (cidade): nada novo; só escritório EUA (South El Monte) e WhatsApp +86.
+## Lote 3
+timeshop24 marca pág.1 (130 produtos, 4 págs; 34 lidos, com fotos) -> parcial_relogios. Págs 2-4 não vêm em busca -> Firecrawl às 13:43.
+Oficial tb8212 (Ceramic Black/White/Red, imgs 8212-2.webp, 8212-4.png, 8212-1.png; 42.5x50.5x13.5, Epson, 5ATM, US$999.99); tb8212cf = mesma página; tb8216 Neutron (Black/Red/Blue, TB8216-<cor>-1.webp; titânio, 46x50.7x14.3, Epson, 5ATM, 300 pç).
+Blogs oficiais (21/01/2026): fundador e CEO Steven Lan; fundada em 2017 (blog ru); Dark Matter by Rafa Márquez (Sellita SW500, 63h, meteorito; 400 unidades pelo menu). Lojas no México (Puebla, Veracruz, Interlomas).
+El Palacio de Hierro: Dark Matter 1 TB860101 (img palacio). azfinetime tb8603-01 falhou.
+PLANO: Firecrawl 13:43 -> tsarbomba.com/products.json (pág 1..), timeshop24 págs 2-4. Depois montar dados.
