@@ -29715,20 +29715,20 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T18:42:46Z",
-  "ultimo_sinal": "2026-12-22T18:47:34Z",
+  "ultimo_sinal": "2026-12-22T18:52:13Z",
   "em_andamento": {
     "marcas": [
-      "Ukiyo",
-      "Ultramarine",
-      "unbranded.watch"
+      "Ultramarine"
     ],
-    "linha_marcas": 2017,
+    "linha_marcas": 2018,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "relogios": "historico/parcial_Ultramarine_relogios.txt",
+    "fontes": "historico/marca_Ultramarine.json",
+    "notas": "historico/notas_*.md",
+    "secoes_feitas": [
+      "todas"
+    ],
     "passada": 1,
-    "obs": "Ublast, Ugly Watch Co e Ugolini Meccanica Watches adiadas (site oficial PROVENANCE_REQUIRED, Firecrawl sem créditos)"
+    "obs": "gravação v1416 em andamento; Ublast, Ugly Watch Co, Ugolini, Ukiyo e unbranded.watch adiadas"
   }
 }
