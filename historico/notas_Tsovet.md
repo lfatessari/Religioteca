@@ -1,0 +1,7 @@
+# Tsovet (linha 2000) — notas
+- GRANDE: linha atual (54 SKUs TS-4001..4006 na loja) + linha antiga 2008–2019 extensa (SVT-AT76, CW44, FW44, DW44, CV43, SC38, CN38, PX87, RS40/RS44, LS47, JPT-PW36, NT42, LX...; códigos tipo PW331910). Faz sozinha; Ttanti e Tulloch ficam para a próxima.
+- Nomes de família da loja atual: 4001 conferir (Global Explorer), 4002 SVT, 4003 SMT-ML53, 4004 SMT-DW42 GMT, 4005 SLR-FW42, 4006 JMT-DW24 Global Explorer II.
+- Seções feitas: 1, 2 (loja + fichas por família via Firecrawl), 3 (1ª página), 5 parcial, 7, 8, 9 parcial.
+- Linha antiga achada: SVT-AT76 (Ronda 515, 2010; edição automática ETA 2892 de 25 peças), SVT-FW44 (2011; FW110111-01 mostrador prata; FW331003-02M matte black), SVT-DW44 (2013), SVT-PX87 (2012), SVT-AX87 (AX331003, AX311003), SVT-GG42, SVT-QS40, SVT-RS40 (2012), SVT-CN38 (CN110198), SVT-SC38, SVT-DE40 (cronógrafo), SVT-CV43 (CV111012-45, 2015), SVT-LX73 (LX111010, LX531010), SVT-LS47, JPT-PW36 (PW331910-40), JPT-NT42 (NT331010, NT331540-40), JPT-CO36, JPT-TW35, JPT-TF40, JPT-TS44, SMT-FW44 automático (FW331713-45A), SMT-RS40, Fred Segal × Tsovet LAX.
+- História: fundada em 2008 em Los Angeles por David Bonaventura (ex-Vestal); sede Newport Beach; lançada em NY em julho de 2008 com 4 modelos e 16 cores (Wikipedia); colaboração desde 2012 com Horology Design Ltd e Jacques Fournier. Opumo: Bonaventura fundou em 2008.
+- Marca candidata a VERMELHA: dezenas de combinações de cor da linha antiga com códigos (formato XX + 6 dígitos) sem foto.

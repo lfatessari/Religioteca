@@ -29493,19 +29493,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-22T14:42:54Z",
-  "ultimo_sinal": "2026-12-22T14:43:45Z",
+  "ultimo_sinal": "2026-12-22T14:46:53Z",
   "em_andamento": {
     "marcas": [
-      "Tsovet",
-      "Ttanti Watches",
-      "Tulloch"
+      "Tsovet"
     ],
     "linha_marcas": 2000,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "grande": true,
+    "relogios": "historico/parcial_Tsovet_relogios.txt",
+    "fontes": "historico/parcial_Tsovet_fontes.txt",
+    "notas": "historico/notas_Tsovet.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "7",
+      "8"
+    ],
+    "passada": 1,
+    "obs": "Tsovet grande (linha antiga extensa); Ttanti Watches e Tulloch ficam para a próxima"
   }
 }
