@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2004,
-  "ultima_versao": 1413,
+  "proxima_linha_marcas": 2009,
+  "ultima_versao": 1414,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29484,6 +29484,64 @@
         "Tulloch": "tulloch.com"
       },
       "obs": "Pendências da Akrone (itens 131-137) já estavam aplicadas na v1406."
+    },
+    {
+      "versao": 1414,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Tuul",
+        "TWCO",
+        "Twistiti"
+      ],
+      "linhas_marcas": [
+        2006,
+        2008,
+        2009
+      ],
+      "relogios": {
+        "Tuul": 4,
+        "TWCO": 6,
+        "Twistiti": 9
+      },
+      "vermelho": false,
+      "grande": {
+        "Tuul": false,
+        "TWCO": false,
+        "Twistiti": false
+      },
+      "fontes": {
+        "Tuul": 9,
+        "TWCO": 21,
+        "Twistiti": 17
+      },
+      "catalogo_fechado": {
+        "Tuul": true
+      },
+      "correcoes": {
+        "Tuul": [
+          "D",
+          "I",
+          "J"
+        ],
+        "TWCO": [
+          "D",
+          "H",
+          "I",
+          "J"
+        ],
+        "Twistiti": [
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Twistiti": []
+      },
+      "site_bloqueado": {
+        "Twistiti": "twistiti.com 404"
+      },
+      "firecrawl": "10 créditos usados; acabaram (renovam 23/12)",
+      "obs": "Pendências dos posts 131-137 (Akrone) já estavam aplicadas na v1406; nada a fazer. Sites oficiais: WebFetch direta deu PROVENANCE_REQUIRED; abertos pelo Firecrawl."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29592,23 +29650,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T16:49:43Z",
-  "ultimo_sinal": "2026-12-22T17:10:02Z",
-  "em_andamento": {
-    "marcas": [
-      "Tuul",
-      "TWCO",
-      "Twistiti"
-    ],
-    "linha_marcas": 2006,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Tuul_TWCO_Twistiti.md",
-    "secoes_feitas": [
-      "pesquisa completa; gravando v1414"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
