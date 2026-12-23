@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2053,
-  "ultima_versao": 1435,
+  "proxima_linha_marcas": 2059,
+  "ultima_versao": 1437,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30213,6 +30213,79 @@
         "H"
       ],
       "obs": "Retomada da bateria iniciada na v1434 (em_andamento). Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch). Marca não usa referências; SKUs parciais anotados em E."
+    },
+    {
+      "versao": 1436,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Varius Watches",
+        "Varon Chiri",
+        "Vasco"
+      ],
+      "relogios": {
+        "Varius Watches": 5,
+        "Varon Chiri": 7,
+        "Vasco": 31
+      },
+      "fontes": {
+        "Varius Watches": 15,
+        "Varon Chiri": 16,
+        "Vasco": 22
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Varius Watches": "HK",
+        "Varon Chiri": "CHK"
+      },
+      "correcoes": {
+        "Varius Watches": "IJ",
+        "Varon Chiri": "DIJ",
+        "Vasco": "HDIJ"
+      },
+      "site_bloqueado": [
+        "Varon Chiri"
+      ],
+      "linhas_marcas": [
+        2054,
+        2055,
+        2056
+      ]
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1437,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vault",
+        "Vaymont",
+        "VCXO"
+      ],
+      "relogios": {
+        "Vault": 13,
+        "Vaymont": 16,
+        "VCXO": 3
+      },
+      "fontes": {
+        "Vault": 29,
+        "Vaymont": 25,
+        "VCXO": 11
+      },
+      "vermelho": false,
+      "catalogo_fechado": [
+        "VCXO"
+      ],
+      "correcoes_marcas": {
+        "Vault": "H D I J",
+        "Vaymont": "J",
+        "VCXO": "D I J"
+      },
+      "lacunas": {
+        "Vault": "B C G K",
+        "Vaymont": "K",
+        "VCXO": "K"
+      },
+      "obs": "Pendências da Akura (itens 138–144) já estavam aplicadas na v1430; nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

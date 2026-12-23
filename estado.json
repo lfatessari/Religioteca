@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2056,
-  "ultima_versao": 1436,
+  "proxima_linha_marcas": 2059,
+  "ultima_versao": 1437,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30251,6 +30251,41 @@
         2055,
         2056
       ]
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1437,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vault",
+        "Vaymont",
+        "VCXO"
+      ],
+      "relogios": {
+        "Vault": 13,
+        "Vaymont": 16,
+        "VCXO": 3
+      },
+      "fontes": {
+        "Vault": 29,
+        "Vaymont": 25,
+        "VCXO": 11
+      },
+      "vermelho": false,
+      "catalogo_fechado": [
+        "VCXO"
+      ],
+      "correcoes_marcas": {
+        "Vault": "H D I J",
+        "Vaymont": "J",
+        "VCXO": "D I J"
+      },
+      "lacunas": {
+        "Vault": "B C G K",
+        "Vaymont": "K",
+        "VCXO": "K"
+      },
+      "obs": "Pendências da Akura (itens 138–144) já estavam aplicadas na v1430; nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30359,25 +30394,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T15:43:02Z",
-  "ultimo_sinal": "2026-12-23T16:20:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Vault",
-      "Vaymont",
-      "VCXO"
-    ],
-    "linha_marcas": 2057,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "Vault: completa (29 fontes, 13 relógios)",
-      "Vaymont: completa (23 fontes, 15 relógios)",
-      "VCXO: completa (11 fontes, catálogo fechado, 3 relógios); gravação v1437 em andamento"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
