@@ -1,0 +1,2 @@
+# Vandaag (linha 2049) — falta K
+Oldenburg (openPR: VANDAAG Benkus, Lampe und Thomeczek GbR, Parkstraße 4, 26122 Oldenburg); fundada 2019/lançada 2020. vandaag.de PROVENANCE. Modelos: Schallmauer (Tradition, Horizont, Biest; quartzo Miyota 6S21; Automatik Reverse Panda Blue LE100 SW510), Primus (quartzo/Automatik; 9 variantes), Tiefsee Automatik (Balance, Ruhe, Kraft, Harmonie, Gold-Kraft, Gold-Ruhe, Grey...), Baas (6 cores: Eisblau, Rot, Anthrazit, Tiefblau, Grün, Silber; Titan; Eleganz, Impuls), REEV (Brombeere, Blau-Orange, Cyan, Gold-Harmonie), Klaar Balance.
