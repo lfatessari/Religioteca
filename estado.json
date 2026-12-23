@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2044,
-  "ultima_versao": 1430,
+  "proxima_linha_marcas": 2046,
+  "ultima_versao": 1431,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30087,6 +30087,21 @@
         "Akura"
       ],
       "obs": "Itens 138–144 do documento de pendências: B Escócia, G '-', I, J, F 2891, M; 5 linhas Wayfarer renomeadas e com Características"
+    },
+    {
+      "versao": 1431,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vancouver Watch Co"
+      ],
+      "linhas_marcas": [
+        2046
+      ],
+      "relogios": 11,
+      "vermelho": false,
+      "fontes": 27,
+      "obs": "Van Der Bauwede (próxima) tratada como grande, fica sozinha na próxima execução. Corrigido I; G/H/K não achados."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30195,31 +30210,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T09:42:54Z",
-  "ultimo_sinal": "2026-12-23T10:25:21Z",
-  "em_andamento": {
-    "marcas": [
-      "Vancouver Watch Co"
-    ],
-    "linha_marcas": 2046,
-    "grande": false,
-    "relogios": "historico/dados_Vancouver_Watch_Co.txt",
-    "fontes": "historico/marca_Vancouver_Watch_Co.json",
-    "notas": "historico/notas_Vancouver_Watch_Co.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Van Der Bauwede (2ª do plano) tratada como grande: fica para a próxima execução"
-  }
+  "adiadas_obs": {}
 }
