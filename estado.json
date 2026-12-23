@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2025,
-  "ultima_versao": 1420,
+  "proxima_linha_marcas": 2028,
+  "ultima_versao": 1421,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29799,6 +29799,47 @@
         "Unikatuhren"
       ],
       "obs": "Unikatuhren adiada (sem fontes); Unimatic grande sozinha; Uniq fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos. 46 relógios com link de página no lugar da foto."
+    },
+    {
+      "versao": 1421,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unity"
+      ],
+      "linhas_marcas": [
+        2027,
+        2028
+      ],
+      "relogios": {
+        "Unity": 11
+      },
+      "vermelho": false,
+      "grande": {
+        "Unity": false
+      },
+      "fontes": {
+        "Unity": 20
+      },
+      "correcoes": {
+        "Unity": [
+          "D",
+          "I",
+          "J"
+        ],
+        "Uniq": [
+          "B",
+          "C",
+          "D",
+          "G",
+          "I",
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Unity": "unitywatches.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "obs": "Uniq = nome antigo da Tsikolia (modelos UNIQ já sob Tsikolia; APELIDOS). Urban Jürgensen (grande) fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29907,23 +29948,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-22T23:42:44Z",
-  "ultimo_sinal": "2026-12-23T00:14:16Z",
-  "em_andamento": {
-    "marcas": [
-      "Uniq",
-      "Unity"
-    ],
-    "linha_marcas": 2027,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1421"
-    ],
-    "passada": 1,
-    "obs": "Urban Jürgensen (2030, grande) fica para a próxima"
-  }
+  "adiadas_obs": {}
 }
