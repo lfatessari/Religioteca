@@ -1,0 +1,158 @@
+{
+ "marca": "Vandaag",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "C": "Oldenburg",
+  "I": "A Vandaag nasceu em 2019 no norte da Alemanha e foi lançada em 2020 por Malte Thomeczek, Tim Benkus e André Lampe, que antes desenhavam e produziam relógios para outras marcas. A empresa fica em Oldenburg, e o trabalho técnico dos primeiros modelos foi feito com o relojoeiro Hubertus Brons.\n\nOs primeiros relógios foram o Schallmauer, cronógrafo de piloto a quartzo, e o Primus, de estilo Bauhaus; logo depois veio o mergulhador Tiefsee Automatik. Em 2022 a versão automática do Schallmauer, com calibre Sellita SW510, foi lançada no Kickstarter. Depois vieram o Klaar (2023) e o Baas (2025), automáticos com calibre Sellita e 300 peças por cor.",
+  "J": "Tiefsee Automatik (mergulhador, 41,5 mm, 200 m, Miyota 821A)\n\nSchallmauer (cronógrafo de piloto; a quartzo desde 2020 e automático com Sellita SW510 desde 2022)\n\nPrimus (estilo Bauhaus, 40 mm, quartzo ou automático)\n\nKlaar (2023, 42,5 mm, luneta de cerâmica, Sellita SW200-1)\n\nBaas (2025, 40 mm, 9,3 mm de espessura, Sellita SW200-1)"
+ },
+ "correcoes_fontes": {
+  "C": [
+   "https://www.openpr.de/news/1215196/VANDAAG-Uhren-aus-dem-Norden.html",
+   "https://blickpunktjuwelier.de/drei-norddeutsche-uhren-profis-und-ihre-eigene-marke-vandaag/",
+   "https://www.nwzonline.de/oldenburg/oldenburg-neue-marke-vandaag-bei-uhren-ticken-diese-oldenburger-gruender-anders_a_50,9,273228410.html",
+   "https://chrononautix.com/vandaag-uhren-tiefsee-test/",
+   "https://watchbandit.com/blogs/blog/hands-on-vandaag-tiefsee-north-german-casualness"
+  ],
+  "I": [
+   "https://www.openpr.de/news/1215196/VANDAAG-Uhren-aus-dem-Norden.html",
+   "https://blickpunktjuwelier.de/drei-norddeutsche-uhren-profis-und-ihre-eigene-marke-vandaag/",
+   "https://www.weser-kurier.de/stadt-delmenhorst/vandaag-uhren-aus-delmenhorst-doc7e4fviy839u18gtq3ihn",
+   "https://chrononautix.com/vandaag-uhren-tiefsee-test/",
+   "https://www.flomp89.de/shop/marken/vandaag/",
+   "https://www.watchtime.net/brands/chronograph/vandaag-praesentiert-schallmauer-automatik-chronograph-bei-kickstarter",
+   "https://www.watchtime.net/brands/sportuhren/vandaag-klaar",
+   "https://www.watchtime.net/brands/automatikuhren/vandaag-baas-der-perfekte-alltagsbegleiter-fuer-jeden-stil"
+  ],
+  "J": [
+   "https://www.openpr.de/news/1215196/VANDAAG-Uhren-aus-dem-Norden.html",
+   "https://chrononautix.com/vandaag-uhren-tiefsee-test/",
+   "https://www.watchtime.net/brands/chronograph/vandaag-praesentiert-schallmauer-automatik-chronograph-bei-kickstarter",
+   "https://www.watchtime.net/brands/sportuhren/vandaag-klaar",
+   "https://www.watchtime.net/brands/automatikuhren/vandaag-baas-der-perfekte-alltagsbegleiter-fuer-jeden-stil"
+  ]
+ },
+ "observacoes": "Bateria de relógios 23/12/2026: 42 relógios (Tiefsee, Primus, Schallmauer a quartzo e automático, Klaar, Baas, REEV), quase todos pela loja Watchbandit e pela WatchTime; o site vandaag.de recusou a leitura automática e o Firecrawl estava sem créditos. A marca não publica referências (os números longos citados pela Chrononautix, como 1903111103320, parecem códigos de artigo e ficaram de fora). Corrigido: C 'Alemanha' → Oldenburg (comunicado da marca no openPR com endereço Parkstraße 4, 26122 Oldenburg; Blickpunkt Juwelier, NWZ, Chrononautix); I reescrita (o texto antigo era genérico); J 'Coleções minimalistas contemporâneas' → os modelos. Divergência: o Weser-Kurier (2020) chama a marca de 'de Delmenhorst' (dois fundadores são de lá). Ainda a verificar: versão em titânio do Baas citada pela WatchTime (sem nome de variante); REEV só visto na lista da flomp89, sem ficha; variantes do Primus a quartzo sem nomes.",
+ "fontes": [
+  {
+   "url": "https://www.nwzonline.de/oldenburg/oldenburg-neue-marke-vandaag-bei-uhren-ticken-diese-oldenburger-gruender-anders_a_50,9,273228410.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blickpunktjuwelier.de/drei-norddeutsche-uhren-profis-und-ihre-eigene-marke-vandaag/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/automatikuhren/vandaag-baas-der-perfekte-alltagsbegleiter-fuer-jeden-stil",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.weser-kurier.de/stadt-delmenhorst/vandaag-uhren-aus-delmenhorst-doc7e4fviy839u18gtq3ihn",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.openpr.de/news/1215196/VANDAAG-Uhren-aus-dem-Norden.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://chrononautix.com/vandaag-uhren-tiefsee-test/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.flomp89.de/shop/marken/vandaag/",
+   "passada": 1,
+   "novos": 10
+  },
+  {
+   "url": "https://watchbandit.com/product/vandaag-tiefsee-automatic-grey",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbandit.com/products/vandaag-schallmauer-automatik-reverse-panda-blue-steel-bracelet",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbandit.com/product/vandaag-primus-automatic-grey-gold-grey-strap",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchbandit.com/products/watches/vandaag",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.watchtime.net/brands/sportuhren/vandaag-klaar",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://watchbandit.com/products/vandaag-baas-impuls-steel-bracelet",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/uhrenmarken/vandaag/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/vandaag/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/chronograph/vandaag-schallmauer-automatik",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchtime.net/brands/chronograph/vandaag-praesentiert-schallmauer-automatik-chronograph-bei-kickstarter",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/vandaag-schallmauer-automatik-chronograph/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/vandaag",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbandit.com/blogs/blog/hands-on-vandaag-tiefsee-north-german-casualness",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/vandaag-schallmauer-automatik/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/vandaag-tiefsee/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2022/06/30/off-the-cuff-vandaag-tiefsee/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
