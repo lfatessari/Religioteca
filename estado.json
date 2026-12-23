@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2030,
-  "ultima_versao": 1422,
+  "proxima_linha_marcas": 2031,
+  "ultima_versao": 1423,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29871,6 +29871,37 @@
         "Urban Jürgensen": "home urbanjurgensen.com PROVENANCE_REQUIRED; /about e /products/uj-1..3 abriram; Firecrawl sem créditos"
       },
       "obs": "Grande sozinha. Pendências Akrone (itens 131–137) já estavam aplicadas desde a v1406. 3 linhas antigas sob 'Urban Jurgensen' mantidas (nome diferente). Urwerk e UTS ficam para a próxima."
+    },
+    {
+      "versao": 1423,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Urwerk"
+      ],
+      "linhas_marcas": [
+        2031
+      ],
+      "relogios": {
+        "Urwerk": 159
+      },
+      "vermelho": false,
+      "grande": {
+        "Urwerk": true
+      },
+      "fontes": {
+        "Urwerk": 75
+      },
+      "passadas": {
+        "1": [
+          75,
+          159
+        ]
+      },
+      "site_bloqueado": {
+        "Urwerk": "home urwerk.com PROVENANCE_REQUIRED; páginas de coleção e modelos abriram; Firecrawl sem créditos"
+      },
+      "obs": "Grande sozinha. Pendências Akrone (131–137) já aplicadas desde a v1406. UTS e UW ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29979,32 +30010,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T01:42:28Z",
-  "ultimo_sinal": "2026-12-23T02:09:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Urwerk"
-    ],
-    "linha_marcas": 2031,
-    "grande": true,
-    "relogios": "historico/parcial_Urwerk_relogios.txt",
-    "fontes": "historico/parcial_Urwerk_fontes.txt",
-    "notas": "historico/notas_Urwerk.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
