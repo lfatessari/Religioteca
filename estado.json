@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2060,
-  "ultima_versao": 1438,
+  "proxima_linha_marcas": 2063,
+  "ultima_versao": 1439,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30318,6 +30318,37 @@
       },
       "lote": "historico/passada_unica/lote_1438.json",
       "obs": "Marca grande (arquivo Book of Legends com 555 peças): só ela nesta execução; VEJRHØJ e Veldini ficam para a próxima. Site oficial lido pelo Firecrawl (WebFetch recusou). Pendências da Akura (itens 138-144) já estavam aplicadas desde a v1430."
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1439,
+      "tipo": "passada_unica",
+      "marcas": [
+        "VEJRHØJ",
+        "Velini Watches"
+      ],
+      "linhas_marcas": [
+        2061,
+        2063
+      ],
+      "relogios": {
+        "VEJRHØJ": 60,
+        "Velini Watches": 17
+      },
+      "fontes": {
+        "VEJRHØJ": 23,
+        "Velini Watches": 15
+      },
+      "vermelho": false,
+      "lacunas": {
+        "VEJRHØJ": "H K",
+        "Velini Watches": "B C G"
+      },
+      "adiadas": [
+        "Veldini"
+      ],
+      "lote": "historico/passada_unica/lote_1439.json",
+      "obs": "Pendências da Akura (itens 138–144) já aplicadas desde a v1430. Veldini adiada: só achado o conceito 'Q' de 2008."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30426,25 +30457,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T17:43:21Z",
-  "ultimo_sinal": "2026-12-23T18:43:00Z",
-  "em_andamento": {
-    "marcas": [
-      "VEJRHØJ",
-      "Veldini",
-      "Velini Watches"
-    ],
-    "linha_marcas": 2061,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "VEJRHØJ (23 fontes, 60)",
-      "Velini Watches (15 fontes, 17)",
-      "Veldini adiada"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
