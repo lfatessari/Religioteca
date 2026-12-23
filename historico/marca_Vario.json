@@ -1,0 +1,310 @@
+{
+ "marca": "Vario",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 23/12/2026 (passada única): 100 relógios — 1918 Trench/Medic/Pilot (inclusive SG60 Merlion e colaboração com a RZE em titânio), 1945 D12 e A-11S, Futurist, NAVI (Voyage, Single Hand, Jump Hour Popeye, RedBar SG, WEI), Empire (Handwound, Automatic, True GMT, cronógrafo Tachymètre, Art Nouveau, AMWG), Eclipse (corda manual e quartzo, Retro Eclipse do Kickstarter de 2017) e Versa. A marca não publica referências; a loja usa SKUs internos só em parte dos produtos (anotados em E). Corrigido: H '@variowatch' → '@varioeveryday' (Instagram ligado na home do site oficial vario.sg). Ainda a verificar: I diz 'Fundada por Ivan Chua'; a página About Us diz fundada em 2016 por Ivan (Chua) e Judy, e um post da comunidade Skool diz que a história começa em 2014; I também cita 'design escandinavo', que nenhuma fonte aberta mostrou. C 'Cingapura' (grafia; a planilha usa 'Singapura' em B).",
+ "correcoes": {
+  "H": "@varioeveryday"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.vario.sg"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://vario.sg/llms-full.txt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.vario.sg",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/products/vario-versa-reversible-single-time-white-tuxedo-automatic-watch.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/products/vario-versa-reversible-single-time-black-tuxedo-automatic-watch.oembed",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/blogs/news/vario-art-deco-watch-prototype",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/blogs/press?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/collections/1918-trench-medic",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://vario.sg/collections/1945-d12-field",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://vario.sg/collections/vario-futurist",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://vario.sg/collections/navi-nautical-automatic",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://vario.sg/collections/vario-versa-reversible-single-time-watch-automatic",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/collections/vario-1918-pilot-handwound",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://vario.sg/collections/1945-a-11s-field-solar-quartz",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://vario.sg/collections/empire-watch-chronograph",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://vario.sg/collections/versa-reversible-watch-quartz",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://vario.sg/collections/eclipse-watch-38mm",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://vario.sg/collections/eclipse-watch-quartz/products/eclipse-pyrite-quartz-dress-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/pages/story-of-vario-eclipse-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/eclipse",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/ar/collections/vario-x-rze-ultrahex-trench",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://vario.sg/products/vario-x-rze-ultrahex-trench-timascus-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.rzewatches.com/products/vario-x-rze-ultrahex%E2%84%A2-titanium-trench-lumed-carbon-fibre-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/products/redbar-sg-x-navi",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/hands-on-vario-empire-gmt/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/vario-empire-automatic-value-proposition-review-price/",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://masterhorologer.com/2020/02/28/vario-eclipse-dress-watch-and-empire-art-deco-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=195460",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://vario.sg/collections/newest-products.oembed?page=7",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://monochrome-watches.com/value-proposition-vario-eclipse-1960s-inspired-singapore-designed-mechanical-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/value-proposition-vario-retro-eclipse-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wristwatchreview.com/getting-tweedy-with-the-vario-eclipse",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-the-vario-versa-an-affordable-alternative-to-iconic-art-deco-watches",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://vario.sg/pages/vario-x-popeye",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/products/navi-jump-hour-deep-water-blue-classic-popeye",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/products/vario-navi-single-hand-cloud-white-small-seconds-anchor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/?p=220999",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://oracleoftime.com/vario-navi-voyage-chapter-one/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/pages/vario-navi-nautical-watch-reviews",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/brand/vario/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/review-vario-wwi-trench-watch-kickstarter-value-proposition-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/vario-1918-pilot-micro-mondays/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.carousell.sg/vario/q/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/2112371",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.skool.com/watch-lover/ticking-with-style-the-vario-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2021/12/12/vario-иavi-jump-hour-popeye-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=5378",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/products/navi-jump-hour-cloud-white-small-seconds-anchor",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/ja/products/navi-jump-hour-deep-water-blue-small-seconds-popeye",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchpatrol.net/listing/2103407/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=12052",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vario.sg/pages/special-projects",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://timeandtidewatches.com/vario-versa-year-of-the-horse-eastern-arabic-micro-mondays/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://vario.sg/collections/all?page=5",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://japanese-microbrands.com/en/collections/vario",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://japanese-microbrands.com/en/collections/vario?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vario.sg/blogs/journal/vario-navi-x-redbar-sg",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchbandit.com/products/watches/vario",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
