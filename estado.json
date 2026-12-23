@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2050,
-  "ultima_versao": 1433,
+  "proxima_linha_marcas": 2052,
+  "ultima_versao": 1434,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30159,6 +30159,35 @@
       "vermelho": false,
       "lote": "historico/passada_unica/lote_1433.json",
       "obs": "pendências Akura (itens 138–144) já estavam aplicadas na v1430"
+    },
+    {
+      "versao": 1434,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vanguart",
+        "VAPAUS"
+      ],
+      "linhas_marcas": [
+        2051,
+        2052
+      ],
+      "relogios": {
+        "Vanguart": 11,
+        "VAPAUS": 18
+      },
+      "vermelho": false,
+      "fontes": {
+        "Vanguart": 24,
+        "VAPAUS": 18
+      },
+      "correcoes": {
+        "Vanguart": [
+          "C",
+          "J"
+        ]
+      },
+      "obs": "Sites oficiais recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. Vario (2053) tratada como grande e deixada para a próxima execução, com progresso salvo em em_andamento."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30268,27 +30297,20 @@
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
-  "em_execucao": "2026-12-23T12:42:53Z",
-  "ultimo_sinal": "2026-12-23T13:24:32Z",
   "em_andamento": {
     "marcas": [
-      "Vanguart",
-      "VAPAUS",
       "Vario"
     ],
-    "linha_marcas": 2051,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
+    "linha_marcas": 2053,
+    "grande": true,
+    "relogios": "historico/parcial_Vario_relogios.txt",
+    "fontes": "historico/parcial_Vario_fontes.txt",
+    "notas": "historico/notas_Vario.md",
     "secoes_feitas": [
       "1",
-      "2",
-      "3",
-      "5",
-      "9",
-      "10b"
+      "2"
     ],
-    "passada": 1
+    "passada": 1,
+    "obs": "Iniciada em 23/12/2026 (v1434): 55 relógios do catálogo atual e 16 fontes do site oficial já anotados; falta o resto (§2c, lojas, imprensa, Eclipse, RZE, Navi x Redbar, SKUs). Fazer sozinha (grande)."
   }
 }
