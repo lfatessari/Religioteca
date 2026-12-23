@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2041,
-  "ultima_versao": 1428,
+  "proxima_linha_marcas": 2044,
+  "ultima_versao": 1429,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30026,6 +30026,58 @@
         "VALIMOR": "HK"
       },
       "obs": "Firecrawl sem créditos; danevych.com PROVENANCE_REQUIRED (L preenchida)"
+    },
+    {
+      "versao": 1429,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Valour Watches",
+        "Valpin",
+        "VanBanner"
+      ],
+      "linhas_marcas": [
+        2042,
+        2043,
+        2044
+      ],
+      "relogios": {
+        "Valour Watches": 10,
+        "Valpin": 5,
+        "VanBanner": 8
+      },
+      "vermelho": false,
+      "grande": {
+        "Valour Watches": false,
+        "Valpin": false,
+        "VanBanner": false
+      },
+      "fontes": {
+        "Valour Watches": 19,
+        "Valpin": 21,
+        "VanBanner": 26
+      },
+      "correcoes": {
+        "Valpin": [
+          "H",
+          "D",
+          "J"
+        ],
+        "VanBanner": [
+          "D",
+          "J"
+        ]
+      },
+      "lacunas": {
+        "Valpin": [
+          "K"
+        ],
+        "VanBanner": [
+          "H",
+          "K"
+        ]
+      },
+      "obs": "Pendências da Akrone já aplicadas (v1406). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Sites oficiais da coluna G recusados de primeira (PROVENANCE) e abertos depois por links de busca/página."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30134,23 +30186,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T08:43:21Z",
-  "ultimo_sinal": "2026-12-23T08:51:28Z",
-  "em_andamento": {
-    "marcas": [
-      "Valour Watches",
-      "Valpin",
-      "VanBanner"
-    ],
-    "linha_marcas": 2042,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
