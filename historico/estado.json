@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2046,
-  "ultima_versao": 1431,
+  "proxima_linha_marcas": 2047,
+  "ultima_versao": 1432,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30102,6 +30102,40 @@
       "vermelho": false,
       "fontes": 27,
       "obs": "Van Der Bauwede (próxima) tratada como grande, fica sozinha na próxima execução. Corrigido I; G/H/K não achados."
+    },
+    {
+      "versao": 1432,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Van Der Bauwede"
+      ],
+      "linhas_marcas": [
+        2047
+      ],
+      "relogios": 85,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 96,
+      "passadas": {
+        "1": {
+          "fontes": 83,
+          "novos": 81
+        },
+        "2": {
+          "fontes": 13,
+          "novos": 4
+        }
+      },
+      "correcoes": [
+        "D",
+        "I",
+        "J"
+      ],
+      "lacunas": [
+        "K"
+      ],
+      "obs": "Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Site oficial (vanderbauwede.com / vdb.ch) recusado; G continua vazio."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
