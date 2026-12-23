@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2060,
-  "ultima_versao": 1438,
+  "proxima_linha_marcas": 2065,
+  "ultima_versao": 1440,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30318,6 +30318,87 @@
       },
       "lote": "historico/passada_unica/lote_1438.json",
       "obs": "Marca grande (arquivo Book of Legends com 555 peças): só ela nesta execução; VEJRHØJ e Veldini ficam para a próxima. Site oficial lido pelo Firecrawl (WebFetch recusou). Pendências da Akura (itens 138-144) já estavam aplicadas desde a v1430."
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1439,
+      "tipo": "passada_unica",
+      "marcas": [
+        "VEJRHØJ",
+        "Velini Watches"
+      ],
+      "linhas_marcas": [
+        2061,
+        2063
+      ],
+      "relogios": {
+        "VEJRHØJ": 60,
+        "Velini Watches": 17
+      },
+      "fontes": {
+        "VEJRHØJ": 23,
+        "Velini Watches": 15
+      },
+      "vermelho": false,
+      "lacunas": {
+        "VEJRHØJ": "H K",
+        "Velini Watches": "B C G"
+      },
+      "adiadas": [
+        "Veldini"
+      ],
+      "lote": "historico/passada_unica/lote_1439.json",
+      "obs": "Pendências da Akura (itens 138–144) já aplicadas desde a v1430. Veldini adiada: só achado o conceito 'Q' de 2008."
+    },
+    {
+      "versao": 1440,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Velotime",
+        "Venezianico"
+      ],
+      "relogios": {
+        "Venezianico": 165
+      },
+      "linhas_relogios": "201043-201207",
+      "vermelho": [
+        "Venezianico"
+      ],
+      "grande": [
+        "Venezianico"
+      ],
+      "fontes": {
+        "Venezianico": 90
+      },
+      "passadas": {
+        "Venezianico": {
+          "1": [
+            62,
+            148
+          ],
+          "2": [
+            12,
+            5
+          ],
+          "3": [
+            16,
+            14
+          ]
+        }
+      },
+      "adiadas": [
+        "Velotime"
+      ],
+      "correcoes_marcas": {
+        "Venezianico": [
+          "C",
+          "H",
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1440.json",
+      "obs": "Akura (itens 138-144 das pendências dos posts) já estava aplicada desde a v1430; nada regravado. Veni Vidi Vici fica para a próxima execução (Venezianico grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2063,
-  "ultima_versao": 1439,
+  "proxima_linha_marcas": 2065,
+  "ultima_versao": 1440,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30349,6 +30349,56 @@
       ],
       "lote": "historico/passada_unica/lote_1439.json",
       "obs": "Pendências da Akura (itens 138–144) já aplicadas desde a v1430. Veldini adiada: só achado o conceito 'Q' de 2008."
+    },
+    {
+      "versao": 1440,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Velotime",
+        "Venezianico"
+      ],
+      "relogios": {
+        "Venezianico": 165
+      },
+      "linhas_relogios": "201043-201207",
+      "vermelho": [
+        "Venezianico"
+      ],
+      "grande": [
+        "Venezianico"
+      ],
+      "fontes": {
+        "Venezianico": 90
+      },
+      "passadas": {
+        "Venezianico": {
+          "1": [
+            62,
+            148
+          ],
+          "2": [
+            12,
+            5
+          ],
+          "3": [
+            16,
+            14
+          ]
+        }
+      },
+      "adiadas": [
+        "Velotime"
+      ],
+      "correcoes_marcas": {
+        "Venezianico": [
+          "C",
+          "H",
+          "J"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1440.json",
+      "obs": "Akura (itens 138-144 das pendências dos posts) já estava aplicada desde a v1430; nada regravado. Veni Vidi Vici fica para a próxima execução (Venezianico grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30457,33 +30507,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T19:42:59Z",
-  "ultimo_sinal": "2026-12-23T20:18:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Venezianico"
-    ],
-    "linha_marcas": 2065,
-    "grande": true,
-    "relogios": "historico/parcial_Venezianico_relogios.txt",
-    "fontes": "historico/parcial_Venezianico_fontes.txt",
-    "notas": "historico/notas_Venezianico.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "passada2",
-      "gravacao"
-    ],
-    "passada": 3,
-    "obs": "Velotime adiada (ADIADAS no proxima_marca.py, ainda não gravada em versão)"
-  }
+  "adiadas_obs": {}
 }
