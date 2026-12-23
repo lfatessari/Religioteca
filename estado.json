@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2067,
-  "ultima_versao": 1441,
+  "proxima_linha_marcas": 2070,
+  "ultima_versao": 1442,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30422,6 +30422,36 @@
         "Veni Vidi Vici"
       ],
       "obs": "Venturian (linha 2068) pesquisada em parte; notas em historico/notas_Venturian.md"
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1442,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Ventus"
+      ],
+      "adiadas": [
+        "Venturian",
+        "Verdure Watches"
+      ],
+      "linhas_marcas": [
+        2068,
+        2069,
+        2070
+      ],
+      "linhas_relogios": "201243-201268",
+      "relogios": 26,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 50,
+      "site_bloqueado": "ventuswatches.com (PROVENANCE_REQUIRED)",
+      "lacunas": {
+        "Venturian": [
+          "H"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1442.json",
+      "obs": "Sites oficiais das 3 marcas recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. Pendências Akura já aplicadas na v1430."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30530,28 +30560,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T21:40:46Z",
-  "ultimo_sinal": "2026-12-23T21:46:42Z",
-  "em_andamento": {
-    "marcas": [
-      "Venturian",
-      "Ventus",
-      "Verdure Watches"
-    ],
-    "linha_marcas": 2068,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Ventus.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "gravação v1442 em andamento (Ventus; Venturian e Verdure adiadas)"
-  }
+  "adiadas_obs": {}
 }
