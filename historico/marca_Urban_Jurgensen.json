@@ -1,0 +1,504 @@
+{
+ "marca": "Urban Jürgensen",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados na v1422 (passada única): 63 linhas — coleção atual UJ-1/UJ-2/UJ-3 (2025, refs. do tipo UJ-1-PT-S-001) e históricos (Reference 1 a 10, 11C/P8, Central Second, família 1140, 1142 The Alfred, 1741, Big 8, Jürgensen One 5241/5541 GMT, repetições de minutos, turbilhões e relógios de bolso de Derek Pratt). Já havia 3 linhas antigas com o nome 'Urban Jurgensen' (sem trema): 1140 RG Brown, 1140L PT Blue, 1142 PT Platinum — não foram repetidas; o ideal é unificar o nome. Corrigido J: 'Reference 1, Reference 2, Jürgensen 11, Big 8' → coleção atual e históricos (fonte: site oficial /products e guias A Collected Man/Masterhorologer; 'Jürgensen 11' não existe, o certo é Reference 11C). Corrigido I: trecho 'A gestão passou por diferentes mãos, incluindo a do relojoeiro Kari Voutilainen em determinado período' → relançamento de 2025 com Voutilainen à frente da relojoaria (site oficial, Monochrome, WatchTime). Site oficial urbanjurgensen.com: home deu PROVENANCE_REQUIRED, mas /about e /products/uj-1, uj-2, uj-3 abriram. Ainda a verificar: B 'Dinamarca' × oficina em Biel (Suíça); o site oficial não diz a cidade. Variações de metal do Big 8 (ouro e platina) e várias combinações da família 1140 não têm foto própria nas fontes abertas.",
+ "correcoes": {
+  "J": "UJ-1 Tourbillon, UJ-2, UJ-3 Calendário Perpétuo (atuais); históricos: Reference 1, Reference 2, Reference 3, Reference 8, 11C (P8), 1140, Big 8, Jürgensen One",
+  "I": "Fundada em Copenhague em 1773, a Urban Jürgensen carrega uma das heranças mais nobres e menos conhecidas da relojoaria. Urban Jürgensen e seus descendentes tornaram-se relojoeiros da corte dinamarquesa e figuras de referência na cronometria de precisão — a família produziu cronômetros de marinha e relógios premiados, e mantinha ligações estreitas com Breguet e com a elite técnica europeia de sua época.\n\nA casa foi revivida no século XX e, mais recentemente, reposicionada como uma das mais puristas da alta relojoaria. Seus relógios exibem códigos estéticos inconfundíveis: mostradores em guilhochê feito à mão, ponteiros em ouro trabalhados individualmente, caixas com lugs soldadas à mão e uma elegância clássica que dispensa qualquer ostentação. A marca produziu peças com escapamento de détente — raríssimo em relógios de pulso — e complicações de altíssimo nível, sempre em séries minúsculas. A gestão passou por diferentes mãos (Peter Baumberger e Derek Pratt a partir dos anos 1980); em 2025 a marca foi relançada com a relojoaria conduzida por Kari Voutilainen, com três modelos de calibre próprio: UJ-1 Tourbillon, UJ-2 e UJ-3 Calendário Perpétuo.\n\nHoje a Urban Jürgensen ocupa um nicho aristocrático e discreto da alta relojoaria, dirigindo-se a colecionadores que valorizam pureza clássica, guilhochê e uma linhagem de 250 anos. Mais que visibilidade, entrega refinamento para conhecedores. [⚠️ verificar estrutura societária e dados atuais da marca]"
+ },
+ "correcoes_fontes": {
+  "J": [
+   "https://urbanjurgensen.com/products",
+   "https://www.acollectedman.com/blogs/journal/urban-jurgensen-wristwatches",
+   "https://masterhorologer.com/2009/09/20/urban-jurgensen-sonner-wrist-watch-models-from-reference-1-to-10-and-oval-tourbillon-pocket-watch/"
+  ],
+  "I": [
+   "https://urbanjurgensen.com/products/uj-1",
+   "https://monochrome-watches.com/urban-jurgensen/",
+   "https://www.watchtime.com/featured/urban-jurgensen-relaunch-kari-voutilainen/",
+   "https://revolutionwatch.com/a-retrospective-the-legacy-of-urban-jurgensen"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://urbanjurgensen.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/brands/urban-jurgensen/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensen/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2025/06/16/urban-jurgensen-relaunches-with-3-stunning-models-and-the-motto-time-kept-and-spent-beautifully/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/urban-jurgensen-returns-with-3-high-end-new-watches/",
+   "passada": 1,
+   "novos": 9
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/06/urban-jurgensen-uj-1-tourbillon-review.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensen-uj-2-time-only-watch-double-wheel-natural-escapement-review-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensen-uj-1-tourbillon-oval-pocket-watch-revival-in-depth-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/urban-jurgensen-a-luxury-brand-revival-done-right/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/urban-jurgensen-revival-opinion/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://urbanjurgensen.com/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://urbanjurgensen.com/products/uj-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://urbanjurgensen.com/products/uj-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://urbanjurgensen.com/products/uj-3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://urbanjurgensen.com/products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://phillips.com/artist/13398/urban-jürgensen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/109340",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/236800",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/228974",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/210825",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/203919",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jürgensen/144059",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/derek-pratt-for-urban-jurgensen/180092",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/NY080222/156",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/149922",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/181973",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/183139",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/172375",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/222458",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2024/important-watches-2/reference-3-a-pink-gold-automatic-perpetual",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/urban-jurgensen/products/urban-jurgensen-1140c",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/urban-jurgensen/products/reference-8-platinum",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://perpetual.phillips.com/products/urban-jurgensen-big-8-london-limited-edition-of-10",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://en.www.rasin.co.jp/SHOP/U-REF8SV.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.www.rasin.co.jp/SHOP/U-REF8SV-2.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.manfredijewels.com/products/1140l-rose-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.europeanwatch.com/watch/urban-jurgensen-1140l-1140l-stainless-steel-champagne-dial-bregue-38377",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/urban-jurgensen-1140-rg-reference-guide/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/luxury-watch-rare-references-guide/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/reference-1140-pt-l",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensen-reference-1140-champagne-dial-steel-case-hands-on-price/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hairspring.com/?p=33886",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/chronometer-p-8-automatic-with-pivoted-detent-escapement",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/urban-jurgensen-11-c",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/central-second",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://watchesbysjx.com/2012/02/new-urban-jurgensen-p8-automatic-calibre-with-detent-escapement.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/04/29/urban-jurgensen-sonner-p8-chronometer-ref-11c-automatic-platinum-or-rose-gold-case-hand-turned-engine-dial/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2011/04/27/urban-jurgensen-sonner-reference-p8-chronometer-platinum-pink-or-yellow-gold-case-manual-winding-movement-with-detent-escapement/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://everywatch.com/urban-jurgensen/detent-escapement/watch-32768927",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/145819",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/NY080124/89",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/the-urban-jurgensen-one-is-for-those-in-the-know/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://monochrome-watches.com/hands-on-urban-jurgensen-first-luxury-sports-watch-the-jurgensen-one-collection-price",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensens-luxury-sports-watch-the-jurgensen-one-gmt-hands-on/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/jurgensen-one",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2019/04/urban-jurgensen-jurgensen-one-reference.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/urban-jurgensen-one-ref-5541-a-collectors-four-week-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watch.the1916company.com/videos/urban-jurgensen-one-steel-sports-watch-5241-ss-l303adcsu",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchilove.com/2020/06/review-urban-jurgensen-one/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.worldtempus.com/article/watches/trends-and-style/urban-jrgensen-test-bench--reference-1741-23058.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/urban-jurgensen-reference-1741-perpetual-calendar-hands-on-price/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2016/04/09/urban-jurgensen-reference-1741-pt-perpetual-calendar-watch-manual-winding-movement-platinum-case-solid-silver-handmade-grenage-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.timeandwatches.com/2016/05/urban-jurgensen-ref-1741-perpetual.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/classic/products/ref-3-perpetual-calendar-platinum",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2025/06/urban-jurgensen-uj-3-perpetual-calendar.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/?p=25963",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/urban-jurgensen/products/urban-jurgensen-reference-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/urban-jurgensen/products/urban-jurgensen-reference-1-yellow-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/188128",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://hairspring.com/blogs/finds/urban-jurgensen-reference-1",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://masterhorologer.com/2009/09/20/urban-jurgensen-sonner-wrist-watch-models-from-reference-1-to-10-and-oval-tourbillon-pocket-watch/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://www.acollectedman.com/blogs/journal/urban-jurgensen-wristwatches",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://revolutionwatch.com/a-retrospective-the-legacy-of-urban-jurgensen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/231711",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/236690",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/article/166789822/urban-jurgensen-ref-6-tonneau-lapis-and-ref-2-prototype-phillips-geneva-watch-auction-xxiii-may-2026",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jürgensen/164576",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchesbysjx.com/2026/12/urban-jurgensen-reference-2-unique.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jürgensen/224852",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.acollectedman.com/collections/sold-watches-archive/products/urban-jurgensen-reference-2-yellow-gold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://hairspring.com/finds/urban-jurgensen-reference-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/228973",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.phillips.com/detail/urban-jurgensen/222219",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/tourbillon-minute-repeater-regulator",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://quillandpad.com/2014/09/09/urban-jurgensen-tourbillon-minute-repeater-regulator/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2014/04/09/urban-jurgensen-sonner-tourbillon-email-minute-repeater-watch-manual-winding-movement-platinum-case-grand-feu-enamel-regulator-dial/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://quillandpad.com/2015/11/25/urban-jurgensen-sonners-2015-rebirth-with-five-new-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/important-watches-ge1304/lot.195.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/important-watches-ge1301/lot.337.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://catalog.antiquorum.swiss/en/lots/lot-260-239",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.christies.com.cn/en/artists/urban-jurgensen",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://monochrome-watches.com/category/urban-jurgensen",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.1stdibs.com/buy/urban-jurgensen/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.com/featured/urban-jurgensen-relaunch-kari-voutilainen/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchprosite.com/digest/urban-jurgensen-new-collection-overview/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
