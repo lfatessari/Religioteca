@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2053,
-  "ultima_versao": 1435,
+  "proxima_linha_marcas": 2056,
+  "ultima_versao": 1436,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30213,6 +30213,44 @@
         "H"
       ],
       "obs": "Retomada da bateria iniciada na v1434 (em_andamento). Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch). Marca não usa referências; SKUs parciais anotados em E."
+    },
+    {
+      "versao": 1436,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Varius Watches",
+        "Varon Chiri",
+        "Vasco"
+      ],
+      "relogios": {
+        "Varius Watches": 5,
+        "Varon Chiri": 7,
+        "Vasco": 31
+      },
+      "fontes": {
+        "Varius Watches": 15,
+        "Varon Chiri": 16,
+        "Vasco": 22
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Varius Watches": "HK",
+        "Varon Chiri": "CHK"
+      },
+      "correcoes": {
+        "Varius Watches": "IJ",
+        "Varon Chiri": "DIJ",
+        "Vasco": "HDIJ"
+      },
+      "site_bloqueado": [
+        "Varon Chiri"
+      ],
+      "linhas_marcas": [
+        2054,
+        2055,
+        2056
+      ]
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30321,34 +30359,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T14:43:12Z",
-  "ultimo_sinal": "2026-12-23T15:15:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Varius Watches",
-      "Varon Chiri",
-      "Vasco"
-    ],
-    "linha_marcas": 2054,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1436.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
