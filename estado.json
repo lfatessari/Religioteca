@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2070,
-  "ultima_versao": 1442,
+  "proxima_linha_marcas": 2074,
+  "ultima_versao": 1443,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30452,6 +30452,36 @@
       },
       "lote": "historico/passada_unica/lote_1442.json",
       "obs": "Sites oficiais das 3 marcas recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. Pendências Akura já aplicadas na v1430."
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1443,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vero Watch Company"
+      ],
+      "adiadas": [
+        "VeriWatch",
+        "Version Watches"
+      ],
+      "linhas_marcas": [
+        2071,
+        2072,
+        2074
+      ],
+      "linhas_relogios": "201269-201318",
+      "relogios": 50,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 85,
+      "site_bloqueado": "vero-watch.com, veriwatch.it, versionwatches.com (PROVENANCE_REQUIRED)",
+      "correcoes": {
+        "Vero Watch Company": {
+          "G": "verowatch.com -> vero-watch.com"
+        }
+      },
+      "lote": "historico/passada_unica/lote_1443.json",
+      "obs": "Firecrawl sem créditos; pendências Akura (itens 138-144) já estavam aplicadas (v1430); ferramenta Projects indisponível."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30560,22 +30590,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T22:43:01Z",
-  "ultimo_sinal": "2026-12-23T23:15:21Z",
-  "em_andamento": {
-    "marcas": [
-      "VeriWatch",
-      "Vero Watch Company",
-      "Version Watches"
-    ],
-    "linha_marcas": 2071,
-    "grande": false,
-    "relogios": "historico/parcial_Vero_relogios.txt",
-    "fontes": "historico/parcial_Vero_fontes.txt",
-    "notas": "historico/notas_geral.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "VeriWatch e Version: poucas fontes no mundo (~8-10), sites oficiais PROVENANCE_REQUIRED e Firecrawl sem créditos -> provável ADIADAS"
-  }
+  "adiadas_obs": {}
 }
