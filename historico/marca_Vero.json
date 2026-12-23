@@ -1,0 +1,447 @@
+{
+ "marca": "Vero Watch Company",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "G": "vero-watch.com"
+ },
+ "correcoes_fontes": {
+  "G": [
+   "https://thingtesting.com/brands/vero-watch-company/products",
+   "https://mtnweekly.com/reviews/watches/vero-wildwood-watch-collaboration/",
+   "https://gearpatrol.com/2019/02/19/vero-sw-collection-watches/"
+  ]
+ },
+ "observacoes": "Relógios gravados em 23/12/2026 (50 linhas) sem abrir o site oficial: vero-watch.com deu PROVENANCE_REQUIRED e o Firecrawl estava sem créditos; a lista veio de lojas (Watches.com, Windup Watch Shop, Uncrate, Timepiece) e da imprensa. Códigos SKU vistos na Watches.com (ex.: OW38-CP, SB44, RT-C-25) e na Timepiece (MER-01); sem o sufixo de tamanho de pulseira (-1/-2, -24/-25 do Forest Service). Modelos antigos sem código publicado (SW, 36, Open Water 41 mm, Century). G corrigido: verowatch.com → vero-watch.com (site citado pela Thingtesting, MTN Weekly, Gear Patrol e por links de lojas). J: 'Cascade' não foi achado em nenhuma fonte (ainda a verificar); '36' e 'Open Water' e 'Workhorse' conferem. Primeiro modelo: Verus (2017, VS-DB, VS-SB, VS-SS). Fotos de algumas versões antigas não achadas (link da página na coluna C).",
+ "fontes": [
+  {
+   "url": "https://www.watches.com/collections/vero-watches",
+   "passada": 1,
+   "novos": 17
+  },
+  {
+   "url": "https://windupwatchshop.com/collections/vero",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://windupwatchshop.com/collections/watches/vero-watch-company",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thingtesting.com/brands/vero-watch-company/products",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/vero-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearpatrol.com/2019/02/19/vero-sw-collection-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/vero-open-water-38/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.fratellowatches.com/introducing-the-vero-open-water-38-in-off-white-and-emergency-yellow/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/new-release-vero-open-water-38-diver-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/?p=131670",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=87057",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://wornandwound.com/?p=88415",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=98684",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearjunkie.com/technology/vero-x-realtree-tide-tracker-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.uncrate.com/products/open-water-38-swell",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watches.com/products/vero-open-water-automatic-day-break-orange-db001",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.watches.com/collections/vero-watches/47mm.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/watch-review-vero-meridian-manual-wind",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://ablogtowatch.com/vero-sw-ss-watch-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-vero-us-forest-service-edition-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-debut-the-smokey-bear-watches-by-vero",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-vero-smokey-bear-80th-anniversary-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/brand/vero/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/vero/page/2",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://timeandtidewatches.com/vero-smokey-bear-80th-anniversary-edition-micro-mondays/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mtnweekly.com/reviews/watches/vero-wildwood-watch-collaboration/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/collections/vero/products/36-automatic-le",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/watches/a667502/vero-windup-watch-shop-century-le-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/en-gb/collections/watches/vero",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/page/2/?s=vero",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uncrate.com/vero-open-water-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://fifthwrist.com/vero-crown-point-review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timeandtidewatches.com/micro-mondays-vero-open-water-elegant-tool-offers-welcome-break-vintage/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchclicker.com/first-look-vero-open-water/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/vero-crown-point-hands-on-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/blogs/chronicle/vero-returns-to-the-windup-watch-shop-with-the-open-water-dive-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://windupwatchshop.com/en-ca/collections/all/products/vero-x-adpt-workhorse-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/products/workhorse-canyon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/products/workhorse-chrono",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://uncrate.com/vero-workhorse-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/the-workhorse",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.uncrate.com/products/the-smokey-64",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.uncrate.com/products/the-smokey-bear-80th-anniversary-edition-watch-brilliant-blue",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ablogtowatch.com/hands-on-vero-workhorse-chrono-hooligan-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://uncrate.com/vero-hooligan-nightfall-chronograph-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://wornandwound.com/?p=113917",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.everestbands.com/blogs/bezel-barrel/hands-on-vero-smokey-bear-field-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thecoolector.com/?p=134295",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uncrate.com/vero-the-smokey-64-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/en-ca/products/meridian-manual-wind",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/products/meridian-manual-wind-rally",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://timepiece.com/vero-meridian-manual-wind-white-dial-mens-watch-mer-01.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2023/06/06/on-spec-vero-meridian-manual-wind/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2023/06/26/off-the-cuff-vero-meridian-manual-wind-rally/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://static.watchpatrol.net/listing/1736257",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://everestbands.com/blogs/bezel-barrel/hands-on-with-the-vero-meridian-manual-wound",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://windupwatchshop.com/products/vero-open-water-watch",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://windupwatchshop.com/products/forest-service-edition-ranger",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.uncrate.com/products/forest-service-edition-ranger",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchgecko.com/blogs/magazine/vero-airtanker-watch-us-forest-service-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://twobrokewatchsnobs.com/vero-forest-service-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://edc4me.com/product/forest-service-edition-service-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ablogtowatch.com/actually-affordable-vero-sw-q-series-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://themanual.com/fashion/vero-watches-feature-specs-images",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.blessthisstuff.com/stuff/wear/watches/vero-open-water-dive-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://usa.watchpro.com/tag/vero",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/vero-us-forest-service-edition-field-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://toolsandtoys.net/vero-36-series-hand-wound-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pdxmonthly.com/articles/2018/6/21/vero-watch-company-releases-new-series-in-collaboration-with-wildwood",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.gearpatrol.com/?p=192213",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://windupwatchshop.com/en-au/blogs/chronicle/introducing-the-vero-sw-a-true-modern-sports-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gearculture.com/goods/vero-sw-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fratellowatches.com/watchbrands/vero/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.themanual.com/?p=95378",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.pdxmonthly.com/style-and-shopping/2017/06/local-watchmaker-vero-scours-the-world-to-make-a-portland-timepiece",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/how-watches-are-made-vero-portland-oregon/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://imboldn.com/vero-verus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/vero-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://uncrate.com/vero-workhorse-track-day-watch",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://watchclicker.com/?p=144997",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/?p=116033",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.uncrate.com/products/workhorse-canyon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://coolmaterial.com/watches/vero-workhorse-chrono/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://werd.com/39126/vero-watches-made-in-portland-oregon-usa",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.fashionbeans.com/article/vero-watch-watch-review/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
