@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2033,
-  "ultima_versao": 1424,
+  "proxima_linha_marcas": 2034,
+  "ultima_versao": 1425,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29934,6 +29934,20 @@
         "UW": "nada achado (G, K)"
       },
       "obs": "UWO (linha 2034) não pesquisada a fundo: uwowatches.com deu PROVENANCE_REQUIRED, Firecrawl sem créditos e nenhuma fonte de fora; não foi adiada (o site abriu em 14/11) e volta na próxima execução. Pendências 131-137 da Akrone já estavam na v1406."
+    },
+    {
+      "versao": 1425,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "UWO"
+      ],
+      "linha_marcas": 2034,
+      "relogios": 2,
+      "vermelho": false,
+      "catalogo_fechado": true,
+      "fontes": 8,
+      "obs": "Pendências da Akrone (itens 131–137) já estavam aplicadas (v1406). Vaer (grande) fica sozinha na próxima execução; Valentino depois. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30042,20 +30056,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T04:42:50Z",
-  "ultimo_sinal": "2026-12-23T05:07:34Z",
-  "em_andamento": {
-    "marcas": [
-      "UWO"
-    ],
-    "linha_marcas": 2034,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "UWO pesquisada (catálogo fechado, 2 relógios), gravação em andamento; Vaer (grande) e Valentino ficam para a próxima execução."
-  }
+  "adiadas_obs": {}
 }
