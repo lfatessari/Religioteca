@@ -30562,7 +30562,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-23T22:43:01Z",
-  "ultimo_sinal": "2026-12-23T22:43:48Z",
+  "ultimo_sinal": "2026-12-23T22:48:36Z",
   "em_andamento": {
     "marcas": [
       "VeriWatch",
@@ -30571,10 +30571,11 @@
     ],
     "linha_marcas": 2071,
     "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
+    "relogios": "historico/parcial_Vero_relogios.txt",
+    "fontes": "historico/parcial_Vero_fontes.txt",
+    "notas": "historico/notas_geral.md",
     "secoes_feitas": [],
-    "passada": 1
+    "passada": 1,
+    "obs": "VeriWatch e Version: poucas fontes no mundo (~8-10), sites oficiais PROVENANCE_REQUIRED e Firecrawl sem créditos -> provável ADIADAS"
   }
 }
