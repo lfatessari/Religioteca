@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2036,
-  "ultima_versao": 1426,
+  "proxima_linha_marcas": 2038,
+  "ultima_versao": 1427,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29984,6 +29984,23 @@
         ]
       },
       "obs": "Grande sozinha. Pendências 131–137 da Akrone já estavam na v1406. Próximas: Valentino e Valerii Danevych."
+    },
+    {
+      "versao": 1427,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Valentino"
+      ],
+      "linha_marcas": 2038,
+      "relogios": 25,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 41,
+      "correcoes": [
+        "J"
+      ],
+      "obs": "marca grande sozinha; Valerii Danevych e Valhalla of Norway ficam para a próxima"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
