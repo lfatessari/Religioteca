@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2031,
-  "ultima_versao": 1423,
+  "proxima_linha_marcas": 2033,
+  "ultima_versao": 1424,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29902,6 +29902,38 @@
         "Urwerk": "home urwerk.com PROVENANCE_REQUIRED; páginas de coleção e modelos abriram; Firecrawl sem créditos"
       },
       "obs": "Grande sozinha. Pendências Akrone (131–137) já aplicadas desde a v1406. UTS e UW ficam para a próxima."
+    },
+    {
+      "versao": 1424,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "UTS"
+      ],
+      "linhas_marcas": [
+        2032,
+        2033
+      ],
+      "relogios": {
+        "UTS": 19
+      },
+      "vermelho": false,
+      "grande": {
+        "UTS": false
+      },
+      "fontes": {
+        "UTS": 33
+      },
+      "site_bloqueado": {
+        "UTS": "uts-muenchen.de PROVENANCE_REQUIRED; Firecrawl sem créditos"
+      },
+      "adiadas": [
+        "UW"
+      ],
+      "lacunas": {
+        "UW": "nada achado (G, K)"
+      },
+      "obs": "UWO (linha 2034) não pesquisada a fundo: uwowatches.com deu PROVENANCE_REQUIRED, Firecrawl sem créditos e nenhuma fonte de fora; não foi adiada (o site abriu em 14/11) e volta na próxima execução. Pendências 131-137 da Akrone já estavam na v1406."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30010,25 +30042,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T02:42:50Z",
-  "ultimo_sinal": "2026-12-23T03:41:16Z",
-  "em_andamento": {
-    "marcas": [
-      "UTS",
-      "UW",
-      "UWO"
-    ],
-    "linha_marcas": 2032,
-    "grande": false,
-    "relogios": "historico/parcial_UTS_relogios.txt",
-    "fontes": "historico/parcial_UTS_fontes.txt",
-    "notas": "historico/notas_UTS.md",
-    "secoes_feitas": [
-      "UTS completa (33 fontes, 19 relógios)",
-      "UW adiada",
-      "UWO sem acesso"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
