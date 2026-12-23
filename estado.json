@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2047,
-  "ultima_versao": 1432,
+  "proxima_linha_marcas": 2050,
+  "ultima_versao": 1433,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30136,6 +30136,29 @@
         "K"
       ],
       "obs": "Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Site oficial (vanderbauwede.com / vdb.ch) recusado; G continua vazio."
+    },
+    {
+      "versao": 1433,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Van Ree",
+        "Vandaag",
+        "Vangarde"
+      ],
+      "relogios": {
+        "Van Ree": 12,
+        "Vandaag": 42,
+        "Vangarde": 3
+      },
+      "fontes": {
+        "Van Ree": 18,
+        "Vandaag": 23,
+        "Vangarde": 17
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1433.json",
+      "obs": "pendências Akura (itens 138–144) já estavam aplicadas na v1430"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30244,36 +30267,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T11:41:07Z",
-  "ultimo_sinal": "2026-12-23T12:19:15Z",
-  "em_andamento": {
-    "marcas": [
-      "Van Ree",
-      "Vandaag",
-      "Vangarde"
-    ],
-    "linha_marcas": 2048,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "tipo": "passada_unica",
-    "obs": "gravando v1433"
-  }
+  "adiadas_obs": {}
 }
