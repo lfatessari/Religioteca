@@ -1,0 +1,4 @@
+Início 23:42 UTC 23/12. Firecrawl sem créditos. Sites oficiais (vertex-watches.com, vertigowatches.com products.json, vescari.com) PROVENANCE_REQUIRED direto.
+Vertigo: coleção oficial /en/collections/vertigo-watches (24 cards + Medusa Blue) aberta via ajudante (links com ?variant). 25 produtos atuais com foto e ficha. Antigos: Tornante azul/preto/marrom (Time Bum 2020), Hippocampus laranja 2022 (geeky/trendhunter), Hippocampus LE 100 tabaco (calibratedwrist). Fundador Andrea Crognale (Time Bum). Sem códigos.
+Vertex: ~25 fontes de imprensa; site oficial bloqueado. Modelos: M100 (2017), M100B (150), Bronze 75 (2020), MP45 (200 manual+200 auto), MP45B (27+27), MP45 Arctic, MP45S Silver Panda, MP45 Heritage (25+25), M60 AquaLion ND/D, M60 Taormina (50), M36, M36 Desert aço (30) e bronze (30).
+Vescari: Chestor 2019 (Kickstarter, Miyota 6S21, 6 combinações), VSC-02BS-02, VSC-02BS-03, VSC-03RP-01 Reverse Blue Panda (250), Heritage Chronograph 2016 (só citado).
