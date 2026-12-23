@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2028,
-  "ultima_versao": 1421,
+  "proxima_linha_marcas": 2030,
+  "ultima_versao": 1422,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29840,6 +29840,37 @@
         "Unity": "unitywatches.com PROVENANCE_REQUIRED; sem Firecrawl"
       },
       "obs": "Uniq = nome antigo da Tsikolia (modelos UNIQ já sob Tsikolia; APELIDOS). Urban Jürgensen (grande) fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1422,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Urban Jürgensen"
+      ],
+      "linhas_marcas": [
+        2030
+      ],
+      "relogios": {
+        "Urban Jürgensen": 63
+      },
+      "vermelho": false,
+      "grande": {
+        "Urban Jürgensen": true
+      },
+      "fontes": {
+        "Urban Jürgensen": 95
+      },
+      "correcoes": {
+        "Urban Jürgensen": [
+          "I",
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Urban Jürgensen": "home urbanjurgensen.com PROVENANCE_REQUIRED; /about e /products/uj-1..3 abriram; Firecrawl sem créditos"
+      },
+      "obs": "Grande sozinha. Pendências Akrone (itens 131–137) já estavam aplicadas desde a v1406. 3 linhas antigas sob 'Urban Jurgensen' mantidas (nome diferente). Urwerk e UTS ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -29948,32 +29979,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T00:42:44Z",
-  "ultimo_sinal": "2026-12-23T01:11:54Z",
-  "em_andamento": {
-    "marcas": [
-      "Urban Jürgensen"
-    ],
-    "linha_marcas": 2030,
-    "grande": true,
-    "relogios": "historico/parcial_Urban_Jurgensen_relogios.txt",
-    "fontes": "historico/parcial_Urban_Jurgensen_fontes.txt",
-    "notas": "historico/notas_Urban_Jurgensen.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

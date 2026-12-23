@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2025,
-  "ultima_versao": 1420,
+  "proxima_linha_marcas": 2030,
+  "ultima_versao": 1422,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29799,6 +29799,78 @@
         "Unikatuhren"
       ],
       "obs": "Unikatuhren adiada (sem fontes); Unimatic grande sozinha; Uniq fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos. 46 relógios com link de página no lugar da foto."
+    },
+    {
+      "versao": 1421,
+      "data": "2026-12-22",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Unity"
+      ],
+      "linhas_marcas": [
+        2027,
+        2028
+      ],
+      "relogios": {
+        "Unity": 11
+      },
+      "vermelho": false,
+      "grande": {
+        "Unity": false
+      },
+      "fontes": {
+        "Unity": 20
+      },
+      "correcoes": {
+        "Unity": [
+          "D",
+          "I",
+          "J"
+        ],
+        "Uniq": [
+          "B",
+          "C",
+          "D",
+          "G",
+          "I",
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Unity": "unitywatches.com PROVENANCE_REQUIRED; sem Firecrawl"
+      },
+      "obs": "Uniq = nome antigo da Tsikolia (modelos UNIQ já sob Tsikolia; APELIDOS). Urban Jürgensen (grande) fica para a próxima. Pendências Akrone já aplicadas na v1406. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1422,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Urban Jürgensen"
+      ],
+      "linhas_marcas": [
+        2030
+      ],
+      "relogios": {
+        "Urban Jürgensen": 63
+      },
+      "vermelho": false,
+      "grande": {
+        "Urban Jürgensen": true
+      },
+      "fontes": {
+        "Urban Jürgensen": 95
+      },
+      "correcoes": {
+        "Urban Jürgensen": [
+          "I",
+          "J"
+        ]
+      },
+      "site_bloqueado": {
+        "Urban Jürgensen": "home urbanjurgensen.com PROVENANCE_REQUIRED; /about e /products/uj-1..3 abriram; Firecrawl sem créditos"
+      },
+      "obs": "Grande sozinha. Pendências Akrone (itens 131–137) já estavam aplicadas desde a v1406. 3 linhas antigas sob 'Urban Jurgensen' mantidas (nome diferente). Urwerk e UTS ficam para a próxima."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
