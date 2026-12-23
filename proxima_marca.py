@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Veldini": "sem site na coluna G; buscas (WebSearch e Firecrawl) só trouxeram o Veldini 'Q', projeto conceitual de 2008 do designer Taylor Welden (aBlogtoWatch e The Life of Luxury), sem país, site ativo ou venda confirmada; @veldiniwatches não aparece em busca nenhuma (23/12/2026, v1439)",
     "UW": "sem site na coluna G; buscas por uw.watches / UW Watches Hong Kong / Instagram não trouxeram a marca (só outras de Hong Kong); nenhuma fonte (23/12/2026, v1424)",
     "Unikatuhren": "sem site na coluna G; buscas (WebSearch padrão e extended, alemão) não trouxeram a marca; unikat-uhren.de (talvez outra empresa) entra em loop de redirecionamento; Firecrawl sem créditos (22/12/2026, v1420)",
     "Ukiyo": "marca francesa (Normandia, 2025, esmalte Grand Feu); ukiyowatches.com deu PROVENANCE_REQUIRED, Firecrawl sem créditos; só 1 fonte (Monochrome, 30/11/2026: Kosai e Suigetsu); notas em historico/notas_Ukiyo.md (22/12/2026, v1416)",

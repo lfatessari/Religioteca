@@ -30428,7 +30428,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-23T17:43:21Z",
-  "ultimo_sinal": "2026-12-23T17:46:15Z",
+  "ultimo_sinal": "2026-12-23T17:48:55Z",
   "em_andamento": {
     "marcas": [
       "VEJRHØJ",
@@ -30441,7 +30441,9 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "VEJRHØJ completo (23 fontes, 60 relógios)"
+      "VEJRHØJ (23 fontes, 60)",
+      "Velini Watches (15 fontes, 17)",
+      "Veldini adiada"
     ],
     "passada": 1
   }
