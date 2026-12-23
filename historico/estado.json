@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2034,
-  "ultima_versao": 1425,
+  "proxima_linha_marcas": 2036,
+  "ultima_versao": 1426,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29948,6 +29948,42 @@
       "catalogo_fechado": true,
       "fontes": 8,
       "obs": "Pendências da Akrone (itens 131–137) já estavam aplicadas (v1406). Vaer (grande) fica sozinha na próxima execução; Valentino depois. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1426,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Vaer"
+      ],
+      "linhas_marcas": [
+        2036
+      ],
+      "relogios": {
+        "Vaer": 126
+      },
+      "vermelho": false,
+      "grande": {
+        "Vaer": true
+      },
+      "fontes": {
+        "Vaer": 68
+      },
+      "passadas": {
+        "1": [
+          68,
+          118
+        ]
+      },
+      "site_bloqueado": {
+        "Vaer": "products.json e /collections/all PROVENANCE_REQUIRED; coleções e produtos vindos de busca abriram; Firecrawl sem créditos"
+      },
+      "correcoes": {
+        "Vaer": [
+          "J"
+        ]
+      },
+      "obs": "Grande sozinha. Pendências 131–137 da Akrone já estavam na v1406. Próximas: Valentino e Valerii Danevych."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

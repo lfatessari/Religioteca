@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2034,
-  "ultima_versao": 1425,
+  "proxima_linha_marcas": 2036,
+  "ultima_versao": 1426,
   "historico": [
     {
       "data": "2026-10-16",
@@ -29948,6 +29948,42 @@
       "catalogo_fechado": true,
       "fontes": 8,
       "obs": "Pendências da Akrone (itens 131–137) já estavam aplicadas (v1406). Vaer (grande) fica sozinha na próxima execução; Valentino depois. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1426,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Vaer"
+      ],
+      "linhas_marcas": [
+        2036
+      ],
+      "relogios": {
+        "Vaer": 126
+      },
+      "vermelho": false,
+      "grande": {
+        "Vaer": true
+      },
+      "fontes": {
+        "Vaer": 68
+      },
+      "passadas": {
+        "1": [
+          68,
+          118
+        ]
+      },
+      "site_bloqueado": {
+        "Vaer": "products.json e /collections/all PROVENANCE_REQUIRED; coleções e produtos vindos de busca abriram; Firecrawl sem créditos"
+      },
+      "correcoes": {
+        "Vaer": [
+          "J"
+        ]
+      },
+      "obs": "Grande sozinha. Pendências 131–137 da Akrone já estavam na v1406. Próximas: Valentino e Valerii Danevych."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30056,33 +30092,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T05:42:44Z",
-  "ultimo_sinal": "2026-12-23T06:19:14Z",
-  "em_andamento": {
-    "marcas": [
-      "Vaer"
-    ],
-    "linha_marcas": 2036,
-    "grande": true,
-    "relogios": "historico/parcial_Vaer_relogios.txt",
-    "fontes": "historico/parcial_Vaer_fontes.txt",
-    "notas": "historico/notas_Vaer.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravação da Vaer em andamento (v1426)"
-  }
+  "adiadas_obs": {}
 }
