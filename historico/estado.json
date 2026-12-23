@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2059,
-  "ultima_versao": 1437,
+  "proxima_linha_marcas": 2060,
+  "ultima_versao": 1438,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30286,6 +30286,38 @@
         "VCXO": "K"
       },
       "obs": "Pendências da Akura (itens 138–144) já estavam aplicadas na v1430; nada a gravar."
+    },
+    {
+      "data": "2026-12-23",
+      "versao": 1438,
+      "tipo": "passada_unica",
+      "marcas": [
+        "VDB"
+      ],
+      "linhas_marcas": [
+        2060
+      ],
+      "relogios": 617,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 25,
+      "passadas": {
+        "1": {
+          "fontes": 25,
+          "novos": 617
+        }
+      },
+      "correcoes": [
+        "I"
+      ],
+      "lacunas": {
+        "VDB": [
+          "H",
+          "K"
+        ]
+      },
+      "lote": "historico/passada_unica/lote_1438.json",
+      "obs": "Marca grande (arquivo Book of Legends com 555 peças): só ela nesta execução; VEJRHØJ e Veldini ficam para a próxima. Site oficial lido pelo Firecrawl (WebFetch recusou). Pendências da Akura (itens 138-144) já estavam aplicadas desde a v1430."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

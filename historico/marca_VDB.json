@@ -1,0 +1,148 @@
+{
+ "marca": "VDB",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 23/12/2026 (passada única): 617 relógios — 555 do arquivo 'Book of Legends' do site oficial (cada série ou peça produzida uma só vez, de 2008 a 2026, com o ano em E), 44 séries atuais (serial watches: P5, No Limit, P4, G25, F24, E23, Timer T, D22, C21), 9 da linha Microline (M1 43 mm e M2 41 mm), 1 custom watch, 6 que só aparecem no blog oficial e 2 (Tantalus e Military) só na Masterhorologer. A marca não usa referências. Corrigido: I — 'fundada no fim dos anos 2000 e dirigida por Stephan Obst' → 'fundada em 2008 por Stephan Obst' (site oficial: home 'different since 2008' e página The Man Behind) e saiu o aviso '[⚠️ a confirmar]'; acrescentado o parágrafo sobre o arquivo de mais de 550 peças e a linha Microline. Ainda a verificar: a página The Man Behind diz que a VDB I saiu em 2009 e a VDB II em 2010, mas o arquivo põe a I BASE em 2008 e a II Hornet em 2009. Peças sob encomenda vendidas sem registro no arquivo podem existir (ex.: anúncio no WatchPatrol de uma VDB de bronze com calibre Rolex 1065, sem nome). A marca se apresenta como 'Vintage VDB'.",
+ "correcoes": {
+  "I": "A Vintage VDB é uma pequena fabricante de relógios de Erfurt, na Turíngia (Alemanha), fundada em 2008 por Stephan Obst, que a dirige, com Helmut Lamberty e Christian Seidel na equipe. A marca faz relógios mecânicos de inspiração vintage e militar em séries estritamente limitadas: desde 2011 lança séries anuais de até 200 peças, além de relógios feitos à mão e peças sob encomenda.\n\nSeu modelo mais conhecido é o P 1070 Deepsea, um relógio de mergulho feito à mão com calibre automático de microrrotor Universal Genève, testado no Instituto Fraunhofer, em Ilmenau, para resistir a 12.000 metros de profundidade.\n\nO arquivo do site oficial (\"Book of Legends\") guarda mais de 550 relógios, cada um produzido uma única vez desde as primeiras peças de 2008; hoje a marca tem as séries anuais, as peças sob encomenda (custom watches) e a linha Microline, com caixas menores (M1, de 43 mm, e M2, de 41 mm)."
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://vintage-vdb.com/",
+   "https://vintage-vdb.com/de/about-vdb/the-man-behind/",
+   "https://vintage-vdb.com/de/book-of-legends/",
+   "https://vintage-vdb.com/de/microline/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://vintage-vdb.com/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://vintage-vdb.com/de/book-of-legends/",
+   "passada": 1,
+   "novos": 555
+  },
+  {
+   "url": "https://vintage-vdb.com/en/book-of-legends/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vintage-vdb.com/de/microline/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://vintage-vdb.com/de/serial-watches",
+   "passada": 1,
+   "novos": 43
+  },
+  {
+   "url": "https://vintage-vdb.com/de/custom-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vintage-vdb.com/de/about-vdb/blog/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://vintage-vdb.com/de/about-vdb/press/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vintage-vdb.com/de/about-vdb/the-man-behind/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/vintage-vdb-watches/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://delraywatch.com/vintage-vdb/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2016/04/05/vintage-vdb-mine-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2012/07/30/vintage-vdb-2011-limited-edition/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchtime.net/brands/automatikuhren/vintage-vdb-no-limit",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://watchpatrol.net/listing/1753859",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.discovergermany.com/?p=44104",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/vdb-d22-brushed-brown-dial-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/vintage-vdb-f24-pvd-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/collections/categories/products/vdb-maritime-diver-blasted-2019-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://seriouswatches.com/products/vintage-vdb-d22-bronze-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.seriouswatches.com/products/vintage-vdb-e23-bronze-pre-owned",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/257541822204",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thueringenrundfahrt-frauen.de/vintage-vdb.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.totaldesignreviews.com/?p=2471",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.totaldesignreviews.com/?p=6264",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
