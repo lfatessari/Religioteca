@@ -30044,11 +30044,10 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-23T04:42:50Z",
-  "ultimo_sinal": "2026-12-23T04:43:41Z",
+  "ultimo_sinal": "2026-12-23T05:07:34Z",
   "em_andamento": {
     "marcas": [
-      "UWO",
-      "Vaer"
+      "UWO"
     ],
     "linha_marcas": 2034,
     "grande": false,
@@ -30057,6 +30056,6 @@
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [],
     "passada": 1,
-    "obs": "Valentino (linha 2038) tratada como grande (maison) e deixada para a execução seguinte."
+    "obs": "UWO pesquisada (catálogo fechado, 2 relógios), gravação em andamento; Vaer (grande) e Valentino ficam para a próxima execução."
   }
 }
