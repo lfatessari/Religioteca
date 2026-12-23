@@ -1,0 +1,4 @@
+# Bateria v1436: Varius Watches, Varon Chiri, Vasco (passada única 23/12/2026)
+## Varius: SEEK branco/preto (site + thetimebum), TRIEX Black/Black DLC/Smoke (pré-venda, só site). Sem referência (SKU interno 0001/004). H=@variuswatchco, K=logo wix e01fdd_ded596...png
+## Varon Chiri: Blazer Standard/Korea (preto, branco, navy, verde, mint), The Hexagon (2023, azul). Site fora do ar (SSL). Archive: IG @varon_chiri, ATIMEZ, Gangseo-gu, Seoul. Fundador JG Chin (Fratello).
+## Vasco: loja Shopify; sem referência. Fundada 2016 Bordeaux. Modelos antigos: Redoutable '67, Indomptable '74 (2016 KS), Inflexible (2017), Solitaire, Visionnaire, Optimiste, Téméraire, Intrépide (2019), Nautique, Nocturne (2021), Naval (2022), GTA, 330, Surf Club, NASA Worldtimer, Tout-Terrain, Grand Large, édition DLiccious.
