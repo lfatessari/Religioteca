@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2038,
-  "ultima_versao": 1427,
+  "proxima_linha_marcas": 2041,
+  "ultima_versao": 1428,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30001,6 +30001,31 @@
         "J"
       ],
       "obs": "marca grande sozinha; Valerii Danevych e Valhalla of Norway ficam para a próxima"
+    },
+    {
+      "versao": 1428,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Valerii Danevych",
+        "Valhalla of Norway",
+        "VALIMOR"
+      ],
+      "linha_marcas": 2041,
+      "relogios": 73,
+      "vermelho": false,
+      "grande": false,
+      "fontes": {
+        "Valerii Danevych": 17,
+        "Valhalla of Norway": 26,
+        "VALIMOR": 46
+      },
+      "lacunas": {
+        "Valerii Danevych": "G",
+        "Valhalla of Norway": "GHK",
+        "VALIMOR": "HK"
+      },
+      "obs": "Firecrawl sem créditos; danevych.com PROVENANCE_REQUIRED (L preenchida)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30109,24 +30134,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-23T07:43:13Z",
-  "ultimo_sinal": "2026-12-23T07:55:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Valerii Danevych",
-      "Valhalla of Norway",
-      "VALIMOR"
-    ],
-    "linha_marcas": 2039,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1428.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravação em andamento"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
