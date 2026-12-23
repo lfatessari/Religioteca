@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 2044,
-  "ultima_versao": 1429,
+  "ultima_versao": 1430,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30078,6 +30078,15 @@
         ]
       },
       "obs": "Pendências da Akrone já aplicadas (v1406). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Sites oficiais da coluna G recusados de primeira (PROVENANCE) e abertos depois por links de busca/página."
+    },
+    {
+      "versao": 1430,
+      "data": "2026-12-23",
+      "tipo": "posts",
+      "marcas": [
+        "Akura"
+      ],
+      "obs": "Itens 138–144 do documento de pendências: B Escócia, G '-', I, J, F 2891, M; 5 linhas Wayfarer renomeadas e com Características"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30188,7 +30197,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-23T09:42:54Z",
-  "ultimo_sinal": "2026-12-23T09:49:35Z",
+  "ultimo_sinal": "2026-12-23T10:01:27Z",
   "em_andamento": {
     "marcas": [
       "Vancouver Watch Co"
