@@ -30459,18 +30459,24 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-23T19:42:59Z",
-  "ultimo_sinal": "2026-12-23T19:43:52Z",
+  "ultimo_sinal": "2026-12-23T19:51:21Z",
   "em_andamento": {
     "marcas": [
-      "Velotime"
+      "Venezianico"
     ],
-    "linha_marcas": 2064,
-    "grande": false,
-    "relogios": "historico/parcial_Velotime_relogios.txt",
-    "fontes": "historico/parcial_Velotime_fontes.txt",
-    "notas": "historico/notas_Velotime.md",
-    "secoes_feitas": [],
+    "linha_marcas": 2065,
+    "grande": true,
+    "relogios": "historico/parcial_Venezianico_relogios.txt",
+    "fontes": "historico/parcial_Venezianico_fontes.txt",
+    "notas": "historico/notas_Venezianico.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "5",
+      "7",
+      "9"
+    ],
     "passada": 1,
-    "obs": "Venezianico (grande) fica para a próxima execução"
+    "obs": "Velotime adiada (ADIADAS no proxima_marca.py, ainda não gravada em versão)"
   }
 }

@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Velotime": "marca de relógios de ciclismo (Evolution Carbon, 2020, quartzo Ronda, 48 mm, cinco mostradores, US$ 430); site velotime.cc fora do ar (404, Firecrawl 23/12/2026); fora dele só o aBlogtoWatch (texto patrocinado, 19/03/2020) e 4 anúncios da loja Etsy VelotimeCycling (Dingwall, Reino Unido: Cyclamen, Yellow, Aqua Celeste e um sem cor), Pinterest bloqueado, Firecrawl sem créditos para a loja; abaixo do mínimo de 15 fontes; notas em historico/notas_Velotime.md (23/12/2026, v1440)",
     "Veldini": "sem site na coluna G; buscas (WebSearch e Firecrawl) só trouxeram o Veldini 'Q', projeto conceitual de 2008 do designer Taylor Welden (aBlogtoWatch e The Life of Luxury), sem país, site ativo ou venda confirmada; @veldiniwatches não aparece em busca nenhuma (23/12/2026, v1439)",
     "UW": "sem site na coluna G; buscas por uw.watches / UW Watches Hong Kong / Instagram não trouxeram a marca (só outras de Hong Kong); nenhuma fonte (23/12/2026, v1424)",
     "Unikatuhren": "sem site na coluna G; buscas (WebSearch padrão e extended, alemão) não trouxeram a marca; unikat-uhren.de (talvez outra empresa) entra em loop de redirecionamento; Firecrawl sem créditos (22/12/2026, v1420)",
