@@ -1,0 +1,141 @@
+{
+ "marca": "Valpin",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "correcoes": {
+  "H": "@valpin_watch",
+  "D": "Relógios de titânio com complicações (GMT com data retrógrada, horas saltantes, calendário anual) em edições limitadas de 3 a 50 peças, com movimentos montados na Suíça",
+  "J": "LR03 (GMT com data retrógrada, CHF 5.300); LR03N \"Black Mamba\" (PVD, 3 peças); LR05 (horas saltantes, CHF 3.900); LR05N \"Black Bang\" (PVD, 22 peças); LR06 (calendário anual, CHF 3.500)"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://www.valpin.com/about-us"
+  ],
+  "D": [
+   "https://www.valpin.com/",
+   "https://www.valpin.com/shop"
+  ],
+  "J": [
+   "https://www.valpin.com/shop",
+   "https://www.valpin.com/product-page/lr03n",
+   "https://www.valpin.com/product-page/copie-de-lr05n",
+   "https://www.valpin.com/product-page/copie-de-lr03-1",
+   "https://www.valpin.com/product-page/copie-de-lr03",
+   "https://www.valpin.com/product-page/copie-de-lr05",
+   "https://www.valpin.com/product-page/lr05-1",
+   "https://www.valpin.com/product-page/lr06"
+  ]
+ },
+ "observacoes": "Relógios gravados em 23/12/2026 (5 modelos LR). Corrigido: H @valpinwatches → @valpin_watch (rodapé do site oficial); D e J genéricos → texto com os modelos do site oficial. Só anotado: o site atual é valpin.com (Wix, '© 2022'); valpin.ch, da coluna G e do registro comercial, não abriu para leitura automática. Sede: Chemin de la Cocuaz 7, 1253 Vandœuvres (cantão de Genebra), Valpin Sàrl, registrada em 16/11/2016 (business-monitor.ch); ideia de 2014, fundadores Benjamin Lavizzari e Raphaël Rapin; apresentada no Watch Incubator da Baselworld 2019. Os LR03 e LR05 existem com mostrador preto e branco (25 de cada), cada um numa linha só, porque o site não diz qual foto é de qual cor.",
+ "fontes": [
+  {
+   "url": "https://masterhorologer.com/valpin-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/valpin-geneva-watches/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.ablogtowatch.com/watch-brands/valpin/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ablogtowatch.com/valpin-watches-for-baselworld-2019/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://gphg.org/en/watches/lr-05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/lr-03",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gphg.org/en/watches/valpin-lr-06",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://europastar.com/watch-gallery/1004090898-valpin-lr03.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristreview.com/baselworld-2019-valpin-lr-watch-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.swissinfo.ch/eng/business/baselworld-2019_start-ups-out-to-conquer-the-watch-making-world/44849086",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://business-monitor.ch/en/companies/671192-valpin-sarl",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.valpin.com/shop",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/lr03n",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/copie-de-lr05n",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/copie-de-lr03-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/copie-de-lr03",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/copie-de-lr05",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/lr05-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.valpin.com/product-page/lr06",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
