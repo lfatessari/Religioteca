@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2052,
-  "ultima_versao": 1434,
+  "proxima_linha_marcas": 2053,
+  "ultima_versao": 1435,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30188,6 +30188,31 @@
         ]
       },
       "obs": "Sites oficiais recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. Vario (2053) tratada como grande e deixada para a próxima execução, com progresso salvo em em_andamento."
+    },
+    {
+      "versao": 1435,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vario"
+      ],
+      "linhas_marcas": [
+        2053
+      ],
+      "relogios": 100,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 58,
+      "passadas": {
+        "1": {
+          "fontes": 58,
+          "novos": 100
+        }
+      },
+      "correcoes": [
+        "H"
+      ],
+      "obs": "Retomada da bateria iniciada na v1434 (em_andamento). Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch). Marca não usa referências; SKUs parciais anotados em E."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30296,31 +30321,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_andamento": {
-    "marcas": [
-      "Vario"
-    ],
-    "linha_marcas": 2053,
-    "grande": true,
-    "relogios": "historico/parcial_Vario_relogios.txt",
-    "fontes": "historico/parcial_Vario_fontes.txt",
-    "notas": "historico/notas_Vario.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Iniciada em 23/12/2026 (v1434): 55 relógios do catálogo atual e 16 fontes do site oficial já anotados; falta o resto (§2c, lojas, imprensa, Eclipse, RZE, Navi x Redbar, SKUs). Fazer sozinha (grande)."
-  },
-  "em_execucao": "2026-12-23T13:43:01Z",
-  "ultimo_sinal": "2026-12-23T14:23:34Z"
+  "adiadas_obs": {}
 }

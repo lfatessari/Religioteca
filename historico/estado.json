@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2047,
-  "ultima_versao": 1432,
+  "proxima_linha_marcas": 2053,
+  "ultima_versao": 1435,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30136,6 +30136,83 @@
         "K"
       ],
       "obs": "Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch); Firecrawl sem créditos. Site oficial (vanderbauwede.com / vdb.ch) recusado; G continua vazio."
+    },
+    {
+      "versao": 1433,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Van Ree",
+        "Vandaag",
+        "Vangarde"
+      ],
+      "relogios": {
+        "Van Ree": 12,
+        "Vandaag": 42,
+        "Vangarde": 3
+      },
+      "fontes": {
+        "Van Ree": 18,
+        "Vandaag": 23,
+        "Vangarde": 17
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1433.json",
+      "obs": "pendências Akura (itens 138–144) já estavam aplicadas na v1430"
+    },
+    {
+      "versao": 1434,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vanguart",
+        "VAPAUS"
+      ],
+      "linhas_marcas": [
+        2051,
+        2052
+      ],
+      "relogios": {
+        "Vanguart": 11,
+        "VAPAUS": 18
+      },
+      "vermelho": false,
+      "fontes": {
+        "Vanguart": 24,
+        "VAPAUS": 18
+      },
+      "correcoes": {
+        "Vanguart": [
+          "C",
+          "J"
+        ]
+      },
+      "obs": "Sites oficiais recusados (PROVENANCE_REQUIRED); Firecrawl sem créditos. Vario (2053) tratada como grande e deixada para a próxima execução, com progresso salvo em em_andamento."
+    },
+    {
+      "versao": 1435,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vario"
+      ],
+      "linhas_marcas": [
+        2053
+      ],
+      "relogios": 100,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 58,
+      "passadas": {
+        "1": {
+          "fontes": 58,
+          "novos": 100
+        }
+      },
+      "correcoes": [
+        "H"
+      ],
+      "obs": "Retomada da bateria iniciada na v1434 (em_andamento). Pendências da Akura já estavam aplicadas (v1430). Sem WebFetch direta (ajudante web-fetch). Marca não usa referências; SKUs parciais anotados em E."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
