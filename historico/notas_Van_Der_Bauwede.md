@@ -7,3 +7,5 @@
 - Números tipo 476 003 1573 / 235 003 1197 são números de caixa (prefixo por modelo), não referências → não usar.
 - Fundador Maxence VDB, nascido em Lille 1959, família joalheira desde 1890, Genebra 1983 (Europa Star/CIJ 2025). Oficinas Genebra e Valenza.
 - Novos: Magnum Mécanique Cal.55 (ref 174 Catawiki?), Magnum Cal.50 ouro, Magnum Cal.75, Princess, Magnum GT1/GT2 Modena, Magnum Quarterback (XS), Legend Rider, GT Evolution XSR48, Magnum Dual Time, peça art déco 1990 oval ágata.
+- 1ª passada encerrada (83 fontes; últimas 3 sem novidade). Vermelha: 250 referências em 2010 (WatchProSite) e só ~60 listadas; joias/variações sem nome. 2ª passada: Atlante, Crystalight, Magnum Diver, Princess, Good Luck, Lace/Solitaire variantes, Tourbillon, Spider ouro.
+- Logo: gressive.jp/sites/default/files/brandLogo/103.jpg. G: site oficial não achado (vanderbauwede.com recusado, não confirmado).
