@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2065,
-  "ultima_versao": 1440,
+  "proxima_linha_marcas": 2067,
+  "ultima_versao": 1441,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30399,6 +30399,29 @@
       },
       "lote": "historico/passada_unica/lote_1440.json",
       "obs": "Akura (itens 138-144 das pendências dos posts) já estava aplicada desde a v1430; nada regravado. Veni Vidi Vici fica para a próxima execução (Venezianico grande, sozinha)."
+    },
+    {
+      "versao": 1441,
+      "data": "2026-12-23",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Ventura"
+      ],
+      "linha": 2067,
+      "relogios": 35,
+      "grande": true,
+      "vermelho": false,
+      "fontes": 68,
+      "site_bloqueado": true,
+      "lacunas": {
+        "Ventura": [
+          "C"
+        ]
+      },
+      "adiadas": [
+        "Veni Vidi Vici"
+      ],
+      "obs": "Venturian (linha 2068) pesquisada em parte; notas em historico/notas_Venturian.md"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
