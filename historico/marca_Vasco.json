@@ -1,0 +1,156 @@
+{
+ "marca": "Vasco",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 23/12/2026 (passada única): 31 relógios, das linhas atuais (Tout-Terrain, Grand Large, Solitaire automático, Surf Club, NASA® Worldtimer, 330, GTA) às antigas (Redoutable '67 e Indomptable '74 de 2016; Inflexible, Amiral, Solitaire, Terrible e Optimiste de 2017; Visionnaire, Téméraire '98, Intrépide, Nautique, Nocturne, Naval, Vasco x DNRED, Off-Road x Cayenne /10). A marca não usa referência (SKUs da loja são códigos internos/EAN). Não confundir com os relógios 'Vasco' vendidos pela Louis Pion/Galeries Lafayette (refs. XC40112…), que são de outra marca. Corrigido: H '@vascowatches' → '@vascowatch' (link das páginas oficiais notre-marque, a-propos e les-montres-24h); I (tirado 'região basca' e o texto genérico; fatos do site oficial e da imprensa de 2016–2017); D e J (antes genéricos). Ainda a verificar: ano de fundação (site oficial diz 2016; Comme un Camion diz 2015) e o sobrenome do criador Benjamin (Chamfeuil, só Yanko Design). Não achados: modelo 'Surf Club Côte d'Argent' (a página só mostra a coleção) e o relógio de parede de 24 h citado em 2017.",
+ "correcoes": {
+  "H": "@vascowatch",
+  "D": "Relógios de 24 horas (o ponteiro dá uma volta por dia) de design minimalista, montados na França com movimentos suíços e japoneses",
+  "I": "A Vasco nasceu em 2016 em Bordeaux, na França, e homenageia no nome o navegador Vasco da Gama. Desde o início faz só relógios de 24 horas, em que o ponteiro das horas dá uma volta por dia, inspirados nos relógios usados em submarinos e missões espaciais, com desenho minimalista de influência Bauhaus e a filosofia do \"Slow Time\". Os relógios são montados em Besançon.\n\nOs primeiros modelos, Redoutable '67 e Indomptable '74, saíram no Kickstarter em 2016, com quartzo suíço Ronda 515.24H; em 2017 veio uma segunda campanha, com Inflexible, Amiral, Solitaire, Terrible e Optimiste. Depois chegaram os automáticos com o calibre suíço SoProd C125 (Nautique, Nocturne e Naval) e, a partir de 2025, as linhas Tout-Terrain e Grand Large, com segundo fuso, além de séries como a Surf Club e a NASA® Worldtimer.\n\n[⚠️ a confirmar: criador Benjamin Chamfeuil (o primeiro nome aparece no blog oficial e na Comme un Camion; o sobrenome, só na Yanko Design) e ano de fundação (a Comme un Camion diz 2015)]",
+  "J": "Tout-Terrain (Off-Road, GR20 Corsica, Polar), Grand Large / Offshore, Solitaire, Surf Club, NASA® Worldtimer; antigos: Redoutable '67, Indomptable '74, Inflexible, Nautique, Nocturne e Naval"
+ },
+ "correcoes_fontes": {
+  "H": [
+   "https://vasco.watch/en/pages/notre-marque",
+   "https://vasco.watch/en/pages/a-propos",
+   "https://vasco.watch/en/pages/les-montres-24h"
+  ],
+  "D": [
+   "https://vasco.watch/en/pages/notre-marque",
+   "https://vasco.watch/en/pages/a-propos",
+   "https://vasco.watch/en/pages/les-montres-24h",
+   "https://vasco.watch/products.json?limit=250"
+  ],
+  "I": [
+   "https://vasco.watch/en/pages/notre-marque",
+   "https://vasco.watch/en/pages/a-propos",
+   "https://vasco.watch/en/pages/les-montres-24h",
+   "https://verygoodlord.com/vasco-montre/",
+   "https://thecoolector.com/vasco-24hr-watch",
+   "https://coolmaterial.com/style/vasco-24-hour-watches",
+   "https://www.yankodesign.com/2017/07/17/why-do-watches-still-have-12-hours/amp/",
+   "https://www.commeuncamion.com/guide/marques/vasco/",
+   "https://vasco.watch/products.json?limit=250"
+  ],
+  "J": [
+   "https://vasco.watch/products.json?limit=250",
+   "https://vasco.watch/en/pages/les-montres-24h"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://vasco.watch/products.json?limit=250",
+   "passada": 1,
+   "novos": 21
+  },
+  {
+   "url": "https://vasco.watch/en/pages/notre-marque",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/pages/a-propos",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/pages/les-montres-24h",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/products/tout-terrain-off-road-edition-limitee-dliccious",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vasco.watch/en/pages/vasco-x-dnred-en-detail",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vasco.watch/en/products/temeraire",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vasco.watch/en/collections/quartz/products/Visionnaire",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vasco.watch/en/blogs/le-journal-de-bord",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/blogs/le-journal-de-bord/etes-vous-prets",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://vasco.watch/en/blogs/le-journal-de-bord/un-debut-prometteur",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/collections/nasa-vasco.oembed",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/products/surf-club-cote-dargent",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://verygoodlord.com/vasco-montre/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.commeuncamion.com/2017/06/15/montre-vasco-watch-test-avis/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://coolmaterial.com/style/vasco-24-hour-watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.yankodesign.com/2017/07/17/why-do-watches-still-have-12-hours/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecoolector.com/vasco-24hr-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.commeuncamion.com/guide/marques/vasco/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dialicious.com/en/vasco/inflexible/review/63c2af11d8ab370ac472de46",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://vasco.watch/en/products/grand-large-offshore-noir-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchpatrol.net/seller/VASCO/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

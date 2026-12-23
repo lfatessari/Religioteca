@@ -1,0 +1,103 @@
+{
+ "marca": "Varius Watches",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 23/12/2026 (passada única): SEEK (preto e branco, em estoque) e TRIEX (Black, Black DLC e Smoke, em pré-venda). A marca não usa referência (a loja Wix só tem SKUs internos 0001, 0002, 003, 004, 005). O site diz que a TRIEX também terá a cor Steel Blue, ainda sem página. Corrigido: I (trocado o aviso '[⚠️ a confirmar: fundador Ken Mitchell, sede em Ohio…]' pelo que a página About do site oficial confirma) e J (antes só 'SEEK Black Dial'). Ainda a verificar: Kickstarter do Seek em 1º/09/2025 (só The Time Bum). O P.7 Pilot da Pancerna (2022) foi o projeto anterior do fundador, com outro nome; não entrou como relógio da Varius.",
+ "correcoes": {
+  "I": "A Varius Watches é uma marca americana de relógios fundada por Ken Mitchell em Columbus, Ohio, e tocada pela família Mitchell. A ideia nasceu na pandemia de covid-19, quando ele vendeu o laboratório de prótese dentária que tinha havia mais de 20 anos para se dedicar aos relógios. Antes dela, tentou lançar a marca Pancerna, com o P.7 Pilot, cuja campanha de financiamento coletivo não atingiu a meta; aposentou o nome e recomeçou como VARIUS, palavra latina para \"variado\".\n\nO primeiro modelo é o Seek, relógio de mergulho de titânio com movimento suíço automático Sellita SW200-1 e 300 m, apresentado em 2025 e financiado no Kickstarter. O segundo é o cronógrafo de titânio TRIEX, em pré-venda no fim de 2026.\n\n[⚠️ a confirmar: lançamento do Seek no Kickstarter em 1º de setembro de 2025 (só The Time Bum)]",
+  "J": "SEEK (mergulhador de titânio, 42 mm, Sellita SW200-1, 300 m; mostradores preto e branco; US$ 1.095) e TRIEX (cronógrafo de titânio, Ronda 5030.D, 200 m; Black, Black DLC e Smoke; pré-venda a US$ 599)"
+ },
+ "correcoes_fontes": {
+  "I": [
+   "https://www.variuswatches.com/about",
+   "https://www.thetimebum.com/2025/08/varius-seek.html",
+   "https://www.variuswatches.com/"
+  ],
+  "J": [
+   "https://www.variuswatches.com/watches",
+   "https://www.variuswatches.com/product-page/ti-diver",
+   "https://www.variuswatches.com/product-page/quest-1"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.variuswatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/watches",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.variuswatches.com/product-page/ti-diver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/product-page/ti-diver-white-dial",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/product-page/quest-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/product-page/quest-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/product-page/quest",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/head-to-head",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/gallery",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.variuswatches.com/navy-seal",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2025/08/varius-seek.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchreport.com/hands-on-with-the-varius-seek/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2022/01/pancerna-p-7-pilot.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/product/pancerna-watch-co-p7-pilot-watch-has-unique-rugged-design-with-outstanding-quality/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
