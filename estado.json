@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 464,
- "ultima_versao": 1460,
+ "proxima_linha_marcas": 491,
+ "ultima_versao": 1461,
  "historico": [
   {
    "data": "2026-10-16",
@@ -30933,6 +30933,36 @@
     "Burlap": 16
    },
    "vermelho": false
+  },
+  {
+   "versao": 1461,
+   "data": "2026-12-24",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Capusson": 3
+   },
+   "fontes": {
+    "Capusson": 11
+   },
+   "catalogo_fechado": {
+    "Capusson": [
+     "capusson.com/products.json",
+     "oclockstore.fr",
+     "montresalafrancaise.fr"
+    ]
+   },
+   "adiadas": [
+    "&cachet",
+    "CAP Watch"
+   ],
+   "lacunas": {
+    "Capusson": "BDEFGIJK",
+    "&cachet": "DGK",
+    "CAP Watch": "BCDGIK"
+   },
+   "vermelho": false,
+   "firecrawl": "com créditos (~5 usados)",
+   "pendencias_posts": "nenhuma nova (Akura já aplicada)"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31041,7 +31071,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-24T16:41:04Z",
- "ultimo_sinal": "2026-12-24T17:02:22Z"
+ "adiadas_obs": {}
 }

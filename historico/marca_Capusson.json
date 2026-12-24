@@ -1,0 +1,74 @@
+{
+ "marca": "Capusson",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (v1461): catálogo fechado com 3 versões do CS01 (Vert Héritage, Bleu Riviera, Brun Havane), conferido no site oficial (página inicial e products.json, publicados em 03/07/2025) e em duas lojas de fora (O'Clock Store e Montres à la française), que mostram as mesmas 3. A marca não usa referência: 'CS01' é o nome do modelo (campo vendor da loja; SKU vazio). As fichas do site dizem 'Épuisé' (esgotado) em 24/12/2026. A O'Clock Store diz 'tudo feito na França', mas o FAQ oficial diz que o polimento é em Portugal, mostrador e ponteiros vêm de Hong Kong e o movimento do Japão.",
+ "catalogo_fechado": {
+  "oficial": "https://www.capusson.com/products.json",
+  "confirmacoes": [
+   "https://oclockstore.fr/en/36-capusson",
+   "https://www.montresalafrancaise.fr/marque/capusson/"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://www.capusson.com/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.capusson.com/products.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/products/montre-capusson-vert-heritage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/products/montre-capusson-bleu-riviera",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/products/montre-capusson-brun-havane",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/pages/faq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oclockstore.fr/en/36-capusson",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montresalafrancaise.fr/marque/capusson/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/pages/savoir-faire",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.capusson.com/pages/contact-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oclockstore.fr/en/our-brands/164-brun-havane.html",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
