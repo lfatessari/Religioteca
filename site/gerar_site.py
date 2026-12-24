@@ -5,21 +5,26 @@ Uso: python3 gerar_site.py <planilha.xlsx> <pasta_saida> [--fotos <pasta_fotos>]
 
   --fotos     pasta do baixar_fotos.py (manifest.json + img/); as fotos baixadas
               são copiadas para <saida>/fotos/ e usadas no lugar dos links
+  --pacotes   fotos menores (AVIF de 300 px) juntadas em pacotes .zip
   --completo  gera a página com <!doctype>/<head> (para o GitHub Pages);
               sem isso, sai no formato do Artifact do Claude
+
+O site público usa --completo --pacotes: o GitHub Pages aceita até 1 GB, e só
+as fotos compactas cabem nisso (as de 400 px ficam guardadas no ramo "fotos").
 
 Saída:
   <saida>/index.html          página com o índice das marcas embutido
   <saida>/dados/NN.json       fichas completas (história + relógios), em lotes
 """
-import json, os, re, sys, unicodedata, urllib.parse
+import hashlib, json, os, re, sys, unicodedata, urllib.parse
 from collections import defaultdict
 import openpyxl
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from comum import chave, limpar_url, limpo  # noqa: E402
+from comum import aviso_publico, chave, limpar_url, limpo, texto_publico  # noqa: E402
 from linhas import agrupar, chave_ordem  # noqa: E402
 
+URL_SITE = "https://lfatessari.github.io/Religioteca/"   # trocar se o site ganhar domínio próprio
 AQUI = os.path.dirname(os.path.abspath(__file__))
 LIMITE_LOTE = 900_000  # bytes por arquivo de dados
 
@@ -63,7 +68,7 @@ def separar_historia(h):
         return ""
     h = re.sub(r"\[\s*⚠️?\s*([^\]]*)\]", tira, h)
     paras = [p.strip() for p in re.split(r"\n\s*\n|\n", h) if p.strip()]
-    return paras, "; ".join(a for a in aviso if a)
+    return paras, aviso_publico("; ".join(a for a in aviso if a))
 
 
 def lista(s):
@@ -157,7 +162,7 @@ def main(planilha, saida, pasta_fotos=None, completo=False, pacotes=False):
         if foto:
             usadas.add(foto)
             foto = "fotos/" + foto
-        m["relogios"].append([modelo, foto, limpo(r[4]), fonte])
+        m["relogios"].append([modelo, foto, texto_publico(r[4]), fonte])
 
     # slugs únicos
     usados = set()
@@ -180,7 +185,7 @@ def main(planilha, saida, pasta_fotos=None, completo=False, pacotes=False):
         if not rel:
             continue
         tit = agrupar([r[0] for r in rel], m["marca"])
-        ordem = sorted(range(len(rel)), key=lambda i: (chave_ordem(tit[i]), i))
+        ordem = sorted(range(len(rel)), key=lambda i: (chave_ordem(tit[i]), 0 if rel[i][1] else 1, i))  # com foto primeiro
         novos = []
         for i in ordem:
             novos.append(rel[i])   # nome completo, com a linha (pedido do usuário)
@@ -226,9 +231,44 @@ def main(planilha, saida, pasta_fotos=None, completo=False, pacotes=False):
     blocos10 = sorted(f[:-5] for f in os.listdir(os.path.join(AQUI, "geo", "t10")) if f.endswith(".json"))
     html = html.replace("/*__BLOCOS10__*/[]", json.dumps(blocos10))
     if completo:
+        if pacotes and pasta_fotos:
+            # Nome do pacote = conteúdo dele: uma página nova nunca lê um pacote antigo guardado
+            # no navegador (as posições das fotos mudam a cada atualização).
+            nomes = []
+            pasta_p = os.path.join(saida, "p")
+            for f in sorted(os.listdir(pasta_p)):
+                with open(os.path.join(pasta_p, f), "rb") as fh:
+                    novo = hashlib.sha1(fh.read()).hexdigest()[:12] + ".zip"
+                os.replace(os.path.join(pasta_p, f), os.path.join(pasta_p, novo))
+                nomes.append("p/" + novo)
+            assert len(set(nomes)) == len(nomes)
+            html = html.replace("/*__PACOTES__*/null", json.dumps(nomes))
+        resumo = hashlib.sha1()
+        for f in sorted(os.listdir(os.path.join(saida, "dados"))):
+            with open(os.path.join(saida, "dados", f), "rb") as fh:
+                resumo.update(fh.read())
+        html = html.replace('/*__VERSAO__*/""', json.dumps("?v=" + resumo.hexdigest()[:10]))
+        titulo = "<title>Relogioteca — Atlas Horológico</title>"
+        assert html.count(titulo) == 1
+        html = html.replace(titulo, "")
+        n_marcas = f"{len(marcas):,}".replace(",", ".")
+        n_rel = f"{sum(len(m['relogios']) for m in marcas):,}".replace(",", ".")
+        descricao = f"Atlas de {n_marcas} marcas e {n_rel} relógios: origem, história, faixa de preço e galeria de modelos."
         html = ('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">'
                 '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-                '<meta name="description" content="Atlas das marcas de relógios do @relogioteca: história, faixa de preço e galeria de modelos.">'
+                + titulo +
+                f'<meta name="description" content="{descricao}">'
+                f'<link rel="canonical" href="{URL_SITE}">'
+                '<link rel="icon" type="image/png" href="publico/icone.png">'
+                '<link rel="apple-touch-icon" href="publico/icone.png">'
+                '<meta name="theme-color" content="#0B0B0A">'
+                '<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">'
+                '<meta property="og:title" content="Relogioteca — O Maior Atlas Horológico do Mundo">'
+                f'<meta property="og:description" content="{descricao}">'
+                f'<meta property="og:url" content="{URL_SITE}">'
+                f'<meta property="og:image" content="{URL_SITE}publico/capa.jpg">'
+                '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+                '<meta name="twitter:card" content="summary_large_image">'
                 '</head><body>' + html + '</body></html>')
     with open(os.path.join(saida, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(html)
@@ -236,6 +276,9 @@ def main(planilha, saida, pasta_fotos=None, completo=False, pacotes=False):
     import shutil
     # contornos detalhados do globo (carregados só quando a pessoa aproxima)
     shutil.copytree(os.path.join(AQUI, "geo"), os.path.join(saida, "geo"), dirs_exist_ok=True)
+
+    if completo:
+        shutil.copytree(os.path.join(AQUI, "publico"), os.path.join(saida, "publico"), dirs_exist_ok=True)
 
     if pasta_fotos:
         destino = os.path.join(saida, "fotos")

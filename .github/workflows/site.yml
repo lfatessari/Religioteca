@@ -1,7 +1,8 @@
 # Site público da Relogioteca (GitHub Pages)
-# A cada planilha nova: baixa só as fotos novas e guarda no ramo "fotos".
-# Publicar o site no GitHub Pages fica DESLIGADO até a variável PUBLICAR_SITE do repositório
-# ser "sim" (Settings → Secrets and variables → Actions → Variables) e o Pages estar ligado.
+# A cada planilha nova: baixa só as fotos novas (guardadas no ramo "fotos"), monta o site e publica.
+# O site público usa as fotos em versão compacta (300 px, AVIF), porque o GitHub Pages aceita até 1 GB.
+# Para tirar o site do ar: Settings → Pages → Unpublish site; e criar a variável PUBLICAR_SITE = "nao"
+# (Settings → Secrets and variables → Actions → Variables) para ele não voltar sozinho.
 # Uma vez por dia também roda sozinho, para tentar de novo as fotos que falharam.
 name: Site público
 
@@ -74,23 +75,38 @@ jobs:
             if [ "$(cat acervo/pendentes.txt)" = "0" ]; then break; fi
           done
 
+      # Só depois de guardar as fotos: a pasta "previa" (fotos compactas prontas) não vai para o ramo.
+      - name: Recuperar as fotos compactas já convertidas
+        uses: actions/cache/restore@v4
+        with:
+          path: acervo/previa
+          key: previa-300-48-${{ hashFiles('acervo/manifest.json') }}
+          restore-keys: previa-300-48-
+
       - name: Montar o site
         run: |
           PLANILHA=$(ls planilha/*.xlsx | sort -V | tail -1)
-          python3 site/gerar_site.py "$PLANILHA" _site --fotos acervo --completo
+          python3 site/gerar_site.py "$PLANILHA" _site --fotos acervo --completo --pacotes
           touch _site/.nojekyll
           TAM=$(du -sm _site | cut -f1)
           echo "Tamanho do site: ${TAM} MB (limite do GitHub Pages: 1024 MB)"
           if [ "$TAM" -gt 900 ]; then echo "::warning::O site está com ${TAM} MB, perto do limite de 1 GB do GitHub Pages."; fi
+          if [ "$TAM" -gt 1020 ]; then echo "::error::O site passou de 1 GB e não cabe no GitHub Pages."; exit 1; fi
+
+      - name: Guardar as fotos compactas para a próxima vez
+        uses: actions/cache/save@v4
+        with:
+          path: acervo/previa
+          key: previa-300-48-${{ hashFiles('acervo/manifest.json') }}
 
       - uses: actions/upload-pages-artifact@v3
-        if: vars.PUBLICAR_SITE == 'sim'
+        if: vars.PUBLICAR_SITE != 'nao'
         with:
           path: _site
 
   publicar:
     needs: construir
-    if: vars.PUBLICAR_SITE == 'sim'
+    if: vars.PUBLICAR_SITE != 'nao'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

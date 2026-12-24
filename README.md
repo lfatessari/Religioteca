@@ -8,7 +8,9 @@ A planilha mais recente fica em `planilha/`.
 
 ## Site público
 
-O site (Atlas Horológico) é gerado a partir da planilha pelo GitHub Actions (`.github/workflows/site.yml`) e (quando ligado) publicado no GitHub Pages. Por enquanto só as fotos são baixadas; para publicar, ligar o Pages e criar a variável `PUBLICAR_SITE` = `sim` em Settings → Secrets and variables → Actions → Variables.
+Endereço: https://lfatessari.github.io/Religioteca/
+
+O site (Atlas Horológico) é gerado a partir da planilha pelo GitHub Actions (`.github/workflows/site.yml`) e publicado no GitHub Pages a cada planilha nova. O Pages aceita até 1 GB, então o site usa as fotos em versão compacta (300 px); as de 400 px ficam no ramo `fotos`. Quando passar de 1 GB, as fotos precisam ir para outro serviço (ex.: Cloudflare R2). Para tirar o site do ar: Settings → Pages → Unpublish site, e criar a variável `PUBLICAR_SITE` = `nao`.
 
 - `site/baixar_fotos.py` baixa as fotos da aba Relógios, reduz para 400 px (WebP) e guarda no ramo `fotos` (só as novas a cada vez).
 - `site/gerar_site.py` monta a página e os arquivos de dados com as marcas, histórias e galerias.
