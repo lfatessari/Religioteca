@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Antoine Faber": "marca só com Instagram (@antoinefaberwatches); 7 buscas só com homônimos (Aaron Faber, Antoine Preziuso, Faber Denmark), sem site, Instagram não abre e Firecrawl sem créditos (24/12/2026, v1449)",
     "6K Watch Co": "marca do Colorado (6kwatchco.square.site, peças em pequenas séries com mostradores antigos de bolso, ex.: Elgin Masonic build #4); a loja é montada por JavaScript e só mostrou o cabeçalho; fora dela só FOX21 e YouTube (não abriram); Firecrawl sem créditos (24/12/2026, v1448)",
     "A and A Watches": "marca inglesa só com Instagram (@aandawatches); 4 buscas só com homônimos, sem site e Firecrawl sem créditos (24/12/2026, v1448)",
     "Via Mon": "marca saudita só com Instagram (@viamon.watches); nenhuma fonte na web (3 buscas só com homônimos), sem site na coluna G e Firecrawl sem créditos (24/12/2026, v1445)",
