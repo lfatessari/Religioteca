@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 374,
-  "ultima_versao": 1456,
+  "proxima_linha_marcas": 393,
+  "ultima_versao": 1457,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30825,6 +30825,35 @@
         "Biotic": "BCDEFIJ"
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1457,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Blackwell": {
+          "linha": 383,
+          "relogios": 100,
+          "fontes": 43,
+          "grande": true,
+          "vermelho": false
+        },
+        "Blesbert": {
+          "linha": 388,
+          "relogios": 8,
+          "fontes": 17,
+          "so_site_oficial": true
+        }
+      },
+      "adiadas": [
+        "Blue Lake (não é marca: loja de Genebra)"
+      ],
+      "lacunas": {
+        "Blackwell": "DEFGIJ",
+        "Blesbert": "BDEFGIJ",
+        "Blue Lake": "BCDGI"
+      },
       "firecrawl": "sem créditos"
     }
   ],

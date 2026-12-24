@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 374,
-  "ultima_versao": 1456,
+  "proxima_linha_marcas": 393,
+  "ultima_versao": 1457,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30826,6 +30826,35 @@
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1457,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Blackwell": {
+          "linha": 383,
+          "relogios": 100,
+          "fontes": 43,
+          "grande": true,
+          "vermelho": false
+        },
+        "Blesbert": {
+          "linha": 388,
+          "relogios": 8,
+          "fontes": 17,
+          "so_site_oficial": true
+        }
+      },
+      "adiadas": [
+        "Blue Lake (não é marca: loja de Genebra)"
+      ],
+      "lacunas": {
+        "Blackwell": "DEFGIJ",
+        "Blesbert": "BDEFGIJ",
+        "Blue Lake": "BCDGI"
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30934,32 +30963,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T12:43:39Z",
-  "ultimo_sinal": "2026-12-24T13:11:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Blackwell",
-      "Blesbert",
-      "Blue Lake"
-    ],
-    "linha_marcas": 383,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Blackwell.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }
