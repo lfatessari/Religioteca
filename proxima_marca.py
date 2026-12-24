@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Arconel": "marca só com Instagram (@arconel_watches); 3 buscas só com Arcon, Arcanaut, Arcange, Hermès Arceau; sem site, Firecrawl sem créditos (24/12/2026)",
+    "Arewe": "marca só com Instagram (@areweatelier, apareceu na busca mas o web-fetch foi bloqueado por robots); 3 buscas sem site nem outra fonte; Firecrawl sem créditos (24/12/2026)",
     "Aphel": "marca só com Instagram (@aphel_watches); 7 buscas (inclusive aspas, A01, site:instagram) só trouxeram a antiga Aphel Co. Ltd de Hong Kong (fabricante de movimentos/relógios baratos, homônima?) e a Cypher Aphelion; sem site, lug2lug sem a marca, Firecrawl sem créditos (24/12/2026)",
     "APIS": "marca com Instagram @apis_watch; a busca trouxe apiswatch.com ('Apis Independent Watchmakers', páginas / e /pages/watches), mas o web-fetch deu ROBOTS_UNREACHABLE nas duas e nenhuma fonte de fora (loja, imprensa) apareceu em 7 buscas; Firecrawl sem créditos (24/12/2026). Tentar de novo só com navegador ou créditos",
     "Archer's Hour": "marca só com Instagram (@archershour); 6 buscas só com homônimos (Henry Archer, Sekonda Archer, Koda Archer, Zeroo Archer), sem site, lug2lug e Watchonista sem a marca, Firecrawl sem créditos (24/12/2026)",

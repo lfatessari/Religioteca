@@ -30721,13 +30721,12 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-24T05:43:01Z",
-  "ultimo_sinal": "2026-12-24T05:45:05Z",
+  "ultimo_sinal": "2026-12-24T05:51:20Z",
   "em_andamento": {
     "marcas": [
-      "Arconel",
-      "Arewe",
       "Arilus"
     ],
-    "obs": "Aphel, APIS e Archer's Hour adiadas (sem fontes); seguindo com as próximas"
+    "obs": "Arilus pesquisada (9 relógios, 26 fontes), gravando v1450; Aphel, APIS, Archer's Hour, Arconel, Arewe adiadas",
+    "relogios": "historico/dados_Arilus.txt"
   }
 }
