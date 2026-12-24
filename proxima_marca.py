@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Bedford": "marca só com Instagram (@bedford_watches); 4 buscas só trouxeram homônimos (bedfordwatches.uk de Leeds sem modelos nem ligação com o Instagram, bedfordwatches.co.uk vintage em construção, @bedfordwatches, antiga Bedford Watch Co. suíça); Firecrawl sem créditos (24/12/2026, v1455)",
+    "Bergvento": "marca só com Instagram (@bergventowatches); 4 buscas só trouxeram homônimos (Berg Watches, Bering, Hydrogen Vento, Ebel Vento); sem site, loja ou imprensa; Firecrawl sem créditos (24/12/2026, v1455)",
     "Batemans": "marca só com Instagram (@batemanswatches); 7 buscas (\"Batemans watches\", \"batemanswatches\", instagram, kickstarter, microbrand) só trouxeram o leiloeiro homônimo Batemans of Stamford e outras marcas; sem site, sem loja, sem imprensa; Firecrawl sem créditos (24/12/2026, v1454)",
     "Balna": "marca só com Instagram (@balnawatches) e Facebook, ambos bloqueados por robots; 5 buscas só trouxeram homônimos (Balmain, Baltany, Balta); sem site, Firecrawl sem créditos (24/12/2026, v1453)",
     "ARX": "marca só com Instagram (@arx.swiss); 5 buscas (inclusive \"arx.swiss\" entre aspas e site:arx.swiss) só trouxeram homônimos (ARX Gruppe AG, família von Arx, Jos Von Arx, criptomoeda Arcium); sem site, Firecrawl sem créditos (24/12/2026, v1451)",
