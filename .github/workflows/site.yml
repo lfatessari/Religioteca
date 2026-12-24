@@ -1,8 +1,8 @@
 # Site público da Relogioteca (GitHub Pages)
 # A cada planilha nova: baixa só as fotos novas (guardadas no ramo "fotos"), monta o site e publica.
 # O site público usa as fotos em versão compacta (300 px, AVIF), porque o GitHub Pages aceita até 1 GB.
-# Para tirar o site do ar: Settings → Pages → Unpublish site; e criar a variável PUBLICAR_SITE = "nao"
-# (Settings → Secrets and variables → Actions → Variables) para ele não voltar sozinho.
+# A publicação no GitHub Pages está DESLIGADA (só liga com a variável PUBLICAR_SITE = "sim"): o plano
+# é publicar em outro serviço, com domínio próprio.
 # Uma vez por dia também roda sozinho, para tentar de novo as fotos que falharam.
 name: Site público
 
@@ -100,13 +100,13 @@ jobs:
           key: previa-300-48-${{ hashFiles('acervo/manifest.json') }}
 
       - uses: actions/upload-pages-artifact@v3
-        if: vars.PUBLICAR_SITE != 'nao'
+        if: vars.PUBLICAR_SITE == 'sim'
         with:
           path: _site
 
   publicar:
     needs: construir
-    if: vars.PUBLICAR_SITE != 'nao'
+    if: vars.PUBLICAR_SITE == 'sim'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
