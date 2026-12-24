@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2081,
-  "ultima_versao": 1445,
+  "proxima_linha_marcas": 2082,
+  "ultima_versao": 1446,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30525,6 +30525,25 @@
       "site_bloqueado": "vianney-halter.com, vianiwatches.com (PROVENANCE_REQUIRED)",
       "lote": "historico/passada_unica/lote_1445.json",
       "obs": "Firecrawl sem créditos; Via Mon sem nenhuma fonte; VIANI só imprensa sem fotos por modelo; Vianney Halter com 39 relógios incluindo colaborações; Antiqua Ocean excluído (1º de abril)"
+    },
+    {
+      "versao": 1446,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Viceroy"
+      ],
+      "adiadas": [],
+      "linhas_marcas": [
+        2082
+      ],
+      "linhas_relogios": "201426-201750",
+      "relogios": 325,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 75,
+      "site_bloqueado": "viceroy.es parcial (PROVENANCE_REQUIRED na home e products.json)",
+      "obs": "Firecrawl sem créditos; pendências da Akura (itens 138-144) já estavam aplicadas (v1430)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30633,35 +30652,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T01:43:07Z",
-  "ultimo_sinal": "2026-12-24T02:19:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Viceroy"
-    ],
-    "linha_marcas": 2082,
-    "grande": true,
-    "relogios": "historico/parcial_Viceroy_relogios.py",
-    "fontes": "historico/parcial_Viceroy_fontes.txt",
-    "notas": "historico/notas_Viceroy.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "passada2",
-      "passada3"
-    ],
-    "passada": 2,
-    "obs": "gravando v1446"
-  }
+  "adiadas_obs": {}
 }
