@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 491,
-  "ultima_versao": 1461,
+  "ultima_versao": 1462,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30963,6 +30963,23 @@
       "vermelho": false,
       "firecrawl": "com créditos (~5 usados)",
       "pendencias_posts": "nenhuma nova (Akura já aplicada)"
+    },
+    {
+      "versao": 1462,
+      "data": "2026-12-24",
+      "tipo": "pedido_usuario",
+      "marcas_modelos": {
+        "6K Watch Co": 31
+      },
+      "lacunas": {
+        "6K Watch Co": "CEFIJ"
+      },
+      "fontes": {
+        "6K Watch Co": 40
+      },
+      "vermelho": false,
+      "firecrawl": "com créditos",
+      "obs": "Pesquisa pedida na conversa para o post do Instagram; marca saiu das ADIADAS. 3 relógios antigos de outras marcas à venda na loja (Elgin 607, Oriosa, Buren) ficaram de fora."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31071,15 +31088,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T17:23:41Z",
-  "ultimo_sinal": "2026-12-24T17:44:31Z",
-  "em_andamento": {
-    "marcas": [
-      "6K Watch Co"
-    ],
-    "linha_marcas": 12,
-    "grande": false,
-    "obs": "pedido do usuário na conversa (post): pesquisa com o navegador dele; não retomar sem ler historico/notas_6K.md"
-  }
+  "adiadas_obs": {}
 }
