@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 248,
- "ultima_versao": 1451,
+ "proxima_linha_marcas": 265,
+ "ultima_versao": 1452,
  "historico": [
   {
    "data": "2026-10-16",
@@ -30675,6 +30675,45 @@
    },
    "pendencias_posts": "Akura (itens 138–144) já estavam aplicadas; nada gravado",
    "firecrawl": "sem créditos"
+  },
+  {
+   "versao": 1452,
+   "data": "2026-12-24",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Augarde": {
+     "linha": 258,
+     "relogios": 41,
+     "vermelho": false,
+     "grande": false,
+     "fontes": 18,
+     "site_bloqueado": true
+    },
+    "Augé": {
+     "linha": 259,
+     "relogios": 3,
+     "vermelho": false,
+     "grande": false,
+     "fontes": 13,
+     "catalogo_fechado": true
+    },
+    "Auret": {
+     "linha": 265,
+     "relogios": 3,
+     "vermelho": false,
+     "grande": false,
+     "fontes": 15,
+     "catalogo_fechado": true
+    }
+   },
+   "adiadas": [],
+   "lacunas": {
+    "Augarde": "BCDEFGIJK",
+    "Augé": "BCDEFGIJK",
+    "Auret": "BDEFGIJK"
+   },
+   "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+   "firecrawl": "sem créditos"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -30783,24 +30822,5 @@
   "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
  },
  "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
- "adiadas_obs": {},
- "em_execucao": "2026-12-24T07:43:11Z",
- "ultimo_sinal": "2026-12-24T08:13:54Z",
- "em_andamento": {
-  "marcas": [
-   "Augarde",
-   "Augé",
-   "Auret"
-  ],
-  "linha_marcas": 258,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "pesquisa concluída",
-   "gravação em curso"
-  ],
-  "passada": 1
- }
+ "adiadas_obs": {}
 }
