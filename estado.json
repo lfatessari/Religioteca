@@ -30661,7 +30661,7 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-24T03:42:55Z",
-  "ultimo_sinal": "2026-12-24T03:46:43Z",
+  "ultimo_sinal": "2026-12-24T03:57:58Z",
   "em_andamento": {
     "marcas": [
       "Abeler & Söhne"
@@ -30671,9 +30671,21 @@
     "notas": "historico/notas_Abeler.md",
     "secoes_feitas": [
       "1",
-      "4"
+      "2",
+      "2c",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b",
+      "2a passada"
     ],
-    "passada": 1,
-    "obs": "6K Watch Co e A and A Watches: sem fontes para modelos (ADIADAS); dados achados ficam no lote desta execução"
+    "passada": 2,
+    "obs": "6K Watch Co e A and A Watches: sem fontes para modelos (ADIADAS); dados achados ficam no lote desta execução",
+    "relogios": "historico/dados_Abeler.txt"
   }
 }
