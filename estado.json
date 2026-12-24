@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 349,
-  "ultima_versao": 1455,
+  "proxima_linha_marcas": 374,
+  "ultima_versao": 1456,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30795,6 +30795,37 @@
       "vermelho": false,
       "site_bloqueado": true,
       "obs": "Belos: 6 versões (Utö, Huvudskär) + dados B–J; Bedford e Bergvento sem fontes (ADIADAS)"
+    },
+    {
+      "versao": 1456,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Bierkensteyn": {
+          "linha": 369,
+          "relogios": 13,
+          "vermelho": false,
+          "grande": false,
+          "fontes": 19
+        },
+        "Biotic": {
+          "linha": 374,
+          "relogios": 4,
+          "vermelho": false,
+          "grande": false,
+          "fontes": 18
+        }
+      },
+      "adiadas": [
+        "Bilic Watch Company"
+      ],
+      "lacunas": {
+        "Bierkensteyn": "BCDEFGIJ",
+        "Bilic Watch Company": "BCDEFGIJ",
+        "Biotic": "BCDEFIJ"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30903,25 +30934,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T11:43:15Z",
-  "ultimo_sinal": "2026-12-24T12:09:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Bierkensteyn",
-      "Bilic Watch Company",
-      "Biotic"
-    ],
-    "linha_marcas": 369,
-    "grande": false,
-    "notas": "historico/notas_bateria_v1456.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "4-10",
-      "gravando"
-    ],
-    "passada": 1
-  }
+  "adiadas_obs": {}
 }

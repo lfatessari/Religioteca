@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 349,
-  "ultima_versao": 1455,
+  "proxima_linha_marcas": 374,
+  "ultima_versao": 1456,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30795,6 +30795,37 @@
       "vermelho": false,
       "site_bloqueado": true,
       "obs": "Belos: 6 versões (Utö, Huvudskär) + dados B–J; Bedford e Bergvento sem fontes (ADIADAS)"
+    },
+    {
+      "versao": 1456,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Bierkensteyn": {
+          "linha": 369,
+          "relogios": 13,
+          "vermelho": false,
+          "grande": false,
+          "fontes": 19
+        },
+        "Biotic": {
+          "linha": 374,
+          "relogios": 4,
+          "vermelho": false,
+          "grande": false,
+          "fontes": 18
+        }
+      },
+      "adiadas": [
+        "Bilic Watch Company"
+      ],
+      "lacunas": {
+        "Bierkensteyn": "BCDEFGIJ",
+        "Bilic Watch Company": "BCDEFGIJ",
+        "Biotic": "BCDEFIJ"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
