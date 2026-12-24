@@ -1,0 +1,46 @@
+{
+ "marca": "Balbin",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "balbinwatches.com",
+  "motivo": "Marca de um relojoeiro só (Jolo Balbin, Filipinas). Buscas 'Balbin watches', '\"balbinwatches\" OR \"Balbin Watches\"' e 'Jolo Balbin watchmaker Philippines' só trouxeram o site oficial, homônimos (Balmain, Baltany) e um post do próprio fundador no WatchCrunch (não é fonte independente); nenhuma loja, imprensa ou banco de dados; Firecrawl sem créditos."
+ },
+ "observacoes": "Relógios gravados em 24/12/2026 SÓ com o site oficial balbinwatches.com (exceção 'só site oficial': nenhuma loja, imprensa ou banco de dados fala da marca; a única outra página é um post do próprio fundador no WatchCrunch). 3 linhas: Personal Watch (série Silhouette), Alpha (cancelado) e o protótipo Through the Windowpane: Horizon. A página 'Bespoke Watches' diz só 'em breve'. Fora da planilha: o post do fundador no WatchCrunch (25/03/2024, watchcrunch.com/jpbalbin) mostra outro relógio sob encomenda, sem nome, com mostrador de capiz e coração aberto (Seiko NH70, cerca de 39 mm) — não virou linha por não ter nome nem estar no site.",
+ "fontes": [
+  {
+   "url": "https://www.balbinwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balbinwatches.com/alpha-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.balbinwatches.com/about/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.balbinwatches.com/silhouette-series-personal-watch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.balbinwatches.com/watch-concept/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.balbinwatches.com/bespoke-watches/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
