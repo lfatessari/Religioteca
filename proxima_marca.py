@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Blue Lake": "não é marca: bluelakewatches.com é uma loja online de Genebra (antiga Behrens Europe, 2022; nome atual desde 01/2025) que revende Behrens, Konstantin Chaykin, Anton Suhanov, Czapek e CIGA Design; dados B, C, D, G e I gravados; sugerido remover a linha (24/12/2026, v1457)",
     "Bilic Watch Company": "um só modelo visto (Leklu); site bilicwatchco.com bloqueado (robots), Firecrawl sem créditos; só 5 fontes de fora (WatchCrunch, Oracle of Time, Watch Arc, Vimeo); uhrforum.de e YouTube não abriram (24/12/2026, v1456)",
     "Bedford": "marca só com Instagram (@bedford_watches); 4 buscas só trouxeram homônimos (bedfordwatches.uk de Leeds sem modelos nem ligação com o Instagram, bedfordwatches.co.uk vintage em construção, @bedfordwatches, antiga Bedford Watch Co. suíça); Firecrawl sem créditos (24/12/2026, v1455)",
     "Bergvento": "marca só com Instagram (@bergventowatches); 4 buscas só trouxeram homônimos (Berg Watches, Bering, Hydrogen Vento, Ebel Vento); sem site, loja ou imprensa; Firecrawl sem créditos (24/12/2026, v1455)",

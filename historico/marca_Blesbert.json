@@ -1,0 +1,101 @@
+{
+ "marca": "Blesbert",
+ "usa_codigos": false,
+ "logo": "https://blesbert.com/cdn/shop/files/PNG-01_160x.png?v=1626701349",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 24/12/2026 (v1457) só com o site oficial (exceção 'marca nova só com o site oficial'): o CIRO, único modelo, em 8 versões (preto e prata × pulseiras Oasis, Levity, Milanese e couro), tiradas de 17 páginas de blesbert.com. Buscas ('Blesbert watch', 'Blesbert watches automatic microbrand', 'blesbert carbon watch', 'blesbert CIRO carbon fiber watch review Ronda', site:blesbert.com) não trouxeram loja, imprensa nem anúncio de fora com os modelos; só Crunchbase (perfil da empresa) e LinkedIn (bloqueado). A marca não usa referência (nenhum SKU nas fichas). As pulseiras avulsas (Oasis, Milanese, Dromeda etc.) não entraram.",
+ "so_site_oficial": {
+  "dominio": "blesbert.com",
+  "motivo": "5 buscas (inclusive site:, carbon, CIRO review) só trouxeram o próprio site e o Crunchbase (sem modelos); nenhuma loja, revista ou anúncio de fora; Firecrawl sem créditos; LinkedIn bloqueado (robots)"
+ },
+ "fontes": [
+  {
+   "url": "https://blesbert.com/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://blesbert.com/pages/faq",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://blesbert.com/collections/dromeda",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/products/ciro-silver-levity",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/en-it/products/oasis-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/en-fr/collections/ciro-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/blogs/magazine/story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/products/ciro-black-oasis",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/products/ciro-silver-oasis",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/products/ciro-black-levity",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro/products/ciro-black-milanese",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro/products/ciro-silver-milanese",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro/products/ciro-black-leather",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://blesbert.com/collections/ciro/products/ciro-silver-leather",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
