@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "6K Watch Co": "marca do Colorado (6kwatchco.square.site, peças em pequenas séries com mostradores antigos de bolso, ex.: Elgin Masonic build #4); a loja é montada por JavaScript e só mostrou o cabeçalho; fora dela só FOX21 e YouTube (não abriram); Firecrawl sem créditos (24/12/2026, v1448)",
+    "A and A Watches": "marca inglesa só com Instagram (@aandawatches); 4 buscas só com homônimos, sem site e Firecrawl sem créditos (24/12/2026, v1448)",
     "Via Mon": "marca saudita só com Instagram (@viamon.watches); nenhuma fonte na web (3 buscas só com homônimos), sem site na coluna G e Firecrawl sem créditos (24/12/2026, v1445)",
     "VIANI": "marca americana de relógios solares com numerais hindi (Sunny Bhathela); vianiwatches.com deu PROVENANCE_REQUIRED e Firecrawl sem créditos; a imprensa (~7 matérias) cita 8–10 modelos sem nome nem foto por modelo (24/12/2026, v1445)",
     "Vescari": "marca holandesa (Chestor desde o Kickstarter de 2019, Miyota 6S21; VSC-02BS-02, VSC-02BS-03 e VSC-03RP-01 Reverse Blue Panda com Seiko VK63, 250 peças); vescari.com deu PROVENANCE_REQUIRED e Firecrawl sem créditos; fora dele só ~10 fontes (WatchPilot, MasterHorologer, Wristwatch Review, Time Bum, Geeky Gadgets, Coolector, Total Design Reviews), abaixo do mínimo de 15 (23/12/2026, v1444)",

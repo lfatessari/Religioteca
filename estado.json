@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2503,
-  "ultima_versao": 1447,
+  "proxima_linha_marcas": 23,
+  "ultima_versao": 1448,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30551,6 +30551,34 @@
       "tipo": "marcas_novas",
       "marcas_novas": 447,
       "obs": "Pedido do usuário na conversa (23/12/2026): 447 marcas seguidas pela @microbrand.spotter que não estavam na planilha, inseridas em ordem alfabética na aba Marcas só com nome (A), Instagram (H) e origem (M). Lista em historico/marcas_novas_2026-12-23/novas.json e linhas novas em linhas.json. Aba Relógios não mudou. Links clicáveis da coluna K que apontavam para o logo de outra marca (21) voltaram a bater com o texto da célula. proxima_linha_marcas, marcas_ja_feitas_fora_da_ordem e as linhas nos títulos dos avisos já foram deslocados; números de linha citados dentro dos textos e no histórico são os antigos: achar sempre pelo NOME."
+    },
+    {
+      "versao": 1448,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Abeler & Söhne": {
+          "linha": 23,
+          "relogios": 186,
+          "vermelho": true,
+          "grande": true,
+          "fontes": 36,
+          "passadas": {
+            "1": 26,
+            "2": 10
+          }
+        }
+      },
+      "adiadas": [
+        "6K Watch Co",
+        "A and A Watches"
+      ],
+      "lacunas": {
+        "6K Watch Co": "BDGK",
+        "A and A Watches": "nada",
+        "Abeler & Söhne": "BCDEFGIJK"
+      },
+      "pendencias_posts": "Akura (itens 138–144) já estavam aplicadas; nada gravado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30659,33 +30687,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T03:42:55Z",
-  "ultimo_sinal": "2026-12-24T04:19:46Z",
-  "em_andamento": {
-    "marcas": [
-      "Abeler & Söhne"
-    ],
-    "linha_marcas": 23,
-    "grande": true,
-    "notas": "historico/notas_Abeler.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "obs": "6K Watch Co e A and A Watches: sem fontes para modelos (ADIADAS); dados achados ficam no lote desta execução",
-    "relogios": "historico/dados_Abeler.txt"
-  }
+  "adiadas_obs": {}
 }
