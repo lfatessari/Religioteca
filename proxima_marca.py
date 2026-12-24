@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "&cachet": "não é marca de relógios: andcachet.com é uma curadoria de objetos de marcas e artesãos estrangeiros para o mercado indiano, só com lista de espera; nenhum relógio próprio (24/12/2026, v1461)",
+    "CAP Watch": "ainda não lançou relógio: cap-watch.com (Basileia) mostra só protótipo (outono de 2022) e uma campanha de financiamento coletivo anunciada; nenhum modelo com nome, preço ou foto final (24/12/2026, v1461)",
     "Bulla": "marca histórica suíça (Porrentruy, 1872–1973) relançada em 2026: o único modelo novo, Héritage Field, só está anunciado (loja fechada por senha, lista de espera); os antigos à venda são anúncios genéricos sem nome de modelo nem referência (24/12/2026, v1460)",
     "Bröhme": "ainda não lançou relógio: brohme.com só mostra um anúncio e o Instagram anuncia a primeira série ('Siete Colores') para 15/01/2027 (24/12/2026, v1459)",
     "Brushstroke": "ainda não lançou relógio: o Instagram @brushstrokewatches anuncia o lançamento da marca para 2027 (séries Red-Path e Blue-Storm em preparação); sem site nem loja (24/12/2026, v1459)",
