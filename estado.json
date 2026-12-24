@@ -30752,5 +30752,22 @@
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
   "adiadas_obs": {},
   "em_execucao": "2026-12-24T06:43:02Z",
-  "ultimo_sinal": "2026-12-24T06:43:02Z"
+  "ultimo_sinal": "2026-12-24T06:45:04Z",
+  "em_andamento": {
+    "marcas": [
+      "Arits",
+      "ARX",
+      "AttoVerticale"
+    ],
+    "linha_marcas": 191,
+    "grande": false,
+    "relogios": "historico/parcial_Arits_relogios.txt",
+    "fontes": "historico/parcial_Arits_fontes.txt",
+    "notas": "historico/notas_Arits.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "v1451; Firecrawl sem créditos; ARX sem fontes até agora"
+  }
 }
