@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 393,
-  "ultima_versao": 1457,
+  "proxima_linha_marcas": 415,
+  "ultima_versao": 1458,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30855,6 +30855,31 @@
         "Blue Lake": "BCDGI"
       },
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1458,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Boston and Stewill": {
+          "linha": 415,
+          "relogios": 9,
+          "fontes": 21,
+          "grande": false,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Bobani",
+        "Bordface"
+      ],
+      "lacunas": {
+        "Boston and Stewill": "BCDEFIJ",
+        "Bobani": "só M",
+        "Bordface": "só M"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "com créditos (13 usados)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

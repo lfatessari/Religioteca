@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 393,
-  "ultima_versao": 1457,
+  "proxima_linha_marcas": 415,
+  "ultima_versao": 1458,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30855,6 +30855,31 @@
         "Blue Lake": "BCDGI"
       },
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1458,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Boston and Stewill": {
+          "linha": 415,
+          "relogios": 9,
+          "fontes": 21,
+          "grande": false,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Bobani",
+        "Bordface"
+      ],
+      "lacunas": {
+        "Boston and Stewill": "BCDEFIJ",
+        "Bobani": "só M",
+        "Bordface": "só M"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "com créditos (13 usados)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30963,24 +30988,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T13:43:19Z",
-  "ultimo_sinal": "2026-12-24T14:24:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Boston and Stewill"
-    ],
-    "linha_marcas": 415,
-    "grande": false,
-    "relogios": "historico/parcial_Boston_and_Stewill_relogios.txt",
-    "fontes": "historico/parcial_Boston_and_Stewill_fontes.txt",
-    "notas": "historico/notas_Boston_and_Stewill.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3"
-    ],
-    "passada": 1,
-    "obs": "Bobani e Bordface sem fontes: vão para ADIADAS"
-  }
+  "adiadas_obs": {}
 }
