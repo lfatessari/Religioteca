@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 449,
-  "ultima_versao": 1459,
+  "proxima_linha_marcas": 464,
+  "ultima_versao": 1460,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30911,6 +30911,28 @@
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
       "firecrawl": "com créditos (~160 usados)"
+    },
+    {
+      "versao": 1460,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Bulief Watch Co.": 6,
+        "Burlap": 45
+      },
+      "adiadas": [
+        "Bulla"
+      ],
+      "lacunas": [
+        "Bulief Watch Co.",
+        "Bulla",
+        "Burlap"
+      ],
+      "fontes": {
+        "Bulief Watch Co.": 16,
+        "Burlap": 16
+      },
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31019,28 +31041,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T15:41:13Z",
-  "ultimo_sinal": "2026-12-24T16:10:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Bulief Watch Co.",
-      "Bulla",
-      "Burlap"
-    ],
-    "linha_marcas": 458,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Bulief e Burlap com dados prontos (historico/dados_*.txt); Bulla será adiada (só Héritage Field anunciado, vintage sem nomes)"
-  }
+  "adiadas_obs": {}
 }

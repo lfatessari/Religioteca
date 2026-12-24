@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 449,
-  "ultima_versao": 1459,
+  "proxima_linha_marcas": 464,
+  "ultima_versao": 1460,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30911,6 +30911,28 @@
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
       "firecrawl": "com créditos (~160 usados)"
+    },
+    {
+      "versao": 1460,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Bulief Watch Co.": 6,
+        "Burlap": 45
+      },
+      "adiadas": [
+        "Bulla"
+      ],
+      "lacunas": [
+        "Bulief Watch Co.",
+        "Bulla",
+        "Burlap"
+      ],
+      "fontes": {
+        "Bulief Watch Co.": 16,
+        "Burlap": 16
+      },
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
