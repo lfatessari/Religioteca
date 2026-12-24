@@ -1,0 +1,5 @@
+# Bourlinger (linha 419) — notas
+- Site bourlinger.com: DNS falha (Firecrawl), PROVENANCE_REQUIRED (web-fetch), Wayback 2025-03 status 403. Kickstarter (cancelado 13/10/2025) manda para bourlinger.com.
+- Kickstarter: Reading, UK; 02/10/2025–cancelado 13/10/2025; £3.099 de 7 apoiadores (US$3.957 de US$31.922). Sidekick Z1 Quartz Steel £295 early (~24% off retail → ~£390); Sidekick X1 Automatic £545 early/£565 KS (~28%/25% off retail → ~£755).
+- WUS (07/03/2023): "inaugural collaboration of Spanish watchmakers Carlos Butron and Ignacio de Alda"; "London design studio"; Ideal Movement UK Ltd, 5 Short Street Caversham, Reading RG4 8JJ. Sidekick: 316L, 40 mm, 10 mm, 46 mm l2l, 20 mm, 100 m, Calibre X1 (Sellita SW200-1 Elaboré, sem data, 26 rubis, 41 h), safira frente e fundo, mostrador preto sunburst, Super-LumiNova X1 azul/laranja, FKM.
+- IG @bourlingerwatches (7.108 seguidores): "High-Performance Swiss Made Sports Watches". Modelos: Sidekick X1 (automático), Sidekick Z1 (quartzo ETA) aço, Z1 DLC Volt, Z1 DLC Tangerine, Z1 DLC Cherry.

@@ -35,6 +35,9 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Bourlinger": "site bourlinger.com não resolve (DNS) e o Wayback só tem resposta 403; só o Kickstarter cancelado (10/2025), um tópico do WatchUSeek (2023) e o Instagram: Sidekick X1 e Z1 sem catálogo nem fichas (24/12/2026, v1459)",
+    "Bowrington": "site bowrington-watches.com e bowringtonwatch.com fora do ar, sem cópia no Wayback; só 3 campanhas no Kickstarter (2019–2020), Instagram e um vídeo: Season, H.M.S. Tamar e Diver B, sem lojas nem imprensa (24/12/2026, v1459)",
+    "Brentos": "ainda não lançou relógio: o Instagram @brentoswatches mostra só o protótipo Origin ('first chapter coming soon'); sem site, loja ou imprensa (24/12/2026, v1459)",
     "Bobani": "nenhuma fonte: 4 buscas só trouxeram marcas parecidas (Bob's Watches, Brambani, Bonia); Instagram @bobaniwatches não abre para leitura (24/12/2026, v1458)",
     "Bordface": "só o portfólio do designer do site (harrycrotty.com, 05/2025): relógio montável em 3D, sem modelos, preços nem site; Instagram @bordface_ não abre para leitura (24/12/2026, v1458)",
     "Blue Lake": "não é marca: bluelakewatches.com é uma loja online de Genebra (antiga Behrens Europe, 2022; nome atual desde 01/2025) que revende Behrens, Konstantin Chaykin, Anton Suhanov, Czapek e CIGA Design; dados B, C, D, G e I gravados; sugerido remover a linha (24/12/2026, v1457)",
