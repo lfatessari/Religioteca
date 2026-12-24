@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 415,
-  "ultima_versao": 1458,
+  "proxima_linha_marcas": 449,
+  "ultima_versao": 1459,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30880,6 +30880,37 @@
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
       "firecrawl": "com créditos (13 usados)"
+    },
+    {
+      "versao": 1459,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Brooklands Watch Company": {
+          "linha": 445,
+          "relogios": 10,
+          "fontes": 16,
+          "grande": false,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Bourlinger",
+        "Bowrington",
+        "Brentos",
+        "Bröhme",
+        "Brushstroke"
+      ],
+      "lacunas": {
+        "Brooklands Watch Company": "BCDEFGIJK",
+        "Bourlinger": "BCDEFIJ",
+        "Bowrington": "BCDEFIJ",
+        "Brentos": "DJ",
+        "Bröhme": "DG",
+        "Brushstroke": "BD"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "com créditos (~160 usados)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -30988,27 +31019,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-24T14:43:41Z",
-  "ultimo_sinal": "2026-12-24T15:09:38Z",
-  "em_andamento": {
-    "marcas": [
-      "Bröhme",
-      "Brooklands Watch Company",
-      "Brushstroke"
-    ],
-    "linha_marcas": 419,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "gravação v1459 em andamento: Brooklands (10 relógios) + lacunas de 6 marcas (5 adiadas)",
-    "adiadas_nesta": [
-      "Bourlinger",
-      "Bowrington",
-      "Brentos"
-    ]
-  }
+  "adiadas_obs": {}
 }

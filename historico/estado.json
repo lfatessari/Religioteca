@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 415,
-  "ultima_versao": 1458,
+  "proxima_linha_marcas": 449,
+  "ultima_versao": 1459,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30880,6 +30880,37 @@
       },
       "pendencias_posts": "nenhuma nova (Akura já aplicada)",
       "firecrawl": "com créditos (13 usados)"
+    },
+    {
+      "versao": 1459,
+      "data": "2026-12-24",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Brooklands Watch Company": {
+          "linha": 445,
+          "relogios": 10,
+          "fontes": 16,
+          "grande": false,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Bourlinger",
+        "Bowrington",
+        "Brentos",
+        "Bröhme",
+        "Brushstroke"
+      ],
+      "lacunas": {
+        "Brooklands Watch Company": "BCDEFGIJK",
+        "Bourlinger": "BCDEFIJ",
+        "Bowrington": "BCDEFIJ",
+        "Brentos": "DJ",
+        "Bröhme": "DG",
+        "Brushstroke": "BD"
+      },
+      "pendencias_posts": "nenhuma nova (Akura já aplicada)",
+      "firecrawl": "com créditos (~160 usados)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
