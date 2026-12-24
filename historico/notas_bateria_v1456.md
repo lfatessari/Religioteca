@@ -1,0 +1,4 @@
+# Bateria v1456 — Bierkensteyn, Bilic Watch Company, Biotic
+Bierkensteyn: bierkensteyn.com (Shopify, EUR), Lange Marktstraat 1, Leeuwarden NL; fundador Omar Nijholt (about). 10 modelos oficiais + 3 Fancy the Pancy (Date 38 Blue WA-BI-001, Date 38 Green WA-BI-002, Date 36 WA-BI-003; SKUs da loja). Sem SKU oficial. products.json e .js PROVENANCE.
+Bilic: site robots_unreachable; Firecrawl sem créditos. Austrália (watcharc), Melbourne (watchcrunch perfil da marca). Leklu 40mm SW300 120m €550, 8,9mm; esgotado abr/2024. Fontes poucas -> provável ADIADA.
+Biotic: Singapura; Ryan Lee; co-fundada c/ Stitches & Buckles 2021 (watchisthis); Formicidae Kickstarter 12–22/06/2022, US$51.644 de 50.000, 74 apoiadores; US$399 / 599. Variantes Carpenter, Fire, Weaver, Soldier. bioticwatches.com hoje com posts "Super Clone" -> domínio suspeito.
