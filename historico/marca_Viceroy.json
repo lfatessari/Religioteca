@@ -1,0 +1,387 @@
+{
+ "marca": "Viceroy",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – viceroy.es: página inicial e products.json com PROVENANCE_REQUIRED na leitura automática (24/12/2026); coleções abertas só com a 1ª leva de produtos; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 24/12/2026 (v1446): 325 referências, em 3 passadas (40, 24 e 11 fontes). Marca pintada de vermelho: o catálogo é enorme (o El Corte Inglés mostra 594 relógios Viceroy; a Relojería Roldán, 243; em 2012 a imprensa colombiana falava em cerca de 700 referências) e só uma parte apareceu com código. O site oficial viceroy.es não abriu pela página inicial nem pelo products.json (PROVENANCE_REQUIRED); abriram a página de história e 12 coleções (masculinos, femininos, infantis, smart, ecológicos), cada uma só com a 1ª leva de produtos; Real Madrid, Atlético de Madrid e Smart não abriram. Fotos oficiais seguem o padrão viceroy.es/cdn/shop/files/<referência>.jpg. Faltam: as páginas 2, 3 e 5 da Relojería Roldán, as demais páginas das coleções oficiais e os 594 produtos do El Corte Inglés (só 12 por página e sem o código no texto). Entraram 2 relógios de bolso (41153-92 e 44091-02), avisados na coluna E. Só anotado: a página 'History' do site oficial diz que a marca nasceu em 1951, na Suíça, e que o Grupo Munreco foi fundado em 1978 (dono também da Sandoz e da Mark Maddox); a Modaes (2017) conta que em 2013 a Maurice Lacroix assumiu o negócio espanhol da Viceroy, o que diverge do site — a confirmar. Coleções ligadas a celebridades e clubes vistas nas fontes: Penélope Cruz, Fernando Alonso, Antonio Banderas, Abraham Mateo, Laura Escanes, Real Madrid, Atlético de Madrid, F.C. Barcelona e Seleção Espanhola; J poderia citar Heat, Grand, Magnum, Chic, Swiss Made, Sweet e Next.",
+ "fontes": [
+  {
+   "url": "https://viceroy.es/en/pages/history",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://viceroy.es/en/collections/ecological-solar-watches",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://viceroy.es/en/collections/mens-watches",
+   "passada": 1,
+   "novos": 25
+  },
+  {
+   "url": "https://viceroy.es/en/collections/new-mens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://viceroy.es/en/collections/sports-watches-for-men",
+   "passada": 1,
+   "novos": 26
+  },
+  {
+   "url": "https://viceroy.es/en/collections/analog-watches-for-men",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://viceroy.es/en/collections/smart-watches-for-men",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://viceroy.es/en/collections/women-watches",
+   "passada": 1,
+   "novos": 53
+  },
+  {
+   "url": "https://viceroy.es/en/collections/new-watches-for-women",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://viceroy.es/en/collections/analog-watches-for-women",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://viceroy.es/en/collections/smart-watches-for-women",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://viceroy.es/en/collections/childrens-watches",
+   "passada": 1,
+   "novos": 23
+  },
+  {
+   "url": "https://viceroy.es/en/collections/girl-watches",
+   "passada": 1,
+   "novos": 19
+  },
+  {
+   "url": "https://www.elcorteingles.es/viceroy/joyeria-y-relojes/relojes/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.elcorteingles.es/viceroy/joyeria-y-relojes/relojes/attr.accessory_gender::Mujer/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojeriaroldan.com/en/9_viceroy",
+   "passada": 1,
+   "novos": 38
+  },
+  {
+   "url": "https://relojeriaroldan.com/en/9_viceroy?page=4",
+   "passada": 1,
+   "novos": 35
+  },
+  {
+   "url": "https://www.joyeriaonline.com/en/outlet/9309-reloj-viceroy-401161-34-8431283493647.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.joyeriaonline.com/en/relojes-comprar/9028-viceroy-watch-401103-04-8431283492602.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.joyeriaonline.com/en/viceroy-watches/8956-reloj-viceroy-automatico-471255-57-8431283539932.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.joyeriaonline.com/en/outlet/8997-viceroy-watch-471109-43-8431283489565.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.yopi.de/mfr/cat_Mode_Uhren/Viceroy",
+   "passada": 1,
+   "novos": 18
+  },
+  {
+   "url": "https://www.modaes.com/empresas/munreco-impulsa-viceroy-y-renueva-la-imagen-de-sus-tiendas",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://es.scribd.com/document/467409581/Reloj-Viceroy-pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/254977350634",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/235380382016",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/232596717814",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/254815768799",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/254815789595",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/256439076327",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/235603658500",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://skroutz.cy/s/38286843/Viceroy-Watch-Chronograph-Battery-with-Silver-Metal-Bracelet-42423-63.html?lang=en",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.falabella.com.co/falabella-co/product/3761538/Reloj-46717-37/3761538",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.lyst.co.uk/accessories/viceroy-watch-rubber-4/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ubuy.al/en/brand/viceroy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-automatic-sapphire.487083/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-automatic-classic.598881/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy.501854/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/mi-nuevo-reloj-de-bolsillo-viceroy-44091-02.436804/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy.370316/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://relojeriaroldan.com/en/viceroy/1841-reloj-viceroy-kdt-real-madrid-2018-multfun-acero.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://relojeriaroldan.com/en/viceroy-watches/5262-reloj-real-madrid-mult-esfera-bicolor-y-correa-neg.html",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://shop.realmadrid.com/en/products/rmcfnv0179-real-madrid-viceroy-chrono-watch-nylon-strap",
+   "passada": 2,
+   "novos": 4
+  },
+  {
+   "url": "https://us.shop.realmadrid.com/products/rmcfjb0007-real-madrid-silicone-strap-viceroy-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/177650725518",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/177093121381",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/126945532025",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.atleticodemadrid.com/noticias/viceroy-presenta-su-nueva-coleccion-de-relojes-oficiales-del-atletico-de-madrid",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.falabella.com.co/falabella-co/brand/VICEROY",
+   "passada": 2,
+   "novos": 3
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/nuevos-viceroy-color-collection.564656/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-fases-lunares-de-reestreno-de-ocasi%C3%B3n.350186/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-fernando-alonso.443555/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-automatic.554854/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.larepublica.co/ocio/los-relojes-oficiales-del-real-madrid-llegan-al-mercado-nacional-2008037",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/177424573461",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/177512220415",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/202285263371",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/177195125816",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/175405489754",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.elcoleccionistaeclectico.com/viceroy-mecanique-steel-2012-calendar-automatic",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcoleccionistaeclectico.com/viceroy-automatic-steel-black-dial",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-ref-47467-edici%C3%B3n-especial.369651/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://relojes-especiales.com/threads/viceroy-diver-por-40%E2%82%AC.470026/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://es.wallapop.com/item/reloj-viceroy-pulsera-mujer-modelo-40950-1081665499",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcorteingles.es/joyeria-y-relojes/MP_0546176_08887-dorado-pr-reloj-analogico-de-mujer-chic-con-caja-y-brazalete-de-acero-ip-rosa/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcorteingles.es/joyeria-y-relojes/MP_0546176_09706-plata-rojo-pr-reloj-infantil-con-caja-y-brazalete-de-acero-y-pulsera-de-regalo/",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.elcorteingles.es/joyeria-y-relojes/MP_0546176_11041-plateado-pr-reloj-analogico-de-mujer-con-caja-y-brazalete-de-acero/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcorteingles.es/joyeria-y-relojes/MP_0546176_10645-azul-claro-pr-reloj-analogico-de-mujer-con-caja-y-brazalete-de-acero/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcorteingles.es/joyeria-y-relojes/MP_0546176_10209-negro-plata-pr-reloj-analogico-de-hombre-heat-caja-de-acero-con-bisel-negro-y-brazalete-de-acero/",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.elcorteingles.es/jbr-viceroy-abraham-mateo",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.de/itm/254983264149",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/233421843391",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.de/itm/235259167911",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.falabella.com.co/falabella-co/product/3854730/Reloj-471132-07/3854730",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.ebay.es/usr/todo-relojes",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
