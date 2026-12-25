@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 491,
-  "ultima_versao": 1465,
+  "proxima_linha_marcas": 499,
+  "ultima_versao": 1466,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31027,6 +31027,24 @@
       "data": "2026-12-25",
       "tipo": "posts",
       "obs": "Pendência 150: história (I) e M da Alain Blanco, iguais ao post publicado em 25/12/2026."
+    },
+    {
+      "versao": 1466,
+      "data": "2026-12-25",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Carl Pique": 85
+      },
+      "lacunas": {
+        "Carl Pique": "BCDEFGIJ"
+      },
+      "fontes": {
+        "Carl Pique": 32
+      },
+      "grande": true,
+      "vermelho": false,
+      "firecrawl": "com créditos",
+      "obs": "Carl Pique tratada como grande (sozinha); Cavre e Charles Hutton ficam para a próxima execução. Pendência 149 (Aft and Anchor) já estava aplicada desde a v1464."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31140,27 +31158,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-25T19:42:56Z",
-  "ultimo_sinal": "2026-12-25T20:13:58Z",
-  "em_andamento": {
-    "marcas": [
-      "Carl Pique"
-    ],
-    "linha_marcas": 499,
-    "grande": true,
-    "relogios": "historico/parcial_Carl_Pique_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7"
-    ],
-    "passada": 1,
-    "obs": "Carl Pique tratada como grande (códigos CP0001–CP0142, muitos escondidos): vai sozinha; Cavre e Charles Hutton ficam para a próxima."
   }
 }
