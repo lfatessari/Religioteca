@@ -31175,7 +31175,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-25T21:43:07Z",
-  "ultimo_sinal": "2026-12-25T21:43:41Z",
+  "ultimo_sinal": "2026-12-25T21:46:12Z",
   "em_andamento": {
     "marcas": [
       "Charles Hutton"
@@ -31185,7 +31185,11 @@
     "relogios": "historico/parcial_Charles_Hutton_relogios.txt",
     "fontes": "historico/parcial_Charles_Hutton_fontes.txt",
     "notas": "historico/notas_Charles_Hutton.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3"
+    ],
     "passada": 1
   }
 }
