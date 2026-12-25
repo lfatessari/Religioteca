@@ -1,0 +1,87 @@
+{
+ "marca": "Cavre",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://www.cavre.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.cavre.com/products.json?limit=30&page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/collections/watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/collections/siblings-audax-quartz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/pages/audax-quartz-details",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/products/audax-quartz-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/products/audax-quartz-white",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/products/audax-quartz-sapphire-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cavre.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ca.trustpilot.com/review/cavre.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/4629030546/cavre-audax-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/4629034784/cavre-audax-wine-red",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/4629027663/cavre-audax-olive-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.etsy.com/listing/4629030139/cavre-audax-sapphire-blue",
+   "passada": 1,
+   "novos": 0
+  }
+ ],
+ "observacoes": "Relógios (v1467): só um modelo, o Audax de quartzo, em 5 cores (loja oficial cavre.com, products.json: 30 produtos, 25 são joias e vale-presente); as mesmas 5 cores aparecem na loja da própria CAVRE no Etsy (aberta em 30/11/2026). Referências = SKU da loja oficial. O site oficial liga ao Instagram @cavre_; a coluna H tem @cavreofficial, que também é da marca (posts do Audax), por isso H ficou como está. Todas as páginas foram abertas pelo Firecrawl."
+}

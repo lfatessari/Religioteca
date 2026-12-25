@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 499,
-  "ultima_versao": 1466,
+  "proxima_linha_marcas": 513,
+  "ultima_versao": 1467,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31045,6 +31045,21 @@
       "vermelho": false,
       "firecrawl": "com créditos",
       "obs": "Carl Pique tratada como grande (sozinha); Cavre e Charles Hutton ficam para a próxima execução. Pendência 149 (Aft and Anchor) já estava aplicada desde a v1464."
+    },
+    {
+      "data": "2026-12-25",
+      "versao": 1467,
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Cavre"
+      ],
+      "linha_marcas": 513,
+      "relogios": 5,
+      "vermelho": false,
+      "grande": false,
+      "fontes": 15,
+      "dados_marcas": "BCDEFGIJK",
+      "obs": "Charles Hutton (531) e Choisi (539) ficaram de fora por serem grandes (cada uma vai sozinha); notas da Charles Hutton em historico/notas_Charles_Hutton.md. Item 149 dos posts (Aft and Anchor, I) já estava aplicado na planilha."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31158,22 +31173,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-25T20:40:39Z",
-  "ultimo_sinal": "2026-12-25T21:06:45Z",
-  "em_andamento": {
-    "marcas": [
-      "Cavre"
-    ],
-    "linha_marcas": 513,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1"
-    ],
-    "passada": 1,
-    "obs": "Choisi (linha 539) deixada de fora: marca suíça de 1929 com produção vintage extensa, tratada como grande (vai sozinha numa próxima execução). Charles Hutton (linha 531) também deixada de fora: loja oficial com mais de 80 produtos = grande; notas em historico/notas_Charles_Hutton.md."
   }
 }
