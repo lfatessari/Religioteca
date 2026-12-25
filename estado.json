@@ -31160,13 +31160,12 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-25T20:40:39Z",
-  "ultimo_sinal": "2026-12-25T20:42:13Z",
+  "ultimo_sinal": "2026-12-25T20:44:33Z",
   "em_andamento": {
     "marcas": [
-      "Cavre",
-      "Charles Hutton"
+      "Cavre"
     ],
-    "linha_marcas": 531,
+    "linha_marcas": 513,
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
@@ -31175,6 +31174,6 @@
       "1"
     ],
     "passada": 1,
-    "obs": "Choisi (linha 539) deixada de fora: marca suíça de 1929 com produção vintage extensa, tratada como grande (vai sozinha numa próxima execução)."
+    "obs": "Choisi (linha 539) deixada de fora: marca suíça de 1929 com produção vintage extensa, tratada como grande (vai sozinha numa próxima execução). Charles Hutton (linha 531) também deixada de fora: loja oficial com mais de 80 produtos = grande; notas em historico/notas_Charles_Hutton.md."
   }
 }
