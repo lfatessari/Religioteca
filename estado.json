@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 491,
-  "ultima_versao": 1463,
+  "ultima_versao": 1464,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31015,6 +31015,12 @@
       "firecrawl": "com créditos",
       "pendencias_posts": "145-148 (Abeler & Söhne: I, J, AS1001 e características de 84 relógios)",
       "obs": "As 5 marcas saíram das ADIADAS."
+    },
+    {
+      "versao": 1464,
+      "data": "2026-12-25",
+      "tipo": "pedido_usuario",
+      "obs": "M de AEON Brasil e Agapever Watches começa com 'PULAR NO POST – AINDA NÃO VENDE'; M de A and A Watches começa com 'PULAR NO POST'. Pendência 149 (história da Aft and Anchor Watch Co) aplicada."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31123,5 +31129,10 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {}
+  "adiadas_obs": {},
+  "posts_pular": {
+    "AEON Brasil": "ainda não vende (25/12/2026)",
+    "Agapever Watches": "ainda não vende (25/12/2026)",
+    "A and A Watches": "decisão do usuário (25/12/2026)"
+  }
 }
