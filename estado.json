@@ -31142,19 +31142,18 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-25T19:42:56Z",
-  "ultimo_sinal": "2026-12-25T19:43:44Z",
+  "ultimo_sinal": "2026-12-25T19:46:24Z",
   "em_andamento": {
     "marcas": [
-      "Carl Pique",
-      "Cavre",
-      "Charles Hutton"
+      "Carl Pique"
     ],
     "linha_marcas": 499,
-    "grande": false,
+    "grande": true,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [],
-    "passada": 1
+    "passada": 1,
+    "obs": "Carl Pique tratada como grande (códigos CP0001–CP0142, muitos escondidos): vai sozinha; Cavre e Charles Hutton ficam para a próxima."
   }
 }
