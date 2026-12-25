@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 513,
-  "ultima_versao": 1467,
+  "proxima_linha_marcas": 531,
+  "ultima_versao": 1468,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31060,6 +31060,25 @@
       "fontes": 15,
       "dados_marcas": "BCDEFGIJK",
       "obs": "Charles Hutton (531) e Choisi (539) ficaram de fora por serem grandes (cada uma vai sozinha); notas da Charles Hutton em historico/notas_Charles_Hutton.md. Item 149 dos posts (Aft and Anchor, I) já estava aplicado na planilha."
+    },
+    {
+      "data": "2026-12-25",
+      "versao": 1468,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Charles Hutton": 106
+      },
+      "linha_marcas": 531,
+      "grande": true,
+      "vermelho": false,
+      "fontes": {
+        "Charles Hutton": 42
+      },
+      "lacunas": {
+        "Charles Hutton": "BCDEFGIJK"
+      },
+      "firecrawl": "com créditos (~45 créditos)",
+      "obs": "101 da loja oficial + 3 Dual Time de categoria oculta + 2 Dual Time só no eBay. Pendência 149 dos posts já estava aplicada (v1464)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31173,32 +31192,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-25T21:43:07Z",
-  "ultimo_sinal": "2026-12-25T22:13:45Z",
-  "em_andamento": {
-    "marcas": [
-      "Charles Hutton"
-    ],
-    "linha_marcas": 531,
-    "grande": true,
-    "relogios": "historico/parcial_Charles_Hutton_relogios.txt",
-    "fontes": "historico/parcial_Charles_Hutton_fontes.txt",
-    "notas": "historico/notas_Charles_Hutton.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1
   }
 }
