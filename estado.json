@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 491,
-  "ultima_versao": 1462,
+  "ultima_versao": 1463,
   "historico": [
     {
       "data": "2026-10-16",
@@ -30980,6 +30980,41 @@
       "vermelho": false,
       "firecrawl": "com créditos",
       "obs": "Pesquisa pedida na conversa para o post do Instagram; marca saiu das ADIADAS. 3 relógios antigos de outras marcas à venda na loja (Elgin 607, Oriosa, Buren) ficaram de fora."
+    },
+    {
+      "versao": 1463,
+      "data": "2026-12-25",
+      "tipo": "pedido_usuario",
+      "marcas_modelos": {
+        "A and A Watches": 6,
+        "AEON Brasil": 2,
+        "Aft and Anchor Watch Co": 4,
+        "Agapever Watches": 6,
+        "Alain Blanco": 8
+      },
+      "lacunas": {
+        "A and A Watches": "BCDEFGIJ",
+        "AEON Brasil": "DIJK",
+        "Agapever Watches": "IJ",
+        "Alain Blanco": "BCEFGIJK"
+      },
+      "correcoes": {
+        "Alain Blanco": "D"
+      },
+      "fontes": {
+        "A and A Watches": 17,
+        "AEON Brasil": 32,
+        "Aft and Anchor Watch Co": 7,
+        "Agapever Watches": 16,
+        "Alain Blanco": 18
+      },
+      "so_site_oficial": [
+        "Aft and Anchor Watch Co"
+      ],
+      "vermelho": false,
+      "firecrawl": "com créditos",
+      "pendencias_posts": "145-148 (Abeler & Söhne: I, J, AS1001 e características de 84 relógios)",
+      "obs": "As 5 marcas saíram das ADIADAS."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31088,17 +31123,5 @@
     "concluida": "2026-11-22 (v795): fila.py com 0 marcas (rodada das 72 marcas novas encerrada)"
   },
   "ordem_relogios": "FOCO NOS MODELOS desde 23/11/2026 (pedido do usuário): só marcas sem modelos, de cima para baixo, até 3 por execução (grande sozinha), preenchendo os dados vazios delas na mesma pesquisa; marcas só de dados não são mais pesquisadas; sem repescagem das ADIADAS — proxima_completa.py",
-  "adiadas_obs": {},
-  "em_execucao": "2026-12-25T10:42:10+00:00",
-  "ultimo_sinal": "2026-12-25T11:11:23+00:00",
-  "em_andamento": {
-    "marcas": [
-      "A and A Watches",
-      "AEON Brasil",
-      "Aft and Anchor Watch Co",
-      "Agapever Watches",
-      "Alain Blanco"
-    ],
-    "obs": "pedido do usuário em 25/12/2026, na conversa dos posts: preencher dados e modelos das 5"
-  }
+  "adiadas_obs": {}
 }
