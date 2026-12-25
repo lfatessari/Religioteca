@@ -31194,7 +31194,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-25T22:43:03Z",
-  "ultimo_sinal": "2026-12-25T22:43:38Z",
+  "ultimo_sinal": "2026-12-25T22:49:37Z",
   "em_andamento": {
     "marcas": [
       "Choisi",
@@ -31206,7 +31206,9 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída; gravando v1469"
+    ],
     "passada": 1
   }
 }
