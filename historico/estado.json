@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 513,
-  "ultima_versao": 1467,
+  "proxima_linha_marcas": 558,
+  "ultima_versao": 1469,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31060,6 +31060,45 @@
       "fontes": 15,
       "dados_marcas": "BCDEFGIJK",
       "obs": "Charles Hutton (531) e Choisi (539) ficaram de fora por serem grandes (cada uma vai sozinha); notas da Charles Hutton em historico/notas_Charles_Hutton.md. Item 149 dos posts (Aft and Anchor, I) já estava aplicado na planilha."
+    },
+    {
+      "data": "2026-12-25",
+      "versao": 1468,
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Charles Hutton": 106
+      },
+      "linha_marcas": 531,
+      "grande": true,
+      "vermelho": false,
+      "fontes": {
+        "Charles Hutton": 42
+      },
+      "lacunas": {
+        "Charles Hutton": "BCDEFGIJK"
+      },
+      "firecrawl": "com créditos (~45 créditos)",
+      "obs": "101 da loja oficial + 3 Dual Time de categoria oculta + 2 Dual Time só no eBay. Pendência 149 dos posts já estava aplicada (v1464)."
+    },
+    {
+      "tipo": "passada_unica",
+      "versao": 1469,
+      "data": "2026-12-25",
+      "marcas_modelos": {
+        "Choisi": 16,
+        "Chronova": 2
+      },
+      "adiadas": [
+        "Chronologica"
+      ],
+      "catalogo_fechado": [
+        "Chronova"
+      ],
+      "vermelho": false,
+      "fontes": {
+        "Choisi": 19,
+        "Chronova": 9
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

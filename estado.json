@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 531,
-  "ultima_versao": 1468,
+  "proxima_linha_marcas": 558,
+  "ultima_versao": 1469,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31079,6 +31079,26 @@
       },
       "firecrawl": "com créditos (~45 créditos)",
       "obs": "101 da loja oficial + 3 Dual Time de categoria oculta + 2 Dual Time só no eBay. Pendência 149 dos posts já estava aplicada (v1464)."
+    },
+    {
+      "tipo": "passada_unica",
+      "versao": 1469,
+      "data": "2026-12-25",
+      "marcas_modelos": {
+        "Choisi": 16,
+        "Chronova": 2
+      },
+      "adiadas": [
+        "Chronologica"
+      ],
+      "catalogo_fechado": [
+        "Chronova"
+      ],
+      "vermelho": false,
+      "fontes": {
+        "Choisi": 19,
+        "Chronova": 9
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31192,23 +31212,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-25T22:43:03Z",
-  "ultimo_sinal": "2026-12-25T23:08:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Choisi",
-      "Chronologica",
-      "Chronova"
-    ],
-    "linha_marcas": 539,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1469"
-    ],
-    "passada": 1
   }
 }
