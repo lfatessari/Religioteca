@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 760,
-  "ultima_versao": 1487,
+  "proxima_linha_marcas": 786,
+  "ultima_versao": 1488,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31457,6 +31457,39 @@
       "lote": "historico/passada_unica/lote_1487.json",
       "vermelho": false,
       "firecrawl": "com créditos; ~40 créditos",
+      "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1488,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Duron": {
+          "linha": 764,
+          "relogios": 8,
+          "fontes": 18
+        },
+        "Egeiro": {
+          "linha": 785,
+          "relogios": 2,
+          "fontes": 15,
+          "site_bloqueado": true
+        },
+        "Eggo": {
+          "linha": 786,
+          "relogios": 3,
+          "fontes": 4,
+          "so_site_oficial": true
+        }
+      },
+      "lacunas": {
+        "Duron": "BDEFGIJK",
+        "Egeiro": "BDEFGIJ",
+        "Eggo": "BDEFGIJ"
+      },
+      "lote": "historico/passada_unica/lote_1488.json",
+      "vermelho": false,
+      "firecrawl": "com créditos; ~75 créditos",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
     }
   ],

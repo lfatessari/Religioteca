@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 760,
-  "ultima_versao": 1487,
+  "proxima_linha_marcas": 786,
+  "ultima_versao": 1488,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31458,6 +31458,39 @@
       "vermelho": false,
       "firecrawl": "com créditos; ~40 créditos",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1488,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Duron": {
+          "linha": 764,
+          "relogios": 8,
+          "fontes": 18
+        },
+        "Egeiro": {
+          "linha": 785,
+          "relogios": 2,
+          "fontes": 15,
+          "site_bloqueado": true
+        },
+        "Eggo": {
+          "linha": 786,
+          "relogios": 3,
+          "fontes": 4,
+          "so_site_oficial": true
+        }
+      },
+      "lacunas": {
+        "Duron": "BDEFGIJK",
+        "Egeiro": "BDEFGIJ",
+        "Eggo": "BDEFGIJ"
+      },
+      "lote": "historico/passada_unica/lote_1488.json",
+      "vermelho": false,
+      "firecrawl": "com créditos; ~75 créditos",
+      "posts": "item 149 (Aft and Anchor) já estava aplicado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31571,25 +31604,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T17:42:35Z",
-  "ultimo_sinal": "2026-12-26T18:08:55Z",
-  "em_andamento": {
-    "marcas": [
-      "Duron",
-      "Egeiro",
-      "Eggo"
-    ],
-    "linha_marcas": 764,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa das 3 marcas concluída",
-      "gravação v1488 em andamento"
-    ],
-    "passada": 1,
-    "obs": "Arquivos finais em historico/dados_<marca>.txt e marca_<marca>.json; lote em historico/passada_unica/lote_1488.json"
   }
 }
