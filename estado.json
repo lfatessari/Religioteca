@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 595,
- "ultima_versao": 1477,
+ "proxima_linha_marcas": 596,
+ "ultima_versao": 1478,
  "historico": [
   {
    "data": "2026-10-16",
@@ -31213,6 +31213,21 @@
    "adiadas": [],
    "lote": "historico/passada_unica/lote_1477.json",
    "obs": "Contar (595): site oficial fora do ar, lido pelo Internet Archive; 1 único modelo (Field MK I). Parou antes da Continental (596), marca suíça grande (House of Evaco, centenas de referências): próxima execução, sozinha. Depois vem Corvus (611). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
+  },
+  {
+   "versao": 1478,
+   "data": "2026-12-26",
+   "tipo": "passada_unica",
+   "marcas_modelos": [
+    "Continental"
+   ],
+   "relogios": 209,
+   "vermelho": true,
+   "fontes": 115,
+   "grande": true,
+   "adiadas": [],
+   "lote": "historico/passada_unica/lote_1478.json",
+   "obs": "Continental (596), marca suíça da EVACO AG/House of Evaco: catálogo oficial 2026 (65 refs), Rivoli Shop, Mode9 UK, First Class Watches. Passada 1: 103 fontes; passada 2: 12 páginas antigas da Rivoli. 35 refs antigas só por título de busca (C = link da página); 15 refs do catálogo sem foto (C = PDF). Candidata a complemento (mais refs antigas da Rivoli e vintage). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31326,31 +31341,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-26T06:43:28Z",
- "ultimo_sinal": "2026-12-26T07:25:45Z",
- "em_andamento": {
-  "marcas": [
-   "Continental"
-  ],
-  "linha_marcas": 596,
-  "grande": true,
-  "relogios": "historico/parcial_Continental_rivoli.json + historico/parcial_Continental_mode9.json + historico/parcial_Continental_catalogo2026.txt",
-  "fontes": "historico/parcial_Continental_fontes.txt",
-  "notas": "historico/notas_Continental.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9",
-   "10",
-   "2a passada (rivoli antigos)"
-  ],
-  "passada": 2,
-  "obs": "gravando v1478 (dados e marca.json em historico/)"
  }
 }

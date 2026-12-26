@@ -4,3 +4,8 @@
 - Logo grupo: houseofevaco.com/wp-content/uploads/2026/07/HouseofEvaco_510x300...png (é do grupo, não da Continental).
 - Fontes: houseofevaco.com (home), /brand/conti/, catálogo PDF (Firecrawl, 27 créditos)
 - Sem fotos no PDF extraído: fotos virão da Rivolishop.
+
+## Final (v1478, 26/12/2026)
+- 209 relógios gravados (marca grande e VERMELHA). Passada 1: 103 fontes (148 relógios novos contados nas fontes abertas; +35 refs vistas só em resultados de busca da Rivoli; +catálogo). Passada 2: 12 páginas antigas da Rivoli (fotos, 0 modelos novos).
+- Aba Marcas: B Suíça, C Möhlin, D, E 2, F 1847, G continental-watches.swiss, I (com a confirmar), J. K vazio (sem logo próprio). A em vermelho.
+- Falta (complemento futuro): mais referências antigas da Rivoli fora dos sitemaps; vintage 1950–1990.
