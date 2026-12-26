@@ -31356,7 +31356,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T08:43:05Z",
-  "ultimo_sinal": "2026-12-26T08:44:17Z",
+  "ultimo_sinal": "2026-12-26T08:48:55Z",
   "em_andamento": {
     "marcas": [
       "Cuenat",
@@ -31368,7 +31368,10 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída",
+      "gravando v1480"
+    ],
     "passada": 1,
     "obs": "Daigremont tratada como não grande: 27 produtos sob encomenda (mostradores pintados reproduzindo quadros), não peças únicas."
   }
