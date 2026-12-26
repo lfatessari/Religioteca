@@ -1,0 +1,59 @@
+{
+ "marca": "Dritle",
+ "usa_codigos": true,
+ "logo": "https://dritle.com/cdn/shop/files/dritle-logo.png?v=1796506266&width=400",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "catalogo_fechado": {
+  "oficial": "https://dritle.com/en",
+  "confirmacoes": [
+   "https://oracleoftime.com/1-dritle/",
+   "https://waqt.com/en/article/german-watch-brand-dritle-unveils-its-debut-watch-the-founders-edition"
+  ]
+ },
+ "observacoes": "Catálogo fechado: a marca tem um só relógio (1/DRITLE Founders Edition, 69 peças, referência 1/DRITLE), confirmado pelo site oficial, Oracle Time (18/12/2026) e Waqt. As 69 variantes da loja (DRITLE-FE-01 a -69) são só os números de série, não viraram linhas. Site lido pelo Firecrawl.",
+ "fontes": [
+  {
+   "url": "https://dritle.com/en",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://dritle.com/en/products/1-dritle-founders-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dritle.com/products/1-dritle-founders-edition.js",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dritle.com/en/pages/ueber-uns",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dritle.com/en/pages/impressum",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://oracleoftime.com/1-dritle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://waqt.com/en/article/german-watch-brand-dritle-unveils-its-debut-watch-the-founders-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://dritle.com/en/pages/faq",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
