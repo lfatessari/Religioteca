@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 583,
-  "ultima_versao": 1474,
+  "proxima_linha_marcas": 593,
+  "ultima_versao": 1476,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31167,6 +31167,36 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1474.json",
       "obs": "Marca grande, sozinha. Loja oficial Shopify (products.json) + 39 páginas (site, imprensa). Item 149 dos posts (Aft and Anchor) já estava aplicado; documento do Projeto não acessível (ferramenta Projects ausente)."
+    },
+    {
+      "versao": 1475,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Constantime"
+      ],
+      "relogios": 6,
+      "vermelho": false,
+      "fontes": 26,
+      "grande": false,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1475.json",
+      "obs": "Constantin Weisz (593) tratada como grande (marca alemã de televendas com muitas referências): próxima execução, sozinha. Site oficial e loja Shopify lidos pelo Firecrawl (WebFetch: PROVENANCE_REQUIRED). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
+    },
+    {
+      "versao": 1476,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Constantin Weisz"
+      ],
+      "relogios": 161,
+      "vermelho": true,
+      "fontes": 40,
+      "grande": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1476.json",
+      "obs": "Marca grande e vermelha (teleshopping 1-2-3.tv, centenas de refs). Passada 1: 30 fontes; passada 2: 10 (eBay via Firecrawl). 3ª passada não feita (limite de contexto): candidata a complemento. Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 592,
-  "ultima_versao": 1475,
+  "proxima_linha_marcas": 593,
+  "ultima_versao": 1476,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31182,6 +31182,21 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1475.json",
       "obs": "Constantin Weisz (593) tratada como grande (marca alemã de televendas com muitas referências): próxima execução, sozinha. Site oficial e loja Shopify lidos pelo Firecrawl (WebFetch: PROVENANCE_REQUIRED). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
+    },
+    {
+      "versao": 1476,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Constantin Weisz"
+      ],
+      "relogios": 161,
+      "vermelho": true,
+      "fontes": 40,
+      "grande": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1476.json",
+      "obs": "Marca grande e vermelha (teleshopping 1-2-3.tv, centenas de refs). Passada 1: 30 fontes; passada 2: 10 (eBay via Firecrawl). 3ª passada não feita (limite de contexto): candidata a complemento. Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31295,33 +31310,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T04:42:57Z",
-  "ultimo_sinal": "2026-12-26T04:51:49Z",
-  "em_andamento": {
-    "marcas": [
-      "Constantin Weisz"
-    ],
-    "linha_marcas": 593,
-    "grande": true,
-    "relogios": "historico/parcial_Constantin_Weisz_relogios.txt",
-    "fontes": "historico/parcial_Constantin_Weisz_fontes.txt",
-    "notas": "historico/notas_Constantin_Weisz.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2
   }
 }
