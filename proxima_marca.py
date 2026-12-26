@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Eon Timekeepers": "microbrand espanhola (Instagram @eontimekeepers, coleção Pionero com Seiko NH35, 2024); site eontimekeepers.com não abre (erro de certificado), só há cópia no Internet Archive sem a página da coleção; fora do Instagram, só um tópico do UhrForum (14/03/2024) e anúncios sem conteúdo; sem fontes para listar os modelos; dados da aba Marcas gravados (26/12/2026, v1490)",
     "Emara": "sem site: só o Instagram oficial @emarawatches (Ajman, Emirados; série Suqoor Al Emarat – Target Destroyed e F16 & Mirage, dez/2026); os posts dizem 'available on the website', mas nenhum endereço aparece em busca e emarawatches.com/.ae não existem; nenhuma loja ou imprensa; dados da aba Marcas gravados (26/12/2026, v1489)",
     "Emissary": "projeto 'coming soon' de 2022 (Instagram @emissarywatches, 'American automatic wristwatches'); site emissarywatches.com expirado; nenhum relógio lançado; buscas só trazem o Smith & Wesson Emissary (homônimo) (26/12/2026, v1489)",
     "Dries Lippens": "não é marca: Dries Lippens é cofundador e CEO da Arsène Lippens (já na planilha, linha 204, 33 relógios); @drieslippens é a conta pessoal dele; não há relógios com o nome dele — usuário decide se remove a linha (26/12/2026, v1487)",
