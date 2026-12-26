@@ -1,0 +1,41 @@
+{
+ "marca": "Delgrappo",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "delgrappo.com",
+  "motivo": "Cinco buscas (WebSearch 'Delgrappo watch', '\"Delgrappo\" watches official', 'Delgrappo Possente OR Cinquanta OR Sottile watch Victor Miranda' e duas no Firecrawl) só trouxeram o próprio site e o Instagram oficial @delgrappo.official; nenhuma loja, revista, anúncio ou banco de dados cita a marca (as outras respostas eram Delma, Delbana e Montegrappa, homônimas parciais)."
+ },
+ "observacoes": "Relógios gravados só com o site oficial delgrappo.com (loja Shopify com 7 relógios na coleção Era): nenhuma fonte de fora cita a marca, só o Instagram oficial. A marca não usa códigos de referência (o único SKU, do Cinquanta azul, foi para a coluna E).",
+ "fontes": [
+  {
+   "url": "https://delgrappo.com/",
+   "passada": 1,
+   "novos": 7
+  },
+  {
+   "url": "https://delgrappo.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://delgrappo.com/pages/behind-the-brand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://delgrappo.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://delgrappo.com/policies/terms-of-service",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

@@ -31413,7 +31413,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-26T10:43:27Z",
- "ultimo_sinal": "2026-12-26T10:43:27Z",
+ "ultimo_sinal": "2026-12-26T10:48:41Z",
  "em_andamento": {
   "marcas": [
    "Dasher Watch Co.",
@@ -31425,7 +31425,10 @@
   "relogios": "historico/parcial_<marca>_relogios.txt",
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "pesquisa concluída",
+   "gravando"
+  ],
   "passada": 1
  }
 }

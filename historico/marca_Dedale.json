@@ -1,0 +1,64 @@
+{
+ "marca": "Dédale",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "catalogo_fechado": {
+  "oficial": "https://www.dedale-watch.com/",
+  "confirmacoes": [
+   "https://www.aeroweb-fr.net/actualites/2026/09/dedale-lance-la-collection-waypoint-wp-01-des-chronographes-daviation-assembles-en-france",
+   "https://www.ladepeche.fr/2026/10/14/a-toulouse-il-quitte-laeronautique-pour-lancer-sa-propre-marque-de-montres-daviateurs-13587509.php"
+  ]
+ },
+ "observacoes": "Catálogo fechado: o site oficial (dedale-watch.com) tem só a coleção Waypoint WP-01 em 4 mostradores (November, Alfa Zulu, Papa, Sidus), e a AeroWeb (19/09/2026, 'quatre modèles') e a La Dépêche (14/10/2026, 'un modèle décliné en quatre coloris') confirmam. A The Watch Gallery (Paris) vende o Papa com o nome 'WP-01 DAD'. A AeroWeb diz 150 peças para cada modelo, mas o site oficial dá 30 para o Sidus (meteorito); ficou o número do site.",
+ "fontes": [
+  {
+   "url": "https://www.dedale-watch.com/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.dedale-watch.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dedale-watch.com/pages/origines",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lofficiel.com/horlogerie/dedale-prend-son-envol",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.montresalafrancaise.fr/marque/dedale/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/collections/dedale",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/collections/dedale/products.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.aeroweb-fr.net/actualites/2026/09/dedale-lance-la-collection-waypoint-wp-01-des-chronographes-daviation-assembles-en-france",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ladepeche.fr/2026/10/14/a-toulouse-il-quitte-laeronautique-pour-lancer-sa-propre-marque-de-montres-daviateurs-13587509.php",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
