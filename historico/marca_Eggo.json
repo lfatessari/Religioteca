@@ -1,0 +1,36 @@
+{
+ "marca": "Eggo",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "eggowatches.com",
+  "motivo": "Marca georgiana lançada em 2025; buscas por 'Eggo watches', 'eggo enamel dial watch Georgia Lagoon/Splash', 'eggowatches Zangaladze' (WebSearch e Firecrawl) só trouxeram o site oficial, o Instagram da marca e o LinkedIn do fundador; nenhuma loja, imprensa, anúncio ou banco de dados."
+ },
+ "observacoes": "Relógios gravados só com o site oficial (exceção aprovada pelo usuário em 23/11/2026): a loja oficial (WooCommerce) lista 3 modelos — BLUE, SPLASH e Lagoon, todos a US$ 3.500 — e nenhuma fonte de fora (loja, imprensa, anúncio, banco de dados) foi achada. A página inicial eggowatches.com mostra 'Coming soon', mas /home/ e /shop/ estão no ar. A marca não usa códigos.",
+ "fontes": [
+  {
+   "url": "https://eggowatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eggowatches.com/home/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://eggowatches.com/wp-json/wc/store/products?per_page=50",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://eggowatches.com/shop/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

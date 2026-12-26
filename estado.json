@@ -31573,7 +31573,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T17:42:35Z",
-  "ultimo_sinal": "2026-12-26T17:47:21Z",
+  "ultimo_sinal": "2026-12-26T17:49:57Z",
   "em_andamento": {
     "marcas": [
       "Duron",
@@ -31586,10 +31586,10 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "Duron completo (17 fontes)",
-      "Egeiro quase completo (15 fontes)"
+      "pesquisa das 3 marcas concluída",
+      "gravação v1488 em andamento"
     ],
     "passada": 1,
-    "obs": "Duron: 8 relógios (dados em parcial_Duron_relogios.txt). Egeiro: La Fervente azul/roxo 2025 e marrom 2026; site egeirowatch.ch não resolve (DNS)."
+    "obs": "Arquivos finais em historico/dados_<marca>.txt e marca_<marca>.json; lote em historico/passada_unica/lote_1488.json"
   }
 }
