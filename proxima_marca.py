@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "De San Felix": "nenhuma fonte achada: só o Instagram @desanfelixwatches; buscas por 'De San Felix' watch/desanfelix só trazem homônimas (Drop Felix, San Félix na Venezuela, pessoas); desanfelix.com e desanfelixwatches.com não existem (26/12/2026, v1483)",
+    "Determined Genève": "site determined-geneve.com fora do ar (domínio não resolve); o único modelo (Deter-Mind.01, série limitada) só aparece num artigo da Revolution (jul/2023) e no Instagram; dados da aba Marcas gravados assim mesmo (26/12/2026, v1483)",
     "Corvus": "só o Instagram @corvus_watches (suíço, 12 posts, sem link); sem site, loja nem imprensa; as buscas só trazem homônimas (Corvus Watch Company do Maine, neocorvus, corvusbrasil) (26/12/2026, v1479)",
     "CruanOre": "ainda em protótipo: o site cruanore.ie está fechado com senha e a newsletter diz que as reservas do primeiro lote não abriram (out/2026); nenhum modelo lançado (26/12/2026, v1479)",
     "Daniel Dagher": "sem site oficial; os modelos (BSA-01, BSA-02, MOI-1-W, MOI-1-B) só aparecem no Instagram @danieldagher_watches e numa loja do Bahrein (novatrend.me); sem imprensa nem bancos de dados; dados da aba Marcas gravados assim mesmo (26/12/2026, v1481)",

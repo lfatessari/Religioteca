@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 688,
- "ultima_versao": 1482,
+ "proxima_linha_marcas": 702,
+ "ultima_versao": 1483,
  "historico": [
   {
    "data": "2026-10-16",
@@ -31330,6 +31330,23 @@
    "lote": "historico/passada_unica/lote_1482.json",
    "vermelho": false,
    "firecrawl": "com créditos (~45 créditos)"
+  },
+  {
+   "data": "2026-12-26",
+   "versao": 1483,
+   "tipo": "passada_unica",
+   "marcas": [
+    "De San Felix",
+    "Determined Genève"
+   ],
+   "adiadas": [
+    "De San Felix",
+    "Determined Genève"
+   ],
+   "lacunas": {
+    "Determined Genève": "BCDIJ"
+   },
+   "obs": "Detomaso em andamento (2ª passada)"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31444,8 +31461,6 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-26T11:43:03Z",
- "ultimo_sinal": "2026-12-26T12:23:59Z",
  "em_andamento": {
   "marcas": [
    "Detomaso"
@@ -31459,9 +31474,16 @@
    "1",
    "2",
    "2c",
-   "3"
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
   ],
-  "passada": 1,
-  "obs": "De San Felix e Determined Genève vão para ADIADAS (sem fontes)"
+  "passada": 2,
+  "obs": "1ª passada encerrada (51 fontes); marca vermelha; 2ª passada começada (4 fontes) — faltam ≥6 fontes novas da linha antiga. Ver historico/notas_Detomaso.md (lista completa do que já foi achado) e historico/detomaso_raw/mods.json (62 modelos atuais). Parou por limite de contexto em 26/12/2026 (v1483)."
  }
 }
