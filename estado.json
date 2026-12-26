@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 596,
-  "ultima_versao": 1478,
+  "proxima_linha_marcas": 627,
+  "ultima_versao": 1479,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31228,6 +31228,19 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1478.json",
       "obs": "Continental (596), marca suíça da EVACO AG/House of Evaco: catálogo oficial 2026 (65 refs), Rivoli Shop, Mode9 UK, First Class Watches. Passada 1: 103 fontes; passada 2: 12 páginas antigas da Rivoli. 35 refs antigas só por título de busca (C = link da página); 15 refs do catálogo sem foto (C = PDF). Candidata a complemento (mais refs antigas da Rivoli e vintage). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
+    },
+    {
+      "versao": 1479,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos_adiadas": [
+        "Corvus",
+        "CruanOre",
+        "CTM Watch Co"
+      ],
+      "relogios": 0,
+      "lote": "historico/passada_unica/lote_1479.json",
+      "obs": "3 marcas sem fontes para modelos (adiadas); dados B/D (e G/I da CruanOre) preenchidos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31341,21 +31354,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T07:43:33Z",
-  "ultimo_sinal": "2026-12-26T08:04:43Z",
-  "em_andamento": {
-    "marcas": [
-      "Corvus",
-      "CruanOre",
-      "CTM Watch Co"
-    ],
-    "linha_marcas": 611,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
   }
 }
