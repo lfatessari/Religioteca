@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 742,
-  "ultima_versao": 1486,
+  "proxima_linha_marcas": 760,
+  "ultima_versao": 1487,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31428,6 +31428,36 @@
       "vermelho": false,
       "firecrawl": "com créditos; ~45 páginas (1 crédito cada)",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1487,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Dritle": {
+          "linha": 746,
+          "relogios": 1,
+          "fontes": 8,
+          "catalogo_fechado": true
+        },
+        "Duke Horlogerie": {
+          "linha": 760,
+          "relogios": 5,
+          "fontes": 17
+        }
+      },
+      "adiadas": {
+        "Dries Lippens": "não é marca (cofundador da Arsène Lippens)"
+      },
+      "lacunas": {
+        "Dritle": "BCDEFGIJK",
+        "Duke Horlogerie": "BDEFGIJK",
+        "Dries Lippens": "só M"
+      },
+      "lote": "historico/passada_unica/lote_1487.json",
+      "vermelho": false,
+      "firecrawl": "com créditos; ~40 créditos",
+      "posts": "item 149 (Aft and Anchor) já estava aplicado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31541,23 +31571,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T15:42:55Z",
-  "ultimo_sinal": "2026-12-26T16:43:17Z",
-  "em_andamento": {
-    "marcas": [
-      "Dries Lippens",
-      "Dritle",
-      "Duke Horlogerie"
-    ],
-    "linha_marcas": 745,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1487"
-    ],
-    "passada": 1
   }
 }
