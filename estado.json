@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 703,
-  "ultima_versao": 1484,
+  "proxima_linha_marcas": 726,
+  "ultima_versao": 1485,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31381,6 +31381,22 @@
       "grande": true,
       "firecrawl": "não usado nesta execução",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1485,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Dogma"
+      ],
+      "relogios": 8,
+      "so_site_oficial": true,
+      "adiadas": [
+        "Devano",
+        "DM Timepieces"
+      ],
+      "fontes": 18,
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31494,21 +31510,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T13:43:02Z",
-  "ultimo_sinal": "2026-12-26T14:02:12Z",
-  "em_andamento": {
-    "marcas": [
-      "Devano",
-      "DM Timepieces",
-      "Dogma"
-    ],
-    "linha_marcas": 708,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
   }
 }
