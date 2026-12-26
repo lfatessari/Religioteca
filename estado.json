@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 702,
- "ultima_versao": 1483,
+ "proxima_linha_marcas": 703,
+ "ultima_versao": 1484,
  "historico": [
   {
    "data": "2026-10-16",
@@ -31347,6 +31347,40 @@
     "Determined Genève": "BCDIJ"
    },
    "obs": "Detomaso em andamento (2ª passada)"
+  },
+  {
+   "versao": 1484,
+   "data": "2026-12-26",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Detomaso": {
+     "linha": 703,
+     "relogios": 114,
+     "fontes": 86,
+     "passadas": {
+      "1": [
+       51,
+       107
+      ],
+      "2": [
+       15,
+       6
+      ],
+      "3": [
+       20,
+       5
+      ]
+     }
+    }
+   },
+   "lacunas": {
+    "Detomaso": "BCDEFGIJK"
+   },
+   "lote": "historico/passada_unica/lote_1484.json",
+   "vermelho": true,
+   "grande": true,
+   "firecrawl": "não usado nesta execução",
+   "posts": "item 149 (Aft and Anchor) já estava aplicado"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31460,32 +31494,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Detomaso"
-  ],
-  "linha_marcas": 703,
-  "grande": true,
-  "relogios": "historico/parcial_Detomaso_relogios.txt",
-  "fontes": "historico/parcial_Detomaso_fontes.txt",
-  "notas": "historico/notas_Detomaso.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10"
-  ],
-  "passada": 3,
-  "obs": "3 passadas fechadas (86 fontes, 114 relógios); gravando v1484 (26/12/2026)."
- },
- "em_execucao": "2026-12-26T12:42:58Z",
- "ultimo_sinal": "2026-12-26T13:07:15Z"
+ }
 }
