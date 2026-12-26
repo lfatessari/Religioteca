@@ -31282,5 +31282,18 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T03:42:54Z",
-  "ultimo_sinal": "2026-12-26T03:42:54Z"
+  "ultimo_sinal": "2026-12-26T03:43:30Z",
+  "em_andamento": {
+    "marcas": [
+      "Constantime"
+    ],
+    "linha_marcas": 592,
+    "grande": false,
+    "relogios": "historico/parcial_Constantime_relogios.txt",
+    "fontes": "historico/parcial_Constantime_fontes.txt",
+    "notas": "historico/notas_Constantime.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "obs": "Constantin Weisz (593) tratada como grande (marca de televendas alemã com muitas referências): fica para a próxima execução, sozinha."
+  }
 }
