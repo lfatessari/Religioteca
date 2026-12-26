@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 786,
-  "ultima_versao": 1488,
+  "proxima_linha_marcas": 811,
+  "ultima_versao": 1489,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31491,6 +31491,32 @@
       "vermelho": false,
       "firecrawl": "com créditos; ~75 créditos",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1489,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Elmà"
+      ],
+      "relogios": {
+        "Elmà": 2
+      },
+      "catalogo_fechado": [
+        "Elmà"
+      ],
+      "adiadas": [
+        "Emara",
+        "Emissary"
+      ],
+      "lacunas": [
+        "Elmà",
+        "Emara",
+        "Emissary"
+      ],
+      "fontes": {
+        "Elmà": 9
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31604,7 +31630,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T18:42:57Z",
-  "ultimo_sinal": "2026-12-26T19:14:03Z"
+  }
 }

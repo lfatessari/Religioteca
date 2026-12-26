@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 786,
-  "ultima_versao": 1488,
+  "proxima_linha_marcas": 811,
+  "ultima_versao": 1489,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31491,6 +31491,32 @@
       "vermelho": false,
       "firecrawl": "com créditos; ~75 créditos",
       "posts": "item 149 (Aft and Anchor) já estava aplicado"
+    },
+    {
+      "versao": 1489,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Elmà"
+      ],
+      "relogios": {
+        "Elmà": 2
+      },
+      "catalogo_fechado": [
+        "Elmà"
+      ],
+      "adiadas": [
+        "Emara",
+        "Emissary"
+      ],
+      "lacunas": [
+        "Elmà",
+        "Emara",
+        "Emissary"
+      ],
+      "fontes": {
+        "Elmà": 9
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
