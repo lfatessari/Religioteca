@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 559,
-  "ultima_versao": 1470,
+  "proxima_linha_marcas": 564,
+  "ultima_versao": 1471,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31114,6 +31114,21 @@
         "Chronvale": 15
       },
       "obs": "Cimier (2ª da lista) é grande: fica sozinha para a próxima execução; Cloud Watches depois dela."
+    },
+    {
+      "tipo": "passada_unica",
+      "versao": 1471,
+      "data": "2026-12-26",
+      "marcas_modelos": {
+        "Cimier": 328
+      },
+      "adiadas": [],
+      "catalogo_fechado": [],
+      "vermelho": true,
+      "fontes": {
+        "Cimier": 289
+      },
+      "obs": "Cimier grande e vermelha; 2ª passada com 61 fontes (site oficial antigo no Wayback). Próximas: Cloud Watches e Coast Watch Company."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31227,45 +31242,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T00:42:51Z",
-  "ultimo_sinal": "2026-12-26T01:15:17Z",
-  "em_andamento": {
-    "marcas": [
-      "Cimier"
-    ],
-    "linha_marcas": 564,
-    "grande": true,
-    "relogios": "historico/parcial_Cimier_relogios.txt",
-    "fontes": "historico/parcial_Cimier_fontes.txt",
-    "notas": "historico/notas_Cimier.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 2,
-    "falta": [
-      "B",
-      "C",
-      "D",
-      "E",
-      "F",
-      "G",
-      "I",
-      "J",
-      "K"
-    ],
-    "obs": "gravando v1471 (dados_Cimier.txt e marca_Cimier.json em historico/)"
   }
 }
