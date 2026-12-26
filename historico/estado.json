@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 856,
-  "ultima_versao": 1491,
+  "proxima_linha_marcas": 863,
+  "ultima_versao": 1492,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31568,6 +31568,22 @@
       },
       "vermelho": false,
       "pendencia_post_149": "já estava aplicada (Aft and Anchor, I igual ao valor pedido)"
+    },
+    {
+      "versao": 1492,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Excelsior Park"
+      ],
+      "relogios": 31,
+      "vermelho": false,
+      "grande": true,
+      "fontes": 50,
+      "adiadas": [
+        "Evolance"
+      ],
+      "lote": "historico/passada_unica/lote_1492.json"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
