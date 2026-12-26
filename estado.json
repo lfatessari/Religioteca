@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 593,
-  "ultima_versao": 1476,
+  "proxima_linha_marcas": 595,
+  "ultima_versao": 1477,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31197,6 +31197,22 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1476.json",
       "obs": "Marca grande e vermelha (teleshopping 1-2-3.tv, centenas de refs). Passada 1: 30 fontes; passada 2: 10 (eBay via Firecrawl). 3ª passada não feita (limite de contexto): candidata a complemento. Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
+    },
+    {
+      "versao": 1477,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Contar"
+      ],
+      "relogios": 1,
+      "vermelho": false,
+      "fontes": 9,
+      "grande": false,
+      "catalogo_fechado": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1477.json",
+      "obs": "Contar (595): site oficial fora do ar, lido pelo Internet Archive; 1 único modelo (Field MK I). Parou antes da Continental (596), marca suíça grande (House of Evaco, centenas de referências): próxima execução, sozinha. Depois vem Corvus (611). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31310,7 +31326,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T05:43:30Z",
-  "ultimo_sinal": "2026-12-26T06:05:18Z"
+  }
 }
