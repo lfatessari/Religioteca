@@ -31683,18 +31683,29 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T21:42:30Z",
-  "ultimo_sinal": "2026-12-26T21:44:12Z",
+  "ultimo_sinal": "2026-12-26T21:50:00Z",
   "em_andamento": {
     "marcas": [
       "Excelsior Park"
     ],
     "linha_marcas": 863,
     "grande": true,
-    "relogios": "historico/parcial_Excelsior_Park_relogios.txt",
+    "relogios": "historico/dados_Excelsior_Park.txt",
     "fontes": "historico/parcial_Excelsior_Park_fontes.txt",
     "notas": "historico/notas_Excelsior_Park.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
     "obs": "Evolance (linha 859) sem relógios lançados (site evolancewatches.com só 'subscribe for updates'): vai para ADIADAS; G = evolancewatches.com no lote."
