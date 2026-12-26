@@ -31632,5 +31632,19 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T19:42:58Z",
-  "ultimo_sinal": "2026-12-26T19:42:58Z"
+  "ultimo_sinal": "2026-12-26T19:43:34Z",
+  "em_andamento": {
+    "marcas": [
+      "Enchant",
+      "Eon Timekeepers",
+      "Eoypso"
+    ],
+    "linha_marcas": 814,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
