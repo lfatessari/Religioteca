@@ -31251,7 +31251,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T01:43:03Z",
-  "ultimo_sinal": "2026-12-26T01:45:04Z",
+  "ultimo_sinal": "2026-12-26T01:50:00Z",
   "em_andamento": {
     "marcas": [
       "Cloud Watches",
@@ -31263,7 +31263,13 @@
     "fontes": "historico/parcial_Coast Watch Company_fontes.txt",
     "notas": "historico/notas_Coast Watch Company.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
     "obs": "Col & McArthur (linha 583) tratada como grande: fica para a próxima execução (products.json salvo em historico/col_mcarthur_products_2026-12-26.json)"

@@ -35,6 +35,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Cloud Watches": "ainda não lançou relógio: só o Instagram @cloudwatchesbrand (start-up com 6 seguidores, 4 posts de dez/2024 com CAD e testes de mostrador de esmalte a frio); sem site, loja nem imprensa (26/12/2026, v1473)",
     "Chronologica": "nenhuma fonte sobre a marca do Instagram @chronologica_watch: as buscas só trazem a Chronologia (Hong Kong, outra marca) e o perfil @chronologica_ (revendedor de Baden-Baden com um relógio próprio ainda em preparação, sem ligação confirmada); sem site, loja, imprensa nem modelo lançado (25/12/2026, v1469)",
     "&cachet": "não é marca de relógios: andcachet.com é uma curadoria de objetos de marcas e artesãos estrangeiros para o mercado indiano, só com lista de espera; nenhum relógio próprio (24/12/2026, v1461)",
     "CAP Watch": "ainda não lançou relógio: cap-watch.com (Basileia) mostra só protótipo (outono de 2022) e uma campanha de financiamento coletivo anunciada; nenhum modelo com nome, preço ou foto final (24/12/2026, v1461)",
