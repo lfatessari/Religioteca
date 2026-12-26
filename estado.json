@@ -31229,5 +31229,28 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T00:42:51Z",
-  "ultimo_sinal": "2026-12-26T00:42:51Z"
+  "ultimo_sinal": "2026-12-26T00:43:22Z",
+  "em_andamento": {
+    "marcas": [
+      "Cimier"
+    ],
+    "linha_marcas": 564,
+    "grande": true,
+    "relogios": "historico/parcial_Cimier_relogios.txt",
+    "fontes": "historico/parcial_Cimier_fontes.txt",
+    "notas": "historico/notas_Cimier.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "falta": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "I",
+      "J",
+      "K"
+    ]
+  }
 }
