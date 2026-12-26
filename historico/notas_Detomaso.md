@@ -38,3 +38,9 @@
 - Alento DT2036-B (OewAAOSwuOxi6AMp s-l1200) ; Roma DT1079-A (QU8AAOSwf~pi5-LR) ; Rimini DT-1002B (NscAAeSw1nlpjvUT) ; Bolsena SM1552C (gNkAAeSwkB5qDbzI) ; Atrani MTM8802C (8YwAAeSwbgpq6kLY) ; Marian DT3006-H (UpkAAeSwBXJrHLa2) ; Benchmark Automatic Walz Edition DT-W10022-C (7w4AAeSwFy1pHmFp) ; Ana-Digi DT1009.C (7W8AAeSwAUpqRmP2) — imagens das páginas de categoria do eBay (s-l1200.webp; trocar por s-l1600.jpg só se conferido)
 - Grandprix (manual notice-facile; 'DETOMASO-WALTZ special edition'); Viaggio Automatic NH35 (D06).
 - Dados da marca (falta B,C,D,E,F,G,I,J,K): B Alemanha; C Essen (Temporex Lifestyle GmbH — Red Dot, globaldesignnews, rodapé do site); G detomaso-watches.com; K https://detomaso-watches.com/cdn/shop/files/Detomaso_Logo.svg; desde 1993 (gp-award, watchreport 2014), relançada 2019 (gp-award), climate-neutral desde 2021; prêmios Red Dot 2020, iF 2024, German Design Award 2024, NY Product Design Awards; movimentos japoneses (Miyota/Seiko); preço F a calcular dos preços EU do products.json.
+
+## Execução de 26/12/2026 (retomada, v1484)
+- 2ª passada: +11 fontes (total 15 na 2ª). Novos: Siena Chronograph MTM8806C-BK (ebay.de/p/1307993024, quartzo, 10 ATM, sem foto → link da página); Spacy Timeline 1 G30723R (etsy 4495429618, img https://i.etsystatic.com/65483539/r/il/240f57/7956899122/il_680x540.7956899122_rjmv.jpg, binário LED).
+- Firenze SL1624C-BK: foto melhor $_57 https://i.ebayimg.com/00/s/NzQzWDYwMA==/z/dcQAAOSwQItUKp34/$_57.JPG (42 mm, quartzo Seiko VD53, 10 ATM). Firenze XL SL1624C-BO (variante laranja). 
+- 2ª passada trouxe 6 novos (≥5) → 3ª passada necessária.
+- Falharam (client error): ebay itm 177481157196, 116717201552, 376422002124, 256976203631, 157346575864, 147200580707, 286829702563.
