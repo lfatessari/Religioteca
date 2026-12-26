@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 811,
-  "ultima_versao": 1489,
+  "proxima_linha_marcas": 825,
+  "ultima_versao": 1490,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31517,6 +31517,31 @@
       "fontes": {
         "Elmà": 9
       }
+    },
+    {
+      "versao": 1490,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Enchant": 6,
+        "Eoypso": 1
+      },
+      "adiadas": [
+        "Eon Timekeepers"
+      ],
+      "lacunas": [
+        "Enchant",
+        "Eon Timekeepers",
+        "Eoypso"
+      ],
+      "fontes": {
+        "Enchant": 15,
+        "Eoypso": 8
+      },
+      "catalogo_fechado": [
+        "Eoypso"
+      ],
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31630,24 +31655,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T19:42:58Z",
-  "ultimo_sinal": "2026-12-26T20:08:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Enchant",
-      "Eon Timekeepers",
-      "Eoypso"
-    ],
-    "linha_marcas": 814,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída",
-      "gravando"
-    ],
-    "passada": 1
   }
 }

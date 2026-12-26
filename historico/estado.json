@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 811,
-  "ultima_versao": 1489,
+  "proxima_linha_marcas": 825,
+  "ultima_versao": 1490,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31517,6 +31517,31 @@
       "fontes": {
         "Elmà": 9
       }
+    },
+    {
+      "versao": 1490,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Enchant": 6,
+        "Eoypso": 1
+      },
+      "adiadas": [
+        "Eon Timekeepers"
+      ],
+      "lacunas": [
+        "Enchant",
+        "Eon Timekeepers",
+        "Eoypso"
+      ],
+      "fontes": {
+        "Enchant": 15,
+        "Eoypso": 8
+      },
+      "catalogo_fechado": [
+        "Eoypso"
+      ],
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
