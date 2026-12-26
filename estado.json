@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 583,
-  "ultima_versao": 1474,
+  "proxima_linha_marcas": 592,
+  "ultima_versao": 1475,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31167,6 +31167,21 @@
       "adiadas": [],
       "lote": "historico/passada_unica/lote_1474.json",
       "obs": "Marca grande, sozinha. Loja oficial Shopify (products.json) + 39 páginas (site, imprensa). Item 149 dos posts (Aft and Anchor) já estava aplicado; documento do Projeto não acessível (ferramenta Projects ausente)."
+    },
+    {
+      "versao": 1475,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Constantime"
+      ],
+      "relogios": 6,
+      "vermelho": false,
+      "fontes": 26,
+      "grande": false,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1475.json",
+      "obs": "Constantin Weisz (593) tratada como grande (marca alemã de televendas com muitas referências): próxima execução, sozinha. Site oficial e loja Shopify lidos pelo Firecrawl (WebFetch: PROVENANCE_REQUIRED). Item 149 (Aft and Anchor) já estava aplicado; ferramenta Projects ausente."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31280,30 +31295,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T03:42:54Z",
-  "ultimo_sinal": "2026-12-26T03:47:18Z",
-  "em_andamento": {
-    "marcas": [
-      "Constantime"
-    ],
-    "linha_marcas": 592,
-    "grande": false,
-    "relogios": "historico/parcial_Constantime_relogios.txt",
-    "fontes": "historico/parcial_Constantime_fontes.txt",
-    "notas": "historico/notas_Constantime.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Constantin Weisz (593) tratada como grande (marca de televendas alemã com muitas referências): fica para a próxima execução, sozinha."
   }
 }
