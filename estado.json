@@ -31267,5 +31267,19 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T02:42:48Z",
-  "ultimo_sinal": "2026-12-26T02:42:48Z"
+  "ultimo_sinal": "2026-12-26T02:43:20Z",
+  "em_andamento": {
+    "marcas": [
+      "Col & McArthur"
+    ],
+    "linha_marcas": 583,
+    "grande": true,
+    "relogios": "historico/parcial_ColMcArthur_relogios.txt",
+    "fontes": "historico/parcial_ColMcArthur_fontes.txt",
+    "notas": "historico/notas_ColMcArthur.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1
+  }
 }
