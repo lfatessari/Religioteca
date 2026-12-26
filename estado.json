@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 863,
-  "ultima_versao": 1492,
+  "proxima_linha_marcas": 866,
+  "ultima_versao": 1493,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31584,6 +31584,29 @@
         "Evolance"
       ],
       "lote": "historico/passada_unica/lote_1492.json"
+    },
+    {
+      "versao": 1493,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Exho",
+        "Exotheia",
+        "Exotime"
+      ],
+      "relogios": {
+        "Exho": 33,
+        "Exotheia": 13,
+        "Exotime": 8
+      },
+      "fontes": {
+        "Exho": 16,
+        "Exotheia": 15,
+        "Exotime": 15
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31697,33 +31720,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T22:42:37Z",
-  "ultimo_sinal": "2026-12-26T23:12:35Z",
-  "em_andamento": {
-    "marcas": [
-      "Exho",
-      "Exotheia",
-      "Exotime"
-    ],
-    "linha_marcas": 864,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Exho_Exotheia_Exotime.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10",
-      "10b",
-      "gravando"
-    ],
-    "passada": 1,
-    "obs": "passada única: modelos + dados vazios das 3"
   }
 }

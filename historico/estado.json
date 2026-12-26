@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 863,
-  "ultima_versao": 1492,
+  "proxima_linha_marcas": 866,
+  "ultima_versao": 1493,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31584,6 +31584,29 @@
         "Evolance"
       ],
       "lote": "historico/passada_unica/lote_1492.json"
+    },
+    {
+      "versao": 1493,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Exho",
+        "Exotheia",
+        "Exotime"
+      ],
+      "relogios": {
+        "Exho": 33,
+        "Exotheia": 13,
+        "Exotime": 8
+      },
+      "fontes": {
+        "Exho": 16,
+        "Exotheia": 15,
+        "Exotime": 15
+      },
+      "vermelho": false,
+      "so_dados": 0,
+      "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
