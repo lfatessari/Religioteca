@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 645,
-  "ultima_versao": 1480,
+  "proxima_linha_marcas": 659,
+  "ultima_versao": 1481,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31269,6 +31269,35 @@
       "so_dados": 0,
       "lote": "historico/passada_unica/lote_1480.json",
       "vermelho": false
+    },
+    {
+      "versao": 1481,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Danihans": {
+          "linha": 657,
+          "relogios": 4,
+          "fontes": 8,
+          "catalogo_fechado": true
+        },
+        "Daselo": {
+          "linha": 659,
+          "relogios": 30,
+          "fontes": 14,
+          "so_site_oficial": true
+        }
+      },
+      "adiadas": [
+        "Daniel Dagher"
+      ],
+      "lacunas": [
+        "Danihans",
+        "Daselo",
+        "Daniel Dagher"
+      ],
+      "vermelho": false,
+      "firecrawl": "com créditos (~45 créditos)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31382,26 +31411,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T09:42:51Z",
-  "ultimo_sinal": "2026-12-26T10:12:05Z",
-  "em_andamento": {
-    "marcas": [
-      "Daniel Dagher",
-      "Danihans",
-      "Daselo"
-    ],
-    "linha_marcas": 651,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_v1481.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3"
-    ],
-    "passada": 1,
-    "obs": "gravando v1481"
   }
 }

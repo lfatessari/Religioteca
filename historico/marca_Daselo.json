@@ -1,0 +1,86 @@
+{
+ "marca": "Daselo",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "daselo-watches.com",
+  "motivo": "Nenhuma loja, imprensa, anúncio ou banco de dados de fora mostra a marca (3+ buscas em WebSearch e Firecrawl); o PDF de imprensa citado pelo site (boletim de Lussery-Villars) dá 404."
+ },
+ "observacoes": "Relógios gravados SÓ com o site oficial (exceção do usuário de 23/11/2026): procurei fora com 3 buscas na WebSearch e no Firecrawl ('Daselo watches', '\"daselo\" watch', 'Daselo montres Dauvergne Lussery-Villars', '\"Daselo\" montre suisse'); só apareceram o próprio site, o Instagram e o Facebook da marca. A única fonte de fora citada pelo site (boletim municipal de Lussery-Villars, PDF 'BM 63 - décembre') está fora do ar (404). Ficaram de fora os conjuntos Duo Beaux Arts e Duo Prestige (dois relógios num pacote, 280 CHF) e as pulseiras avulsas. Códigos de modelo só aparecem em duas fichas (Perle Turquoise SN0023-G; Chrono Lunaire Silver 2317.169). O próprio site diz que o plano original da marca era 'reproduzir os designs de marcas estrangeiras reconhecidas'.",
+ "fontes": [
+  {
+   "url": "https://www.daselo-watches.com/",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://www.daselo-watches.com/notre-histoire",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/montre-pour-femme",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/shop",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/shop-1",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://www.daselo-watches.com/blog",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/montre-automatique-polaris-seiko-nh35a",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/montre-automatique-perle-turquoise-san-martin",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/chrono-lunaire-silver",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/soleil-dasorla",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/collection-best-life",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/minecraft",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.daselo-watches.com/product-page/offre-duo-prestige",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
