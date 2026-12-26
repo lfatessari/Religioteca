@@ -31328,17 +31328,22 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-26T06:43:28Z",
- "ultimo_sinal": "2026-12-26T06:43:28Z",
+ "ultimo_sinal": "2026-12-26T06:52:54Z",
  "em_andamento": {
   "marcas": [
    "Continental"
   ],
   "linha_marcas": 596,
   "grande": true,
-  "relogios": "historico/parcial_Continental_relogios.txt",
+  "relogios": "historico/parcial_Continental_rivoli.json + historico/parcial_Continental_mode9.json + historico/parcial_Continental_catalogo2026.txt",
   "fontes": "historico/parcial_Continental_fontes.txt",
   "notas": "historico/notas_Continental.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "2c-parcial",
+   "7-parcial"
+  ],
   "passada": 1
  }
 }
