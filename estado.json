@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 558,
-  "ultima_versao": 1469,
+  "proxima_linha_marcas": 559,
+  "ultima_versao": 1470,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31099,6 +31099,21 @@
         "Choisi": 19,
         "Chronova": 9
       }
+    },
+    {
+      "tipo": "passada_unica",
+      "versao": 1470,
+      "data": "2026-12-25",
+      "marcas_modelos": {
+        "Chronvale": 2
+      },
+      "adiadas": [],
+      "catalogo_fechado": [],
+      "vermelho": false,
+      "fontes": {
+        "Chronvale": 15
+      },
+      "obs": "Cimier (2ª da lista) é grande: fica sozinha para a próxima execução; Cloud Watches depois dela."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31212,7 +31227,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-25T23:42:49Z",
-  "ultimo_sinal": "2026-12-25T23:46:43Z"
+  }
 }
