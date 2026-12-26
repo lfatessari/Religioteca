@@ -31297,5 +31297,17 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-26T04:42:57Z",
-  "ultimo_sinal": "2026-12-26T04:42:57Z"
+  "ultimo_sinal": "2026-12-26T04:43:29Z",
+  "em_andamento": {
+    "marcas": [
+      "Constantin Weisz"
+    ],
+    "linha_marcas": 593,
+    "grande": true,
+    "relogios": "historico/parcial_Constantin_Weisz_relogios.txt",
+    "fontes": "historico/parcial_Constantin_Weisz_fontes.txt",
+    "notas": "historico/notas_Constantin_Weisz.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
