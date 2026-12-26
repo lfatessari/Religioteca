@@ -1,0 +1,87 @@
+{
+ "marca": "Estrowerk",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios (26/12/2026): 13 modelos tirados da loja oficial (products.json de estrowerk.com, com SKU), conferidos em lojas (Luca Collections, Austrália; The Watch Gallery, Paris) e na imprensa (Deployant, The Time Bum). Nas versões S o SKU termina em -RBR (pulseira de borracha); a referência gravada é a do relógio, sem esse sufixo; o Fuchsia aparece no site com SKU ESW-EXO1-FSA-RBR. 'SSS' do Acid: o site só diz que o amarelo vem da Spring Sprang Sprung. Takumi: a mesma foto de conjunto para as duas versões. Pulseiras e estojos de viagem (Dragon) não entraram.",
+ "fontes": [
+  {
+   "url": "https://www.estrowerk.com/products.json",
+   "passada": 1,
+   "novos": 13
+  },
+  {
+   "url": "https://www.estrowerk.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.estrowerk.com/pages/aboutus",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lucacollections.com.au/collections/estrowerk",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lucacollections.com.au/products/estro-one-cobalt",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/estrowerk-estro-one-s",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatchgallery.fr/en/products/estrowerk-estro-one-limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/2023/11/estrowerk-estro-one.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/review-the-new-estrowerk-estro-one-cobalt/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.estrowerk.com/products/estro-one-acid",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.estrowerk.com/products/estro-one-flame",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.estrowerk.com/products/estro-one-fuchsia",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.estrowerk.com/collections/estro-one/products/estro-one-cobalt-s",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/living-life-modestly-six-excellent-watches-with-an-accessible-price-point-for-consideration/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://deployant.com/rhapsody-in-blue-six-watches-with-a-stunning-blue-dial-across-different-price-points/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

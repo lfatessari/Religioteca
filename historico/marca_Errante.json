@@ -1,0 +1,36 @@
+{
+ "marca": "Errante",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "errantewatches.com",
+  "motivo": "Os modelos só aparecem no site oficial e nas duas campanhas Kickstarter da própria marca (Dynamo I, 2024; Built Around Your Word / Maaton M01, 2026). Mais de 8 buscas (nome, Dynamo I, wandering hour, Maaton M01, Kickstarter) não trouxeram loja, imprensa, anúncio nem banco de dados; Kicktraq, BackerKit e Facebook não abriram."
+ },
+ "observacoes": "Relógios (26/12/2026) gravados SÓ com o site oficial (exceção pedida pelo usuário em 23/11/2026): os 5 Dynamo I (ER-1101-01 a 05, US$ 399, esgotados) da loja errantewatches.com; não há fonte de fora. Os textos das versões 03 e 05 no site repetem o da 01 (diferença só na foto). Não gravado: Maaton M01 (campanha Kickstarter 'Built Around Your Word', 2026, com o Atelier Maaton: anel vazado com nome personalizado sobre mostrador de pedra natural — sodalita, bronzita, charoíta, labradorita, lápis-lazúli, pietersita e olho de tigre; entrega prevista out/2026, preço futuro US$ 593 a 699), porque ainda não está no site oficial; gravar quando aparecer.",
+ "fontes": [
+  {
+   "url": "https://errantewatches.com/products.json",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://errantewatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://errantewatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://errantewatches.com/products/dynamo-i-02",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
