@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 578,
-  "ultima_versao": 1473,
+  "proxima_linha_marcas": 583,
+  "ultima_versao": 1474,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31152,6 +31152,21 @@
       ],
       "lote": "historico/passada_unica/lote_1473.json",
       "obs": "Col & McArthur (linha 583) considerada grande: fica para a próxima execução"
+    },
+    {
+      "versao": 1474,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Col & McArthur"
+      ],
+      "relogios": 74,
+      "vermelho": false,
+      "fontes": 40,
+      "grande": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1474.json",
+      "obs": "Marca grande, sozinha. Loja oficial Shopify (products.json) + 39 páginas (site, imprensa). Item 149 dos posts (Aft and Anchor) já estava aplicado; documento do Projeto não acessível (ferramenta Projects ausente)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31265,27 +31280,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T02:42:48Z",
-  "ultimo_sinal": "2026-12-26T02:48:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Col & McArthur"
-    ],
-    "linha_marcas": 583,
-    "grande": true,
-    "relogios": "historico/parcial_ColMcArthur_relogios.txt",
-    "fontes": "historico/parcial_ColMcArthur_fontes.txt",
-    "notas": "historico/notas_ColMcArthur.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9"
-    ],
-    "passada": 1
   }
 }

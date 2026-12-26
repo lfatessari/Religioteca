@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 559,
-  "ultima_versao": 1470,
+  "proxima_linha_marcas": 583,
+  "ultima_versao": 1474,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31114,6 +31114,59 @@
         "Chronvale": 15
       },
       "obs": "Cimier (2ª da lista) é grande: fica sozinha para a próxima execução; Cloud Watches depois dela."
+    },
+    {
+      "tipo": "passada_unica",
+      "versao": 1471,
+      "data": "2026-12-26",
+      "marcas_modelos": {
+        "Cimier": 328
+      },
+      "adiadas": [],
+      "catalogo_fechado": [],
+      "vermelho": true,
+      "fontes": {
+        "Cimier": 289
+      },
+      "obs": "Cimier grande e vermelha; 2ª passada com 61 fontes (site oficial antigo no Wayback). Próximas: Cloud Watches e Coast Watch Company."
+    },
+    {
+      "tipo": "posts",
+      "versao": 1472,
+      "data": "2026-12-25",
+      "marca": "Alain Silberstein",
+      "obs": "Pendências 151-153 do post da Alain Silberstein (instagram.com/p/DhZIYriFlFo): D, E, F, G, I, J, K e M; aba Relógios com 14 linhas novas, 12 fotos e 2 nomes corrigidos. Gravado na conversa do post, a pedido do usuário."
+    },
+    {
+      "versao": 1473,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Coast Watch Company"
+      ],
+      "relogios": 14,
+      "vermelho": false,
+      "fontes": 18,
+      "adiadas": [
+        "Cloud Watches"
+      ],
+      "lote": "historico/passada_unica/lote_1473.json",
+      "obs": "Col & McArthur (linha 583) considerada grande: fica para a próxima execução"
+    },
+    {
+      "versao": 1474,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Col & McArthur"
+      ],
+      "relogios": 74,
+      "vermelho": false,
+      "fontes": 40,
+      "grande": true,
+      "adiadas": [],
+      "lote": "historico/passada_unica/lote_1474.json",
+      "obs": "Marca grande, sozinha. Loja oficial Shopify (products.json) + 39 páginas (site, imprensa). Item 149 dos posts (Aft and Anchor) já estava aplicado; documento do Projeto não acessível (ferramenta Projects ausente)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
