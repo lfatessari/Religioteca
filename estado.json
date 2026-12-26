@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 726,
- "ultima_versao": 1485,
+ "proxima_linha_marcas": 742,
+ "ultima_versao": 1486,
  "historico": [
   {
    "data": "2026-10-16",
@@ -31397,6 +31397,37 @@
    ],
    "fontes": 18,
    "vermelho": false
+  },
+  {
+   "versao": 1486,
+   "data": "2026-12-26",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "Doussot": {
+     "linha": 737,
+     "relogios": 6,
+     "fontes": 17
+    },
+    "Draco London": {
+     "linha": 740,
+     "relogios": 7,
+     "fontes": 15
+    },
+    "Drakkar Timepieces": {
+     "linha": 742,
+     "relogios": 34,
+     "fontes": 17
+    }
+   },
+   "lacunas": {
+    "Doussot": "BCDEFGIJK",
+    "Draco London": "BCDEFGIJK",
+    "Drakkar Timepieces": "BCDEFGIJK"
+   },
+   "lote": "historico/passada_unica/lote_1486.json",
+   "vermelho": false,
+   "firecrawl": "com créditos; ~45 páginas (1 crédito cada)",
+   "posts": "item 149 (Aft and Anchor) já estava aplicado"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31510,22 +31541,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-26T14:40:52Z",
- "ultimo_sinal": "2026-12-26T15:10:30Z",
- "em_andamento": {
-  "marcas": [
-   "Doussot",
-   "Draco London",
-   "Drakkar Timepieces"
-  ],
-  "linha_marcas": 737,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "3 marcas pesquisadas (Doussot 17 fontes/6, Draco 15/7, Drakkar 17/34); falta gravar v1486"
  }
 }

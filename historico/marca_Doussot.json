@@ -1,0 +1,97 @@
+{
+ "marca": "Doussot",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "fontes": [
+  {
+   "url": "https://doussotwatches.com",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://doussotwatches.com/products.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://doussotwatches.com/en-us/pages/story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://doussotwatches.com/en-us/pages/specifications",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://doussotwatches.com/en-us/blogs/infos",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://doussotwatches.com/en-us/blogs/infos/production-update-the-first-run",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://doussotwatches.com/en-us/pages/industry-voices",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2026/07/03/doussot-watches-launches-kickstarter-campaign-for-onami-founder-edition/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2026/10/16/doussot-onami-black-sea-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/doussot-watches/onami-by-doussot-watches",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/doussot-watches/onami-the-great-wave",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7QMrVKKq6AI",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=epDI6c-5OxE",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fCKVdjrZl44",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=loZVcAVf0Kc",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hR-Rs34oqR0",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2mpW7U95DO8",
+   "passada": 1,
+   "novos": 0
+  }
+ ],
+ "observacoes": "Modelos: 6 variantes do ONAMI (4 da loja oficial + Black Sea e Low Tide das campanhas do Kickstarter). A marca não usa códigos (products.json sem SKU). Site oficial lido pelo Firecrawl (WebFetch recusou)."
+}
