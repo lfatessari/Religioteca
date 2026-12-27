@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1196,
-  "ultima_versao": 1510,
+  "proxima_linha_marcas": 1200,
+  "ultima_versao": 1511,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32025,6 +32025,32 @@
       "lote": "historico/passada_unica/lote_1510.json",
       "firecrawl": "com créditos no início; acabaram no meio (renovam em ~22 h)",
       "obs": "Interstellar = linha da Col & McArthur (modelos já gravados lá); virou APELIDO no proxima_marca.py. Inguz: site fora do ar, empresa dissolvida em 04/2026; relógios do site arquivado (Wayback)."
+    },
+    {
+      "versao": 1511,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "IOTA Watch Co.",
+        "Iridium"
+      ],
+      "adiadas": [
+        "Invog"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "IOTA Watch Co.": 4,
+        "Iridium": 7
+      },
+      "fontes": {
+        "IOTA Watch Co.": 9,
+        "Iridium": 16
+      },
+      "catalogo_fechado": [
+        "IOTA Watch Co."
+      ],
+      "vermelho": false,
+      "linhas_marcas": "1198-1200"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32138,24 +32164,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T16:42:42Z",
-  "ultimo_sinal": "2026-12-27T17:07:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Invog",
-      "IOTA Watch Co.",
-      "Iridium"
-    ],
-    "linha_marcas": 1198,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa pronta",
-      "gravando v1511"
-    ],
-    "passada": 1
   }
 }
