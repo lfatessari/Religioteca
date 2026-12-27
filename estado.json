@@ -31999,5 +31999,17 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T11:42:52Z",
-  "ultimo_sinal": "2026-12-27T11:42:52Z"
+  "ultimo_sinal": "2026-12-27T11:43:25Z",
+  "em_andamento": {
+    "marcas": [
+      "Heritor"
+    ],
+    "linha_marcas": 1115,
+    "grande": true,
+    "relogios": "historico/parcial_Heritor_relogios.txt",
+    "fontes": "historico/parcial_Heritor_fontes.txt",
+    "notas": "historico/notas_Heritor.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
