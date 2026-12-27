@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1242,
-  "ultima_versao": 1514,
+  "proxima_linha_marcas": 1254,
+  "ultima_versao": 1515,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32129,6 +32129,29 @@
         "Janus": 12,
         "JBG": 11
       }
+    },
+    {
+      "versao": 1515,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "José Cermeño",
+        "Jostal"
+      ],
+      "adiadas": [
+        "JJ Monaghan"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "José Cermeño": 3,
+        "Jostal": 3
+      },
+      "catalogo_fechado": [
+        "José Cermeño",
+        "Jostal"
+      ],
+      "lote": "historico/passada_unica/lote_1515.json",
+      "obs": "JJ Monaghan: loja oficial fechada com senha até 03/01/2027; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

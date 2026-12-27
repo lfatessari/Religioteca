@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1242,
-  "ultima_versao": 1514,
+  "proxima_linha_marcas": 1254,
+  "ultima_versao": 1515,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32129,6 +32129,29 @@
         "Janus": 12,
         "JBG": 11
       }
+    },
+    {
+      "versao": 1515,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "José Cermeño",
+        "Jostal"
+      ],
+      "adiadas": [
+        "JJ Monaghan"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "José Cermeño": 3,
+        "Jostal": 3
+      },
+      "catalogo_fechado": [
+        "José Cermeño",
+        "Jostal"
+      ],
+      "lote": "historico/passada_unica/lote_1515.json",
+      "obs": "JJ Monaghan: loja oficial fechada com senha até 03/01/2027; Firecrawl sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32242,33 +32265,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T20:42:45Z",
-  "ultimo_sinal": "2026-12-27T21:14:02Z",
-  "em_andamento": {
-    "marcas": [
-      "JJ Monaghan",
-      "José Cermeño",
-      "Jostal"
-    ],
-    "linha_marcas": 1246,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_bateria_1515.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; arquivos em historico/ (dados_Jose_Cermeno, dados_Jostal, marca_*); lote em /home/claude/trab/lote_1515.json (copiar de historico/passada_unica/lote_1515.json); JJ Monaghan adiada"
   }
 }
