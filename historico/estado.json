@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1254,
-  "ultima_versao": 1515,
+  "proxima_linha_marcas": 1267,
+  "ultima_versao": 1516,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32152,6 +32152,29 @@
       ],
       "lote": "historico/passada_unica/lote_1515.json",
       "obs": "JJ Monaghan: loja oficial fechada com senha até 03/01/2027; Firecrawl sem créditos"
+    },
+    {
+      "versao": 1516,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "JPW": {
+          "linha": 1256,
+          "relogios": 6,
+          "fontes": 22,
+          "vermelho": false
+        },
+        "Jurmo Watch Company": {
+          "linha": 1267,
+          "relogios": 13,
+          "fontes": 23,
+          "vermelho": false
+        }
+      },
+      "adiadas": [
+        "Junerus"
+      ],
+      "dados": "B–J de JPW e Jurmo; Junerus sem nada achado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
