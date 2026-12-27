@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1111,
-  "ultima_versao": 1505,
+  "proxima_linha_marcas": 1115,
+  "ultima_versao": 1506,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31884,6 +31884,34 @@
       "lote": "historico/passada_unica/lote_1505.json",
       "firecrawl": "sem créditos",
       "obs": "Heritor (1115) é grande: fica sozinha na próxima execução; Hilmar (1126) depois. Item 149 dos posts (Aft and Anchor, I) já estava aplicado."
+    },
+    {
+      "versao": 1506,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Heritor"
+      ],
+      "relogios": {
+        "Heritor": 123
+      },
+      "fontes": {
+        "Heritor": 89
+      },
+      "passadas": {
+        "1": 61,
+        "2": 17,
+        "3": 11
+      },
+      "lacunas": {
+        "Heritor": "BDEFGIJK"
+      },
+      "vermelho": [
+        "Heritor"
+      ],
+      "lote": "historico/passada_unica/lote_1506.json",
+      "firecrawl": "sem créditos",
+      "obs": "Heritor grande e vermelha, sozinha; uma linha por modelo (variações de cor na E). C não achado. Próximas: Hilmar (1126), Holmr (1136)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31997,35 +32025,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T11:42:52Z",
-  "ultimo_sinal": "2026-12-27T12:26:47Z",
-  "em_andamento": {
-    "marcas": [
-      "Heritor"
-    ],
-    "linha_marcas": 1115,
-    "grande": true,
-    "relogios": "historico/parcial_Heritor_relogios.txt",
-    "fontes": "historico/parcial_Heritor_fontes.txt",
-    "notas": "historico/notas_Heritor.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada",
-      "3a passada"
-    ],
-    "passada": 3,
-    "obs": "gravação v1506 em andamento"
   }
 }
