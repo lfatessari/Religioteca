@@ -1,0 +1,332 @@
+{
+ "marca": "Infantry",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Marca grande e pintada de vermelho: relógios gravados a partir do catálogo do site oficial (products.json com 138 produtos; peças, pulseiras, kits e vale-presente ficaram de fora; uma linha por variante com código próprio), mais modelos antigos e da linha MDC vistos em anúncios. Continua faltando: a linha antiga vendida na Amazon desde 2011 (dezenas de anúncios de 'Military Field Watch' sem código nem nome distinto), a linha MDC completa, as combinações do configurador DIY (MOD 41/42/44), os desenhos individuais das caixas-surpresa (gravadas uma linha por coleção quando o site só vende a caixa) e os Peanuts que foram para a loja TokeiToys. 20 códigos (REVO-MOD-44-01-C a 09-C, REVO-MOD-03/04/06-C, MOD42-PND-BLK etc.) só aparecem no índice de manuais do manuall.co.uk, sem nome nem foto. O 'Infantry Eagle' do Kickstarter de 2016 (geeky-gadgets, gadgeto) é descrito como de Nova York: não virou linha por dúvida se é a mesma empresa.",
+ "fontes": [
+  {
+   "url": "https://www.infantrywatchco.com/sitemap.xml",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/sitemap_products_1.xml?from=1&to=99999999999",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 250
+  },
+  {
+   "url": "https://www.infantrywatchco.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/pages/frequently-asked-questions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://infantrywatchco.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/collections/infantry-watch-clearance/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/en-us/pages/aviateur",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/fr-fr/pages/the-revolution-series",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://the-gadgeteer.com/2024/10/22/infantry-watch-co-revolution-chrono-master-watch-review-it-meets-all-your-tactical-time-keeping-needs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/blog/exclusive-modular-watches/",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.seibertron.com/energonpub/review-of-infantry-x-transformers-watch-prime-optimus-model-t122115.php",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ubuy.com.jo/en/brand/infantry",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://pt.ebay.com/b/Infantry-Wristwatches/31387/bn_1852258",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.fr/products/290018330-infantry",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://desertcart.co.th/products/270554019-mdc-glow-in-the-dark-watches-for-men-12-24",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/209583343-mdc-mens-military-watch-black-tactical-field-watch-for-men.md",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://manuall.co.uk/miscellaneous/watches/infantry-watches/",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://manuall.co.uk/infantry-in-dg-blk-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/1630/2791/files/Instruction.pdf",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.geeky-gadgets.com/infantry-eagle-watch-10-11-2016/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thegadgetflow.com/portfolio/modular-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/InfantryDonnie/activity?comments_page=10",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/collections/the-skyster",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/ar/collections/mod-42-skyster-aviation-form-42mm-modular-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/collections/custom-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/pages/stiletto-modular",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/pages/design-your-own-watch-built-to-your-spec-built-to-last",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://masterhorologer.com/2024/11/22/infantry-modular-series/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.infantrywatchco.com/collections/peanuts",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://infantrywatchco.com/en-us/pages/modular-watch-accessories-every-component-to-complete-your-build",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bwtf.com/news/infantry-watches-announcement",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://bwtf.com/benstoybox/Infantry-INP-TF-03-Review",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.h2hubwatches.com/products/infantry-x-old-master-q-blind-box-wrist-watch-inp-omq-lte",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.ni/products/65112680-infantry",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.uy/products/224108064",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.com.cy/products/320632838-infantry-mdc-glow-in-the-dark-watches-for-men-12",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gadgeto-info.blogspot.com/2016/12/infantry-eagle-watch-new-timepiece-has.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nz/products/287011009",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nz/products/162859116",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nl/products/11880693-in-065-aviation-watches",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://luxury.tatacliq.com/infantry-avr-004-blu-l-aviateur-pro-pilot-quartz-watch-for-men/p-mp000000020501015",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.cherrypicksreviews.com/brand/infantry",
+   "passada": 2,
+   "novos": 6
+  },
+  {
+   "url": "https://www.desertcart.com.cy/products/419700071-mdc-mens-waterproof-military-field-wrist-watches-date-and-day",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nz/products/331948800",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/230758843-infantrymdc-mens-analog-watch-12-24-hour-military-wrist-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.lk/products/271400080-mdc-mens-military-watch-black-date-and-day-12-24",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/157130362",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.ma/products/207846682",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sharpmagazine.com/2020/09/29/watch-ideas-kickstarter/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thetimebum.com/?p=644",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.ma/products/2785574-in-064-aviation-watches",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.tw/products/3134142-in-064-aviation-watches.md",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.us/products/48079776-infantry-military-watches-for-men-mens-field-wrist-watch-tactical",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vn/products/48001426-military-watches-for-men-mens-field-wrist-watch-for-tactical",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/266937716",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/342500770",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.co.th/products/274696057",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.pl/products/510046469",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.sg/products/388801798-nylon-analog-mens-watch-green-dial-green-colored-strap",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.vu/products/269181398-mens-military-field-watch-luminous-glow-in-the-dark-dial.md",
+   "passada": 3,
+   "novos": 1
+  },
+  {
+   "url": "https://www.desertcart.lk/products/398014864-mdc-glow-in-the-dark-watches-for-men-12-24",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.desertcart.nz/products/216350366-mdc-mens-analog-watch-12-24-hour-military-wrist-watches",
+   "passada": 3,
+   "novos": 0
+  },
+  {
+   "url": "https://www.walmart.com/ip/37799167",
+   "passada": 3,
+   "novos": 0
+  }
+ ]
+}
