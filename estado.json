@@ -31747,5 +31747,20 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T00:42:53Z",
-  "ultimo_sinal": "2026-12-27T00:42:53Z"
+  "ultimo_sinal": "2026-12-27T00:46:25Z",
+  "em_andamento": {
+    "marcas": [
+      "Fanos",
+      "Far-Far Klokker",
+      "Farquhar Watch Co."
+    ],
+    "linha_marcas": 878,
+    "grande": false,
+    "notas": "historico/notas_lote_fanos_farfar_farquhar.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1
+  }
 }
