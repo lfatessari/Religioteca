@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1002,
-  "ultima_versao": 1499,
+  "proxima_linha_marcas": 1023,
+  "ultima_versao": 1500,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31748,6 +31748,28 @@
       },
       "vermelho": false,
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1500,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Goodspeed",
+        "Gower Watch Company",
+        "Green Compass"
+      ],
+      "relogios": {
+        "Goodspeed": 14,
+        "Gower Watch Company": 11,
+        "Green Compass": 4
+      },
+      "fontes": {
+        "Goodspeed": 15,
+        "Gower Watch Company": 22,
+        "Green Compass": 16
+      },
+      "vermelho": false,
+      "obs": "Pendência 149 (Aft and Anchor) já estava aplicada; Firecrawl sem créditos; site da Goodspeed expirado"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31861,29 +31883,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T05:42:57Z",
-  "ultimo_sinal": "2026-12-27T06:10:04Z",
-  "em_andamento": {
-    "marcas": [
-      "Goodspeed",
-      "Gower Watch Company",
-      "Green Compass"
-    ],
-    "linha_marcas": 1009,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "Pesquisa concluída; gravação v1500 em curso"
   }
 }
