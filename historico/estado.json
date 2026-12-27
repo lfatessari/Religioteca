@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1215,
-  "ultima_versao": 1512,
+  "proxima_linha_marcas": 1242,
+  "ultima_versao": 1514,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32082,6 +32082,53 @@
       "firecrawl": "sem créditos",
       "linhas_marcas": "1202-1215",
       "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
+    },
+    {
+      "versao": 1513,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "James McCabe"
+      ],
+      "adiadas": [
+        "Jagiellon Instruments"
+      ],
+      "relogios": 171,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 207,
+      "lote": "historico/passada_unica/lote_1513.json",
+      "dados_marcas": {
+        "Jagiellon Instruments": "BCDGIJ",
+        "James McCabe": "BDEFGIJK"
+      },
+      "pendencia_post_149": "já estava aplicada (sem mudança)"
+    },
+    {
+      "versao": 1514,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Janus": 5,
+        "JBG": 4
+      },
+      "catalogo_fechado": [
+        "Janus",
+        "JBG"
+      ],
+      "adiadas": [
+        "Jelsdal (marca de pulseiras, sem relógios)"
+      ],
+      "lacunas": [
+        "Janus",
+        "JBG",
+        "Jelsdal"
+      ],
+      "vermelho": false,
+      "fontes": {
+        "Janus": 12,
+        "JBG": 11
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
