@@ -1,0 +1,3 @@
+# Forzo (linha 932)
+Irmã da Geckota (WatchGecko), Tewkesbury, Inglaterra; lançada 2021 (geckota blog; WatchPro 12/01/2022). Site forzowatches.com (PROVENANCE_REQUIRED). Logo não achado.
+Modelos: EnduraTimer (VK63, 40mm, 100m) cores; G2 EnduraTimer (reverse panda...); Carl Fogarty EnduraTimer (vermelho, 406G?); DirtFish EnduraTimer (azul Rally Blue); Drive King (VK64, quartzo, preto, azul-branco) desde £649?; Drive King mecânico ST19 (verde, azul, laranja, dourado) 2022; Summer Drive King LE (azul claro/amarelo) "70s Summer" 50 peças; Drive King v2 creme e verde; Glickenhaus LE Chronograph preto/vermelho.
