@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 923,
-  "ultima_versao": 1496,
+  "proxima_linha_marcas": 935,
+  "ultima_versao": 1497,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31682,6 +31682,25 @@
         "Flagman": "BCDEFGIJK"
       },
       "obs": "Firecrawl sem créditos; pendência dos posts (item 149, Aft and Anchor) já estava aplicada"
+    },
+    {
+      "versao": 1497,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Forscher": 6,
+        "Forzo": 17
+      },
+      "adiadas": [
+        "F.P. Atelier"
+      ],
+      "so_dados": 0,
+      "fontes": {
+        "Forscher": 15,
+        "Forzo": 30
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31795,32 +31814,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T02:42:47Z",
-  "ultimo_sinal": "2026-12-27T03:33:01Z",
-  "em_andamento": {
-    "marcas": [
-      "Forscher",
-      "Forzo",
-      "F.P. Atelier"
-    ],
-    "linha_marcas": 926,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Firecrawl sem créditos; gravando v1497 (F.P. Atelier adiada)"
   }
 }

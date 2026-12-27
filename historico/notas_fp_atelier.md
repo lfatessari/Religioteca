@@ -1,0 +1,2 @@
+# F.P. Atelier (linha 935) — adiada em 27/12/2026 (v1497)
+Buscas: "F.P. Atelier" watches; fpatelierwatches; "FP Atelier" watch; "F.P. Atelier" OR "FP Atelier" microbrand kickstarter; fpatelier watches official site; fpatelier.com OR fpatelierwatches.com OR "F.P.Atelier"; "F. P. Atelier" watch; instagram fpatelierwatches. Só homônimas: F.P. Journe; Ataelier Haute Complication (tópico WatchProSite aberto); Atelier by F.P. (atelierbyfp.com, salão de beleza em Rankweil, aberto). Firecrawl sem créditos.
