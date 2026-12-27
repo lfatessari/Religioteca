@@ -31771,7 +31771,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T01:42:45Z",
-  "ultimo_sinal": "2026-12-27T01:47:26Z",
+  "ultimo_sinal": "2026-12-27T01:53:19Z",
   "em_andamento": {
     "marcas": [
       "Flagman"
@@ -31782,9 +31782,14 @@
     "fontes": "historico/parcial_flagman_fontes.txt",
     "notas": "historico/notas_flagman.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "7",
+      "10b"
     ],
     "passada": 1,
-    "obs": "Faurion, Federal Watch Company, Fifty Eight e Firefly adiadas (sem fontes); Fifty Eight com dados para o lote; edição local de ADIADAS em proxima_marca.py ainda não gravada"
+    "obs": "Faurion, Federal Watch Company, Fifty Eight e Firefly adiadas (sem fontes); Fifty Eight com dados para o lote; edição local de ADIADAS em proxima_marca.py ainda não gravada; Flagman pronta (70 relógios), gravando v1496"
   }
 }
