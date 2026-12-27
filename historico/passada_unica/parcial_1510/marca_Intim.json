@@ -1,0 +1,56 @@
+{
+ "marca": "Intim",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "intim-watches.ch",
+  "motivo": "Marca suíça lançada em 2024, com 8 relógios em pré-venda. Nenhuma fonte de fora achada em 4 WebSearch ('Intim watches intimwatches', '\"Intim\" watch brand automatic microbrand', 'INTIM watches Philippe Cros David Rodriguez erotic watch Swiss', e as matérias sobre relógios eróticos que vieram não citam a marca) e 2 buscas no Firecrawl: só aparecem o Instagram e o Facebook da própria marca e homônimos (Intimemate, Timex). Os códigos do site (SKU1 a SKU8) são números internos da loja, não referências."
+ },
+ "observacoes": "Relógios (8) gravados só com o site oficial intim-watches.ch (exceção do usuário de 23/11/2026): nenhuma loja, matéria ou banco de dados de fora achado; fora do site só o Instagram e o Facebook da própria marca. Os SKUs da loja (SKU1–SKU8) não são referências e ficaram de fora. Tiragem de 300 peças confirmada nas fichas de Phantasm 01, Enigma 01 e Intertwined 02; nas outras o site diz só 'edição limitada'.",
+ "fontes": [
+  {
+   "url": "https://intim-watches.ch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/wp-json/wc/store/products?per_page=50",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://intim-watches.ch/about/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/product/intertwined-02/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/product/phantasm-01/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/product/enigma-01/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/product/soliloquy-01/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://intim-watches.ch/product/intertwined-01/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
