@@ -1,0 +1,41 @@
+{
+ "marca": "Gentlemaan",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "gentlemaan.com",
+  "motivo": "10 buscas (nome da marca, Instagram, 'Gentlemaan Galileo montre', géosphère, Ulule/Kickstarter, montre française) trouxeram só o site oficial e o Facebook da marca; nenhuma loja, imprensa ou banco de dados; Firecrawl sem créditos"
+ },
+ "observacoes": "Relógios gravados só com o site oficial (exceção aprovada pelo usuário em 23/11/2026): 10 buscas não trouxeram nenhuma fonte de fora (só o site e o Facebook da marca). Só uma coleção, Galileo, em 2 versões; o site não mostra referências.",
+ "fontes": [
+  {
+   "url": "https://gentlemaan.com/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://gentlemaan.com/product/galileo/?lang=en",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gentlemaan.com/about-us/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gentlemaan.com/expertise/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gentlemaan.com/story-of-galileo-watch/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

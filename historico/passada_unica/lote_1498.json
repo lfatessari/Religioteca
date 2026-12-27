@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-27",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Gentlemaan": {
+   "B": "França",
+   "D": "Relógio automático esqueletizado inspirado na astronomia, com calendário que mostra a Terra girando",
+   "E": 2,
+   "F": 3113,
+   "G": "gentlemaan.com",
+   "I": "A Gentlemaan é uma marca independente sediada na França, criada por irmãos que se apaixonaram por relojoaria no começo da adolescência, inspirados pela coleção de relógios do pai. A proposta declarada é tornar a relojoaria acessível, longe do lado elitista do luxo.\n\nA única coleção, Galileo, homenageia Galileu Galilei e a astronomia: um automático de 44 mm com mostrador esqueletizado de cerâmica que lembra crateras lunares e um calendário \"Geosphere\", uma Terra pintada à mão que gira uma vez por dia. Feito em série limitada de 100 peças, tem movimento modificado pela marca, montado à mão e regulado na França. [⚠️ a confirmar: ano de fundação, nomes dos fundadores e cidade, que o site não informa]",
+   "J": "Galileo — automático esqueletizado de 44 mm com calendário \"Geosphere\", edição limitada de 100 peças (caixa de aço com mostrador branco ou tom ouro rosa com mostrador preto); € 500",
+   "K": "https://gentlemaan.com/wp-content/uploads/2025/06/cropped-logo-header-website-2.webp",
+   "M": "Tudo do site oficial (gentlemaan.com: home, about-us, expertise, story-of-galileo-watch e página do Galileo), única fonte achada em 10 buscas. B: 'based in France' (about-us). F: € 500 × 6,2257 = R$ 3.112,85 → 3113 (único relógio à venda, Galileo, mesmo preço nas duas versões); E pela tabela. I com menos de 6 fontes: só existe o site oficial (5 páginas). C não preenchida: o site não informa a cidade. A confirmar: ano de fundação e nomes dos fundadores."
+  },
+  "Fran Bross": {
+   "M": "Nada gravado: a única fonte achada em 5 buscas foi um post do blog MrWatch93 ('Fran Bross Watches - the summer choice'), que diz que a marca foi criada por Jorge Franco, de 20 anos, em Madri (Espanha); relógios de quartzo Seiko, caixa de aço preto e cinza fosco de 38 mm, 'MEMENTO MORI' no mostrador, bisel e ponteiro de segundos de cores diferentes, pulseira NATO e elástica, € 64. A confirmar (1 fonte só, não oficial): país Espanha, cidade Madri, fundador Jorge Franco. Site oficial não encontrado; Firecrawl sem créditos. Relógios adiados (ADIADAS no proxima_marca.py)."
+  },
+  "GEN Timepieces": {
+   "M": "Nada gravado: 6 buscas (nome da marca, Instagram @gen_timepieces, gentimepieces.com, Kickstarter) não trouxeram nenhuma fonte sobre a marca, só homônimas (Minase Horizon GEN, Genus); site oficial não encontrado; Firecrawl sem créditos. Relógios adiados (ADIADAS no proxima_marca.py)."
+  }
+ }
+}

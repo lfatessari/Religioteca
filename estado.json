@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 935,
-  "ultima_versao": 1497,
+  "proxima_linha_marcas": 978,
+  "ultima_versao": 1498,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31701,6 +31701,28 @@
       },
       "vermelho": false,
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1498,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Gentlemaan": 2
+      },
+      "so_site_oficial": [
+        "Gentlemaan"
+      ],
+      "adiadas": [
+        "Fran Bross",
+        "GEN Timepieces"
+      ],
+      "so_dados": 0,
+      "fontes": {
+        "Gentlemaan": 5
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos",
+      "obs": "pendência dos posts (item 149) já aplicada antes"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31814,21 +31836,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T03:42:44Z",
-  "ultimo_sinal": "2026-12-27T04:09:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Fran Bross",
-      "GEN Timepieces",
-      "Gentlemaan"
-    ],
-    "linha_marcas": 936,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
   }
 }

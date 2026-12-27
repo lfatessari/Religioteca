@@ -35,6 +35,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Fran Bross": "marca seguida pela @microbrand.spotter (Instagram @franbrosswatches); só 1 fonte achada em 5 buscas (blog MrWatch93: Jorge Franco, Madri, quartzo Seiko 38 mm 'Memento Mori', € 64), sem modelos nomeados; site oficial não encontrado; Firecrawl sem créditos (27/12/2026, v1498)",
+    "GEN Timepieces": "marca seguida pela @microbrand.spotter (Instagram @gen_timepieces); nenhuma fonte achada em 6 buscas, só homônimas (Minase Horizon GEN, Genus); site oficial não encontrado; Firecrawl sem créditos (27/12/2026, v1498)",
     "F.P. Atelier": "marca seguida pela @microbrand.spotter (Instagram @fpatelierwatches); nenhuma fonte achada em 7 buscas: só homônimas (F.P. Journe, Ataelier Haute Complication, Atelier by F.P. — salão de beleza na Áustria); site oficial não encontrado; Firecrawl sem créditos (27/12/2026, v1497)",
     "Firefly": "marca seguida pela @microbrand.spotter (Instagram @firefly_watches); nenhuma fonte achada em 3 buscas, só homônimas (Firefly 36 da Out of Order, carros Nio Firefly); Firecrawl sem créditos (27/12/2026, v1496)",
     "Fonderia Navale": "parece linha da PONTVS (Serious Watches vende 'PONTVS Fonderia Navale Stella'; Wristwatch Review diz que foi criada pelos fundadores da PONTVS); só 3 fontes (Veneto bronze 150 peças; Stella verde e azul); site próprio não achado; Firecrawl sem créditos (27/12/2026, v1496)",
