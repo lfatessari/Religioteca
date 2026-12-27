@@ -32244,5 +32244,21 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T20:42:45Z",
-  "ultimo_sinal": "2026-12-27T20:42:45Z"
+  "ultimo_sinal": "2026-12-27T20:43:55Z",
+  "em_andamento": {
+    "marcas": [
+      "JJ Monaghan",
+      "José Cermeño",
+      "Jostal"
+    ],
+    "linha_marcas": 1246,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_bateria_1515.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1
+  }
 }
