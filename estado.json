@@ -31953,7 +31953,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T09:42:55Z",
-  "ultimo_sinal": "2026-12-27T09:43:19Z",
+  "ultimo_sinal": "2026-12-27T09:47:31Z",
   "em_andamento": {
     "marcas": [
       "Helioxphere Uhrenwerke",
@@ -31965,7 +31965,9 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "secoes_feitas": [
+      "pesquisa concluída; gravação v1504 em curso"
+    ],
     "passada": 1
   }
 }
