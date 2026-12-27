@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 978,
- "ultima_versao": 1498,
+ "proxima_linha_marcas": 1002,
+ "ultima_versao": 1499,
  "historico": [
   {
    "data": "2026-10-16",
@@ -31723,6 +31723,31 @@
    "vermelho": false,
    "firecrawl": "sem créditos",
    "obs": "pendência dos posts (item 149) já aplicada antes"
+  },
+  {
+   "versao": 1499,
+   "data": "2026-12-27",
+   "tipo": "passada_unica",
+   "marcas_modelos": {
+    "GKO (Giacomo Paris)": 3,
+    "Glatt": 4
+   },
+   "so_site_oficial": [
+    "GKO (Giacomo Paris)"
+   ],
+   "catalogo_fechado": [
+    "Glatt"
+   ],
+   "adiadas": [
+    "Gettler Watch Co."
+   ],
+   "so_dados": 0,
+   "fontes": {
+    "GKO (Giacomo Paris)": 8,
+    "Glatt": 11
+   },
+   "vermelho": false,
+   "firecrawl": "sem créditos"
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -31836,24 +31861,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-27T04:42:50Z",
- "ultimo_sinal": "2026-12-27T04:52:54Z",
- "em_andamento": {
-  "marcas": [
-   "Gettler Watch Co.",
-   "GKO (Giacomo Paris)",
-   "Glatt"
-  ],
-  "linha_marcas": 989,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "pesquisa concluída",
-   "gravação em curso"
-  ],
-  "passada": 1
  }
 }
