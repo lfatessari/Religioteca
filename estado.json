@@ -31978,5 +31978,20 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T10:42:57Z",
-  "ultimo_sinal": "2026-12-27T10:42:57Z"
+  "ultimo_sinal": "2026-12-27T10:44:00Z",
+  "em_andamento": {
+    "marcas": [
+      "Hera"
+    ],
+    "linha_marcas": 1111,
+    "grande": false,
+    "relogios": "historico/parcial_Hera_relogios.txt",
+    "fontes": "historico/parcial_Hera_fontes.txt",
+    "notas": "historico/notas_Hera.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "Heritor (1115) é grande (catálogo HERHR/HERHS com dezenas de modelos e cores): fica sozinha para a próxima execução; Hilmar depois dela."
+  }
 }
