@@ -32244,7 +32244,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T20:42:45Z",
-  "ultimo_sinal": "2026-12-27T20:43:55Z",
+  "ultimo_sinal": "2026-12-27T20:49:11Z",
   "em_andamento": {
     "marcas": [
       "JJ Monaghan",
@@ -32257,8 +32257,18 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_bateria_1515.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "9",
+      "10",
+      "10b"
     ],
-    "passada": 1
+    "passada": 1,
+    "obs": "pesquisa concluída; arquivos em historico/ (dados_Jose_Cermeno, dados_Jostal, marca_*); lote em /home/claude/trab/lote_1515.json (copiar de historico/passada_unica/lote_1515.json); JJ Monaghan adiada"
   }
 }

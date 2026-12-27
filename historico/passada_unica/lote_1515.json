@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-27",
+ "prefixo": "Passada única",
+ "celulas": {
+  "JJ Monaghan": {
+   "B": "Reino Unido",
+   "D": "Relógios de moda acessíveis, com pacotes para padrinhos de casamento e peças ligadas à seleção escocesa de futebol",
+   "G": "jjmonaghan.com",
+   "I": "A JJ Monaghan foi lançada em 2017 por Jason Monaghan, natural de Montrose, na Escócia. Ele estudou design e juntou dinheiro do emprego fixo para pagar a primeira coleção; cuida sozinho de tudo, do site às fotos e ao envio das encomendas. Os relógios ficaram conhecidos em casamentos, com pacotes para padrinhos, e no pulso de atores e jogadores da seleção escocesa, como Josip Juranović e Lyndon Dykes. [⚠️ a confirmar: ano de 2017 e cidade da marca (Glasgow, segundo a Vocal; a Trustpilot mostra endereço em Lichfield, Inglaterra)]",
+   "J": "Rival — coleção topo de linha, em verde (Emerald, esgotado) e azul (Cobalt Steel); £ 120 em 2022\n\nSinclair — versões Oxford, Brass e Midnight",
+   "M": "B, D, G, I, J: Vocal Media (2 matérias de Ned Barr, 2022: fundador Jason Monaghan, de Montrose, lançou em 2017; 'the Glasgow brand'; Rival em verde e azul a £ 120; relógios de £ 70 a £ 120; pacotes para padrinhos); títulos das páginas do site oficial nos resultados de busca (produtos Rival Cobalt Steel, Sinclair Oxford/Brass/Midnight, Rival Emerald esgotado, pacotes para padrinhos, porta-relógios da seleção escocesa); Trustpilot UK (169 avaliações, endereço 15 Greenhill, Lichfield WS13 6DY, Reino Unido; cita os modelos Ortega, The Wallace e relógios da seleção escocesa). História com só 3 fontes (as duas da Vocal são do mesmo autor): sem imprensa relojoeira. C não preenchido: Glasgow (Vocal) × Lichfield (Trustpilot), a confirmar. E/F não preenchidos: preço só da Vocal de 2022 (£ 70 a £ 120); loja oficial fechada. K não achado: a loja jjmonaghan.com está fechada com senha ('Closed for the New Years', reabre em 03/01/2027) e o Firecrawl estava sem créditos. Relógios adiados pelo mesmo motivo (ADIADAS no proxima_marca.py): vale tentar de novo depois de 03/01/2027."
+  },
+  "José Cermeño": {
+   "B": "Canadá",
+   "C": "Montreal",
+   "D": "Relógios automáticos montados em Montreal, com mostrador de couro de cordeiro acolchoado e costurado à mão",
+   "E": 4,
+   "F": 10753,
+   "G": "josecermeno.com",
+   "I": "José Cermeño nasceu em Montreal, em 1991, e passou quatro anos na Suíça, onde se formou relojoeiro na École Technique de la Vallée de Joux. Ganhou experiência em manufaturas como Audemars Piguet, Jaeger-LeCoultre, Breguet e Blancpain.\n\nEm 2019 voltou a Montreal para criar a própria marca. O modelo Losange tem mostrador de couro de cordeiro italiano acolchoado e costurado à mão em Montreal, caixa de 40 mm e movimento automático suíço Sellita SW300 em versão élaboré; cada cor sai em 25 peças numeradas. A versão preta (Noir) veio primeiro, e a vermelha (Rouge) e a azul (Bleu) chegaram em 2025.\n\nOs relógios são desenhados e montados em Montreal e apresentados em feiras canadenses, como as de Vancouver, Toronto e Montreal.",
+   "J": "Losange — 40 mm, automático Sellita SW300 élaboré, mostrador de couro de cordeiro costurado à mão; 25 peças por cor (Noir, Rouge e Bleu); US$ 1.950",
+   "K": "https://images.squarespace-cdn.com/content/v1/5d7a9c88acec2205c065bd19/be6feb32-d5b4-48b5-9701-9b457605ad7f/Logo+Jos%C3%A9+Cerme%C3%B1o+-+BLACK+400dpi+2.0.png",
+   "M": "B, C, G, K: site oficial josecermeno.com (rodapé 'Montréal, Canada'; José Cermeño Watches Inc.; logo do cabeçalho). F: preço único dos 3 Losange no site, US$ 1.950 × 5,5146 = R$ 10.753 → E = 4. I (7 fontes): página 'The Watchmaker' do site oficial (nascido em 1991 em Montreal; École Technique de la Vallée de Joux; AP, JLC, Breguet, Blancpain); The Calibrated Wrist (27/03/2025: volta a Montreal em 2019; Rouge e Noir); Watchonista (01/07/2025: volta em 2019; Losange mostrado na Vancouver Timepiece Show); The Calibrated Wrist (01/06/2026: Montreal Timepiece Show, já expôs em Toronto e Vancouver); Time Merchants (Losange LSS0.0A, 2020); Watch Advice (29/11/2026, Losange Rouge LSS2.2B); Swiss Watch Shop (3 cores, 25 peças). Ano de fundação da marca não informado em nenhuma fonte."
+  },
+  "Jostal": {
+   "B": "Alemanha",
+   "C": "Freiburg",
+   "D": "Relógios automáticos com bússola solar integrada, inspirados na Floresta Negra",
+   "E": 2,
+   "F": 4669,
+   "G": "jostal-uhren.de",
+   "I": "A Jostal Uhren foi criada por Christian Stotz, de Freiburg, na Alemanha, depois de mais de 30 anos trabalhando em bancos; a empresa foi registrada em Freiburg em janeiro de 2025. A relojoaria vem de família: em 1900, o bisavô dele, Georg Stotz, abriu uma loja de relógios e joias junto ao Martinstor, em Freiburg.\n\nO nome vem do Jostal, um vale entre Titisee e Neustadt, na Floresta Negra, onde a família tinha uma casa de férias. Os primeiros modelos, Feldberg e Bannwald, e depois o Nunatak, são relógios de ferramenta com bússola solar integrada, movimento automático Miyota e o mapa do sul da Floresta Negra gravado no fundo. Para cada relógio vendido, a marca doa 14,93 € ao Naturpark Südschwarzwald: um centavo por metro de altura do Feldberg.",
+   "J": "Feldberg — automático Miyota 9075 GMT, 40 mm, bússola solar, detalhes verde-azulados; 750 €\n\nBannwald — mesma base do Feldberg, com detalhes laranja; 750 €\n\nNunatak — o modelo mais novo, também com bússola solar; 750 €",
+   "M": "B, C, G: site oficial jostal-uhren.de (rodapé: Jostal Uhren e.K., Dunantstr. 9, 79110 Freiburg) e OpenRegister (HRA 708946, Amtsgericht Freiburg, registro em 14/01/2025). F: 750 € (Chrononautix e os 3 anúncios da Chrono24.de; o site não mostra preço) × 6,2257 = R$ 4.669 → E = 2. I (6 fontes): site oficial (bisavô Georg Stotz, loja no Martinstor em 1900; 30 anos em bancos); Schwarzwald Tourismus (vale do Jostal e casa de férias; modelos; doação); Chrononautix (02/01/2026: saiu do banco no fim de 2024; Miyota 9075; doação); OpenRegister (registro 2025); Lust auf gut (12/11/2026: família desde 1900); Veloce (24/07/2026: Feldberg). O Schwarzwald Tourismus diz que o movimento é feito em Pforzheim, mas o site e a Chrononautix dizem Miyota 9075: ficou Miyota. K não achado: o site (Jimdo) não mostrou a imagem do logo e o Firecrawl estava sem créditos."
+  }
+ }
+}
