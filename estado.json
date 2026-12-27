@@ -32197,18 +32197,22 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T18:43:00Z",
-  "ultimo_sinal": "2026-12-27T18:43:39Z",
+  "ultimo_sinal": "2026-12-27T18:48:30Z",
   "em_andamento": {
     "marcas": [
-      "Jagiellon Instruments"
+      "Jagiellon Instruments",
+      "James McCabe"
     ],
-    "linha_marcas": 1224,
-    "grande": false,
-    "relogios": "historico/parcial_Jagiellon Instruments_relogios.txt",
+    "linha_marcas": 1228,
+    "grande": true,
+    "relogios": "historico/parcial_James McCabe_relogios.txt",
     "fontes": "historico/parcial_Jagiellon Instruments_fontes.txt",
-    "notas": "historico/notas_Jagiellon Instruments.md",
-    "secoes_feitas": [],
+    "notas": "historico/notas_James McCabe.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
     "passada": 1,
-    "obs": "James McCabe (2ª da lista) é grande (refs JM-1011 a JM-1027 com dezenas de variações): fica sozinha na próxima execução."
+    "obs": "Jagiellon Instruments: ADIADA (sem modelos lançados; dados do site oficial a gravar no lote). James McCabe (grande) em pesquisa: 149 produtos da loja oficial já listados."
   }
 }
