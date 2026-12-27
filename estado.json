@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1094,
-  "ultima_versao": 1503,
+  "proxima_linha_marcas": 1104,
+  "ultima_versao": 1504,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31838,6 +31838,31 @@
       ],
       "lote": "historico/passada_unica/lote_1503.json",
       "obs": "Heimdallr grande, sozinha; Helioxphere Uhrenwerke fica para a próxima. Firecrawl sem créditos."
+    },
+    {
+      "versao": 1504,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Helium"
+      ],
+      "adiadas": [
+        "Helioxphere Uhrenwerke",
+        "Helsa"
+      ],
+      "relogios": {
+        "Helium": 12
+      },
+      "lacunas": {
+        "Helioxphere Uhrenwerke": "DGJ",
+        "Helium": "BCDEFGIJ",
+        "Helsa": "G"
+      },
+      "fontes": {
+        "Helium": 18
+      },
+      "vermelho": false,
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31951,23 +31976,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T09:42:55Z",
-  "ultimo_sinal": "2026-12-27T10:12:13Z",
-  "em_andamento": {
-    "marcas": [
-      "Helioxphere Uhrenwerke",
-      "Helium",
-      "Helsa"
-    ],
-    "linha_marcas": 1100,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravação v1504 em curso"
-    ],
-    "passada": 1
   }
 }
