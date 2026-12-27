@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1184,
-  "ultima_versao": 1508,
+  "proxima_linha_marcas": 1188,
+  "ultima_versao": 1509,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31964,6 +31964,35 @@
       "lote": "historico/passada_unica/lote_1508.json",
       "firecrawl": "com créditos",
       "obs": "HVD: hvdwatches.com fora do ar (L). Item 149 dos posts já estava aplicado. Próximas: Infantry (1188), Inguz (1191), Interstellar (1195)."
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "versao": 1509,
+      "marcas": [
+        "Infantry"
+      ],
+      "linha_marcas": 1188,
+      "relogios": 284,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 64,
+      "passadas": {
+        "1": [
+          40,
+          275
+        ],
+        "2": [
+          11,
+          7
+        ],
+        "3": [
+          13,
+          2
+        ]
+      },
+      "lacunas": "BCDEFGIJK",
+      "obs": "Inguz e Interstellar ficaram para a próxima (marca grande sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32077,43 +32106,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T14:42:51Z",
-  "ultimo_sinal": "2026-12-27T15:14:52Z",
-  "em_andamento": {
-    "marcas": [
-      "Infantry"
-    ],
-    "linha_marcas": 1188,
-    "grande": true,
-    "relogios": "historico/parcial_Infantry_relogios.txt",
-    "fontes": "historico/parcial_Infantry_fontes.txt",
-    "notas": "historico/notas_Infantry.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10"
-    ],
-    "passada": 3,
-    "falta": [
-      "B",
-      "C",
-      "D",
-      "E",
-      "F",
-      "G",
-      "I",
-      "J",
-      "K"
-    ],
-    "obs": "pesquisa concluída (64 fontes, 284 relógios); gravação v1509 em andamento"
   }
 }
