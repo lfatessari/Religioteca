@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1215,
-  "ultima_versao": 1512,
+  "proxima_linha_marcas": 1228,
+  "ultima_versao": 1513,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32082,6 +32082,27 @@
       "firecrawl": "sem créditos",
       "linhas_marcas": "1202-1215",
       "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
+    },
+    {
+      "versao": 1513,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "James McCabe"
+      ],
+      "adiadas": [
+        "Jagiellon Instruments"
+      ],
+      "relogios": 171,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 207,
+      "lote": "historico/passada_unica/lote_1513.json",
+      "dados_marcas": {
+        "Jagiellon Instruments": "BCDGIJ",
+        "James McCabe": "BDEFGIJK"
+      },
+      "pendencia_post_149": "já estava aplicada (sem mudança)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32195,33 +32216,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T18:43:00Z",
-  "ultimo_sinal": "2026-12-27T18:57:29Z",
-  "em_andamento": {
-    "marcas": [
-      "Jagiellon Instruments",
-      "James McCabe"
-    ],
-    "linha_marcas": 1228,
-    "grande": true,
-    "relogios": "historico/parcial_James McCabe_relogios.txt",
-    "fontes": "historico/parcial_Jagiellon Instruments_fontes.txt",
-    "notas": "historico/notas_James McCabe.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "Jagiellon Instruments: ADIADA (sem modelos lançados; dados do site oficial a gravar no lote). James McCabe (grande) em pesquisa: 149 produtos da loja oficial já listados."
   }
 }
