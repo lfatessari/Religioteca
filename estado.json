@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1153,
-  "ultima_versao": 1507,
+  "proxima_linha_marcas": 1184,
+  "ultima_versao": 1508,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31932,6 +31932,38 @@
         "Holmr": "só M"
       },
       "fontes_hughes": 6
+    },
+    {
+      "versao": 1508,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "HVD",
+        "Ikus",
+        "Inceptum"
+      ],
+      "relogios": {
+        "HVD": 6,
+        "Ikus": 1,
+        "Inceptum": 5
+      },
+      "fontes": {
+        "HVD": 15,
+        "Ikus": 5,
+        "Inceptum": 16
+      },
+      "so_site_oficial": [
+        "Ikus"
+      ],
+      "lacunas": {
+        "HVD": "BCDEFIJ",
+        "Ikus": "BCDEFGIJK",
+        "Inceptum": "BCDEFGIJ"
+      },
+      "vermelho": [],
+      "lote": "historico/passada_unica/lote_1508.json",
+      "firecrawl": "com créditos",
+      "obs": "HVD: hvdwatches.com fora do ar (L). Item 149 dos posts já estava aplicado. Próximas: Infantry (1188), Inguz (1191), Interstellar (1195)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32045,26 +32077,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T13:42:47Z",
-  "ultimo_sinal": "2026-12-27T14:05:36Z",
-  "em_andamento": {
-    "marcas": [
-      "HVD",
-      "Ikus",
-      "Inceptum"
-    ],
-    "linha_marcas": 1161,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_HVD_Ikus_Inceptum.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3"
-    ],
-    "passada": 1
   }
 }

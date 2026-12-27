@@ -1,0 +1,41 @@
+{
+ "marca": "Ikus",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "ikus-watches.ch",
+  "motivo": "Marca nova (loja publicada em 2025–2026) com um só relógio. Nenhuma fonte de fora achada em 4 WebSearch ('Ikus watches ikuswatches', '\"Ikus\" watch brand microbrand', '\"IKUS\" Nauturon Dive watch Zurich', '\"ikus-watches.ch\" OR \"ikuswatches\" Uhren Zürich', '\"Gionatan Mango\" IKUS') e 1 busca no Firecrawl: só aparecem Ikepod, IKEA e homônimos. O products.json do site lista 1 produto."
+ },
+ "observacoes": "Relógio (1) gravado só com o site oficial ikus-watches.ch (exceção do usuário de 23/11/2026): nenhuma loja, matéria ou banco de dados de fora achado; as buscas trazem só Ikepod e homônimos. O site lista um único produto, o Nauturon Dive – Zurich Edition, sem código (SKU vazio).",
+ "fontes": [
+  {
+   "url": "https://ikus-watches.ch/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ikus-watches.ch/products/nauturon-dive",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikus-watches.ch/pages/story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikus-watches.ch/products.json",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikus-watches.ch/policies/legal-notice",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
