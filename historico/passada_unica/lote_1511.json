@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-27",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Invog": {
+   "B": "França",
+   "C": "Nogent",
+   "D": "Cronógrafo meca-quartz francês de caixa com luneta octogonal, inspirado nos esportivos de luxo dos anos 1970",
+   "E": 2,
+   "F": 1861,
+   "G": "invog-watches.com",
+   "I": "A INVOG é uma marca francesa que nasceu da parceria entre um cientista francês de materiais e um designer formado na Suíça. O primeiro relógio, o La Nogentaise, é um cronógrafo meca-quartz com movimento Seiko VK68, caixa de aço de 42 mm e luneta de oito lados, inspirado nos esportivos de luxo dos anos 1970.\n\nA campanha no Kickstarter, feita a partir de Nogent, na França, correu de 13 de novembro a 13 de dezembro de 2022 e arrecadou € 14.453 de 48 apoiadores, quase o triplo da meta de € 5.000. As primeiras entregas estavam previstas para março de 2023. O nome do modelo lembra Nogent, na Haute-Marne, onde o fundador e o designer se conheceram. [⚠️ a confirmar: origem do nome (só The Calibrated Wrist); nomes dos fundadores não publicados]",
+   "J": "La Nogentaise — cronógrafo meca-quartz (Seiko VK68), 42 mm, 100 m, em várias cores (Panda preto e branco, bicolor aço e ouro rosa, entre outras); € 279 a € 299 no Kickstarter, US$ 429 no varejo anunciado",
+   "K": "https://a.storyblok.com/f/173679/1318x253/fc069ecd2c/logo-white.png",
+   "M": "G e K: site oficial invog-watches.com (logo do cabeçalho, versão branca). B e C: página do Kickstarter da marca ('Nogent, France') e Business Montres ('une campagne française (Nogent)'); o Instagram mostra Chaumont (cidade vizinha, na Haute-Marne). F: preço do La Nogentaise no Kickstarter depois dos primeiros 50 apoiadores, € 299 × 6,2257 = R$ 1.861 → E = 2 (Moonwatch; a Business Montres diz 'à partir de 300 euros'; The Calibrated Wrist dá US$ 429 no varejo). I: fontes abertas (8): invog-watches.com, Kickstarter, BackerKit (€ 14.453, 48 apoiadores, 13/11–13/12/2022), The Calibrated Wrist (12/2022), Moonwatch (2024), Trend Hunter (12/2022), Business Montres (11/2022), fórum Forum à Montres; cientista francês × designer formado na Suíça: Moonwatch e Trend Hunter; VK68 e 42 mm: Calibrated Wrist, Moonwatch e fórum. J: cores Panda (fórum) e 'Two-Tone silver & rose gold' (título da ficha ivn_2203 da loja shop.invog-watches.com, vista só em busca; a página recusou leitura por robots). Referências vistas: INV2206 (Moonwatch), IVN2201 Black Panda (Calibrated Wrist), ivn_2203 (loja). Relógios adiados (ver ADIADAS no proxima_marca.py): o site oficial e a loja não mostram os produtos para leitura automática (JavaScript; robots) e o Firecrawl estava sem créditos; a Calibrated Wrist fala em 11 cores, sem nomes."
+  },
+  "IOTA Watch Co.": {
+   "B": "Reino Unido",
+   "D": "Relógios GMT minimalistas de quartzo suíço (Ronda 515.24H), desenhados na Inglaterra e montados na Suíça, com nomes de cidades",
+   "E": 2,
+   "F": 1509,
+   "G": "iotawatches.com",
+   "I": "A IOTA Watch Co. foi fundada em Londres pelos irmãos Ed e Will Allen, designers digitais. O nome vem da palavra iota, que quer dizer uma quantidade muito pequena, e a proposta da marca é clareza e simplicidade.\n\nA coleção de estreia tem quatro relógios GMT com nomes de cidades: London, New York, Sydney e a edição especial Hong Kong. Todos têm caixa de 40 mm e 8,5 mm de espessura e movimento suíço de quartzo Ronda 515.24H, com segundo fuso horário. São desenhados em Greenwich e montados à mão por um parceiro no cantão do Ticino, na Suíça. A marca é membro da British Watch & Clock Makers Alliance.",
+   "J": "London GMT — aço escovado e mostrador branco; £ 195\n\nNew York GMT — PVD dourado e mostrador branco; £ 195\n\nSydney GMT — mostrador azul fosco; £ 195\n\nHong Kong GMT — edição especial em DLC preto; £ 225",
+   "M": "G: site oficial iotawatches.com (Instagram @iotalondon no rodapé, igual a H). B: site oficial ('Designed in Greenwich', 'England, UK') e WatchPro. C não preenchido: a WatchPro diz 'Founded in London' e o site diz 'Designed in Greenwich' (Londres), mas o rodapé do site mostra 'Hampshire'; a confirmar. F: média dos 4 relógios do site oficial (£ 195 × 3 e £ 225) = £ 202,50 × 7,451 = R$ 1.509 → E = 2 (em 2022 eram £ 265 e £ 295). K não preenchido: logo do cabeçalho não identificado (só o ícone quadrado). I: fontes abertas (5 sobre a marca, menos que 6 porque não há mais cobertura): site oficial (home, Sydney GMT e ficha técnica), WatchPro (11/2022: irmãos Ed e Will Allen, Londres, origem do nome, quatro modelos), Opumo (designers digitais, Shoreditch/Greenwich, quatro modelos, Lugano), The Coolector (2022), WristWatchReview UK; Ticino e British Watch & Clock Makers Alliance: site oficial. Ano de fundação não achado (o Instagram anunciou o site e a coleção GMT por volta de 2020-21)."
+  },
+  "Iridium": {
+   "B": "Singapura",
+   "C": "Singapura",
+   "D": "Mergulhador automático de 300 m e preço acessível, marca irmã da Audric",
+   "E": 2,
+   "F": 3028,
+   "G": "iridiumwatches.com",
+   "I": "A Iridium Watches é uma microbrand de Singapura, marca irmã da Audric Watches. Em 2019 anunciou a primeira versão do Torpedo, o Torpedo 300, um mergulhador de 42 mm com movimento automático Miyota 9015.\n\nO Torpedo definitivo foi lançado no Kickstarter em março de 2021, a partir de US$ 399, com 300 m de resistência à água, cristal de safira abaulado, luminescência Superluminova BGW9 e mostrador sunburst em várias cores; o preço final anunciado foi de US$ 549. O dono da marca é Akshay Solomon. [⚠️ a confirmar: ano de fundação; papel de Niranjan Parulekar, citado como cofundador só pela WatchPaper; se o Torpedo 300 de 2019 chegou a ser entregue]",
+   "J": "Torpedo — mergulhador automático de 42 mm (Miyota 9015), 300 m, mostrador sunburst em seis cores (Ocean Green, Reef Blue, Abyss Black, Cloud Gray, Arctic White, Salmon Buff); US$ 399 no Kickstarter, US$ 549 no varejo",
+   "M": "G: site oficial iridiumwatches.com (abriu só como texto; K não preenchido: logo não visível). B e C: MasterHorologer ('Singapore based'), Vicarious ('based in Singapore'), Cool Material e MrWatch93. F: preço de varejo do Torpedo, US$ 549 × 5,5146 = R$ 3.028 → E = 2 (MrWatch93, WatchPaper, The Time Bum). I: fontes abertas (10+): site oficial, MasterHorologer, Worn & Wound, Time+Tide, The Time Bum ('sister brand of Audric Watches'), MTR Watches ('sister company' da Audric, dono Akshay), WatchBoySG (grupo Audric), Product Hunt (Akshay Solomon), MrWatch93 (Singapura, Kickstarter mar/2021, US$ 399/549), WatchPaper (Torpedo 300 de 2019; Niranjan Parulekar e Akshay Solomon), Vicarious, Cool Material. A WatchPaper diz que os fundadores se conheceram em Bangalore e que havia uma empresa sendo registrada em Neuchâtel (Suíça): não entrou no texto (uma fonte só)."
+  }
+ }
+}
