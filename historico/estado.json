@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1104,
-  "ultima_versao": 1504,
+  "proxima_linha_marcas": 1215,
+  "ultima_versao": 1512,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31863,6 +31863,225 @@
       },
       "vermelho": false,
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1505,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Hera"
+      ],
+      "relogios": {
+        "Hera": 7
+      },
+      "fontes": {
+        "Hera": 19
+      },
+      "lacunas": {
+        "Hera": "BCDEFGIJK"
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1505.json",
+      "firecrawl": "sem créditos",
+      "obs": "Heritor (1115) é grande: fica sozinha na próxima execução; Hilmar (1126) depois. Item 149 dos posts (Aft and Anchor, I) já estava aplicado."
+    },
+    {
+      "versao": 1506,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Heritor"
+      ],
+      "relogios": {
+        "Heritor": 123
+      },
+      "fontes": {
+        "Heritor": 89
+      },
+      "passadas": {
+        "1": 61,
+        "2": 17,
+        "3": 11
+      },
+      "lacunas": {
+        "Heritor": "BDEFGIJK"
+      },
+      "vermelho": [
+        "Heritor"
+      ],
+      "lote": "historico/passada_unica/lote_1506.json",
+      "firecrawl": "sem créditos",
+      "obs": "Heritor grande e vermelha, sozinha; uma linha por modelo (variações de cor na E). C não achado. Próximas: Hilmar (1126), Holmr (1136)."
+    },
+    {
+      "versao": 1507,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Hughes Watch Company"
+      ],
+      "relogios": 2,
+      "so_site_oficial": true,
+      "adiadas": [
+        "Hilmar",
+        "Holmr"
+      ],
+      "dados": {
+        "Hughes Watch Company": "BCDEFGIJK",
+        "Hilmar": "B",
+        "Holmr": "só M"
+      },
+      "fontes_hughes": 6
+    },
+    {
+      "versao": 1508,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "HVD",
+        "Ikus",
+        "Inceptum"
+      ],
+      "relogios": {
+        "HVD": 6,
+        "Ikus": 1,
+        "Inceptum": 5
+      },
+      "fontes": {
+        "HVD": 15,
+        "Ikus": 5,
+        "Inceptum": 16
+      },
+      "so_site_oficial": [
+        "Ikus"
+      ],
+      "lacunas": {
+        "HVD": "BCDEFIJ",
+        "Ikus": "BCDEFGIJK",
+        "Inceptum": "BCDEFGIJ"
+      },
+      "vermelho": [],
+      "lote": "historico/passada_unica/lote_1508.json",
+      "firecrawl": "com créditos",
+      "obs": "HVD: hvdwatches.com fora do ar (L). Item 149 dos posts já estava aplicado. Próximas: Infantry (1188), Inguz (1191), Interstellar (1195)."
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "versao": 1509,
+      "marcas": [
+        "Infantry"
+      ],
+      "linha_marcas": 1188,
+      "relogios": 284,
+      "vermelho": true,
+      "grande": true,
+      "fontes": 64,
+      "passadas": {
+        "1": [
+          40,
+          275
+        ],
+        "2": [
+          11,
+          7
+        ],
+        "3": [
+          13,
+          2
+        ]
+      },
+      "lacunas": "BCDEFGIJK",
+      "obs": "Inguz e Interstellar ficaram para a próxima (marca grande sozinha)."
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "versao": 1510,
+      "marcas_modelos": [
+        "Inguz",
+        "Intim"
+      ],
+      "relogios": {
+        "Inguz": 5,
+        "Intim": 8
+      },
+      "fontes": {
+        "Inguz": 8,
+        "Intim": 8
+      },
+      "catalogo_fechado": [
+        "Inguz"
+      ],
+      "so_site_oficial": [
+        "Intim"
+      ],
+      "vermelho": [],
+      "lacunas": {
+        "Inguz": "BCDEFIJK",
+        "Intim": "BCDEFGIJK",
+        "Interstellar": "BDEFIJ"
+      },
+      "lote": "historico/passada_unica/lote_1510.json",
+      "firecrawl": "com créditos no início; acabaram no meio (renovam em ~22 h)",
+      "obs": "Interstellar = linha da Col & McArthur (modelos já gravados lá); virou APELIDO no proxima_marca.py. Inguz: site fora do ar, empresa dissolvida em 04/2026; relógios do site arquivado (Wayback)."
+    },
+    {
+      "versao": 1511,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "IOTA Watch Co.",
+        "Iridium"
+      ],
+      "adiadas": [
+        "Invog"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "IOTA Watch Co.": 4,
+        "Iridium": 7
+      },
+      "fontes": {
+        "IOTA Watch Co.": 9,
+        "Iridium": 16
+      },
+      "catalogo_fechado": [
+        "IOTA Watch Co."
+      ],
+      "vermelho": false,
+      "linhas_marcas": "1198-1200"
+    },
+    {
+      "versao": 1512,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Iron Hour",
+        "Itaru",
+        "Jack Turner"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "Iron Hour": 8,
+        "Itaru": 4,
+        "Jack Turner": 8
+      },
+      "fontes": {
+        "Iron Hour": 15,
+        "Itaru": 15,
+        "Jack Turner": 18
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Iron Hour": "DEFGIJ",
+        "Itaru": "BCDEFGIJ",
+        "Jack Turner": "BCDEFGIJK"
+      },
+      "lote": "historico/passada_unica/lote_1512.json",
+      "firecrawl": "sem créditos",
+      "linhas_marcas": "1202-1215",
+      "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

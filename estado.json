@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1200,
-  "ultima_versao": 1511,
+  "proxima_linha_marcas": 1215,
+  "ultima_versao": 1512,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32051,6 +32051,37 @@
       ],
       "vermelho": false,
       "linhas_marcas": "1198-1200"
+    },
+    {
+      "versao": 1512,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Iron Hour",
+        "Itaru",
+        "Jack Turner"
+      ],
+      "so_dados": [],
+      "relogios": {
+        "Iron Hour": 8,
+        "Itaru": 4,
+        "Jack Turner": 8
+      },
+      "fontes": {
+        "Iron Hour": 15,
+        "Itaru": 15,
+        "Jack Turner": 18
+      },
+      "vermelho": false,
+      "lacunas": {
+        "Iron Hour": "DEFGIJ",
+        "Itaru": "BCDEFGIJ",
+        "Jack Turner": "BCDEFGIJK"
+      },
+      "lote": "historico/passada_unica/lote_1512.json",
+      "firecrawl": "sem créditos",
+      "linhas_marcas": "1202-1215",
+      "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32164,33 +32195,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T17:42:41Z",
-  "ultimo_sinal": "2026-12-27T18:11:25Z",
-  "em_andamento": {
-    "marcas": [
-      "Iron Hour",
-      "Itaru",
-      "Jack Turner"
-    ],
-    "linha_marcas": 1202,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<IronHour|Itaru|JackTurner>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravando v1512"
   }
 }
