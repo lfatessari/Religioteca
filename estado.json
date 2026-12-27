@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 882,
-  "ultima_versao": 1495,
+  "proxima_linha_marcas": 923,
+  "ultima_versao": 1496,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31656,6 +31656,32 @@
         "Fanos": 9
       },
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1496,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Flagman": {
+          "linha_marcas": 914,
+          "relogios": 70,
+          "fontes": 33,
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "adiadas": [
+        "Faurion",
+        "Federal Watch Company",
+        "Fifty Eight",
+        "Firefly",
+        "Fonderia Navale"
+      ],
+      "dados": {
+        "Fifty Eight": "BCDEFGIJ",
+        "Flagman": "BCDEFGIJK"
+      },
+      "obs": "Firecrawl sem créditos; pendência dos posts (item 149, Aft and Anchor) já estava aplicada"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31769,27 +31795,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T01:42:45Z",
-  "ultimo_sinal": "2026-12-27T01:53:19Z",
-  "em_andamento": {
-    "marcas": [
-      "Flagman"
-    ],
-    "linha_marcas": 914,
-    "grande": false,
-    "relogios": "historico/parcial_flagman_relogios.txt",
-    "fontes": "historico/parcial_flagman_fontes.txt",
-    "notas": "historico/notas_flagman.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "7",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Faurion, Federal Watch Company, Fifty Eight e Firefly adiadas (sem fontes); Fifty Eight com dados para o lote; edição local de ADIADAS em proxima_marca.py ainda não gravada; Flagman pronta (70 relógios), gravando v1496"
   }
 }

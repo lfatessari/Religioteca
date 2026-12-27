@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 866,
-  "ultima_versao": 1493,
+  "proxima_linha_marcas": 923,
+  "ultima_versao": 1496,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31607,6 +31607,81 @@
       "vermelho": false,
       "so_dados": 0,
       "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
+    },
+    {
+      "versao": 1494,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Expoxe"
+      ],
+      "relogios": {
+        "Expoxe": 4
+      },
+      "fontes": {
+        "Expoxe": 15
+      },
+      "vermelho": false,
+      "adiadas": [
+        "Fabien Bardy",
+        "Fairview"
+      ],
+      "lote_dados": [
+        "Expoxe",
+        "Fabien Bardy",
+        "Fairview"
+      ],
+      "obs": "Firecrawl ficou sem créditos no meio da pesquisa; expoxe.com fora do ar (L)."
+    },
+    {
+      "versao": 1495,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Far-Far Klokker": 23,
+        "Farquhar Watch Co.": 10
+      },
+      "adiadas": [
+        "Fanos"
+      ],
+      "lacunas": [
+        "Fanos",
+        "Far-Far Klokker",
+        "Farquhar Watch Co."
+      ],
+      "vermelho": false,
+      "fontes": {
+        "Far-Far Klokker": 22,
+        "Farquhar Watch Co.": 17,
+        "Fanos": 9
+      },
+      "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1496,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Flagman": {
+          "linha_marcas": 914,
+          "relogios": 70,
+          "fontes": 33,
+          "vermelho": false,
+          "grande": false
+        }
+      },
+      "adiadas": [
+        "Faurion",
+        "Federal Watch Company",
+        "Fifty Eight",
+        "Firefly",
+        "Fonderia Navale"
+      ],
+      "dados": {
+        "Fifty Eight": "BCDEFGIJ",
+        "Flagman": "BCDEFGIJK"
+      },
+      "obs": "Firecrawl sem créditos; pendência dos posts (item 149, Aft and Anchor) já estava aplicada"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
