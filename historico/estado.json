@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1023,
-  "ultima_versao": 1500,
+  "proxima_linha_marcas": 1094,
+  "ultima_versao": 1503,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31770,6 +31770,74 @@
       },
       "vermelho": false,
       "obs": "Pendência 149 (Aft and Anchor) já estava aplicada; Firecrawl sem créditos; site da Goodspeed expirado"
+    },
+    {
+      "versao": 1501,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Gyavius"
+      ],
+      "relogios": 11,
+      "fontes": 24,
+      "vermelho": false,
+      "adiadas": [
+        "Groeve",
+        "Gunn Watch Co."
+      ],
+      "dados": {
+        "Gyavius": "BCDEFIJ",
+        "Groeve": "só M",
+        "Gunn Watch Co.": "só M"
+      }
+    },
+    {
+      "versao": 1502,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Hamtun"
+      ],
+      "relogios": {
+        "Hamtun": 35
+      },
+      "fontes": {
+        "Hamtun": 27
+      },
+      "vermelho": false,
+      "adiadas": [
+        "Hadley Rille",
+        "Hartig"
+      ],
+      "so_dados": [],
+      "lacunas": [
+        "Hadley Rille",
+        "Hamtun",
+        "Hartig"
+      ]
+    },
+    {
+      "versao": 1503,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Heimdallr",
+        "Hayward's"
+      ],
+      "relogios": {
+        "Heimdallr": 48
+      },
+      "vermelho": [
+        "Heimdallr"
+      ],
+      "fontes": {
+        "Heimdallr": 88
+      },
+      "adiadas": [
+        "Hayward's"
+      ],
+      "lote": "historico/passada_unica/lote_1503.json",
+      "obs": "Heimdallr grande, sozinha; Helioxphere Uhrenwerke fica para a próxima. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

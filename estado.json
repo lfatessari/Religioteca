@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1081,
-  "ultima_versao": 1502,
+  "proxima_linha_marcas": 1094,
+  "ultima_versao": 1503,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31815,6 +31815,29 @@
         "Hamtun",
         "Hartig"
       ]
+    },
+    {
+      "versao": 1503,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas": [
+        "Heimdallr",
+        "Hayward's"
+      ],
+      "relogios": {
+        "Heimdallr": 48
+      },
+      "vermelho": [
+        "Heimdallr"
+      ],
+      "fontes": {
+        "Heimdallr": 88
+      },
+      "adiadas": [
+        "Hayward's"
+      ],
+      "lote": "historico/passada_unica/lote_1503.json",
+      "obs": "Heimdallr grande, sozinha; Helioxphere Uhrenwerke fica para a próxima. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31928,32 +31951,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T08:43:12Z",
-  "ultimo_sinal": "2026-12-27T08:54:35Z",
-  "em_andamento": {
-    "marcas": [
-      "Heimdallr"
-    ],
-    "linha_marcas": 1094,
-    "grande": true,
-    "relogios": "historico/parcial_heimdallr_relogios.txt",
-    "fontes": "historico/parcial_heimdallr_fontes.txt",
-    "notas": "historico/notas_heimdallr.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "Hayward's sem nenhuma fonte (vai para ADIADAS); Helioxphere fica para a próxima (Heimdallr é grande)."
   }
 }
