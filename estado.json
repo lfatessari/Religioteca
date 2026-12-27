@@ -32290,5 +32290,19 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T22:42:48Z",
-  "ultimo_sinal": "2026-12-27T22:42:48Z"
+  "ultimo_sinal": "2026-12-27T22:43:25Z",
+  "em_andamento": {
+    "marcas": [
+      "Kairos & Co.",
+      "Kaplan",
+      "Karo"
+    ],
+    "linha_marcas": 1273,
+    "grande": false,
+    "relogios": "historico/parcial_<marca>_relogios.txt",
+    "fontes": "historico/parcial_<marca>_fontes.txt",
+    "notas": "historico/notas_<marca>.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
