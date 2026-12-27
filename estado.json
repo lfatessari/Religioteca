@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1188,
-  "ultima_versao": 1509,
+  "proxima_linha_marcas": 1196,
+  "ultima_versao": 1510,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31993,6 +31993,38 @@
       },
       "lacunas": "BCDEFGIJK",
       "obs": "Inguz e Interstellar ficaram para a próxima (marca grande sozinha)."
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "versao": 1510,
+      "marcas_modelos": [
+        "Inguz",
+        "Intim"
+      ],
+      "relogios": {
+        "Inguz": 5,
+        "Intim": 8
+      },
+      "fontes": {
+        "Inguz": 8,
+        "Intim": 8
+      },
+      "catalogo_fechado": [
+        "Inguz"
+      ],
+      "so_site_oficial": [
+        "Intim"
+      ],
+      "vermelho": [],
+      "lacunas": {
+        "Inguz": "BCDEFIJK",
+        "Intim": "BCDEFGIJK",
+        "Interstellar": "BDEFIJ"
+      },
+      "lote": "historico/passada_unica/lote_1510.json",
+      "firecrawl": "com créditos no início; acabaram no meio (renovam em ~22 h)",
+      "obs": "Interstellar = linha da Col & McArthur (modelos já gravados lá); virou APELIDO no proxima_marca.py. Inguz: site fora do ar, empresa dissolvida em 04/2026; relógios do site arquivado (Wayback)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32089,9 +32121,7 @@
     "Henry Archer (linha 1109)": "Gravada em 20/11/2026 (v739), 138 relógios, vermelha. Complemento futuro com Firecrawl: henryarcher.com/products.json, collections/womens-watches?page=2..6 (149 produtos), mens-watches e sekvens (JavaScript); fotos das ~25 linhas só com link de página.",
     "HMNWatch (linha 1131)": "Marca grande (41+ produtos vistos só em listas cruzadas, várias cores cada). Dimensionamento e endereços em historico/notas_HMNWatch.md (20/11/2026, v748).",
     "Jacob Jensen (linha 1217)": "Gravada em 22/11/2026 (v789), 205 relógios (120692-120896), vermelha. Só 50 com foto direta: as páginas da watch.co.uk/mastersintime vêm sem a imagem na leitura automática. Complemento futuro com Firecrawl (formats images/og:image) nessas páginas e em jacobjensen.com/products.json; referências históricas que faltam (Icon 211-245, Clear Line 42x, Eclipse 44x-48x, série 800 de cronógrafos, Square/Rectangular dos anos 2000).",
-    "Magrette (linha 1469)": "Começada na v963 e deixada para a execução seguinte, sozinha (provável grande). 11 fontes já abertas e 14 relógios em historico/parcial_magrette_*.txt; roteiro em historico/notas_magrette.md. Não reabrir essas fontes; somar as novas.",
-    "Interstellar (linha 1195)": "Achado na v1509 (só busca, não confirmado): 'Interstellar' parece ser a linha Interstellar Lunar1,622 (pó lunar, aprovada pela NASA) da Col & McArthur, cujos 4 relógios LUNAR1,622 já estão na aba Relógios como 'Col & McArthur'. Confirmar se @interstellar_watches é essa marca antes de pesquisar; se for, não repetir os modelos (talvez APELIDOS no proxima_marca.py).",
-    "Inguz (linha 1191)": "v1509: 3 buscas por 'Inguz watches'/'inguz_watches' não trouxeram nada; marca pouco visível, começar pelo Instagram/Firecrawl."
+    "Magrette (linha 1469)": "Começada na v963 e deixada para a execução seguinte, sozinha (provável grande). 11 fontes já abertas e 14 relógios em historico/parcial_magrette_*.txt; roteiro em historico/notas_magrette.md. Não reabrir essas fontes; somar as novas."
   },
   "marcas_pendentes": [],
   "marcas_novas_sem_relogios": [],
@@ -32108,17 +32138,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T15:42:52Z",
-  "ultimo_sinal": "2026-12-27T16:19:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Inguz",
-      "Intim"
-    ],
-    "linha_marcas": 1196,
-    "grande": false,
-    "obs": "pesquisa terminada; gravação v1510 em curso (dados/marca/lote em historico/passada_unica/parcial_1510)",
-    "passada": 1
   }
 }
