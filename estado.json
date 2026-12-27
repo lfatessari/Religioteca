@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 876,
-  "ultima_versao": 1494,
+  "proxima_linha_marcas": 882,
+  "ultima_versao": 1495,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31632,6 +31632,30 @@
         "Fairview"
       ],
       "obs": "Firecrawl ficou sem créditos no meio da pesquisa; expoxe.com fora do ar (L)."
+    },
+    {
+      "versao": 1495,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Far-Far Klokker": 23,
+        "Farquhar Watch Co.": 10
+      },
+      "adiadas": [
+        "Fanos"
+      ],
+      "lacunas": [
+        "Fanos",
+        "Far-Far Klokker",
+        "Farquhar Watch Co."
+      ],
+      "vermelho": false,
+      "fontes": {
+        "Far-Far Klokker": 22,
+        "Farquhar Watch Co.": 17,
+        "Fanos": 9
+      },
+      "firecrawl": "sem créditos"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31745,30 +31769,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T00:42:53Z",
-  "ultimo_sinal": "2026-12-27T01:09:34Z",
-  "em_andamento": {
-    "marcas": [
-      "Fanos",
-      "Far-Far Klokker",
-      "Farquhar Watch Co."
-    ],
-    "linha_marcas": 878,
-    "grande": false,
-    "notas": "historico/notas_lote_fanos_farfar_farquhar.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravação v1495 em andamento"
   }
 }
