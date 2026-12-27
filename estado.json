@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1023,
-  "ultima_versao": 1500,
+  "proxima_linha_marcas": 1051,
+  "ultima_versao": 1501,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31770,6 +31770,26 @@
       },
       "vermelho": false,
       "obs": "Pendência 149 (Aft and Anchor) já estava aplicada; Firecrawl sem créditos; site da Goodspeed expirado"
+    },
+    {
+      "versao": 1501,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Gyavius"
+      ],
+      "relogios": 11,
+      "fontes": 24,
+      "vermelho": false,
+      "adiadas": [
+        "Groeve",
+        "Gunn Watch Co."
+      ],
+      "dados": {
+        "Gyavius": "BCDEFIJ",
+        "Groeve": "só M",
+        "Gunn Watch Co.": "só M"
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31883,23 +31903,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T06:42:54Z",
-  "ultimo_sinal": "2026-12-27T07:06:10Z",
-  "em_andamento": {
-    "marcas": [
-      "Groeve",
-      "Gunn Watch Co.",
-      "Gyavius"
-    ],
-    "linha_marcas": 1029,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; falta gravar v1501"
-    ],
-    "passada": 1
   }
 }
