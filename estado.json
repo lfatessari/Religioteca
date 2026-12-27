@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1104,
-  "ultima_versao": 1504,
+  "proxima_linha_marcas": 1111,
+  "ultima_versao": 1505,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31863,6 +31863,27 @@
       },
       "vermelho": false,
       "firecrawl": "sem créditos"
+    },
+    {
+      "versao": 1505,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Hera"
+      ],
+      "relogios": {
+        "Hera": 7
+      },
+      "fontes": {
+        "Hera": 19
+      },
+      "lacunas": {
+        "Hera": "BCDEFGIJK"
+      },
+      "vermelho": false,
+      "lote": "historico/passada_unica/lote_1505.json",
+      "firecrawl": "sem créditos",
+      "obs": "Heritor (1115) é grande: fica sozinha na próxima execução; Hilmar (1126) depois. Item 149 dos posts (Aft and Anchor, I) já estava aplicado."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31976,30 +31997,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T10:42:57Z",
-  "ultimo_sinal": "2026-12-27T11:09:20Z",
-  "em_andamento": {
-    "marcas": [
-      "Hera"
-    ],
-    "linha_marcas": 1111,
-    "grande": false,
-    "relogios": "historico/parcial_Hera_relogios.txt",
-    "fontes": "historico/parcial_Hera_fontes.txt",
-    "notas": "historico/notas_Hera.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "8",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Heritor (1115) é grande (catálogo HERHR/HERHS com dezenas de modelos e cores): fica sozinha para a próxima execução; Hilmar depois dela. Pesquisa da Hera concluída (19 fontes, 7 relógios); gravação em curso."
   }
 }
