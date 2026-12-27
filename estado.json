@@ -31838,7 +31838,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-27T04:42:50Z",
- "ultimo_sinal": "2026-12-27T04:42:50Z",
+ "ultimo_sinal": "2026-12-27T04:52:54Z",
  "em_andamento": {
   "marcas": [
    "Gettler Watch Co.",
@@ -31850,7 +31850,10 @@
   "relogios": "historico/parcial_<marca>_relogios.txt",
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "pesquisa concluída",
+   "gravação em curso"
+  ],
   "passada": 1
  }
 }
