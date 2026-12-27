@@ -1,0 +1,4 @@
+# Goodspeed — notas (27/12/2026)
+Site goodspeedwatches.com EXPIROU (302 para expireddomains.com). Marca de Sacramento, Califórnia (Jeremy Burlingame). Modelos: Petrol (2018, Kickstarter não financiado, produzido mesmo assim; VK64, 42 mm, 3 cores azul/vermelho/preto, 1500 peças), Sonoma (2019, Kickstarter financiado; Seagull ST1901 mecânico ou Miyota 6S21 quartzo; 4 combinações aço/PVD x preto/Pepsi), Scout (2021, Kickstarter; Miyota 9039, 38,5 mm, 200 m; preto/azul/verde; opção quartzo). Não usa referências (Fivefortyfive: "Reference: SMP" = código interno).
+Fontes abertas: timebum petrol, timebum sonoma, silodrome x2, AWT x2, fivefortyfive pepsi, extropian, beansandbezels, gearjournal, timebum scout.
+Falhou: goodspeedwatches.com (expirado), fivefortyfive goodspeed-smb, releasewire, watchaddictchannel (robots).

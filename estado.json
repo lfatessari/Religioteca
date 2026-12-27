@@ -31863,7 +31863,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T05:42:57Z",
-  "ultimo_sinal": "2026-12-27T05:43:25Z",
+  "ultimo_sinal": "2026-12-27T05:47:24Z",
   "em_andamento": {
     "marcas": [
       "Goodspeed",
@@ -31875,7 +31875,15 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "Goodspeed 15 fontes (site expirado); Gower 22 fontes; Green Compass: site greencompass.swiss achado, faltam fichas"
   }
 }

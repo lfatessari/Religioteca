@@ -1,0 +1,3 @@
+# Gower Watch Company — notas
+Site gowerwatchcompany.com (Shopify). Logo https://gowerwatchcompany.com/cdn/shop/files/Gower_Watch_logo_green2.png?v=1614237299&width=500 . IG @gowerwatchcompany. Península de Gower, West Glamorgan, País de Gales. Fundadores Mike e Owen (sobrenomes não achados). Kickstarter 24/06–22/07/2023, £10.759 de £5.000, 38 apoiadores. Todos £299, 40 mm, Miyota 8N24, 30 m, 100 peças cada.
+11 variantes do Broughton: Calcite, Bluepool, Shale (2023), Black (Black Friday 2023), Hematite (5ª), DarkPool (6ª, 2024), Argent (7ª, 2024), Bluepool Sands, Shale Sands, Calcite Sands, Argent Sands. Blog: amostras de mostrador 34 mm (ainda não produto).
