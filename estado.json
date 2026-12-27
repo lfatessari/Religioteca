@@ -32166,7 +32166,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-27T17:42:41Z",
-  "ultimo_sinal": "2026-12-27T17:43:12Z",
+  "ultimo_sinal": "2026-12-27T17:49:34Z",
   "em_andamento": {
     "marcas": [
       "Iron Hour",
@@ -32177,8 +32177,13 @@
     "grande": false,
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
+    "notas": "historico/notas_<IronHour|Itaru|JackTurner>.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3"
+    ],
     "passada": 1
   }
 }
