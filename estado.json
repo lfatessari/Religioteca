@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1115,
-  "ultima_versao": 1506,
+  "proxima_linha_marcas": 1153,
+  "ultima_versao": 1507,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31912,6 +31912,26 @@
       "lote": "historico/passada_unica/lote_1506.json",
       "firecrawl": "sem créditos",
       "obs": "Heritor grande e vermelha, sozinha; uma linha por modelo (variações de cor na E). C não achado. Próximas: Hilmar (1126), Holmr (1136)."
+    },
+    {
+      "versao": 1507,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Hughes Watch Company"
+      ],
+      "relogios": 2,
+      "so_site_oficial": true,
+      "adiadas": [
+        "Hilmar",
+        "Holmr"
+      ],
+      "dados": {
+        "Hughes Watch Company": "BCDEFGIJK",
+        "Hilmar": "B",
+        "Holmr": "só M"
+      },
+      "fontes_hughes": 6
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32025,21 +32045,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-27T12:42:38Z",
-  "ultimo_sinal": "2026-12-27T12:43:22Z",
-  "em_andamento": {
-    "marcas": [
-      "Hilmar",
-      "Holmr",
-      "Hughes Watch Company"
-    ],
-    "linha_marcas": 1126,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
   }
 }

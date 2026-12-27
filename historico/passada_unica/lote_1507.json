@@ -1,0 +1,25 @@
+{
+ "data": "2026-12-27",
+ "prefixo": "Passada única",
+ "celulas": {
+  "Hughes Watch Company": {
+   "B": "USA",
+   "C": "Filadélfia",
+   "D": "Microbrand de mostradores paramétricos de prata ou cobre feitos à mão, com movimento suíço Sellita",
+   "E": 3,
+   "F": 9099,
+   "G": "hugheswatches.com",
+   "I": "A Hughes Watch Company foi criada em 2026 por um professor de bioengenharia que dirige um laboratório de pesquisa na Universidade da Pensilvânia, com cerca de 20 anos de experiência em projeto mecânico e biológico. A ideia da marca é levar princípios da física e da biologia para o relógio, com mostradores \"paramétricos\" desenhados a partir de modelos matemáticos e feitos à mão em Filadélfia.\n\nA primeira série tem dois modelos: o Near Field, com relevo inspirado na propagação de ondas, e o Ori #1, com 133 facetas que lembram dobraduras. Os mostradores de prata ou cobre são fundidos em cera perdida e levam cerca de 12 horas de acabamento manual cada; os relógios usam movimento suíço Sellita e são montados em lotes pequenos, sob encomenda.\n\n[⚠️ a confirmar: tudo vem só do site oficial (home, About us e Techniques); o nome do fundador não aparece no texto]",
+   "J": "Ori #1 — mostrador de prata 925 com 133 facetas, caixa de aço de 36 mm com safira abaulada, Sellita SW200-2, 200 m; US$ 1.750\n\nNear Field — mostrador de cobre ou prata com relevo de ondas, caixa de aço de 36 mm, Sellita SW200-2, 200 m; US$ 1.550",
+   "K": "https://hugheswatches.com/cdn/shop/files/logo1_26ec5ce7-b5ed-4ddc-8b7a-256cbb0b9aad.svg?height=44&v=1776111524",
+   "M": "Tudo do site oficial hugheswatches.com (home, About us, Techniques, coleção e fichas dos 2 modelos), aberto em 27/12/2026. B e C: 'Made in Philadelphia' na home e acabamento 'right here in Philadelphia'. G e K: site oficial (logo SVG do cabeçalho; o site liga o Instagram @hugheswatches). F: média de 2 relógios (US$ 1.750 e 1.550) = US$ 1.650 × 5,5146 = R$ 9.099 → E = 3. I: só 3 páginas do site oficial; nenhuma fonte de fora achada em 4 buscas (só homônimos como Hughes Aircraft), por isso a história ficou curta e com '[⚠️ a confirmar]'. Fundador não nomeado no site (a página About liga o laboratório alexhugheslab.com, não aberto)."
+  },
+  "Hilmar": {
+   "B": "Noruega",
+   "M": "B: Noruega — o site oficial hilmar.co tem versão em norueguês (/nb/) e a página oficial da marca no Facebook (@hilmar.co, mesmo nome do Instagram) anuncia desconto em coroas norueguesas (NOK). G não gravado: hilmar.co aparece nas buscas (produtos 'Hilmar Automatic Skeleton Silver', 'Arctic Field Tactical', 'Silver Grid' e o blog 'The Journal'), mas em 27/12/2026 a página inicial redirecionou para uma página de domínio à venda da GoDaddy e as demais páginas vieram vazias; a confirmar se a marca ainda está ativa. C, D, E, F, I, J e K não achados: sem páginas legíveis do site, nenhuma loja, matéria ou banco de dados de fora (só um tópico do WatchUSeek 'Hilmar Arctic Field', que não abriu, e anúncios do FINN que eram de outra marca); Firecrawl sem créditos."
+  },
+  "Holmr": {
+   "M": "Nada gravado. Única peça achada: Epifarer Dual-Timer (dois coroas, mostrador em camadas, variantes clara e escura), citado na WatchCrunch (2023), num vídeo do YouTube e na Renderologists (estúdio de 3D que fez as imagens para 'Holmr Watches' em out/2022 e descreve a marca como 'relojoaria escandinava contemporânea'). G a confirmar: holmrwatches.com aparece só num comentário da WatchCrunch; o WebFetch recusou (PROVENANCE_REQUIRED) e a busca site:holmrwatches.com não trouxe nada. País, cidade, preço, história e logo não achados em 5 buscas; Firecrawl sem créditos."
+  }
+ }
+}
