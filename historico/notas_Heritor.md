@@ -10,3 +10,4 @@ Falta: 2c, 3, 5, 6, 8, 9, 10, história/cidade/país.
 - Novos: Matador, Sanford, Adams, Millennial, Thomson, Hoyt, Wellington, Jefferson. Códigos vistos na Timepiece: HR4302, HR6002 (a identificar).
 - Buracos HERHR: 10,12,13,14,16,17,18,21,22,23,29,30,31,36,38,40,43,45,47,53,54,55,57,58,59,60,63,66,67,82,84,87,89,90,91,92,99.
 - Passada 1 encerrada (61 fontes; últimas 8 sem novidade). Marca VERMELHA: buracos de código antigos (HR12-14,16,23,29,31,36,38,40,45,47,53,55,57,63,67,89,92,99), cronógrafos da Poshmark sem nome, Armada/Everett (Ubuy, não confirmados). 2ª passada: atrás desses.
+- Passada 2: 17 fontes, 6 novos (Bragg, Montrichard, Leopold, Oxford, Gemini, Prescott) -> 3ª passada obrigatória. Buracos restantes: HR13,14,16,23,29,31,36,40,53,57,63,89,92,99.
