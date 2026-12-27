@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 866,
-  "ultima_versao": 1493,
+  "proxima_linha_marcas": 876,
+  "ultima_versao": 1494,
   "historico": [
     {
       "data": "2026-10-16",
@@ -31607,6 +31607,31 @@
       "vermelho": false,
       "so_dados": 0,
       "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; nada a fazer."
+    },
+    {
+      "versao": 1494,
+      "data": "2026-12-26",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Expoxe"
+      ],
+      "relogios": {
+        "Expoxe": 4
+      },
+      "fontes": {
+        "Expoxe": 15
+      },
+      "vermelho": false,
+      "adiadas": [
+        "Fabien Bardy",
+        "Fairview"
+      ],
+      "lote_dados": [
+        "Expoxe",
+        "Fabien Bardy",
+        "Fairview"
+      ],
+      "obs": "Firecrawl ficou sem créditos no meio da pesquisa; expoxe.com fora do ar (L)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -31720,30 +31745,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-26T23:40:49Z",
-  "ultimo_sinal": "2026-12-27T00:06:57Z",
-  "em_andamento": {
-    "marcas": [
-      "Expoxe",
-      "Fabien Bardy",
-      "Fairview"
-    ],
-    "linha_marcas": 867,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Expoxe_FabienBardy_Fairview.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10"
-    ],
-    "passada": 1
   }
 }
