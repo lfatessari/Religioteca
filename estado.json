@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1416,
-  "ultima_versao": 1536,
+  "proxima_linha_marcas": 1442,
+  "ultima_versao": 1537,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32533,6 +32533,49 @@
         "3": 2
       },
       "obs": "Grande, sozinha. Aba Marcas: B C D E F G I J K. Próximas: Lonegrade e LPW Watch Co (prévia em historico/notas_Lonegrade_LPW_previa.md)."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1537,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Lonegrade"
+      ],
+      "relogios": 18,
+      "linhas": "205767-205784",
+      "vermelho": true,
+      "site_bloqueado": "sim",
+      "fontes": 43,
+      "passadas": {
+        "1": 4,
+        "2": 10,
+        "3": 3
+      },
+      "obs": "Inclui a fase LTHR Supply (até mai/2019): T1, T1.1, T2, T3. 1 combinação do T1 veio só do título de um pin. Faltam cores. Aba Marcas: B C D E F G I J."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1537,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Luamaa"
+      ],
+      "relogios": 9,
+      "linhas": "205785-205793",
+      "vermelho": false,
+      "site_bloqueado": "não",
+      "fontes": 24,
+      "obs": "Aba Marcas: B C D E F G I J K."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1537,
+      "tipo": "passada_unica",
+      "marcas": [
+        "LPW Watch Co"
+      ],
+      "relogios": 0,
+      "obs": "ADIADA (menos de 15 fontes). Aba Marcas: B D G I J. Próxima: Luch (provável grande, sozinha)."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32646,23 +32689,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T19:11:30Z",
-  "ultimo_sinal": "2026-12-28T19:58:32Z",
-  "em_andamento": {
-    "marcas": [
-      "Lonegrade",
-      "LPW Watch Co",
-      "Luamaa"
-    ],
-    "linha_marcas": 1424,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_Lonegrade_LPW_Luamaa.md",
-    "secoes_feitas": [
-      "todas"
-    ],
-    "passada": 1
   }
 }
