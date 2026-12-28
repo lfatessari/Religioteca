@@ -5,6 +5,9 @@ Este repositório guarda a planilha da Relogioteca e o estado do trabalho. Cada 
 ## MODELO E ESFORÇO — pedido do usuário, 28/12/2026 (vale acima de qualquer texto que diga "Opus 5.5")
 A gravação agendada deve rodar SEMPRE no **Opus 5.6 com esforço ALTO** (`claude-opus-5-6`). Todo ajudante lançado com a ferramenta Agent leva `effort: "high"`. O modelo é escolhido na configuração da tarefa agendada, não por este arquivo: se a execução perceber que está em outro modelo, seguir normalmente e avisar em uma linha no relatório.
 
+## GRAVAÇÃO RÁPIDA — aprovado pelo usuário, 28/12/2026 (vale acima dos tempos citados abaixo e na tarefa agendada)
+`gravar_marca.py`, `corrigir_marca.py` e `lacunas/aplicar.py` agora gravam em cerca de 1 minuto (antes, 10 a 35): a leitura dos links ficou rápida, dentro dos próprios scripts, e o arquivo sai igual (conferido repetindo a v1537). Rodar direto, com tempo limite de 600000 ms, sem `sleep 240`. As travas e a regra do `RESULTADO: OK` não mudam.
+
 ## FASE ATUAL (ler antes de tudo) — pedido do usuário, 14/11/2026
 O campo `"fase"` do `estado.json` decide o que a execução faz:
 - `"completa"` (**fase atual desde 22/11/2026, v802 — pedido do usuário; desde 23/11/2026 com FOCO NOS MODELOS, seção abaixo**): PASSADA ÚNICA. De cima para baixo da aba Marcas, cada marca é concluída por inteiro na mesma execução: dados da aba Marcas que estiverem vazios E modelos da aba Relógios que faltarem. Seguir a seção "PASSADA ÚNICA" logo abaixo; as fases `"marcas"` e `"relogios"` ficam só como referência de COMO pesquisar cada parte.

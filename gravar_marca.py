@@ -36,6 +36,19 @@ import openpyxl
 from openpyxl.worksheet.formula import ArrayFormula
 from openpyxl.styles import PatternFill
 
+# Leitura rápida dos links (28/12/2026, aprovado pelo usuário): o openpyxl procura cada link numa lista de
+# 200 mil itens; aqui ele procura num dicionário. Só muda a velocidade (35 min -> 1 min); o arquivo sai igual.
+from openpyxl.packaging.relationship import RelationshipList as _RL
+_rl_get = _RL.get
+def _get_rapido(self, key):
+    d = self.__dict__.get('_idx')
+    if d is None or len(d) != len(self):
+        d = {}
+        for r in self: d.setdefault(r.Id, r)
+        self.__dict__['_idx'] = d
+    return d[key] if key in d else _rl_get(self, key)
+_RL.get = _get_rapido
+
 args = sys.argv[1:]
 assert len(args) >= 4 and len(args) % 2 == 0, __doc__
 import time; _t0 = time.time()
