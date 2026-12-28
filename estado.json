@@ -32629,15 +32629,15 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T16:58:43Z",
-  "ultimo_sinal": "2026-12-28T17:22:42Z",
+  "ultimo_sinal": "2026-12-28T17:28:30Z",
   "em_andamento": {
     "marcas": [
       "Lobinni"
     ],
     "linha_marcas": 1416,
     "grande": true,
-    "relogios": "historico/parcial_Lobinni_relogios.txt",
-    "fontes": "historico/parcial_Lobinni_fontes.txt",
+    "relogios": "historico/dados_Lobinni.txt",
+    "fontes": "historico/marca_Lobinni.json",
     "notas": "historico/notas_Lobinni.md",
     "secoes_feitas": [
       "1",
@@ -32645,6 +32645,7 @@
       "3",
       "7"
     ],
-    "passada": 3
+    "passada": 3,
+    "obs": "Pesquisa concluída; gravando v1536 com historico/dados_Lobinni.txt, marca_Lobinni.json e passada_unica/lote_1536.json"
   }
 }
