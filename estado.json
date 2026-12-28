@@ -32545,7 +32545,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T11:42:43Z",
-  "ultimo_sinal": "2026-12-28T11:43:19Z",
+  "ultimo_sinal": "2026-12-28T11:52:27Z",
   "em_andamento": {
     "marcas": [
       "Latheos",
@@ -32557,7 +32557,19 @@
     "relogios": "historico/parcial_<marca>_relogios.txt",
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "6",
+      "7",
+      "9",
+      "10",
+      "10b"
+    ],
+    "passada": 1,
+    "obs": "Lehmann pesquisada (48 relógios); Latheos e Lefrançois adiadas; gravação v1531 em andamento"
   }
 }

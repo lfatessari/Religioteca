@@ -36,6 +36,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Latheos": "marca seguida pela @microbrand.spotter (Instagram @latheosswitzerland); 5 buscas não trouxeram nenhuma página da marca (só tornos/lathe, La Tène e outras marcas); sem site conhecido; Firecrawl sem créditos (28/12/2026, v1531)",
+    "Lefrançois": "relojoeiro independente Simon Lefrançois (Morbihan, Bretanha), Montre Lefrançois; só 2 relógios (Automatique No. 01, 2024, 20 peças; Volumes, 2026, € 17.000) e só a Monochrome os mostra (3 páginas); sem site oficial; WatchProSite não abriu; dados B, D, E, F, I, J gravados (28/12/2026, v1531)",
     "Lankon": "microbrand do Azerbaijão (Caspian Seal, 41 mm, Miyota 8217, 150 m, 4 cores, 'available for sale soon'); só a página de links msha.ke/lankon abriu; site lankonwatches.wixsite.com pediu permissão, vídeos do YouTube com limite, Watchlords com erro; Firecrawl sem créditos (28/12/2026, v1530)",
     "Lars T-Man": "relojoeiro do Instagram @larstman; 5 buscas só trouxeram homônimos, nenhuma página do perfil nem de relógio; Firecrawl sem créditos (28/12/2026, v1530)",
     "Laneway Watch Co": "marca australiana (Melbourne) em pré-lançamento: dois modelos em reserva (The Slender Thread, Descent to Ajanta), entregas a partir de 03/2027; só o site oficial e o Crunchbase mostram os modelos — não fecha o mínimo nem a exceção só-site-oficial; Firecrawl sem créditos (28/12/2026, v1528)",
