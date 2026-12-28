@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1387,
-  "ultima_versao": 1532,
+  "proxima_linha_marcas": 1404,
+  "ultima_versao": 1533,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32468,6 +32468,26 @@
         "Leijona": "BCDEFGIJ (+K e L pelo marca.json)"
       },
       "obs": "Marca grande, sozinha; vermelha (centenas de referências históricas; 3 passadas: 156/35/17 fontes, 274/15/14 relógios). Site oficial só a página About; Firecrawl sem créditos; ~60 linhas com link da página no lugar da foto."
+    },
+    {
+      "versao": 1533,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Leman Watches",
+        "Le Rhöne",
+        "Liberum"
+      ],
+      "relogios": 89,
+      "fontes": 67,
+      "grande": false,
+      "vermelho": false,
+      "lacunas": {
+        "Leman Watches": "BCDEFGIJK",
+        "Le Rhöne": "BCDEFGIJK",
+        "Liberum": "BCDEFGIJK"
+      },
+      "obs": "Leman 5 (catálogo fechado), Le Rhöne 70, Liberum 14. WebFetch recusou (PROVENANCE) os sites oficiais; Firecrawl com créditos (~90). Pendências do post da Alato já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32581,29 +32601,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T13:43:26Z",
-  "ultimo_sinal": "2026-12-28T14:23:58Z",
-  "em_andamento": {
-    "marcas": [
-      "Leman Watches",
-      "Le Rhöne",
-      "Liberum"
-    ],
-    "linha_marcas": 1391,
-    "grande": false,
-    "notas": "historico/notas_Leman_LeRhone_Liberum.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "9",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "gravação v1533 em andamento"
   }
 }
