@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1332,
-  "ultima_versao": 1524,
+  "proxima_linha_marcas": 1361,
+  "ultima_versao": 1528,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32325,6 +32325,79 @@
         "Kronosti": "BCDEFGIJ"
       },
       "obs": "Kronosti grande, feita sozinha; Kronozuri e Kupias ficam para a próxima. Firecrawl sem créditos. L: kronostiwatch.com parcial."
+    },
+    {
+      "versao": 1525,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Kronozuri"
+      ],
+      "relogios": 9,
+      "fontes": 16,
+      "adiadas": [
+        "Kupias"
+      ],
+      "pulada_por_ser_grande": [
+        "laCalifornienne"
+      ],
+      "lacunas": {
+        "Kronozuri": "BCDEFGIJ (+K pelo marca.json)",
+        "Kupias": "BCDEFGIJK"
+      },
+      "obs": "Firecrawl sem créditos. L Kronozuri: parcial (home e products.json PROVENANCE). laCalifornienne parece grande (Daybreak DB-01 a DB-33+ na Mr Porter/Net-a-Porter): fica sozinha na próxima. Pendências dos posts (Alanti Watches, itens 154–157) já estavam aplicadas na planilha; nada a gravar."
+    },
+    {
+      "versao": 1526,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "laCalifornienne"
+      ],
+      "relogios": 41,
+      "fontes": 51,
+      "grande": true,
+      "vermelho": false,
+      "lacunas": {
+        "laCalifornienne": "BCDEFGIJ"
+      },
+      "obs": "Marca grande, sozinha. Site oficial lacalifornienne.com PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos. Lagom e Landre ficam para a próxima. Pendências dos posts (Alanti, 154–157) já aplicadas antes."
+    },
+    {
+      "versao": 1527,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Lagom"
+      ],
+      "relogios": 111,
+      "fontes": 145,
+      "grande": true,
+      "vermelho": true,
+      "lacunas": {
+        "Lagom": "BCDEFGIJ (+K pelo marca.json)"
+      },
+      "obs": "Marca grande (104 códigos no site oficial), sozinha; vermelha (códigos antigos LW001–LW028 só parcialmente achados); 2ª passada com 10 fontes (3 relógios novos). products.json PROVENANCE (L parcial); Firecrawl sem créditos. Landre e Laneway Watch Co ficam para a próxima (Laneway em pré-lançamento). Pendências dos posts (Alanti, 154–157) já estavam aplicadas."
+    },
+    {
+      "versao": 1528,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Langdon"
+      ],
+      "relogios": 15,
+      "fontes": 16,
+      "adiadas": [
+        "Landre",
+        "Laneway Watch Co"
+      ],
+      "lacunas": [
+        "Landre",
+        "Laneway Watch Co",
+        "Langdon"
+      ],
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1351,
-  "ultima_versao": 1527,
+  "proxima_linha_marcas": 1361,
+  "ultima_versao": 1528,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32378,6 +32378,26 @@
         "Lagom": "BCDEFGIJ (+K pelo marca.json)"
       },
       "obs": "Marca grande (104 códigos no site oficial), sozinha; vermelha (códigos antigos LW001–LW028 só parcialmente achados); 2ª passada com 10 fontes (3 relógios novos). products.json PROVENANCE (L parcial); Firecrawl sem créditos. Landre e Laneway Watch Co ficam para a próxima (Laneway em pré-lançamento). Pendências dos posts (Alanti, 154–157) já estavam aplicadas."
+    },
+    {
+      "versao": 1528,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Langdon"
+      ],
+      "relogios": 15,
+      "fontes": 16,
+      "adiadas": [
+        "Landre",
+        "Laneway Watch Co"
+      ],
+      "lacunas": [
+        "Landre",
+        "Laneway Watch Co",
+        "Langdon"
+      ],
+      "vermelho": false
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32491,23 +32511,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T08:40:47Z",
-  "ultimo_sinal": "2026-12-28T09:08:48Z",
-  "em_andamento": {
-    "marcas": [
-      "Landre",
-      "Laneway Watch Co",
-      "Langdon"
-    ],
-    "linha_marcas": 1357,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "pesquisa concluída; gravando v1528"
-    ],
-    "passada": 1
   }
 }
