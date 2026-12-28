@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1330,
-  "ultima_versao": 1523,
+  "proxima_linha_marcas": 1332,
+  "ultima_versao": 1524,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32309,6 +32309,22 @@
         "KRK": "BDEFGIJK",
         "KR-8": "só M"
       }
+    },
+    {
+      "versao": 1524,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Kronosti"
+      ],
+      "relogios": 162,
+      "fontes": 68,
+      "grande": true,
+      "vermelho": false,
+      "lacunas": {
+        "Kronosti": "BCDEFGIJ"
+      },
+      "obs": "Kronosti grande, feita sozinha; Kronozuri e Kupias ficam para a próxima. Firecrawl sem créditos. L: kronostiwatch.com parcial."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32422,28 +32438,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T04:42:55Z",
-  "ultimo_sinal": "2026-12-28T05:17:21Z",
-  "em_andamento": {
-    "marcas": [
-      "Kronosti"
-    ],
-    "linha_marcas": 1332,
-    "grande": true,
-    "relogios": "historico/parcial_Kronosti_relogios.txt",
-    "fontes": "historico/parcial_Kronosti_fontes.txt",
-    "notas": "historico/notas_Kronosti.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "7",
-      "9"
-    ],
-    "passada": 1,
-    "obs": "pesquisa concluída; gravando v1524. Kronozuri e Kupias ficam para a próxima (Kronosti é grande)."
   }
 }

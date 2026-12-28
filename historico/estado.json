@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1330,
-  "ultima_versao": 1523,
+  "proxima_linha_marcas": 1332,
+  "ultima_versao": 1524,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32309,6 +32309,22 @@
         "KRK": "BDEFGIJK",
         "KR-8": "só M"
       }
+    },
+    {
+      "versao": 1524,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Kronosti"
+      ],
+      "relogios": 162,
+      "fontes": 68,
+      "grande": true,
+      "vermelho": false,
+      "lacunas": {
+        "Kronosti": "BCDEFGIJ"
+      },
+      "obs": "Kronosti grande, feita sozinha; Kronozuri e Kupias ficam para a próxima. Firecrawl sem créditos. L: kronostiwatch.com parcial."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
