@@ -32424,19 +32424,26 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T04:42:55Z",
-  "ultimo_sinal": "2026-12-28T04:43:20Z",
+  "ultimo_sinal": "2026-12-28T04:56:09Z",
   "em_andamento": {
     "marcas": [
-      "Kronosti",
-      "Kronozuri",
-      "Kupias"
+      "Kronosti"
     ],
     "linha_marcas": 1332,
-    "grande": false,
+    "grande": true,
     "relogios": "historico/parcial_Kronosti_relogios.txt",
     "fontes": "historico/parcial_Kronosti_fontes.txt",
     "notas": "historico/notas_Kronosti.md",
-    "secoes_feitas": [],
-    "passada": 1
+    "secoes_feitas": [
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "passada": 1,
+    "obs": "pesquisa concluída; gravando v1524. Kronozuri e Kupias ficam para a próxima (Kronosti é grande)."
   }
 }
