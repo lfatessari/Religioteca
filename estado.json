@@ -32699,8 +32699,6 @@
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
-  "ultimo_sinal": "2026-12-28T20:41:20Z",
-  "em_execucao": "2026-12-28T20:41:20Z",
   "em_andamento": {
     "marcas": [
       "Luch"
@@ -32711,8 +32709,10 @@
     "fontes": "historico/parcial_Luch_fontes.txt",
     "notas": "historico/notas_Luch.md",
     "secoes_feitas": [
-      ""
+      "1",
+      "2-parcial"
     ],
-    "passada": 1
+    "passada": 1,
+    "obs": "Parou no limite de 100 chamadas de web da execução; nada gravado na planilha. Ler notas_Luch.md. Dados em historico/luch_dados.py e luch_pdf2018.txt."
   }
 }
