@@ -32477,5 +32477,20 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T07:42:56Z",
-  "ultimo_sinal": "2026-12-28T07:42:56Z"
+  "ultimo_sinal": "2026-12-28T07:44:43Z",
+  "em_andamento": {
+    "marcas": [
+      "Lagom"
+    ],
+    "linha_marcas": 1351,
+    "grande": true,
+    "relogios": "historico/parcial_Lagom_relogios.txt",
+    "fontes": "historico/parcial_Lagom_fontes.txt",
+    "notas": "historico/notas_Lagom.md",
+    "secoes_feitas": [
+      "1"
+    ],
+    "passada": 1,
+    "obs": "Lagom grande (~130 variantes LW001–LW130 no site): sozinha. Landre e Laneway Watch Co ficam para a próxima (Laneway: pré-lançamento, 2 reservas; Landre: products.json PROVENANCE, página de produto ROBOTS_UNREACHABLE). Firecrawl sem créditos."
+  }
 }
