@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1405,
-  "ultima_versao": 1534,
+  "ultima_versao": 1535,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32502,6 +32502,18 @@
       "grande": false,
       "vermelho": false,
       "obs": "Pedido do usuário na conversa do post (marca seguida pela @relogioteca). Linha nova entre Alato e Alba; exceção \"só site oficial\"; 8 dos 49 só vistos no Instagram oficial."
+    },
+    {
+      "versao": 1535,
+      "data": "2026-12-28",
+      "tipo": "correcao",
+      "marcas": [
+        "Le Rhöne",
+        "Liberum",
+        "Leman Watches"
+      ],
+      "base": "v1534 (com a Alazan)",
+      "obs": "A pedido do usuário. Liberum: preços em dólar (F 2330→2064, J, M). Le Rhöne: 31 linhas com material/cor/preço conferidos na ficha oficial ou marcados como deduzidos, 3 fotos trocadas, saiu H1TT012-1-S00D (página-rascunho) e entrou Hedönia Titanium Special Edition. Leman: All Black × Black & White a confirmar. Falta: catálogo 2023, EveryWatch, 6 fichas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32615,7 +32627,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T16:34:41Z",
-  "ultimo_sinal": "2026-12-28T16:42:04Z"
+  }
 }
