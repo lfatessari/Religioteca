@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Lúmë Watch Co.": "marca do Instagram @lumewatch.co; só uma página do site oficial aparece em busca (Custom Build, a partir de US$ 499) e lumewatch.co não abre para leitura automática; 7 buscas sem nenhuma fonte de fora; Firecrawl sem créditos; dados D, G, J gravados (28/12/2026, v1540)",
     "LPW Watch Co": "microbrand britânica de Dave Sergeant; só o Luna One (projeto de 2019, sem prova de venda), um protótipo de 2 peças e uma versão amarela citada; 5 páginas com informação abriram; site, fóruns, Pinterest e YouTube não abriram; Firecrawl sem créditos; dados B, D, G, I, J gravados (28/12/2026, v1537)",
     "Latheos": "marca seguida pela @microbrand.spotter (Instagram @latheosswitzerland); 5 buscas não trouxeram nenhuma página da marca (só tornos/lathe, La Tène e outras marcas); sem site conhecido; Firecrawl sem créditos (28/12/2026, v1531)",
     "Lefrançois": "relojoeiro independente Simon Lefrançois (Morbihan, Bretanha), Montre Lefrançois; só 2 relógios (Automatique No. 01, 2024, 20 peças; Volumes, 2026, € 17.000) e só a Monochrome os mostra (3 páginas); sem site oficial; WatchProSite não abriu; dados B, D, E, F, I, J gravados (28/12/2026, v1531)",

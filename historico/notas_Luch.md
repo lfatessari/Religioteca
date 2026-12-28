@@ -38,3 +38,6 @@ Complemento pendente (até 20 chamadas de web, com "complemento": true, só rel�
 - 6 artigos "coleção não identificada": 77740961 71957980 71950016 740577719 740577721 78307250 (se achar o nome, só anotar: não regravar a linha).
 Coleção abre quando o endereço vem de WebSearch com allowed_domains ["luch.by"]; a ficha de um produto mostra os irmãos da coleção.
 Fora de propósito: anúncios com mostrador provavelmente refeito ("Dama com Arminho", "Football"), variantes sem nome do 2209/2356.
+
+# Complemento gravado na v1540 (28/12/2026): 14 relógios
+Charme (2), Drive (5), Lunary (1), Minskiye (4), Mova 2019 (2). ENCERRADO: sem em_andamento. A página do arquivo só dá os nomes das coleções; Generation não lista os 4 modelos. Charme, Drive, Lunary, Mova 2019 e Minskiye 78307249 estão com o link da ficha no lugar da foto (as fichas não abriram).

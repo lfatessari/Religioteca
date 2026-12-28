@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1443,
-  "ultima_versao": 1539,
+  "proxima_linha_marcas": 1454,
+  "ultima_versao": 1540,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32598,6 +32598,24 @@
       "vermelho": true,
       "fontes": 135,
       "obs": "Aba Marcas: B C D E F G I J K. 3ª passada com só 5 fontes (limite de 100 chamadas de web). Complemento pendente em historico/notas_Luch.md."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1540,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Luthier",
+        "LWC (Long White Cloud)",
+        "Luch (complemento)"
+      ],
+      "relogios": 35,
+      "linhas_relogios": "206473-206507 (Luch 206473-206486)",
+      "vermelho": false,
+      "fontes": 40,
+      "adiadas": [
+        "Lúmë Watch Co."
+      ],
+      "obs": "Luthier 5, LWC 16, Luch +14 (complemento encerrado). Dados das três marcas novas no lote_1540."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32711,20 +32729,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_andamento": {
-    "marcas": [
-      "Luch"
-    ],
-    "linha_marcas": 1443,
-    "grande": false,
-    "complemento": true,
-    "relogios": "historico/dados_Luch.txt",
-    "fontes": "historico/parcial_Luch_fontes.txt",
-    "notas": "historico/notas_Luch.md",
-    "passada": 3,
-    "obs": "Luch JÁ GRAVADA na v1539. Falta só um complemento curto (no máximo 20 chamadas de web; ver o fim de notas_Luch.md). Gravar com \"complemento\": true só os relógios novos, na mesma execução do lote normal seguinte, e apagar este campo. Se nada novo aparecer, só apagar este campo e seguir com o proxima_completa.py. | v1540 em preparo: complemento da Luch + Lúmë Watch Co., Luthier, LWC (Long White Cloud)."
-  },
-  "em_execucao": "2026-12-28T22:41:11Z",
-  "ultimo_sinal": "2026-12-28T22:45:22Z"
+  }
 }
