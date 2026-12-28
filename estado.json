@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1339,
-  "ultima_versao": 1525,
+  "proxima_linha_marcas": 1347,
+  "ultima_versao": 1526,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32346,6 +32346,22 @@
         "Kupias": "BCDEFGIJK"
       },
       "obs": "Firecrawl sem créditos. L Kronozuri: parcial (home e products.json PROVENANCE). laCalifornienne parece grande (Daybreak DB-01 a DB-33+ na Mr Porter/Net-a-Porter): fica sozinha na próxima. Pendências dos posts (Alanti Watches, itens 154–157) já estavam aplicadas na planilha; nada a gravar."
+    },
+    {
+      "versao": 1526,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "laCalifornienne"
+      ],
+      "relogios": 41,
+      "fontes": 51,
+      "grande": true,
+      "vermelho": false,
+      "lacunas": {
+        "laCalifornienne": "BCDEFGIJ"
+      },
+      "obs": "Marca grande, sozinha. Site oficial lacalifornienne.com PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos. Lagom e Landre ficam para a próxima. Pendências dos posts (Alanti, 154–157) já aplicadas antes."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32459,33 +32475,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T06:43:03Z",
-  "ultimo_sinal": "2026-12-28T07:16:03Z",
-  "em_andamento": {
-    "marcas": [
-      "laCalifornienne"
-    ],
-    "linha_marcas": 1347,
-    "grande": true,
-    "relogios": "historico/parcial_laCalifornienne_relogios.txt",
-    "fontes": "historico/parcial_laCalifornienne_fontes.txt",
-    "notas": "historico/notas_laCalifornienne.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "falta": "BCDEFGIJK"
   }
 }
