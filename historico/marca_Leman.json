@@ -1,0 +1,64 @@
+{
+ "marca": "Leman Watches",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 28/12/2026 (v1533): 5 relógios, catálogo fechado (loja oficial lemanwatchco.com, products.json, com as 3 versões Panama e as 2 Americas; confirmado pela Wristfinds e pelos dois Kickstarter da marca). Códigos = SKU da loja. O protótipo de 2022 citado no Kickstarter não tem nome nem foto: não virou linha.",
+ "catalogo_fechado": {
+  "oficial": "https://lemanwatchco.com/products.json?limit=250",
+  "confirmacoes": [
+   "https://wristfinds.com/leman-watches-returns-with-the-americas-collection/",
+   "https://www.kickstarter.com/projects/lemanwatches/leman-watches-your-time-our-craft"
+  ]
+ },
+ "fontes": [
+  {
+   "url": "https://lemanwatchco.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://lemanwatchco.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lemanwatchco.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lemanwatchco.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://lemanwatchco.com/collections/americas-collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristfinds.com/leman-panama-watch-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/lemanwatches/leman-watches-your-time-our-craft",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristfinds.com/leman-watches-returns-with-the-americas-collection/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/lemanwatches/the-americas-collection-by-leman-watches",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

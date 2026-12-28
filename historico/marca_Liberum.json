@@ -1,0 +1,92 @@
+{
+ "marca": "Liberum",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados em 28/12/2026 (v1533): 14 linhas (loja oficial liberumwatches.com, products.json; uma linha por combinação de mostrador e caixa com foto própria nas edições limitadas). A marca não usa referências. Relógio modular: caixas/pulseiras de TPE avulsas (Case & Strap) não viraram linhas. Preços do products.json lidos como euros (loja italiana).",
+ "fontes": [
+  {
+   "url": "https://www.liberumwatches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 14
+  },
+  {
+   "url": "https://www.liberumwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.liberumwatches.com/pages/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.liberumwatches.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.liberumwatches.com/pages/liberum-lab",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.liberumwatches.com/blogs/news",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.kickstarter.com/projects/liberumwatches/liberum-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.indiegogo.com/en/projects/liberumwatches/liberum-watches-dmd-001",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/getting-modular-with-the-liberum-dmd-001/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecalibratedwrist.com/2024/09/11/liberum-dmd-001/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.com/now-funding-liberum-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.pulse.bot/luxury/news/liberums-re-xhaust-takes-motorsport-inspiration-and-sustainability-to-the-next-level-36ee26dc-e0a9-45bb-a53c-7211c980dd1c/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://motorcycleperformancestore.co.uk/products/termignoni-liberum-re-xhaust-solar-steel-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/mesteme/posts/liberum-dmd-001-fun-automatic-modular-crowdfunded-microbrand-watch-30893",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wornandwound.com/tag/liberum/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.liberumwatches.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
