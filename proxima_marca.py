@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "KR-8": "marca seguida pela @microbrand.spotter (Instagram @kr8watches); 5 buscas (KR-8, KR8, kr8watches, microbrand, instagram, dive) só trouxeram homônimas (smartwatches KR80/KR88, Minus-8, Red 8); sem site conhecido; Firecrawl sem créditos (28/12/2026, v1523)",
     "Kozman Frères": "marca seguida com Instagram @kozmanfreres; 6 buscas (nome com e sem acento, kozmanfreres, horlogerie, microbrand, instagram) não trouxeram nenhuma página da marca — só homônimas (Kurth Frères, Schwob Frères); Firecrawl sem créditos; sem site conhecido (28/12/2026, v1522)",
     "Keen On": "não é marca: @keenonwatches é a conta pessoal de um fotógrafo amador de relógios (Jacek, Polônia, perfil no WatchCrunch); sem site, loja ou imprensa de marca — usuário decide se remove a linha (28/12/2026, v1519)",
     "Kaya Watch Co.": "marca seguida com Instagram @kayawatchco; o site kayawatchco.com recusou leitura automática (robots) e o Firecrawl estava sem créditos; 6 buscas só trouxeram homônimas (Kaya's Watch & Clock Shop, Kay Jewelers); G gravado (27/12/2026, v1518)",
