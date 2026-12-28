@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1332,
-  "ultima_versao": 1524,
+  "proxima_linha_marcas": 1339,
+  "ultima_versao": 1525,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32325,6 +32325,27 @@
         "Kronosti": "BCDEFGIJ"
       },
       "obs": "Kronosti grande, feita sozinha; Kronozuri e Kupias ficam para a próxima. Firecrawl sem créditos. L: kronostiwatch.com parcial."
+    },
+    {
+      "versao": 1525,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Kronozuri"
+      ],
+      "relogios": 9,
+      "fontes": 16,
+      "adiadas": [
+        "Kupias"
+      ],
+      "pulada_por_ser_grande": [
+        "laCalifornienne"
+      ],
+      "lacunas": {
+        "Kronozuri": "BCDEFGIJ (+K pelo marca.json)",
+        "Kupias": "BCDEFGIJK"
+      },
+      "obs": "Firecrawl sem créditos. L Kronozuri: parcial (home e products.json PROVENANCE). laCalifornienne parece grande (Daybreak DB-01 a DB-33+ na Mr Porter/Net-a-Porter): fica sozinha na próxima. Pendências dos posts (Alanti Watches, itens 154–157) já estavam aplicadas na planilha; nada a gravar."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32438,21 +32459,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T05:43:26Z",
-  "ultimo_sinal": "2026-12-28T05:48:40Z",
-  "em_andamento": {
-    "marcas": [
-      "Kronozuri",
-      "Kupias"
-    ],
-    "linha_marcas": 1333,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "laCalifornienne parece grande (refs DB-01 a DB-33+ só na Daybreak, Mr Porter/Net-a-Porter): fica sozinha na próxima. Pesquisa concluída; gravação v1525 em andamento (Kupias adiada)."
   }
 }
