@@ -1,0 +1,737 @@
+{
+ "marca": "Lagom",
+ "usa_codigos": true,
+ "logo": "https://www.lagomwatches.com/cdn/shop/files/transparent-logo_500x.png?v=1614333371",
+ "site_bloqueado": "Parcial – lagomwatches.com: products.json deu PROVENANCE_REQUIRED na leitura automática; páginas de coleção e de produto abriram; revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios pesquisados em 28/12/2026: 111 linhas com código LW (Börja, Sjö, Petite, edição limitada Swedish Midsummer, outono/inverno 2020 e linha de 2023). Pintada de vermelho: o site oficial mostra LW009–LW130, mas há códigos antigos fora do site — LW007, LW008, LW010, LW012, LW014, LW017 e LW027 foram achados só em resenhas japonesas e na loja Orologi che Passione; LW001–LW006, LW011, LW013, LW018–LW026, LW028 e LW129 não foram achados. LW010, LW012 e LW014 entraram só com a foto da loja (cores não informadas). Ainda a verificar: 'ALLISDONE Studio' fundado em 2015 segundo o watchdavid.com.",
+ "fontes": [
+  {
+   "url": "https://www.lagomwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all",
+   "passada": 1,
+   "novos": 12
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all?page=2",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all?page=3",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all?page=4",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all?page=5",
+   "passada": 1,
+   "novos": 20
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all?page=6",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/petite",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/sjo",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/sjo?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/borja-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/borja-1?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/borja-1?page=3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/limited-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/new",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/pages/about-lagom",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/pages/faqs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/pages/press-coverage",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/pages/stockist",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw009-rosegold-white-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw015-black-black-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw017-black-black-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw029-gold-offwhite-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw030-black-silver-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw030-black-silver-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw032-black-silver-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw033-gold-black-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw034-gold-black-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw035-gold-black-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw036-silver-silver-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw037-silver-silver-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw038-silver-silver-darkgrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw039-silver-silver-darkgrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw040-silver-black-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw041-silver-black-darkgrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw041-silver-black-lightpink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw042-silver-navy-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw043-silver-navy-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw044-silver-navy-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw045-silver-navy-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw047-silver-navy-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw048-gold-offwhite-goldmesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw015-black-black-black-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw050-rosegold-offwhite-rosegoldmesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw051-gold-darkblue-goldmesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw052-black-silver-blackmesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw053-gold-black-goldmesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw054-silver-silver-silvermesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw055-silver-black-silvermesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/preview-lw056-silver-navy-silvermesh-preview",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw057-gold-black-goldmesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw058-gold-brown-green-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw059-gold-brown-green-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw060-gold-white-red-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw061-gold-white-red-mint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw062-gold-white-red-paleblue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw063-black-white-black-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw064-black-white-black-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw065-blackwhite-blacknavy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw066-rosegold-pink-turquoise-mint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw067-rosegold-pink-turquoise-linio",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw068-rosegold-beige-turquoise-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw069-rosegoldbeige-turquoisepaleblue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw070-rosegold-beige-turquoise-linio",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw071-rosegold-beige-turquoise-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-072-petite-gold-black-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-073-petite-gold-black-camel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-074-petite-gold-black-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-075-petite-gold-gold-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-076-petite-gold-gold-camel",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-077-petite-gold-gold-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-078-petite-gold-gold-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-079-petite-rosegold-silver-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-080-petite-rosegold-silver-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-081-petite-rosegold-silver-pink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-082-petite-rosegold-black-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-083-petite-rosegold-black-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-084-petite-rosegold-black-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-085-petite-rosegold-rosegold-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-086-petite-rosegold-rosegold-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-087-petite-rosegold-rosegold-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-088-petite-rosegold-rosegold-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-089-petite-silver-silver-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-090-petite-silver-silver-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-091-petite-silver-silver-pink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw-092-petite-silver-silver-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw093-black-brown-green-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw094-black-brown-green-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw095-black-brown-green-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw060-black-white-red-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw097-black-white-red-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw098-black-white-red-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw099-black-black-blackgold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw100-black-black-navygold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw101-black-black-greystitchinggold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw102-black-black-navygold",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw103-black-darkred-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw104-black-mahoganyred-greystitching",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw105-black-mahoganyred-brownlizard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw106-gold-green-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw106-gold-green-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw108-gold-green-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw109-gold-green-brownlizard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw110-silver-grey-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw111-silver-grey-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw111-silver-grey-darkgrey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw113-silver-grey-greystitching",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw113-silver-grey-silvermesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw115-silver-salmon-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw116-silver-salmon-grey",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw117-silver-salmon-silvermesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw118-rosegold-black-mint",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw11-rosegold-black-pink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw120-rosegold-black-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw120-rosegold-black-mesh-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw121-gold-blue-brown",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw122-gold-blue-grey-stitching",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw123-gold-blue-gradient-navy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw124-black-blue-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw125-black-blue-brown-lizzard",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/lw127-black-blue-black-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-lw127-black-blue-black-mesh",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.lagomwatches.com/collections/all/products/copy-of-copy-of-lw128-rosegold-green-beige",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/2019/10/02/lagoms-series-of-acetate-watches-strike-a-perfect-balance-between-details-and-purity/amp/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trendhunter.com/trends/lagom-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://newlabelsonly.com/2020/09/09/lagom-watches-sjo-lw035-review/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://thecoolector.com/?p=82868",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchdavid.com/lagom-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.orologichepassione.com/en/brand/20-lagom-watches",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://www.orologichepassione.com/en/product/391-borja-lw017.html",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.orologichepassione.com/en/product/389-borja-lw016.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yankodesign.com/tag/lagom",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wristwatchreview.co.uk/kickstarter-watches-roundup-october-2019",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.finn.no/423735096",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ebay.com/p/1753225170",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.hapiba.com/lagomwatch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sheage.jp/article/59383",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://ima-present.com/lagom9706",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://worldshop-collection.com/blog/scandinavia_watches/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://otonanoshumi.com/lagom-watches-review/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.zubushiro.com/watch-lagom-review/",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://topics-useful.com/1049.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://sheage.jp/article/62897",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thingtesting.com/brands/lagom/reviews",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://thehoneycombers.com/hong-kong/hong-kong-watch-shops/",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}
