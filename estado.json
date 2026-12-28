@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 1442,
-  "ultima_versao": 1537,
+  "ultima_versao": 1538,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32576,6 +32576,15 @@
       ],
       "relogios": 0,
       "obs": "ADIADA (menos de 15 fontes). Aba Marcas: B D G I J. Próxima: Luch (provável grande, sozinha)."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1538,
+      "tipo": "posts",
+      "marcas": [
+        "Alazan"
+      ],
+      "obs": "Itens 164 a 167 do documento de pendências: J, F (504) e M na aba Marcas; coluna E de 4 linhas (205582-205585). Script historico/posts/post_1538_alazan.py."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32689,7 +32698,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T20:19:35Z",
-  "ultimo_sinal": "2026-12-28T20:19:35Z"
+  }
 }
