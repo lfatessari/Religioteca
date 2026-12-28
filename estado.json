@@ -32583,5 +32583,20 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T13:43:26Z",
-  "ultimo_sinal": "2026-12-28T13:43:26Z"
+  "ultimo_sinal": "2026-12-28T13:48:48Z",
+  "em_andamento": {
+    "marcas": [
+      "Leman Watches",
+      "Le Rhöne",
+      "Liberum"
+    ],
+    "linha_marcas": 1391,
+    "grande": false,
+    "notas": "historico/notas_Leman_LeRhone_Liberum.md",
+    "secoes_feitas": [
+      "1",
+      "2"
+    ],
+    "passada": 1
+  }
 }
