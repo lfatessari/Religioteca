@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1286,
-  "ultima_versao": 1518,
+  "proxima_linha_marcas": 1295,
+  "ultima_versao": 1519,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32207,6 +32207,24 @@
       ],
       "dados": "B,C,D,E,F,G,I,J de Kauri; G de Kaya; B,D,I,J de Keaton",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1519,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Ketelaars": 4,
+        "K. Grün & Söhne": 10
+      },
+      "adiadas": [
+        "Keen On (não é marca)"
+      ],
+      "fontes": {
+        "Ketelaars": 15,
+        "K. Grün & Söhne": 17
+      },
+      "vermelho": false,
+      "obs": "Firecrawl sem créditos; site oficial da Ketelaars recusou leitura (PROVENANCE_REQUIRED)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32320,17 +32338,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T00:41:00Z",
-  "ultimo_sinal": "2026-12-28T01:03:59Z",
-  "em_andamento": {
-    "marcas": [
-      "Keen On",
-      "Ketelaars",
-      "K. Grün & Söhne"
-    ],
-    "linha_marcas": 1287,
-    "grande": false,
-    "obs": "pesquisa concluída; arquivos em historico/ (dados_/marca_ Ketelaars e K_Grun); gravação v1519 em andamento"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1286,
-  "ultima_versao": 1518,
+  "proxima_linha_marcas": 1295,
+  "ultima_versao": 1519,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32207,6 +32207,24 @@
       ],
       "dados": "B,C,D,E,F,G,I,J de Kauri; G de Kaya; B,D,I,J de Keaton",
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1519,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Ketelaars": 4,
+        "K. Grün & Söhne": 10
+      },
+      "adiadas": [
+        "Keen On (não é marca)"
+      ],
+      "fontes": {
+        "Ketelaars": 15,
+        "K. Grün & Söhne": 17
+      },
+      "vermelho": false,
+      "obs": "Firecrawl sem créditos; site oficial da Ketelaars recusou leitura (PROVENANCE_REQUIRED)"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
