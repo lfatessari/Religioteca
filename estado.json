@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1347,
-  "ultima_versao": 1526,
+  "proxima_linha_marcas": 1351,
+  "ultima_versao": 1527,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32362,6 +32362,22 @@
         "laCalifornienne": "BCDEFGIJ"
       },
       "obs": "Marca grande, sozinha. Site oficial lacalifornienne.com PROVENANCE_REQUIRED (L preenchida); Firecrawl sem créditos. Lagom e Landre ficam para a próxima. Pendências dos posts (Alanti, 154–157) já aplicadas antes."
+    },
+    {
+      "versao": 1527,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Lagom"
+      ],
+      "relogios": 111,
+      "fontes": 145,
+      "grande": true,
+      "vermelho": true,
+      "lacunas": {
+        "Lagom": "BCDEFGIJ (+K pelo marca.json)"
+      },
+      "obs": "Marca grande (104 códigos no site oficial), sozinha; vermelha (códigos antigos LW001–LW028 só parcialmente achados); 2ª passada com 10 fontes (3 relógios novos). products.json PROVENANCE (L parcial); Firecrawl sem créditos. Landre e Laneway Watch Co ficam para a próxima (Laneway em pré-lançamento). Pendências dos posts (Alanti, 154–157) já estavam aplicadas."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32475,34 +32491,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T07:42:56Z",
-  "ultimo_sinal": "2026-12-28T08:20:54Z",
-  "em_andamento": {
-    "marcas": [
-      "Lagom"
-    ],
-    "linha_marcas": 1351,
-    "grande": true,
-    "relogios": "historico/parcial_Lagom_relogios.txt",
-    "fontes": "historico/parcial_Lagom_fontes.txt",
-    "notas": "historico/notas_Lagom.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "10",
-      "10b",
-      "2a passada"
-    ],
-    "passada": 1,
-    "obs": "Lagom grande (~130 variantes LW001–LW130 no site): sozinha. Landre e Laneway Watch Co ficam para a próxima (Laneway: pré-lançamento, 2 reservas; Landre: products.json PROVENANCE, página de produto ROBOTS_UNREACHABLE). Firecrawl sem créditos."
   }
 }
