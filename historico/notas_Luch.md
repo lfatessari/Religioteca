@@ -29,3 +29,12 @@ Seções 1 e parte da 2: 58 páginas do luch.by (com museu e PDF), PDF do catál
 - F: calcular em Python com os preços US$ em COL (câmbio 5,5146; excluir "x"). E pela tabela.
 - I (fatos): decisão/fundação da fábrica em 17/12/1953 (Wikipedia; o site oficial fala do início da obra no fim de 1953); primeiros relógios "Zarya" em 1955 (site, Wikipedia; museu: 14/12/1955); lote experimental "Minsk" 1961 (site, museu); 1980: relógios das Olimpíadas (museu); mais de 4,5 milhões/ano nos anos 1980 (só Wikipedia); sociedade aberta em 1994 (só site); falência em 2006 (site, Wikipedia), encerrada em 2009 (site); Franck Muller entra em 2010, 80% das ações (site; Wikipedia: majoritária); museu em 2020 (Wikipedia); cerca de 70 mil relógios/ano em 2026 (Nasha Niva 24/12/2026; o site diz 150–180 mil).
 - J: One-hand 3.0 (US$ 199–209), Retro Mechanics (€ 299), Sirius/Orion (US$ 979), Avalon (US$ 1.279), Phoenix 3.0 (US$ 409), Dreva madeira (US$ 149–169).
+
+# GRAVADA na v1539 (28/12/2026, 679 relógios, vermelha) — o que está acima de "Falta" ficou desatualizado
+2ª passada com 10 fontes; a 3ª teve só 5 (acabou o limite de 100 chamadas de web). Contagem de "novos" por página da 1ª passada é aproximada.
+Complemento pendente (até 20 chamadas de web, com "complemento": true, só relógios novos):
+- atuais: Drive, Charme, Lunary, Koler chasu, Minskiye, MustArt Zhavaranak;
+- arquivo: Mova 2019/2023, Golf, Vinyl, Slim, Generation, Reverse, Military, Wood, Ceramic, Mikhal Oginsky, Brest, Grodno, Gomel, Mogilev, Van Gogh, Unovis, Light style, Outlet;
+- 6 artigos "coleção não identificada": 77740961 71957980 71950016 740577719 740577721 78307250 (se achar o nome, só anotar: não regravar a linha).
+Coleção abre quando o endereço vem de WebSearch com allowed_domains ["luch.by"]; a ficha de um produto mostra os irmãos da coleção.
+Fora de propósito: anúncios com mostrador provavelmente refeito ("Dama com Arminho", "Football"), variantes sem nome do 2209/2356.

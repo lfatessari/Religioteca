@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1442,
-  "ultima_versao": 1538,
+  "proxima_linha_marcas": 1443,
+  "ultima_versao": 1539,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32585,6 +32585,19 @@
         "Alazan"
       ],
       "obs": "Itens 164 a 167 do documento de pendências: J, F (504) e M na aba Marcas; coluna E de 4 linhas (205582-205585). Script historico/posts/post_1538_alazan.py."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1539,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Luch"
+      ],
+      "relogios": 679,
+      "linhas_relogios": "205794-206472",
+      "vermelho": true,
+      "fontes": 135,
+      "obs": "Aba Marcas: B C D E F G I J K. 3ª passada com só 5 fontes (limite de 100 chamadas de web). Complemento pendente em historico/notas_Luch.md."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32704,17 +32717,12 @@
       "Luch"
     ],
     "linha_marcas": 1443,
-    "grande": true,
-    "relogios": "historico/parcial_Luch_relogios.txt",
+    "grande": false,
+    "complemento": true,
+    "relogios": "historico/dados_Luch.txt",
     "fontes": "historico/parcial_Luch_fontes.txt",
     "notas": "historico/notas_Luch.md",
-    "secoes_feitas": [
-      "1",
-      "2-parcial"
-    ],
-    "passada": 1,
-    "obs": "Parou no limite de 100 chamadas de web da execução; nada gravado na planilha. Ler notas_Luch.md. Dados em historico/luch_dados.py e luch_pdf2018.txt."
-  },
-  "em_execucao": "2026-12-28T21:40:55Z",
-  "ultimo_sinal": "2026-12-28T21:47:31Z"
+    "passada": 3,
+    "obs": "Luch JÁ GRAVADA na v1539. Falta só um complemento curto (no máximo 20 chamadas de web; ver o fim de notas_Luch.md). Gravar com \"complemento\": true só os relógios novos, na mesma execução do lote normal seguinte, e apagar este campo. Se nada novo aparecer, só apagar este campo e seguir com o proxima_completa.py."
+  }
 }

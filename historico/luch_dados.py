@@ -122,6 +122,110 @@ MUSEU=[("Zarya (calibre Luch-1800) – o primeiro relógio da fábrica, 1955",M+
 ("MustArt Face of Minsk 'Stalinka' – edição limitada de 100 peças",M[:-3]+'en25qrmustarteclipse',"Um só ponteiro; mecânico Luch 1801.1; mostrador de Liza Khihlushka; 2023"),
 ("MustArt Eclipse masculino – edição limitada de 150 peças",M[:-3]+'en25qrmustarteclipse',"Quartzo Miyota, duas pulseiras; desenho de Mikhail Subtselny"),
 ("MustArt Eclipse feminino – edição limitada de 150 peças",M[:-3]+'en25qrmustarteclipse',"Quartzo Miyota, duas pulseiras; desenho de Mikhail Subtselny")]
+
+# ---- execução de 28/12/2026, 21h40 UTC ----
+COL+=r"""Twist|twist|Um só ponteiro; caixa de aço com cobertura soft-touch fosca, automático Miyota 82S5, vidro de safira abaulado|77497732=569 77497731=569 77497730=569
+Zarya|zarya|Feminino; caixa de aço, 22 mm, corda manual Luch 1801.1, vidro de safira|940537698=269 940537697=269 940530696=269
+Ego II|ego2|Masculino; caixa de aço, automático Miyota 8205, vidro de safira|37800335=409 37800334=409 97800333=409 437808332=409 97800336=x
+Duet|duet|Unissex; caixa de aço, vidro de safira plano, mostrador com escovado radial|740500695=259 740490694=279 740507691=259 740497690=279 940500693=259 940490692=279
+Elegance|elegance|Caixa de aço, quartzo Miyota, vidro mineral|378378674=189 98377676=x 78370671=189 78377675=189 78370672=189 78377674=189 398378676=x 98370673=x 378378675=?
+Commander|commander|Masculino; caixa de aço, quartzo suíço Ronda, vidro de safira com antirreflexo, 100 m|76760565=349 96760566=369
+Dot|dot|Unissex; ponteiros com círculos, preto e branco; caixa de latão cromado, quartzo Miyota, vidro mineral, pulseira de couro|78447326=199 78440327=199
+Temper|temper|Feminino compacto para o dia a dia|78550504=169 78550505=169 378558506=x 78557506=x
+Adventure|adventure|Unissex; caixa de aço, movimento mecânico Luch 1801.1, vidro de safira, 30 m, pulseira de couro|731959996=199 31950996=199 731959995=199 31950995=199
+Phoenix 4.0|feniks-4-0|Automático, caixa de aço, vidro de safira, data, fundo transparente|940390664=379 740400666=369 740400667=369 940397665=379 740380662=349 740387663=?
+Metallic 2.0|metallic-2-0|Caixa e bracelete de aço, quartzo, clássico|940417670=299 940417669=299 940417734=299 940417672=299 940410671=299 940410668=299
+Formal 2.0|formal-2-0|Masculino clássico, linhas limpas|98420801=309 78420801=309
+Simple 2|simple2|Unissex; caixa de aço, movimento mecânico Luch 1801.1, vidro mineral, pulseira de couro|71951924=199 71951923=199 71951922=199
+Reverse 2.0|obratnyy-khod-2-0|Unissex; ponteiros que giram ao contrário, caixa de aço, quartzo Luch 2356, vidro mineral|72087605=159 72087604=159 72080607=159 72080606=159
+Big One-hand Watch|bolshoy-odnostrelochnik|Masculino; um só ponteiro, caixa grande de aço, automático Miyota, vidro de safira|77490691=569 77490690=569 97490689=569 797499690=569 77497692=569 777499690=569
+Painted Patterns|raspisnye-uzory-|Motivos de artesanato eslavo; caixa de aço, vidro de safira, fundo gravado, pulseira de couro na cor do desenho|71657517=179 71650514=179 71650513=179 71657715=179 71650713=179 71657716=179 71657515=x
+Sirius Woman|sirius-zhenskiy|Feminino; caixa de aço, automático suíço Luch 2016M (SW200-1a), vidro de safira, data, fundo transparente, 50 m|740350652=899 740350651=899 740350641=929 3740358653=899 740350650=899
+MustArt Eclipse – edição limitada de 150 peças|mustart-zatmenie|Desenho de Mikhail Subtselny, inspirado num eclipse; quartzo Miyota, duas pulseiras|78567477=229 78297377=?
+The 9th of May – edição limitada (75 anos da Vitória)|9-maya|Caixa de latão, quartzo Miyota, vidro mineral|71950792=x 78431245=x 678439246=x 278439247=x
+Mova 2024 – edição limitada de 100 peças|mova-2024|Mostrador fosco de alpaca, movimento mecânico Luch 1801.1H, caixa de aço, vidro de safira, pulseira de couro|77670905=219 71950906=x
+Mova 2026 – edição limitada de 200 peças|mova-2026|Caixa de aço, movimento mecânico Luch 1801, vidro de safira, duas pulseiras|71950966=x 375238967=x
+Patsa-Vatsa – edição limitada (coleção Asoba)|patsa-vatsa|Mecânico de um só ponteiro|777019527=x 77010526=x
+Sputnik PS-1 – edição limitada (65 anos do primeiro satélite)|sputnik-ps-1|Unissex; caixa de aço, quartzo, vidro mineral|98560603=x 78560602=x
+Volat|volat|Caixa de aço, quartzo, vidro de safira, 100 m; série com edições limitadas de heróis bielorrussos|928387622=x 728377387=x 728377386=x 728377385=x 728377384=x 728377624=x 928387623=x 928380621=x 928377620=x 928370619=x
+Yanka Kupala – edição limitada de 200 peças|yanka-kupala|Inspirado num relógio de pulso do museu Yanka Kupala|78451200=x
+Blackout|blackout|Unissex; ponteiro de segundos luminoso, pulseira de couro ou feltro|274291323=x 274291324=x 74291321=x 74291320=?
+Vyshivanka|vyshivanka|Desenhos do ornamento nacional bielorrusso|36431625=x
+Vyshivanka 2.0|vyshivanka-2-0|Feminino; caixa de plástico, 40 mm, quartzo Luch 1656M (Miyota 2035), pulseira de silicone|729345349=129 729345350=x 75481722=?
+Light Style|light-style|Feminino de linhas finas; caixa de latão|72081652=139
+100 anos da BSU – edição limitada de 100 peças|bsu|Unissex; centenário da Universidade Estatal da Bielorrússia, desenho de Olga Korzhenevich|71650109=x
+LUCH x ZNWR – colaboração ZNWR|luch-x-znwr|Unissex; um só ponteiro, movimento mecânico Luch 1801.1, duas pulseiras de silicone|777019115=x 77010114=x
+Ignat Dameyka – edição limitada de 220 peças (220 anos de Ignacy Domeyko)|ignat-dameyka|Unissex; mostrador com a fórmula do mineral domeykita|377448582=x
+Colours of Armenia – edição limitada|kraski-armenii|Feminino; mostrador feito à mão a partir de pinturas de Martiros Saryan, caixa de aço, pulseira de couro|78370623=x 78370626=x 78370625=x 78370624=x
+Stones (Kamni)|kamni|Pedras naturais no bracelete, movimento mecânico Luch 1801.1; produção do início dos anos 2000|8329124=x
+Vandrounik|vandrounik|Masculino; caixa de aço, automático Miyota, vidro de safira, pulseiras de tecido e de silicone|877520682=499 77520682=499
+80's|80-s|Caixa quadrada de aço, 36 mm, luneta de plástico usinada com desenho único em cada peça, quartzo Luch 1656M (Miyota 2035), vidro mineral|740247583=199 740247581=x 740247582=x 740247584=199 740257585=209 740257586=x 740257587=209 740257588=209
+Submariner|submariner|Masculino; caixa de aço, 45 mm, quartzo Luch 2360M (Miyota 2115), vidro de safira, 200 m, data|740260592=x 740260590=x
+Ego|ego|Masculino; caixa de aço, automático Luch 2627M (Miyota 8205), vidro de safira, 50 m, data|75937233=x
+Deco|deco|Masculino; caixa quadrada de latão, 33 mm, quartzo Luch 1656M (Miyota 2035), vidro orgânico, data|371547258=x
+Mastaki|mastaki|Masculino; caixa de latão, 37,6 mm, corda manual Luch 1801.1, vidro mineral|78751581=x 78751580=?
+Dotter|dotter|Unissex; caixa de aço, 35 mm, quartzo, vidro mineral, data, pulseira de couro|78560571=x
+Women's One-hand Watch 2.0|odnostrelochnik-zhenskiy-2-0|Feminino; um só ponteiro, caixa de aço, movimento mecânico Luch 1801.1H, 15 rubis, vidro mineral|77677414=x 97677411=x 377678417=x 377678414=x 77670413=x 97670412=x 97670410=x 77670409=x 77670408=x 397678411=x
+One-hand. Hatches|odnostrelochnik-lyuki|Unissex; um só ponteiro, mostrador com desenho de tampa de bueiro, caixa de aço, 37,6 mm, corda manual Luch 1801.1H, vidro de safira, fundo transparente|71950969=229 71950968=229 71950971=229 71950970=229 71950967=229
+Revolve|revolve|Masculino; caixa de aço, 46,5 mm, quartzo Luch 3651M, vidro mineral, 50 m, bracelete milanês|940330625=x
+Metallic|metallic|Feminino; caixa de aço, 32,5 mm, quartzo Luch 1656M (Miyota 2035), vidro mineral|940027611=x 940027640=x
+MWP|mwp|Minimalista; caixa de latão, movimento mecânico Luch 1801, 15 rubis, vidro mineral|78370621=? 78370622=x 88370620=x 91951398=x
+LUCH x MIO – colaboração MIO|luch-x-mio|Unissex; caixa de aço, 40,4 mm, quartzo Luch 1658M (Miyota 2025), vidro mineral, mostrador colorido|78450214=x
+Wargaming – colaboração Wargaming|wargaming|Masculino; caixa de latão, 37,6 mm, corda manual Luch 1801.1, vidro de safira, pulseiras de couro e zulu|271951746=x 277471744=?
+Time Back|vremya-vspyat|Ponteiros que giram ao contrário, mostrador espelhado; quartzo Luch 2356 reverse|32089643=? 32089644=? 32089639=?
+#STOPCOVID-19|chasdapamagats||71951749=?
+Florian Zhdanovich|florian-zhdanovich||71650810=?
+Pimen Panchanka|pimen-panchenko||378568600=?
+European Games|evropeyskie-igry|Unissex|940307603=? 740320607=?
+Outlet|outlet||796019881=? 94398438=? 337127408=? 98358526=? 78549259=? 92849907=? 95831304=?
+"""
+OG.update({'940537698':'e43/c00thl9fudprcfrs9fdg2fkcmqgv32ej/Naruchnye_chasy_luch_940537698.png',
+'940390664':'8c2/lx8ihxef7fgiaxp9jzcj9424axwrrc9l/Naruchnye_chasy_luch_940390664.jpg',
+'72087605':'5ca/nzytikk112jlwy2y76dpe8yh0ogmp06r/naruchnye_chasy_uniseks_luch_obratnyy_khod_2_0_72087605.png',
+'740350652':'ef6/9ae37077srwc3v4x88szs6ch4affx7zm/naruchnye_chasy_zhenskie_luch_sirius_zhenskiy_740350445.png',
+'729345349':'1d1/1bn4pej8yry9vxl91onzwej2r43qnkdl/Naruchnye_chasy_luch_729345349.png',
+'740247583':'121/fa9vs4wqsuv897gprg32zqpg76lth8mx/naruchnye_chasy_zhenskie_luch_80_s_740247583.png',
+'740260592':'1c3/Naruchnye_chasy_luch_740260592.jpg',
+'75937233':'ee5/krrm0bgmplouct1qhvaf8z82qrbbj7pu/Naruchnye_chasy_luch_75937233.png',
+'371547258':'7b6/a3vqxy33lilxoc9144u7kfaao74zxavo/naruchnye_chasy_muzhskie_luch_deco_371547258.png',
+'78751581':'9a6/Naruchnye-chasy-luch-2.jpg',
+'78560571':'8df/cwvcge0211axiqiols68hkkwjanexsuk/naruchnye_chasy_uniseks_luch_dotter_78560571.png',
+'71950969':'682/d8cgevk90xql1v4hq59ekoze15g0fcuf/Naruchnye_chasy_luch_71950969.PNG',
+'940330625':'4cb/naruchnye_chasy_muzhskie_luch_revolve_chasy_naruchnye_luch_3651m.png',
+'940027611':'bef/Naruchnye_chasy_luch_940027611.jpg',
+'271951746':'3fe/Naruchnye_chasy_luch_WG01.png'})
+ONLINER['78450214']=('https://luch.by/upload/dev2fun.imagecompress/webp/iblock/05c/uldzz8mbgvarzgincm58q5dt9x056hed/naruchnye_chasy_uniseks_luch_luch_x_mio_78450214.webp','')
+RU={'940307603','740320607','78450214'}
+MUSEU=[x for x in MUSEU if not x[0].startswith('MustArt Eclipse')]
+E='https://i.ebayimg.com/images/g/%s/s-l1200.webp'
+SW='https://sovietwatchstore.com/'
+NO='https://nostalgia.su/'
+_f={"Luch-2209 – edição das Olimpíadas de Moscou 1980":E%'ROYAAOSwjc9oXUyd',"Luch-3045":E%'j40AAeSwvIxq7X67',"Luch-3055":SW+'wp-content/uploads/2025/02/Luch-16543_KOM_5817.webp',"Luch-2356 – para cegos":E%'bMkAAeSwzf9qmcAr'}
+assert all(any(x[0]==k for x in MUSEU) for k in _f)
+MUSEU=[(n,_f.get(n,u),d) for n,u,d in MUSEU]
+P2=[("Luch-2356 'Perestroika' – foice e martelo",'',SW+'wp-content/uploads/2026/10/Luch-21551_KOM_5347.webp',"Quartzo; fim dos anos 1980 a 1991; as letras de ПЕРЕСТРОЙКА no lugar das horas, foice e martelo vermelhos no centro"),
+("Luch-2356 'Perestroika' – CCCP e estrela alada",'',SW+'wp-content/uploads/2026/10/Perestroika-21532_KOM_5257.webp',"Quartzo; fim dos anos 1980 ao início dos 1990; mostrador branco com emblema alado e estrela vermelha"),
+("Luch 'Perestroika' – estrela vermelha (1991)",'',SW+'product/time-capsule-soviet-luch-perestroika-quartz-watch-new-old-stocknos-2/',"Quartzo; visto só no título do anúncio (link da página)"),
+("Luch 'Perestroika' – torre do Kremlin (1990)",'',SW+'product/time-capsule-soviet-luch-perestroika-quartz-watch-new-old-stocknos/',"Quartzo; visto só no título do anúncio (link da página)"),
+("Luch-1956 'Medicina' – com escala de pulso",'',SW+'wp-content/uploads/2026/10/Luch-18364_KOM_9911.webp',"Quartzo; anos 1980; mostrador creme com escala vermelha de 15 batimentos e bastão de Asclépio"),
+("Luch-2209 De Luxe",'',E%'zCQAAeSweWJopB7q',"Masculino ultrafino; mecânico de 23 rubis; visto em anúncios"),
+("Luch-2209 'TV'",'',E%'u-AAAeSwSZJq0IO3',"Caixa em forma de televisor, canelada, folheada a ouro AU10; corda manual de 23 rubis; visto em anúncio"),
+("Luch 'Lunnik' – com fase da lua",'',E%'J1EAAeSwdJBqAV0~',"Visto só em anúncio"),
+("Luch-2356 – brasão da URSS",'',E%'tGUAAeSwp5VrK8li',"Masculino; quartzo; visto só em anúncio"),
+("Luch-1801.1 infantil 'Gnomo com lanterna'",'',E%'OGcAAeSwBPhrBO7-',"Infantil; mecânico; visto só em anúncio"),
+("Luch-2356 De Luxe",'','https://dumarko.com/collections/soviet-watches/products/luch-de-luxe-cal-2356-quartz-vintage-soviet-watch-from-1970s',"Quartzo; visto só no título do anúncio (link da página)"),
+("Luch-2209 – 60 anos da URSS",'',NO+'redkie-ultratonkie-chasi-luch-mehanicheskie-2209-60-let-sssr-novie-s-hraneniya/',"Mecânico ultrafino; visto só no título do anúncio (link da página)"),
+("Luch-2209 – 60 anos do Komsomol da Calmúquia",'',NO+'mehanicheskie-chasi-luch-2209-60-let-komsomolu-kalmikii-bivshie-v-ispolzovanii/',"Mecânico; visto só no título do anúncio (link da página)"),
+("Luch – 70 anos da Revolução",'',NO+'krayne-redkie-chasi-luch-mehanicheskie-sssr-70-let-revolucii-novie-s-hraneniya/',"Mecânico; visto só no título do anúncio (link da página)"),
+("Luch – Jogos da Boa Vontade em São Petersburgo (1994)",'',NO+'redkie-chasy-luch-igry-dobroy-voli-v-s-peterburge-1994-god/',"Visto só no título do anúncio (link da página)"),
+("Luch de bolso – 60 anos da URSS (1982)",'',NO+'karmannye-mekhanicheskie-chasy-luch-60-let-sssr-1982-god/',"Relógio de bolso mecânico; visto só no título do anúncio (link da página)"),
+("Luch-2209",'901609','https://www.dialicious.com/en/luch',"Vintage; caixa de latão cromado, 34 mm, 23 rubis; citado numa avaliação de dono (link da página)"),
+("Luch-1801.1",'75349026','https://www.dialicious.com/en/luch',"Caixa de latão cromado, 36 mm, mostrador branco; citado numa avaliação de dono (link da página)"),
+("One-hand Automatic",'77497580',CH:='https://www.chronopolis.co.uk/blogs/news/luch-one-hand-watch-free-yourself-from-the-digital-age-with-these-vintage-style-minimalist-watches',"Um só ponteiro; caixa de aço, 42 mm, automático Miyota, vidro de safira, 50 m (link do artigo)"),
+("One-hand",'91950789',CH,"Um só ponteiro; caixa de latão, 38 mm, corda manual Luch 1801.1, vidro de safira, bracelete milanês (link do artigo)"),
+("One-hand feminino",'011221757',CH,"Feminino; um só ponteiro verde, 30 mm, corda manual Luch 1801.1, vidro mineral (link do artigo)"),
+("One-hand Premium",'97490576','https://www.ebay.com/itm/177251408682',"Um só ponteiro; mecânico automático, preto; visto só no título do anúncio (link da página)")]
+
 PDF='https://luch.by/files/Luch_catalogue_web.pdf'
 
 if __name__=='__main__':
@@ -130,7 +234,7 @@ if __name__=='__main__':
         if a in OG: return 'https://luch.by/upload/iblock/'+OG[a]
         if a in ALLTIME and a!='329530708': return f'https://static.alltime.ru/obj/catalog/watch/luch/img/normal2020/{a}.jpg'
         if a in ONLINER: return ONLINER[a][0]
-        return f'https://luch.by/en/kollektsii/{slug}/{a}/' if slug else ''
+        return f'https://luch.by/{"" if a in RU else "en/"}kollektsii/{slug}/{a}/' if slug else ''
     def preco(p):
         if not p or p=='?': return ''
         if p=='x': return 'Esgotado na loja oficial em 12/2026'
@@ -164,8 +268,8 @@ if __name__=='__main__':
             t=', '.join(d); out[a]=(n,a,PDF,t[0].upper()+t[1:])
     n2=len(out)
     sem=[a for a in list(ALLTIME)+list(ONLINER) if a not in out]
-    for a in sem: lin(a,'(COLEÇÃO A DESCOBRIR)','','',None)
-    rows=list(out.values())+[(n,'',u,d) for n,u,d in MUSEU]
+    for a in sem: lin(a,'Luch (coleção não identificada)','','',None)
+    rows=[r for r in list(out.values())+[(n,'',u,d) for n,u,d in MUSEU]+P2 if True]
     with open('parcial_Luch_relogios.txt','w',encoding='utf-8') as f:
         for r in rows: assert '|' not in ''.join(r); f.write('|'.join(r)+'\n')
     nomes=[(r[0],r[1]) for r in rows]; assert len(nomes)==len(set(nomes))
