@@ -32461,5 +32461,18 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T06:43:03Z",
-  "ultimo_sinal": "2026-12-28T06:43:03Z"
+  "ultimo_sinal": "2026-12-28T06:43:35Z",
+  "em_andamento": {
+    "marcas": [
+      "laCalifornienne"
+    ],
+    "linha_marcas": 1347,
+    "grande": true,
+    "relogios": "historico/parcial_laCalifornienne_relogios.txt",
+    "fontes": "historico/parcial_laCalifornienne_fontes.txt",
+    "notas": "historico/notas_laCalifornienne.md",
+    "secoes_feitas": [],
+    "passada": 1,
+    "falta": "BCDEFGIJK"
+  }
 }
