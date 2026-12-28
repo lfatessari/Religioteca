@@ -32371,7 +32371,7 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T02:42:48Z",
-  "ultimo_sinal": "2026-12-28T02:44:14Z",
+  "ultimo_sinal": "2026-12-28T02:50:56Z",
   "em_andamento": {
     "marcas": [
       "Kneijnsberg",
@@ -32384,9 +32384,16 @@
     "fontes": "historico/parcial_<marca>_fontes.txt",
     "notas": "historico/notas_<marca>.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "3",
+      "5",
+      "7",
+      "9",
+      "10",
+      "10b"
     ],
     "passada": 1,
-    "obs": "posts Alanti (v1521) em gravação; Firecrawl sem créditos"
+    "obs": "Pesquisa terminada; dados/marca em historico/ (Knopf 11, Kneijnsberg 5); Kozman Frères adiada; falta gravar (posts Alanti v1521 + passada v1522)"
   }
 }

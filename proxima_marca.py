@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Kozman Frères": "marca seguida com Instagram @kozmanfreres; 6 buscas (nome com e sem acento, kozmanfreres, horlogerie, microbrand, instagram) não trouxeram nenhuma página da marca — só homônimas (Kurth Frères, Schwob Frères); Firecrawl sem créditos; sem site conhecido (28/12/2026, v1522)",
     "Keen On": "não é marca: @keenonwatches é a conta pessoal de um fotógrafo amador de relógios (Jacek, Polônia, perfil no WatchCrunch); sem site, loja ou imprensa de marca — usuário decide se remove a linha (28/12/2026, v1519)",
     "Kaya Watch Co.": "marca seguida com Instagram @kayawatchco; o site kayawatchco.com recusou leitura automática (robots) e o Firecrawl estava sem créditos; 6 buscas só trouxeram homônimas (Kaya's Watch & Clock Shop, Kay Jewelers); G gravado (27/12/2026, v1518)",
     "Keaton Time Co.": "marca de Singapura (Keat Tan), só o Keris (Kickstarter 2021, sete versões K1-1, K2-1, K3-1...); só 2 fontes na web (Time+Tide 2021 e read-a.com), keatontime.co recusou (PROVENANCE_REQUIRED); a Time+Tide registrou relógios não entregues; dados B, D, I, J gravados (27/12/2026, v1518)",
