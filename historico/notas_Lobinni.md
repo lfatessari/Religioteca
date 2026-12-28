@@ -15,3 +15,5 @@ Fotos: Dream Watches (17011, 18016, 1888, 18015, 686009, 1999, 17522, 14003, 160
 ## 1ª passada encerrada (~17:22 UTC); 2ª passada em curso
 Fotos (og:image) já obtidas em lobinniwatches.com: 1333 1888 2003 2007 2010 2011 2013 2016 2060 8882 8883 8885 8886 9018 9020 9022 9601 12026 12028 13006 13056 14003 16003 16007 16020 16028 16050 16051 16056 16060 16063 16066 18010 18013 18015 18019 18026 19005 19015 19021 19030 19036 19051; em grmontrewatches.com/products: 17511 1023 3012 3005 18015 13022M 8886 16016 16038 2011L 5008 12025 18018 18010 18016. (URLs literais no transcrito da conversa.)
 Novos códigos: 19005, 16010 (ST3621, thetheowrist), Yahoo JP circulo/udedokei. xbiao 2017: origem suíça 1963 (contradiz "30 e poucos anos").
+
+## 2ª passada (~20 fontes) trouxe: 16010 (corda manual ST3621, 44 mm), 3609G (quartzo 42), 2063F (fem. 36), 18030 (41), 19081, 19001; 3ª passada em curso (eBay, bestsuppliers, made-in-china, jwlraddicts fichas, smzdm).
