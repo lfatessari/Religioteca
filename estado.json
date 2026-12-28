@@ -32403,5 +32403,19 @@
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
   "em_execucao": "2026-12-28T03:42:49Z",
-  "ultimo_sinal": "2026-12-28T03:42:49Z"
+  "ultimo_sinal": "2026-12-28T03:44:02Z",
+  "em_andamento": {
+    "marcas": [
+      "KR-8",
+      "KRK",
+      "Kronosti"
+    ],
+    "linha_marcas": 1327,
+    "grande": false,
+    "relogios": "historico/parcial_KRK_relogios.txt",
+    "fontes": "historico/parcial_KRK_fontes.txt",
+    "notas": "historico/notas_KRK.md",
+    "secoes_feitas": [],
+    "passada": 1
+  }
 }
