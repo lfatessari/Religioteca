@@ -4,3 +4,5 @@ Site luamaa.com abriu inteiro (53 páginas). 8 relógios The Interchangeable A�
 Abertas: luamaa.com (home, about, A–H, me, category/watches, shop, gallery, contacts, terms), aegaon.com/blogs, postimees.ee/7539245, ssb.ee, flyingsolo.nyc (designer, artigo, produto steel-3), watcharc.org. Não abriram: estoniandesignhouse, facebook.
 ## Lonegrade: HDR140 branco, azul e preto (affordablewristtime.com, ~jul/2019, US$ 495). Abertas também: silodrome ×2, crunchbase, thecoolector.
 ## LPW: Luna One (projeto), protótipo antigo "1 de 2", e versão amarela (tag scottishwatches.co.uk/tag/lpw-yellow-luna-one/ a abrir).
+Lonegrade = LTHR Supply (Boston, desde 2014) rebatizada em maio/2019 (travismarktyler.com/lthr-supply; Travis Tyler). Procurar modelos LTHR Supply. BBB: Lonegrade LLC, Canton CT, início 14/05/2019; lista de forfeitures CT 10/2023.
+LPW: menos de 15 fontes -> ADIADA; dados entram.
