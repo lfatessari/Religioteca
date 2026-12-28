@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1295,
-  "ultima_versao": 1519,
+  "proxima_linha_marcas": 1330,
+  "ultima_versao": 1523,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32225,6 +32225,90 @@
       },
       "vermelho": false,
       "obs": "Firecrawl sem créditos; site oficial da Ketelaars recusou leitura (PROVENANCE_REQUIRED)"
+    },
+    {
+      "versao": 1520,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        {
+          "marca": "Kiber",
+          "linha": 1298,
+          "relogios": 40,
+          "fontes": 50,
+          "vermelho": false
+        },
+        {
+          "marca": "Kinetx",
+          "linha": 1303,
+          "relogios": 16,
+          "fontes": 15,
+          "vermelho": false,
+          "so_site_oficial": true
+        },
+        {
+          "marca": "Klingert",
+          "linha": 1309,
+          "relogios": 5,
+          "fontes": 17,
+          "vermelho": false
+        }
+      ],
+      "so_dados": 0,
+      "obs": "Pendência 149 (Aft and Anchor, I) já estava aplicada; Firecrawl sem créditos."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1521,
+      "tipo": "posts",
+      "marcas": [
+        "Alanti Watches"
+      ],
+      "obs": "itens 154 a 157 do documento de pendências: K, I, L e M da Alanti Watches; coluna E de 3 relógios (Aventurine, Red Tiger Eye, Tiffany Lapis)"
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1522,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Kneijnsberg",
+        "Knopf",
+        "Kozman Frères"
+      ],
+      "relogios": {
+        "Kneijnsberg": 5,
+        "Knopf": 11
+      },
+      "fontes": {
+        "Kneijnsberg": 15,
+        "Knopf": 22
+      },
+      "adiadas": [
+        "Kozman Frères"
+      ],
+      "vermelho": false,
+      "obs": "Firecrawl sem créditos; site oficial da Kneijnsberg não abriu (L)"
+    },
+    {
+      "versao": 1523,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "KRK"
+      ],
+      "relogios": 16,
+      "fontes": 15,
+      "so_site_oficial": true,
+      "adiadas": [
+        "KR-8"
+      ],
+      "pulada_por_ser_grande": [
+        "Kronosti"
+      ],
+      "lacunas": {
+        "KRK": "BDEFGIJK",
+        "KR-8": "só M"
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {

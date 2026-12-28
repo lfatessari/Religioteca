@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1325,
-  "ultima_versao": 1522,
+  "proxima_linha_marcas": 1330,
+  "ultima_versao": 1523,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32288,6 +32288,27 @@
       ],
       "vermelho": false,
       "obs": "Firecrawl sem créditos; site oficial da Kneijnsberg não abriu (L)"
+    },
+    {
+      "versao": 1523,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "KRK"
+      ],
+      "relogios": 16,
+      "fontes": 15,
+      "so_site_oficial": true,
+      "adiadas": [
+        "KR-8"
+      ],
+      "pulada_por_ser_grande": [
+        "Kronosti"
+      ],
+      "lacunas": {
+        "KRK": "BDEFGIJK",
+        "KR-8": "só M"
+      }
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32401,22 +32422,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T03:42:49Z",
-  "ultimo_sinal": "2026-12-28T04:07:31Z",
-  "em_andamento": {
-    "marcas": [
-      "KR-8",
-      "KRK",
-      "Kronosti"
-    ],
-    "linha_marcas": 1327,
-    "grande": false,
-    "relogios": "historico/parcial_KRK_relogios.txt",
-    "fontes": "historico/parcial_KRK_fontes.txt",
-    "notas": "historico/notas_KRK.md",
-    "secoes_feitas": [],
-    "passada": 1,
-    "obs": "KRK pronta (16 relógios, só site oficial); KR-8 adiada; Kronosti parece grande (32–36 produtos com variantes de pedra/cor) e fica para a próxima execução sozinha; gravação v1523 em andamento"
   }
 }
