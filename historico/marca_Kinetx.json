@@ -1,0 +1,91 @@
+{
+ "marca": "Kinetx",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "kinetx.us",
+  "motivo": "Seis buscas (nome da marca com Instagram, \"Kinetx\" automático, Poseidon/X Series/Simon Mantel, \"kinetxwatch\" OR \"Kinetx Instruments\", resenha \"veteran owned Swiss dive watch\" e site:kinetx.us) só trouxeram o próprio site ou empresas homônimas (KinetX, Kinetix, smartwatch Kinetic). Nenhuma loja, imprensa ou banco de dados mostra os relógios. Firecrawl sem créditos."
+ },
+ "observacoes": "Relógios gravados só com o site oficial kinetx.us (exceção aprovada pelo usuário em 23/11/2026): nenhuma fonte de fora mostra a marca. O site não usa códigos; a loja tem 16 versões de 5 modelos. O site escreve o nome ora Kinetx, ora Kinetix, e a página /home tem um texto solto de calçados (\"Sculptural footwear designed in Brooklyn\"), resto de modelo de site.",
+ "fontes": [
+  {
+   "url": "https://kinetx.us/shop",
+   "passada": 1,
+   "novos": 16
+  },
+  {
+   "url": "https://kinetx.us/xseries",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/poseidon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/cadence",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/ace",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/scout",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/home",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/simon",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/shipping-returns",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/privacy-policy",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/shop/p/ace-chronograph-stainless-steel-bracelet",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/shop/p/ace-chronograph-blue-dial-strap",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://kinetx.us/shop/p/ace-chronograph-black-dial-strap",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
