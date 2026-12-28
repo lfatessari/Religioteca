@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Kupias": "relojoeiro independente (Pietari Kupias, Helsinque); um só modelo, o Katedraali (13 peças, cada uma configurada sob encomenda), no site kupias.com; fora do site só a Monochrome (2025) cita o relógio — WatchProSite fala do relojoeiro sem nomear peças; esaimaa.fi (robots) não abriu; 6 fontes, não fecha catálogo fechado (2 de fora) nem a exceção só-site-oficial; Firecrawl sem créditos (28/12/2026, v1525)",
     "KR-8": "marca seguida pela @microbrand.spotter (Instagram @kr8watches); 5 buscas (KR-8, KR8, kr8watches, microbrand, instagram, dive) só trouxeram homônimas (smartwatches KR80/KR88, Minus-8, Red 8); sem site conhecido; Firecrawl sem créditos (28/12/2026, v1523)",
     "Kozman Frères": "marca seguida com Instagram @kozmanfreres; 6 buscas (nome com e sem acento, kozmanfreres, horlogerie, microbrand, instagram) não trouxeram nenhuma página da marca — só homônimas (Kurth Frères, Schwob Frères); Firecrawl sem créditos; sem site conhecido (28/12/2026, v1522)",
     "Keen On": "não é marca: @keenonwatches é a conta pessoal de um fotógrafo amador de relógios (Jacek, Polônia, perfil no WatchCrunch); sem site, loja ou imprensa de marca — usuário decide se remove a linha (28/12/2026, v1519)",
