@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1267,
-  "ultima_versao": 1516,
+  "proxima_linha_marcas": 1286,
+  "ultima_versao": 1518,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32175,6 +32175,38 @@
         "Junerus"
       ],
       "dados": "B–J de JPW e Jurmo; Junerus sem nada achado"
+    },
+    {
+      "versao": 1517,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {},
+      "adiadas": [
+        "Kairos & Co.",
+        "Kaplan",
+        "Karo"
+      ],
+      "dados": "B,D,G,I,J de Kaplan; B,C,D,G,I,J,K de Karo; Kairos & Co. sem nada achado (só M)"
+    },
+    {
+      "versao": 1518,
+      "data": "2026-12-27",
+      "tipo": "passada_unica",
+      "marcas_modelos": {
+        "Kauri Genève": {
+          "linha": 1282,
+          "relogios": 7,
+          "fontes": 15,
+          "vermelho": false,
+          "site_bloqueado": true
+        }
+      },
+      "adiadas": [
+        "Kaya Watch Co.",
+        "Keaton Time Co."
+      ],
+      "dados": "B,C,D,E,F,G,I,J de Kauri; G de Kaya; B,D,I,J de Keaton",
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
