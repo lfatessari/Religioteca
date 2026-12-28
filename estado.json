@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1366,
-  "ultima_versao": 1530,
+  "proxima_linha_marcas": 1385,
+  "ultima_versao": 1531,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32430,6 +32430,28 @@
         "Lars T-Man": "nada"
       },
       "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch"
+    },
+    {
+      "versao": 1531,
+      "data": "2026-12-28",
+      "tipo": "passada_unica",
+      "marcas_modelos": [
+        "Lehmann"
+      ],
+      "relogios": 48,
+      "fontes": 42,
+      "grande": false,
+      "vermelho": false,
+      "adiadas": [
+        "Latheos",
+        "Lefrançois"
+      ],
+      "lacunas": {
+        "Latheos": "nada",
+        "Lefrançois": "BDEFIJ",
+        "Lehmann": "BCDEFGIJK"
+      },
+      "obs": "Firecrawl sem créditos; WebFetch só pelo ajudante web-fetch; home lehmann-uhren.com com PROVENANCE_REQUIRED, páginas internas abriram"
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32543,33 +32565,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-28T11:42:43Z",
-  "ultimo_sinal": "2026-12-28T12:14:56Z",
-  "em_andamento": {
-    "marcas": [
-      "Latheos",
-      "Lefrançois",
-      "Lehmann"
-    ],
-    "linha_marcas": 1369,
-    "grande": false,
-    "relogios": "historico/parcial_<marca>_relogios.txt",
-    "fontes": "historico/parcial_<marca>_fontes.txt",
-    "notas": "historico/notas_<marca>.md",
-    "secoes_feitas": [
-      "1",
-      "2",
-      "2c",
-      "3",
-      "5",
-      "6",
-      "7",
-      "9",
-      "10",
-      "10b"
-    ],
-    "passada": 1,
-    "obs": "Lehmann pesquisada (48 relógios); Latheos e Lefrançois adiadas; gravação v1531 em andamento"
   }
 }
