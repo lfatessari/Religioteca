@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1663,
- "ultima_versao": 1562,
+ "proxima_linha_marcas": 1696,
+ "ultima_versao": 1563,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32915,6 +32915,20 @@
    "linhas_relogios": "208816-208844",
    "vermelho": false,
    "obs": "Moore Watch 5 (só site oficial; lançamento em 2027), Moore Watches 18, Morecambe Bay 6. Monzenegro adiada: nenhuma fonte. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1563,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Mythology",
+    "N47°",
+    "Nalla Neram"
+   ],
+   "relogios": 26,
+   "linhas_relogios": "208845-208870",
+   "vermelho": false,
+   "obs": "Mythology 21, N47° 1 (só site oficial; lançamento em 2027), Nalla Neram 4 (refs. 7078 e 7080 a conferir). MSÕ Timepieces e MV Watches adiadas: nenhuma fonte. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33028,18 +33042,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T18:41:14Z",
- "em_andamento": {
-  "marcas": [
-   "Mythology",
-   "N47°",
-   "Nalla Neram"
-  ],
-  "linha_marcas": 1676,
-  "grande": false,
-  "notas": "historico/notas_mso_mv_mythology.md",
-  "passada": 1
- },
- "ultimo_sinal": "2026-12-29T18:48:27Z"
+ }
 }
