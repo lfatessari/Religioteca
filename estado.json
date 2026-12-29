@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1550,
- "ultima_versao": 1547,
+ "proxima_linha_marcas": 1566,
+ "ultima_versao": 1548,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32727,6 +32727,23 @@
    "fontes": 41,
    "adiadas": [],
    "obs": "Mayer 1, MEC 1 (catálogo fechado), Medeor 5 (2 só pelo título da página oficial). Dados das três no lote_1547. Pendências 164-167 (Alazan) já estavam aplicadas. 99 chamadas de web. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1548,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Meisterstein"
+   ],
+   "relogios": 29,
+   "linhas_relogios": "206857-206885",
+   "vermelho": false,
+   "fontes": 31,
+   "adiadas": [
+    "Merilo",
+    "Merlin"
+   ],
+   "obs": "Dados das três no lote_1548. Pendências 164-167 (Alazan) já estavam aplicadas. Cerca de 99 chamadas de web. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32840,24 +32857,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T07:42:14Z",
- "ultimo_sinal": "2026-12-29T07:47:30Z",
- "em_andamento": {
-  "marcas": [
-   "Meisterstein",
-   "Merilo",
-   "Merlin"
-  ],
-  "linha_marcas": 1554,
-  "grande": false,
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "9"
-  ],
-  "passada": 1
  }
 }
