@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1474,
-  "ultima_versao": 1542,
+  "proxima_linha_marcas": 1506,
+  "ultima_versao": 1543,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32650,6 +32650,21 @@
       "fontes": 54,
       "adiadas": [],
       "obs": "Fraeye 8 e Hessi 3 (só site oficial), Morfin 26 (uma linha por caixa/mostrador). Dados das três no lote_1542. Pendências 164-167 (Alazan) já estavam aplicadas. 99 chamadas de web."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1543,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Manawa",
+        "Mario Nobile"
+      ],
+      "relogios": 22,
+      "linhas_relogios": "206563-206584",
+      "vermelho": false,
+      "fontes": 42,
+      "adiadas": [],
+      "obs": "Manawa 5, Mario Nobile 17. Dados das duas e de Maksim Sushkov no lote_1543; modelos do Sushkov em em_andamento. Pendências 164-167 (Alazan) já estavam aplicadas. 90 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32764,18 +32779,22 @@
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
-  "em_execucao": "2026-12-29T01:40:40Z",
-  "ultimo_sinal": "2026-12-29T01:40:40Z",
   "em_andamento": {
     "marcas": [
-      "Maksim Sushkov",
-      "Manawa",
-      "Mario Nobile"
+      "Maksim Sushkov"
     ],
     "linha_marcas": 1480,
     "grande": false,
-    "obs": "início",
-    "secoes_feitas": [],
-    "passada": 1
+    "relogios": "historico/parcial_Maksim_Sushkov_relogios.txt",
+    "fontes": "historico/parcial_Maksim_Sushkov_fontes.txt",
+    "notas": "historico/notas_Maksim_Sushkov.md",
+    "secoes_feitas": [
+      "1",
+      "2",
+      "3",
+      "9"
+    ],
+    "passada": 2,
+    "obs": "1ª passada encerrada (15 fontes, 9 relógios); marca vermelha, falta a 2ª passada com 10 fontes novas e as fotos dos 3 modelos do site. Dados da aba Marcas já gravados na v1543. Se não houver 10 fontes novas: ADIADAS e seguir para as próximas marcas na mesma execução."
   }
 }
