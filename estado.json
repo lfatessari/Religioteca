@@ -33080,5 +33080,21 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
+ },
+ "em_execucao": "2026-12-29T22:41:05Z",
+ "ultimo_sinal": "2026-12-29T22:41:05Z",
+ "em_andamento": {
+  "marcas": [
+   "Neev"
+  ],
+  "linha_marcas": 1712,
+  "grande": true,
+  "relogios": "historico/parcial_neev_relogios.txt",
+  "fontes": "historico/parcial_neev_fontes.txt",
+  "notas": "historico/notas_Neev.md",
+  "secoes_feitas": [
+   "1"
+  ],
+  "passada": 1
  }
 }
