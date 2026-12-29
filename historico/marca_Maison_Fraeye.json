@@ -1,0 +1,46 @@
+{
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "observacoes": "Relógios gravados só com o site oficial: três buscas não trouxeram loja, imprensa nem anúncio com a marca. As fichas de Divemaster, GMT-Date e Foret não abriram, por isso os relógios têm só nome, foto e preço. O texto do site fala em cinco modelos, mas a página inicial mostra seis; Foret e Ivoire só aparecem na busca do site, sem preço. O site não informa códigos de referência nas páginas abertas.",
+ "grande": false,
+ "complemento": false,
+ "marca": "Maison Fraeye",
+ "so_site_oficial": {
+  "dominio": "maisonfraeye.com",
+  "motivo": "3 buscas (nome da marca, 'Fraeye microbrand' e nomes dos modelos com o fundador) só trouxeram o site oficial; nenhuma loja, imprensa ou anúncio."
+ },
+ "fontes": [
+  {
+   "url": "https://maisonfraeye.com/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://maisonfraeye.com/pages/collection",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonfraeye.com/pages/contact",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://maisonfraeye.com/pages/our-story",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonfraeye.com/pages/legal-notice",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonfraeye.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

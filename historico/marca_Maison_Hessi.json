@@ -1,0 +1,51 @@
+{
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "observacoes": "Relógios gravados só com o site oficial: três buscas trouxeram apenas o site e o registro da empresa (Pappers e Societe.com), que não mostra relógios. As três fichas dizem pré-venda com entrega em junho de 2027. O site não informa resistência à água nem tiragem. A página 'experience-exclusive', citada na página inicial, não foi aberta.",
+ "grande": false,
+ "complemento": false,
+ "marca": "Maison Hessi",
+ "so_site_oficial": {
+  "dominio": "maisonhessi.com",
+  "motivo": "3 buscas (nome, '8ème Sens' com os responsáveis, lançamento 2026) só trouxeram o site oficial e o registro da empresa, sem relógios; nenhuma loja, imprensa ou anúncio."
+ },
+ "fontes": [
+  {
+   "url": "https://maisonhessi.com/en/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonhessi.com/en/collection/",
+   "passada": 1,
+   "novos": 3
+  },
+  {
+   "url": "https://maisonhessi.com/en/product/8eme-sense-purple/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonhessi.com/en/product/8eme-sens-white/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonhessi.com/en/product/8eme-sens-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonhessi.com/en/house-hessi/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://maisonhessi.com/en/legal-notice/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

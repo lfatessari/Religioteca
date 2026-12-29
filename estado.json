@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1467,
-  "ultima_versao": 1541,
+  "proxima_linha_marcas": 1474,
+  "ultima_versao": 1542,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32634,6 +32634,22 @@
         "Machia"
       ],
       "obs": "Macedonian 3, Magana 15. Dados das quatro marcas no lote_1541. dados_Machia.txt guardado sem gravar."
+    },
+    {
+      "data": "2026-12-28",
+      "versao": 1542,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maison Fraeye",
+        "Maison Hessi",
+        "Maison Morfin"
+      ],
+      "relogios": 37,
+      "linhas_relogios": "206526-206562",
+      "vermelho": false,
+      "fontes": 54,
+      "adiadas": [],
+      "obs": "Fraeye 8 e Hessi 3 (só site oficial), Morfin 26 (uma linha por caixa/mostrador). Dados das três no lote_1542. Pendências 164-167 (Alazan) já estavam aplicadas. 99 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32747,19 +32763,5 @@
     "AEON Brasil": "ainda não vende (25/12/2026)",
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
-  },
-  "em_execucao": "2026-12-29T00:40:44Z",
-  "ultimo_sinal": "2026-12-29T00:47:37Z",
-  "em_andamento": {
-    "marcas": [
-      "Maison Fraeye",
-      "Maison Hessi",
-      "Maison Morfin"
-    ],
-    "linha_marcas": 1472,
-    "grande": false,
-    "passada": 1,
-    "notas": "historico/notas_Maison_Morfin.md",
-    "secoes_feitas": []
   }
 }
