@@ -32971,5 +32971,22 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
+ },
+ "em_execucao": "2026-12-29T14:41:15Z",
+ "ultimo_sinal": "2026-12-29T14:41:15Z",
+ "em_andamento": {
+  "marcas": [
+   "Militex",
+   "Minber",
+   "MODE"
+  ],
+  "linha_marcas": 1598,
+  "grande": false,
+  "relogios": "historico/parcial_<marca>_relogios.txt",
+  "fontes": "historico/parcial_<marca>_fontes.txt",
+  "notas": "historico/notas_<marca>.md",
+  "secoes_feitas": [],
+  "passada": 1,
+  "obs": "iniciando"
  }
 }
