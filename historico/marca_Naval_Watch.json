@@ -1,0 +1,537 @@
+{
+ "marca": "Naval Watch",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Marca em vermelho: há referências da linha LOWERCASE que não estão no site oficial. A FRXC007 só apareceu num anúncio, a numeração tem buracos (FRXC011, FRXC013 a 015, FRXC018 e 019, FRXD010, FRXE004, FRXF006 e 007) e o site tem links para FRXD011 e FRXE013, cujas páginas não abriram. Outros pontos a conferir: um texto da BEAMS de abril/2022 chama de FRXA005 um modelo oliva de 100 peças, que parece ser a FRXA014; a FRXC008 consta como mecânica na lista oficial. Nas fichas que não abriram, a foto segue o endereço padrão do site.",
+ "fontes": [
+  {
+   "url": "https://www.navalwatch-jp.com/content/",
+   "passada": 1,
+   "novos": 76
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg005.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg006.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg003.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxg004.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxf001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxf002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxf003.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxf005.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc005.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc009.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc010.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc012.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc016.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxc020.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd004.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd005.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd007.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxd008.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe003.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe005.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe006.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe007.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe008.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe009.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe010.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe011.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxe012.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxa001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxa002.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxa015.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxa016.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxa017.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/item/frxb001.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/categories/4285858",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://www.navalwatches.com/categories/7316692",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.navalwatches.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/categories/2206265/1000",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://www.navalwatches.com/about",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/law",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/111504797",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/119785772",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/87311473",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/86350767",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/7366816",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/7369687",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/7370643",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/24001821",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/57146919",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/170885819",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/141958016",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/129294778",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/95820752",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatches.com/items/144475129",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fashiontechnews.zozo.com/en/articles/navalwatch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.houyhnhnm.jp/en/news/412843/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.yodobashi.com/maker/5000032552/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://fril.jp/brand/9824",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://jp.mercari.com/s/661630",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://wowma.jp/item/772467725",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://shop.uncrate.com/collections/naval-watch-co",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://coverchord.com/en/products/vnvw-a3901",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://cultizm.com/collections/naval-watch-company",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news2.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news4.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news7.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news9.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news10.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news11.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news12.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news13.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.navalwatch-jp.com/news/news14.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "http://www.navalwatch-jp.com/news/news3.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "http://www.navalwatch-jp.com/news/news8.html",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nanaple.com/en/products/mil-05bk-bk-automatic-winding",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.ippojapanwatch.com/collections/naval-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.biccamera.com/bc/item/12771950/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.junonline.jp/adam-et-rope-homme/product/wrist-watch/wrist-watch/GKZ32150?cc=99",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://wear.jp/item/50711451/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://media.urban-research.jp/news/239675/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.powerwatch.jp/2021/06/25/naval-watch/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2021/1/naval-watch-company-lowercase-mout-recon-tailor-military-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://hypebeast.com/2020/11/n-w-c-lowercase-military-watch-release",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.diverse-web.com/en/products/224543",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://zabou.org/2025/11/28/354738/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://citron-web.jp/product/naval-watch-x-barkoutsiders-collaboration-howl001/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://fault-magazine.com/?p=115118",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://nepenthesamerica.com/blogs/articles-archived/nny-x-nwc-mil-06-w10-releasing-10-21-22",
+   "passada": 2,
+   "novos": 2
+  },
+  {
+   "url": "https://nepenthesamerica.com/products/naval-military-no-06-nny-special-black-w10-type-automatic-3-link-metal-strap",
+   "passada": 2,
+   "novos": 1
+  },
+  {
+   "url": "https://kibblewatches.co.uk/products/2020-naval-watch-company-x-lowercase-limited-edition-frxb004",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://baycrews.jp/item/detail/journalstandard/watch/25002610000010",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://baycrews.jp/item/detail/edifice/watch/22090310031040",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://search.kakaku.com/%E8%85%95%E6%99%82%E8%A8%88%20naval/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch/naval/2084050111",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.beams.co.jp/special/bb100/92480002040/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://media.urban-research.jp/news/668705/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://media.urban-research.jp/news/715282/",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}

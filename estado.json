@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1707,
- "ultima_versao": 1565,
+ "proxima_linha_marcas": 1708,
+ "ultima_versao": 1566,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32954,6 +32954,19 @@
    "vermelho": true,
    "fontes": 90,
    "obs": "Nautis 104 (83 atuais, 21 antigos ou limitados). Naval Watch e Neev são grandes: ficaram para as próximas execuções, com a coleta adiantada em historico/notas_*.md. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1566,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Naval Watch"
+   ],
+   "relogios": 113,
+   "linhas_relogios": "209033-209145",
+   "vermelho": true,
+   "fontes": 105,
+   "obs": "Naval Watch 113 (78 da linha LOWERCASE, 35 das demais). Próxima: Neev, grande, com a coleta adiantada em historico/notas_Neev.md. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33067,21 +33080,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Naval Watch"
-  ],
-  "linha_marcas": 1708,
-  "grande": true,
-  "notas": "historico/notas_Naval_Watch.md",
-  "secoes_feitas": [
-   "1",
-   "2"
-  ],
-  "passada": 1,
-  "obs": "Listas do site oficial já coletadas nas notas; falta conferir fichas/fotos, buscas e gravar. Depois dela vem a Neev, também grande, com notas em historico/notas_Neev.md."
- },
- "em_execucao": "2026-12-29T21:41:21Z",
- "ultimo_sinal": "2026-12-29T21:57:01Z"
+ }
 }
