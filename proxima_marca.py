@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Monzenegro": "marca seguida pela @microbrand.spotter (Instagram @monzenegro); 4 buscas não trouxeram nenhum resultado da marca; sem site conhecido; Firecrawl sem créditos (29/12/2026, v1562)",
     "Monter": "marca seguida pela @microbrand.spotter (Instagram @monterwatchofficial); 7 buscas só trouxeram homônimos (Montero, Montera, Montoir, Monta) e o perfil @monter.official, que não abre na leitura automática; sem site conhecido; Firecrawl sem créditos (29/12/2026, v1561)",
     "Monitix": "oficina tailandesa de Mr. Tong (Instagram @monitix_watches), relógios montados sob encomenda; 11 buscas só trouxeram títulos (YouTube 'Custom watch Project 1' e 'Monitix P4-S1', Facebook com um Casio modificado) e nenhuma página abriu; Firecrawl sem créditos; dados B, D, J gravados (29/12/2026, v1560)",
     "MODE": "marca seguida pela @microbrand.spotter (Instagram @modewristwatches); 9 buscas só trouxeram homônimos (Mode9, Mod Mode Watches, MODE Watches @modewatchesofficial); sem site conhecido; Firecrawl sem créditos (29/12/2026, v1559)",

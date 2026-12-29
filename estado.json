@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1657,
- "ultima_versao": 1561,
+ "proxima_linha_marcas": 1663,
+ "ultima_versao": 1562,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32901,6 +32901,20 @@
    "linhas_relogios": "208806-208815",
    "vermelho": false,
    "obs": "Montford 1 e Monturve 1 (catálogo fechado), Montude 8. Monter adiada: sem site nem fonte. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1562,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Moore Watch",
+    "Moore Watches",
+    "Morecambe Bay Watch Company"
+   ],
+   "relogios": 29,
+   "linhas_relogios": "208816-208844",
+   "vermelho": false,
+   "obs": "Moore Watch 5 (só site oficial; lançamento em 2027), Moore Watches 18, Morecambe Bay 6. Monzenegro adiada: nenhuma fonte. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33014,23 +33028,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T17:41:35Z",
- "ultimo_sinal": "2026-12-29T17:48:12Z",
- "em_andamento": {
-  "marcas": [
-   "Morecambe Bay Watch Company",
-   "Moore Watch",
-   "Moore Watches"
-  ],
-  "linha_marcas": 1658,
-  "grande": false,
-  "notas": "historico/notas_monzenegro_moore.md",
-  "relogios": "",
-  "fontes": "",
-  "secoes_feitas": [
-   "1"
-  ],
-  "passada": 1
  }
 }
