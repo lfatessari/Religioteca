@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1618,
- "ultima_versao": 1559,
+ "proxima_linha_marcas": 1638,
+ "ultima_versao": 1560,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32873,6 +32873,20 @@
     "Minber"
    ],
    "obs": "Militex 24 (21 atuais + 3 da campanha de 2020), Minber 82 (grande, vermelha, 2 passadas, 80 fontes; 2ª passada sem novidade). MODE adiada: sem site nem fonte. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1560,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Möllinger",
+    "MONS",
+    "Monsieur"
+   ],
+   "relogios": 24,
+   "linhas_relogios": "208782-208805",
+   "vermelho": false,
+   "obs": "Möllinger 11 (6 só com link da página), MONS 3, Monsieur 10 (site fechado). Monitix adiada: nenhuma página abriu. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32986,22 +33000,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T15:41:18Z",
- "ultimo_sinal": "2026-12-29T15:57:56Z",
- "em_andamento": {
-  "marcas": [
-   "Möllinger",
-   "MONS",
-   "Monsieur"
-  ],
-  "linha_marcas": 1620,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "Pesquisa das 3 concluída; dados_/marca_ mollinger, mons, monsieur em historico/. Falta gravar v1560."
  }
 }
