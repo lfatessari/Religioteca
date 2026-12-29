@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1554,
+ "ultima_versao": 1555,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32814,6 +32814,16 @@
    ],
    "relogios": 1811,
    "obs": "Versão de TESTE das fotos: 1.811 modelos do arquivo internacional da Alba (aprovado pelo usuário), achados no catálogo TheSeikoGuy e em lojas; foto pelo endereço padrão do site oficial. A v1555 corrige as que o robô de fotos não abrir."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1555,
+   "tipo": "complemento",
+   "marcas": [
+    "Alba"
+   ],
+   "relogios": 1490,
+   "obs": "Substitui a v1554 (teste; refeita a partir da v1553). 1.490 modelos do arquivo internacional da Alba, cada um com foto conferida (1.303 no site oficial); 36 linhas antigas ganharam foto. Alba: 2.803 linhas. 321 referências sem foto ficaram em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32929,5 +32939,5 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-29T10:05:26Z",
- "ultimo_sinal": "2026-12-29T10:40:38Z"
+ "ultimo_sinal": "2026-12-29T11:04:19Z"
 }
