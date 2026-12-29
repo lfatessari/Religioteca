@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1550,
+ "ultima_versao": 1551,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32773,6 +32773,15 @@
     "Alba"
    ],
    "obs": "Pedido do usuário na conversa: itens 168 a 171 do documento de pendências APLICADOS (I e M; 281 modelos novos, Alba de 1.032 para 1.313 linhas; 5 fotos/características). Também: faixa e preço de 712 marcas estavam gravados como texto (falha do gravar_marca.py, corrigida) e viraram número, sem mudar o valor; E da Cornelius & Cie = 2 (tabela de F). Scripts: historico/posts/post_1550_alba.py e gravar_marca.py. Itens 164 a 167 (Alazan): aplicados na v1538, conferidos de novo."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1551,
+   "tipo": "correcao",
+   "marcas": [
+    "Alba"
+   ],
+   "obs": "Pedido do usuário na conversa: 116 das 160 linhas da Alba que tinham só link de página ganharam foto e características; restam 44. Dados em historico/alba_novos_2026-12-29/fotos_v1551.py. Marca em 1.313 linhas. Itens 168 a 171 já aplicados na v1550."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32886,7 +32895,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T09:31:26Z",
- "ultimo_sinal": "2026-12-29T09:44:04Z"
+ }
 }
