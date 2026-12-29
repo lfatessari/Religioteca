@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 1515,
-  "ultima_versao": 1544,
+  "proxima_linha_marcas": 1516,
+  "ultima_versao": 1545,
   "historico": [
     {
       "data": "2026-10-16",
@@ -32683,6 +32683,20 @@
         "Marole & Wood"
       ],
       "obs": "Mark II 5, Mark & Mors 5. Dados das duas e da Marole & Wood no lote_1544. Pendências 164-167 (Alazan) já estavam aplicadas. 90 chamadas de web. Maroux (próxima): site maroux-watches.com aparece em busca ('maroux-watches.com/en/pages/83/ueber-maroux'); também resa-fashion.com/en/brands/maroux/20."
+    },
+    {
+      "data": "2026-12-29",
+      "versao": 1545,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Maroux"
+      ],
+      "relogios": 20,
+      "linhas_relogios": "206595-206614",
+      "vermelho": false,
+      "fontes": 33,
+      "adiadas": [],
+      "obs": "Dados da Maroux no lote_1545. Maruzeki é grande: 93 relógios já lidos, em em_andamento. Pendências 164-167 (Alazan) já estavam aplicadas. Cerca de 80 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -32797,20 +32811,18 @@
     "Agapever Watches": "ainda não vende (25/12/2026)",
     "A and A Watches": "decisão do usuário (25/12/2026)"
   },
-  "em_execucao": "2026-12-29T03:43:19.976614Z",
-  "ultimo_sinal": "2026-12-29T03:46:36Z",
   "em_andamento": {
     "marcas": [
-      "Maroux"
+      "Maruzeki"
     ],
-    "linha_marcas": 1516,
-    "grande": false,
-    "passada": 1,
+    "linha_marcas": 1519,
+    "grande": true,
+    "relogios": "historico/parcial_Maruzeki_relogios.txt",
+    "fontes": "historico/parcial_Maruzeki_fontes.txt",
+    "notas": "historico/notas_Maruzeki.md",
     "secoes_feitas": [
-      "1",
-      "2",
-      "3"
+      "1"
     ],
-    "obs": "Maroux: catálogo de 20 relógios lido no site oficial. Maruzeki é GRANDE (250 produtos): fica sozinha na próxima."
+    "passada": 1
   }
 }
