@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1696,
- "ultima_versao": 1563,
+ "proxima_linha_marcas": 1702,
+ "ultima_versao": 1564,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32929,6 +32929,18 @@
    "linhas_relogios": "208845-208870",
    "vermelho": false,
    "obs": "Mythology 21, N47° 1 (só site oficial; lançamento em 2027), Nalla Neram 4 (refs. 7078 e 7080 a conferir). MSÕ Timepieces e MV Watches adiadas: nenhuma fonte. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1564,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Nappey"
+   ],
+   "relogios": 58,
+   "linhas_relogios": "208871-208928",
+   "vermelho": true,
+   "obs": "Nappey 58 (50 atuais, 8 antigos). Naoto Watanabe e Nardelli adiadas: só redes sociais, que não abrem. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33042,21 +33054,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T19:41:20+00:00",
- "ultimo_sinal": "2026-12-29T19:53:05+00:00",
- "em_andamento": {
-  "marcas": [
-   "Naoto Watanabe",
-   "Nappey",
-   "Nardelli"
-  ],
-  "linha_marcas": 1698,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_nappey_naoto_nardelli.md",
-  "secoes_feitas": [],
-  "passada": 2
  }
 }

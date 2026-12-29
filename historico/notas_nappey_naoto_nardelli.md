@@ -7,3 +7,4 @@
 - 2ª passada em curso (linhas antigas sem nome → vermelha). De Vosges: NY27-BD1S-1B1A, AD1S-1B1A, AD4S-1B4A, AD5S-1B1A, AD6S-1B1A, BD2AS-1B1A. Signature: NY41-AD1XM-2B2AA, AD2XM-2B2AA, BD1XM-2B9A, BD2XM-2B9A. O "3B2A" do Skeleton prata/preto é na verdade 3B4A (UGS oficial).
 - Antigos com nome: Aquasport, Jumelles Times, Nathalie, Moon Phase (fotos em nappey.co/our-story), Skin Diver, Mini Sub, Day Date (eBay.fr bn_7006166287), réf. 500 105 2, FE 233-66 (ebay.de 285425973041).
 - Naoto Watanabe e Nardelli: adiar.
+- Gravado na v1564: Nappey 58 relógios (208871-208928), vermelha. Naoto Watanabe e Nardelli adiadas.
