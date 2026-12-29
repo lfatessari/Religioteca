@@ -1,3 +1,6 @@
 # Neev (linha 1712) — coleta adiantada em 29/12/2026, ainda NÃO gravada. MARCA GRANDE (90 relógios): fazer sozinha, depois da Naval Watch.
 Site neevwatches.com/en/ (WooCommerce, abre pelo ajudante web-fetch SÓ com link vindo de busca). Holanda, 's-Hertogenbosch (Vughterstraat 62). Fundada em 2019 por Jacco e Marvin (primos); 1ª coleção em 2020. Instagram @neev_watches confirmado no rodapé. Logo do cabeçalho na visita era o de Natal (kerst-logo): procurar o normal.
 Categorias: daydate-black (22, 42 mm), dd42-sport (8), date34 (30), square28 (24), gmt-product-store (6 Traveller, 1 de 500) em /en/product-category/<slug>/ e /en/gmt-product-store/. Lista completa também em /en/online-store/. Falta abrir as fichas para foto, código (SKU) e cor.
+## 29/12/2026 (execução v1567) — URLs que abrem (vieram de busca): /en/, /en/about-us-2/, /en/hello-world/, /en/online-store/, /en/gmt-product-store/, /en/product-category/{square28,date34}/; de lá os links daydate-black, dd42-sport e fichas. Lista = 24+30+22+8+6 = 90. Sem SKU nas fichas.
+Fora do site: horlogeforum.nl/t/horlogemerk-neev/585130, dejuwelier.biz (15-07-2020), zijnsieraad.nl/brands/neev-watches, bol.com, trustindex, /en/outlets/. 
+Logo alternativo: https://eadn-wc03-16681762.nxedge.io/wp-content/uploads/2021/03/cropped-Logo-JPG-270x270.jpg (favicon)
