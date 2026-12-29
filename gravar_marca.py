@@ -172,7 +172,7 @@ for P in LOTES_LAC:
             if col not in COLS_LAC: problemas.append(f'{marca} (lacunas): coluna {col} não é permitida (só B a K, e M)'); continue
             if vazio(val): continue
             if col in ('E', 'F'):
-                try: val = str(int(str(val).strip()))
+                try: val = int(str(val).strip())  # número de verdade (texto some do site)
                 except ValueError: problemas.append(f'{marca} (lacunas): {col} tem de ser inteiro, veio {val!r}'); continue
             if not vazio(m.cell(lms[0], COLS_LAC[col]).value):
                 print(f'  (lacunas) {marca} {col}: célula já preenchida, ignorado'); continue

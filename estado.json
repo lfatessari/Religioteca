@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1549,
+ "ultima_versao": 1550,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32764,6 +32764,15 @@
     "Metron"
    ],
    "obs": "Méu pela exceção só site oficial. Dados no lote_1549. Pendências 164-167 (Alazan) já estavam aplicadas. Cerca de 85 chamadas de web. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1550,
+   "tipo": "posts",
+   "marcas": [
+    "Alba"
+   ],
+   "obs": "Pedido do usuário na conversa: itens 168 a 171 do documento de pendências APLICADOS (I e M; 281 modelos novos, Alba de 1.032 para 1.313 linhas; 5 fotos/características). Também: faixa e preço de 712 marcas estavam gravados como texto (falha do gravar_marca.py, corrigida) e viraram número, sem mudar o valor; E da Cornelius & Cie = 2 (tabela de F). Scripts: historico/posts/post_1550_alba.py e gravar_marca.py. Itens 164 a 167 (Alazan): aplicados na v1538, conferidos de novo."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32879,5 +32888,5 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-29T09:31:26Z",
- "ultimo_sinal": "2026-12-29T09:31:26Z"
+ "ultimo_sinal": "2026-12-29T09:44:04Z"
 }
