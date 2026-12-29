@@ -1,0 +1,71 @@
+{
+ "marca": "Méu",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "Parcial – meu.watch: as fichas da loja (/products/…) deram erro na leitura automática; revisitar com navegador para ver preços e fotos por cor",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados só com o site oficial (exceção do usuário para marca nova): 8 buscas não trouxeram loja, imprensa, anúncio nem banco de dados com os modelos. Sem foto própria: Terra preto, Terra verde e Impact Musou Black (link da página).",
+ "so_site_oficial": {
+  "dominio": "meu.watch",
+  "motivo": "8 buscas (nome, modelos, fundador, financiamento coletivo, empresa) sem loja, imprensa, anúncio ou banco de dados com os relógios; fora do site só o registro da empresa e o LinkedIn do fundador"
+ },
+ "fontes": [
+  {
+   "url": "https://www.meu.watch/en",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.meu.watch/en/terra-dive200-en",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.meu.watch/en/impact-en",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://www.meu.watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/collection-montre-plongeuse-terra-dive200",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://www.meu.watch/la-marque",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/en/the-brand",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/en/accessories",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/termes-et-conditions",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/politique-de-remboursement",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.meu.watch/politique-de-confidentialite",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
