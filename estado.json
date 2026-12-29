@@ -32821,10 +32821,17 @@
     "fontes": "historico/parcial_Maruzeki_fontes.txt",
     "notas": "historico/notas_Maruzeki.md",
     "secoes_feitas": [
-      "1"
+      "1",
+      "2",
+      "2c",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
     ],
-    "passada": 1
-  },
-  "em_execucao": "2026-12-29T04:41:29+00:00",
-  "ultimo_sinal": "2026-12-29T04:48:05+00:00"
+    "passada": 3,
+    "lote": "historico/parcial_Maruzeki_lote.json",
+    "obs": "179 relógios e 96 fontes salvos, não gravados na planilha. Falta a 3ª passada (10+ fontes novas); ver as notas. Dados da aba Marcas prontos no lote. Pendências 164-167 (Alazan) conferidas: já aplicadas."
+  }
 }
