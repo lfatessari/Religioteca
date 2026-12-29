@@ -1,0 +1,1 @@
+Meisterstein (Leipzig, Guido Schröter). Modelos: Pheneos 10, Nemea 3 (EPW jimdofree), Minoa 3 (preto, branco, verde; Ronda 714, 38 mm), Teos 3 (preto, verde Classic, azul), 1958 Racing 4 (azul, cinza, preto, verde; VK64, 41 mm). meisterstein.com PROVENANCE. Kickstarter Minoa: fev-mar/2021, 11.811 EUR, 78 apoiadores; 1958: jun-jul/2023, 21.539 EUR, 103.

@@ -1,0 +1,1 @@
+Merlin Watches (Singapura, @merlin.watch = facebook.com/merlin.watch). Só o Sea Legend (Kickstarter, ago/2019), 5 versões: Golden Boy, Nacre, Tsunami, Meteorite, Dark Wizard. Fontes: Gear Patrol, Time Bum, WRR, Gear Journal. merlin-watches.com e Kickstarter: PROVENANCE; Facebook: robots; uhrforum 4xx; Kicktraq: loop.

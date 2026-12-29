@@ -32842,7 +32842,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-29T07:42:14Z",
- "ultimo_sinal": "2026-12-29T07:42:14Z",
+ "ultimo_sinal": "2026-12-29T07:47:30Z",
  "em_andamento": {
   "marcas": [
    "Meisterstein",
@@ -32852,7 +32852,12 @@
   "linha_marcas": 1554,
   "grande": false,
   "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3",
+   "9"
+  ],
   "passada": 1
  }
 }
