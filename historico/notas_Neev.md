@@ -10,3 +10,4 @@ CÓDIGOS DA MARCA: DD-6338xx (ikbenhip.nl, haarsieraad.shop): Thurmann DD-633801
 Mais escondidos: Logann Sparkle (logann-swarovski), Rosa Sparkle, Vera Sparkle, Kira Sparkle, Gallier leder groen (não abre), Thurmann leder groen (zijnsieraad), Hester leder zwart (zijnsieraad), Fender leder blauw, Gulmann MOP leder bruin. zijnsieraad.nl não abre (robots). "Gaul" verde = Gallier.
 Códigos achados: Thurmann DD-633801, Henderson 633803, Hackler 633804-1, Seagull 633805, Miller 633806, Fender 633807-3, Zimann MOP 633811 (hip mostra 633812), Gulmann MOP 633812, Yade DD-63381301, Maddison 633817, Feather 633818, Haydee 633819, Ayden 633820, Eliza 633821, Alynn 633823, Scarlet 633829, Eva 633832, Polar DD-6338SP1, Traveller 5 GMT6338-5; SQ-633840 Loa (-2 Sparkle), 633841 Mila, 633842 Nora, 633843 Tara (-2 Sp), 633844 Anisa (-2 Sp).
 Todas as fichas oficiais já abertas. Falta só última rodada de códigos e gravar.
+GRAVADA na v1567 (105 relógios).

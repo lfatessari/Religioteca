@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1708,
- "ultima_versao": 1566,
+ "proxima_linha_marcas": 1712,
+ "ultima_versao": 1567,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32967,6 +32967,19 @@
    "vermelho": true,
    "fontes": 105,
    "obs": "Naval Watch 113 (80 da linha LOWERCASE, 33 das demais). Próxima: Neev, grande, com a coleta adiantada em historico/notas_Neev.md. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1567,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Neev"
+   ],
+   "relogios": 105,
+   "linhas_relogios": "209146-209250",
+   "vermelho": false,
+   "fontes": 167,
+   "obs": "Neev 105 (90 do catálogo atual, 15 fora do catálogo; 5 sem foto). Próximas: Neue Timepieces e Névé. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33080,21 +33093,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T22:41:05Z",
- "ultimo_sinal": "2026-12-29T22:53:39Z",
- "em_andamento": {
-  "marcas": [
-   "Neev"
-  ],
-  "linha_marcas": 1712,
-  "grande": true,
-  "relogios": "historico/parcial_neev_relogios.txt",
-  "fontes": "historico/parcial_neev_fontes.txt",
-  "notas": "historico/notas_Neev.md",
-  "secoes_feitas": [
-   "1"
-  ],
-  "passada": 1
  }
 }

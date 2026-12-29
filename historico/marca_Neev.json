@@ -1,0 +1,847 @@
+{
+ "marca": "Neev",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Modelos: 105 relógios. O site oficial identifica os relógios só pelo nome; os códigos (DD-, SQ-, GMT6338-) vieram das lojas Mignon, HIP Juweliers e Haar Sieraad e só entraram onde apareceram. Cinco versões fora de linha (Hester em aço e em couro, Thurmann e Gallier com couro verde, Fender com couro azul) foram vistas só no título da página, sem foto: a loja Zijn Sieraad não abre para leitura automática.",
+ "fontes": [
+  {
+   "url": "https://neevwatches.com/en/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/online-store/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product-category/square28/",
+   "passada": 1,
+   "novos": 24
+  },
+  {
+   "url": "https://neevwatches.com/en/product-category/date34/",
+   "passada": 1,
+   "novos": 30
+  },
+  {
+   "url": "https://neevwatches.com/en/product-category/daydate-black/",
+   "passada": 1,
+   "novos": 22
+  },
+  {
+   "url": "https://neevwatches.com/en/product-category/dd42-sport/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://neevwatches.com/en/gmt-product-store/",
+   "passada": 1,
+   "novos": 6
+  },
+  {
+   "url": "https://neevwatches.com/en/about-us-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/hello-world/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/date34-landing-page",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/square28-landing-page/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/daydate-landing-page-50/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/daydate-leather-landing-page-0-jacco/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product-category/daydate-leather-band/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/product-categorie/daydate-lederen-band/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/outlets/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/isabella/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/isabella-sparkle-new/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/olivia-new/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/olivia-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/tara/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/tara-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/nora/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/nora-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/anisa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/anisa-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/mila/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/mila28/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/amira/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/amira-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/loa/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/loa-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/calou/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/calou-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/milou/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/milou-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/anna/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/anna-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/kira/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/kira-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/camila/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/camila-sparkle/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/sofia/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/sofia-sparkle-new/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/eva/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/nova/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/nova-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/34mm-yinthe-neev-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/elah/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/maddison/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/maddison-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/ayden/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/ayden-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/feather/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/feather-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/feather-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/lola-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/haydee-2-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/haydee-2-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/eliza-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/eliza/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/alynn/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/alynn-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/eleri-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/eleri/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/iza/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/iza-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/scarlet-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/fender-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/miller-joke/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/fender-3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/oakwood/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/green-steel-neev-watch/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/seagull/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/hackler/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/hackler-joke/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/bicolor-henderson-neev-mens-watch-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gustav-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gustav/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/thurmann/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gulmann/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/zimann-2-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/zimann/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/colmann/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gulmann-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/zimann-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/hackler-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/miller-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/seagull-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gaul-leather-black/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/atlas-sports/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/atlas-sport-leather/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/delta-sport-leather/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/forrest-sports/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/forrest-sport-leather/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/polar/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/polar-sport-leather/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/traveller1/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/traveller2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/traveller3/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/traveller4/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/traveller5/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/gmt-limited-edition-neev-watch-japanese-miyota-9075-movement-dutch-design/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/product/logann-2/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/logann-swarovski/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/rosa/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/rosa-sparkle/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/vera/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/vera-sparkle/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/colmann-leather-brown/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/en/product/colmann-leather-black/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/product/gulmann-leder-bruin",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://neevwatches.com/product/scarlet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/product/delta/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/de/produkt/eva-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/de/produkt/haydee/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.horlogeforum.nl/t/horlogemerk-neev/585130",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.dejuwelier.biz/nl/nieuws/15-07-2020-nieuw-nederlands-horlogemerk-neev/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://gpmediavaktijdschriften.nl/images/magazines/flipbooks/de-juwelier/2-2022/HTML/59/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trustindex.io/reviews/neevwatches.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCTJtHIEYX9j0G9wMMg5RlYA",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bol.com/be/nl/f/neev-dames-horloge-o34-parelmoer-wijzerplaat-stainless-steel-sieraden-quartz-horloge/9300000162691417/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.bol.com/be/nl/p/neev-dames-horloge-o34-mm-nova-antraciet-parelmoer-wijzerplaat-staal-stainless-steel-sieraden-quartz-horloge/9300000161663557/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.marktplaats.nl/q/neev+horloge/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-date34-yade-106549/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://ikbenhip.nl/categorie/horloge/heren/neev-1214/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/categorie/horloge/heren/stalenband/neev-787/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/categorie/horloge/dames/neev-1250/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/categorie/horloge/dames/stalenband/neev-814/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/daydate-thurmann-105911/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-horloge-heren-dd-633803-112014/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-horloge-ayden-dd-633820-112486/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-horloge-feather-dd-633818-115240/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-horloge-haydee-dd-633819-115080/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/neev-horloge-maddison-dd-633817-110452/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/daydate-zimann-mop-189562/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/gtm-traveller-5-189546/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://ikbenhip.nl/date34-alynn-119106/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-polar-sport-dd-6338sp1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-day-date-fender-dd-633807-3",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-square-anisa-sparkle-sq-633844-2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-square-loa-sq-633840",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-square-nora-sparkle-sq-633842",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-scarlet-dd-633829",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-date-34-eva-dd-633832",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-day-date-seagull-dd-633805",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-day-date-hackler-dd-633804-1",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-zimann-mop-dd-633811",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://mignonjuwelier.nl/products/neev-day-date-gulmann-mop-dd-633812",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/brands/neev-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/horloges/merken/neev-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/iza-sparkle.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/sofia-sparkle.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/camila-sparkle.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/neev-watches-dames-horloge-alynn.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/neev-watches-dames-horloge-eliza-148779187.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/dames-horloge-tara.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/dames-horloge-rosa.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/olivia-sparkle.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/blogs/blog/neev-watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/dames-horloge-mila.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/isabella-sparkle.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.haarsieraad.shop/sofia.html",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://chicenchocpanningen.nl/horloges/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.trustindex.io/reviews/www.neevwatches.com",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://en.animation-agency.nl/animation/work/neev-watches-mkii-edition",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://neevwatches.com/en/reviews/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
