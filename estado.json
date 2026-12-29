@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1551,
+ "ultima_versao": 1552,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32782,6 +32782,15 @@
     "Alba"
    ],
    "obs": "Pedido do usuário na conversa: 116 das 160 linhas da Alba que tinham só link de página ganharam foto e características; restam 44. Dados em historico/alba_novos_2026-12-29/fotos_v1551.py. Marca em 1.313 linhas. Itens 168 a 171 já aplicados na v1550."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1552,
+   "tipo": "correcao",
+   "marcas": [
+    "Alba"
+   ],
+   "obs": "7 fotos da Alba (ACCK722, ACCK724, ACCA701, ACCK420 a ACCK423) trocadas: a anterior mostrava verso, lateral ou caixa."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {

@@ -90,3 +90,6 @@ for c,f,t in (('AFSK402','9/153165876-seiko-alba-fusion-afsk402-300x350.jpg','Ca
 ('AFSM702','1/219499898-seiko-alba-fusion-creators-collaboration-model-afsm702-300x350.jpg','Caixa de aço de 36 mm, vidro Hardlex, 50 m.'),('AFSM703','2/901345394-seiko-alba-fusion-creators-collaboration-model-afsm703-300x350.jpg','Caixa de aço de 36 mm, vidro Hardlex, 50 m.'),
 ('AFST402','4/528534862-seiko-alba-fusion-afst402-300x350.jpg','Caixa de aço de 41,4 mm, vidro Hardlex, 100 m.'),('AKQK455','8/740265069-seiko-alba-riki-watanabe-akqk455-200x200.jpg','')): D[c]=(K+f,(t+fl).strip())
 D['AHJK466']=(U+'AHJK466-228x228.png',fl.strip())
+
+# v1552: a og:image destas 7 mostrava o verso, a lateral ou a caixa; aqui vai a 1ª foto da galeria da mesma ficha
+FRENTE={'ACCK722':U+'ACCK722-1000x1000.jpg','ACCK724':U+'ACCK724-1000x1000.png','ACCA701':U+'ACCA701-1000x1000.jpg','ACCK420':U+'ACCK420-1000x1000.jpg','ACCK421':U+'acck421-main-1000x1000.jpg','ACCK422':U+'ACCK422-1000x1000.jpg','ACCK423':U+'ACCK423-1000x1000.jpg'}
