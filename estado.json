@@ -32988,12 +32988,12 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-29T15:41:18Z",
- "ultimo_sinal": "2026-12-29T15:41:18Z",
+ "ultimo_sinal": "2026-12-29T15:49:20Z",
  "em_andamento": {
   "marcas": [
    "Möllinger",
-   "Monitix",
-   "MONS"
+   "MONS",
+   "Monsieur"
   ],
   "linha_marcas": 1620,
   "grande": false,
@@ -33001,6 +33001,7 @@
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
   "secoes_feitas": [],
-  "passada": 1
+  "passada": 1,
+  "obs": "Monitix adiada. Möllinger e MONS prontas para gravar (historico/parcial_mollinger*, parcial_mons*); 3ª marca: Monsieur"
  }
 }
