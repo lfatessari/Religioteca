@@ -50,7 +50,7 @@ Em 22/11/2026 (v802) havia 1.641 marcas pendentes: 1.093 sem modelos e 548 só c
 - Uma rodada só por execução (não usar `send_later`). Se a ferramenta Agent não existir ou pedir aprovação: pesquisar na própria execução as marcas `so_dados` que couberem (mínimo 10) e deixar as de `modelos` para a execução seguinte.
 - Marcas novas inseridas só com o nome NÃO precisam mais de mudança de fase: o `proxima_completa.py` sempre recomeça do alto da aba Marcas e as pega na ordem.
 - Quando o `proxima_completa.py` disser 0 marcas pendentes: avisar no relatório e na notificação que a planilha inteira foi percorrida, e encerrar sem gravar nada.
-- As pendências dos posts (itens A4/A5 da tarefa agendada) continuam sendo gravadas antes, com `lacunas/aplicar.py`, numa versão própria.
+- **PENDÊNCIAS DOS POSTS — pedido do usuário, 29/12/2026:** a execução agendada NÃO procura pendências: não lê nem grava o documento do Projeto `claude/planilha-pendencias-posts.md`, não para e não avisa por causa delas. Quem grava é a própria conversa dos posts, direto na planilha, numa versão própria (script em `historico/posts/`), quando não há execução viva. Itens 1 a 176: todos aplicados (v1557). Só se o item 5 da tarefa agendada listar algo é que se aplica, antes do trabalho normal.
 
 ## ORDEM NA FASE RELÓGIOS — de cima para baixo (pedido do usuário, 14/11/2026; vale acima de `proxima_linha_marcas`, de `marcas_ja_feitas_fora_da_ordem` e do que a skill disser)
 "Temos que começar de cima pra baixo, pois muitas marcas novas entraram. As que tiverem sido feitas já os modelos, pula."

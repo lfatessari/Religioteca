@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1556,
+ "ultima_versao": 1557,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32835,6 +32835,15 @@
    "relogios": 1489,
    "linhas_marca": 2802,
    "obs": "Versão final do arquivo internacional da Alba (corrige a v1555: saiu AH7AX4X1, sem foto oficial). Cada uma com foto do site oficial internacional, do catálogo japonês da Seiko ou de loja; 22 fotos da Thong Sia são miniaturas de 102 px, que o site recusa. 8 linhas antigas seguem com link de página. 322 referências sem foto em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt. Itens 164-171 dos posts: todos aplicados (v1538 e v1550)."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1557,
+   "tipo": "posts",
+   "marcas": [
+    "Albedo Watches"
+   ],
+   "obs": "Itens 172 a 176 do post da Albedo (I, J, F 2227→1607, L e M; características das 4 linhas), gravados na conversa dos posts a pedido do usuário. Itens 1 a 176 dos posts: todos aplicados; nenhuma pendência."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
