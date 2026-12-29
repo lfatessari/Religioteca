@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1516,
- "ultima_versao": 1545,
+ "proxima_linha_marcas": 1519,
+ "ultima_versao": 1546,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32697,6 +32697,20 @@
    "fontes": 33,
    "adiadas": [],
    "obs": "Dados da Maroux no lote_1545. Maruzeki é grande: 93 relógios já lidos, em em_andamento. Pendências 164-167 (Alazan) já estavam aplicadas. Cerca de 80 chamadas de web."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1546,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Maruzeki"
+   ],
+   "relogios": 235,
+   "linhas_relogios": "206615-206849",
+   "vermelho": true,
+   "fontes": 142,
+   "adiadas": [],
+   "obs": "3 passadas (a 3ª: 46 fontes, 56 relógios novos). Dados da aba Marcas no lote_1546. Pendências 164-167 (Alazan) já estavam aplicadas. 97 chamadas de web nesta execução. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32810,30 +32824,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Maruzeki"
-  ],
-  "linha_marcas": 1519,
-  "grande": true,
-  "relogios": "historico/parcial_Maruzeki_relogios.txt",
-  "fontes": "historico/parcial_Maruzeki_fontes.txt",
-  "notas": "historico/notas_Maruzeki.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9"
-  ],
-  "passada": 3,
-  "lote": "historico/parcial_Maruzeki_lote.json",
-  "obs": "179 relógios e 96 fontes salvos, não gravados na planilha. Falta a 3ª passada (10+ fontes novas); ver as notas. Dados da aba Marcas prontos no lote. Pendências 164-167 (Alazan) conferidas: já aplicadas."
- },
- "em_execucao": "2026-12-29T05:41:12Z",
- "ultimo_sinal": "2026-12-29T05:55:19Z"
+ }
 }

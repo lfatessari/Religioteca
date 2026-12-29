@@ -15,3 +15,9 @@
 - Pistas de códigos ainda sem ficha: STG016 (outras cores), STG018S1 (blog en_IT/Blog_STG018S1.html), LVB133 e LVB126 outras cores, LVB134G3 com foto grande, GRP012 outras cores, GRP013S, GRP006 outras cores; superdelivery 13540257, 13540268, 13540270 a 13540274 (cronógrafos PLUS), 13540275, 13540277, 13540279 (calendário), 13540239 e 13540244 (quadrados), 13540225, 13540260, 13540335; fril.jp/brand/5984/used. ebay.de/itm/335449628540 e anamall não abriram.
 - Decidido: CAOCAO WATCH e TIME WILL TELL ficam FORA (são outras marcas, só vendidas na loja); estão guardadas em historico/parcial_Maruzeki_outras_marcas.txt. usa_codigos = true, grande = true, vermelho = true.
 - Dados da aba Marcas já prontos em historico/parcial_Maruzeki_lote.json (B, C, D, E, F, G, I, J, K, M). Refazer a conta de F se entrarem muitos preços novos. K vai no lote, não no marca.json.
+
+## 3ª passada — 29/12/2026, 05h41–06h UTC
+- 46 fontes novas, 56 relógios novos; total 235 relógios e 142 fontes. As últimas fontes (originais da KAORU, fichas finais) não trouxeram novidade. Marca gravada na v1546, vermelha.
+- Rendeu mais: Yodobashi (maker/5000020741 = STAG TYO, 24; maker/0000033865 = GRANDEUR PLUS, 47), leilões encerrados do Yahoo! e ippojapanwatch.com (fotos). Listas da Yodobashi lidas por resumo.
+- Fotos da Yodobashi: o fim do endereço varia (_10203.jpg ou _10203_001.jpg), por isso não foram montadas; onde a ficha não abriu ficou o link do produto.
+- Firecrawl sem créditos.
