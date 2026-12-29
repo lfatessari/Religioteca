@@ -1,0 +1,51 @@
+{
+ "marca": "Midi",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógio gravado só com o site oficial (midi-watches.com): marca nova, ainda em fase de protótipo, com um único modelo. Cinco buscas não trouxeram loja, imprensa nem anúncio, só o Instagram da própria marca.",
+ "so_site_oficial": {
+  "dominio": "midi-watches.com",
+  "motivo": "Marca nova (perfil no ar desde outubro de 2026), com um só relógio ainda em protótipo; 5 buscas na web só trouxeram o Instagram da própria marca"
+ },
+ "fontes": [
+  {
+   "url": "https://midi-watches.com",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://midi-watches.com/products/guide",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midi-watches.com/products.json?limit=250",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midi-watches.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midi-watches.com/pages/ambassadeurs",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midi-watches.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://midi-watches.com/policies/privacy-policy",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

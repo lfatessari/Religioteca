@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1578,
- "ultima_versao": 1557,
+ "proxima_linha_marcas": 1596,
+ "ultima_versao": 1558,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32844,6 +32844,20 @@
     "Albedo Watches"
    ],
    "obs": "Itens 172 a 176 do post da Albedo (I, J, F 2227→1607, L e M; características das 4 linhas), gravados na conversa dos posts a pedido do usuário. Itens 1 a 176 dos posts: todos aplicados; nenhuma pendência."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1558,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Midi",
+    "Mier-Parys",
+    "Milion"
+   ],
+   "relogios": 10,
+   "linhas_relogios": "208666-208675",
+   "vermelho": false,
+   "obs": "Midi 1 (só site oficial, protótipo), Mier-Parys 4 (site fora do ar; lido no Internet Archive e na newsletter), Milion 5 cores (catálogo fechado). Firecrawl esgotou os créditos no fim."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32957,19 +32971,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T13:49:34Z",
- "ultimo_sinal": "2026-12-29T13:49:34Z",
- "em_andamento": {
-  "marcas": [
-   "Midi",
-   "Mier-Parys",
-   "Milion"
-  ],
-  "linha_marcas": 1589,
-  "grande": false,
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "início"
  }
 }
