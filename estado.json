@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1552,
+ "ultima_versao": 1553,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32791,20 +32791,33 @@
     "Alba"
    ],
    "obs": "7 fotos da Alba (ACCK722, ACCK724, ACCA701, ACCK420 a ACCK423) trocadas: a anterior mostrava verso, lateral ou caixa."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1553,
+   "tipo": "correcao",
+   "marcas": [
+    "Bōken",
+    "Maitres du Temps",
+    "Marathon",
+    "Tag Heuer",
+    "Tissot"
+   ],
+   "obs": "Aprovado pelo usuário: E de Bōken 5→4, Maitres du Temps 8→10, Marathon 3→4 (tabela de F); apagadas 3 linhas idênticas da aba Relógios (140 Tag Heuer CBN2019.BA0642; 405 e 409 Tissot T115.427.27.031.00 e T115.427.37.091.00). Por isso, os números de linhas_relogios anteriores a esta versão ficam 3 a mais (a partir da linha 410)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
   "Erbprinz": {
    "linha_marcas": 832,
-   "linhas_relogios": "6773-6828"
+   "linhas_relogios": "6770-6825"
   },
   "Messerschmitt": {
    "linha_marcas": 1569,
-   "linhas_relogios": "6829-7094"
+   "linhas_relogios": "6826-7091"
   },
   "Acto": {
    "linha_marcas": 31,
-   "linhas_relogios": "77123-77167"
+   "linhas_relogios": "77120-77164"
   }
  },
  "avisos": {
@@ -32904,5 +32917,7 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- }
+ },
+ "em_execucao": "2026-12-29T10:05:26Z",
+ "ultimo_sinal": "2026-12-29T10:28:51Z"
 }
