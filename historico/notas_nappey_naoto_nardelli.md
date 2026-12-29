@@ -4,3 +4,6 @@
   Fontes já abertas: nappey.co (home, our-story, contact, terms-conditions, 4 categorias, 2 produtos), commeuncamion, watch-wiki, dialicious 644f83, conteenium NY41-AD1M-1B1A.
 - Naoto Watanabe (渡邉 直人, NAOTO WATCH, @naoto_watch): só X/Instagram/Threads, que não abrem (robots). Buscas sem site nem modelos.
 - Nardelli: só o Instagram @nardelli_watches (robots). Buscas sem mais nada.
+- 2ª passada em curso (linhas antigas sem nome → vermelha). De Vosges: NY27-BD1S-1B1A, AD1S-1B1A, AD4S-1B4A, AD5S-1B1A, AD6S-1B1A, BD2AS-1B1A. Signature: NY41-AD1XM-2B2AA, AD2XM-2B2AA, BD1XM-2B9A, BD2XM-2B9A. O "3B2A" do Skeleton prata/preto é na verdade 3B4A (UGS oficial).
+- Antigos com nome: Aquasport, Jumelles Times, Nathalie, Moon Phase (fotos em nappey.co/our-story), Skin Diver, Mini Sub, Day Date (eBay.fr bn_7006166287), réf. 500 105 2, FE 233-66 (ebay.de 285425973041).
+- Naoto Watanabe e Nardelli: adiar.
