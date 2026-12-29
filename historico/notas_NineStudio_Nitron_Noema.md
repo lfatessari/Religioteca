@@ -1,0 +1,5 @@
+# Bateria 29/12/2026 (v1568)
+Neue Timepieces: 6 buscas, só homônimos (Neuhaus, MeisterSinger Neo). ADIAR. Névé: 7 buscas, só glaciares, Neev, Nove, Nevo. ADIAR. Noco: 2 buscas, só The NOCO Company (baterias). ADIAR.
+## Nine Studio (Londres; AJ Bismilla): 1 coleção SouthPaw, 4 cores (Silver x Brown, Blue x Orange, Yellow x Green x Silver, Black x Silver); Miyota 9039, 38 mm. Site nine-studio.co.uk robots. WatchCrunch @NineStudio + 2 Kickstarter + Bluesky.
+## Nitron: www.nitronwatches.com ROBOTS_UNREACHABLE; nitronwatches.myshopify.com ABRE: /collections/new (43 itens, 2 páginas) e 15 coleções (carbon-series, circuit, cranium-series, cranium-ii, electric-dream, extreme-series, extreme-2, gmt-caly, planet-edition, racing-gmt, ranger-series, robotron, robotron-ii, skelette, warhawk-warriors) + blog (8 artigos). Marca de Andrew Oliver (Oliver & Stevens). Loja TVG (tvgsg.com) vende.
+## Noema: 1 relógio ÇIRAK, 4 mostradores (Chalk White, Deep Blue, Dusty Rose, Sand Beige), só site oficial noemawatches.com; Bursa, Turquia; Mustafa Rizalar.
