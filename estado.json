@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1596,
- "ultima_versao": 1558,
+ "proxima_linha_marcas": 1618,
+ "ultima_versao": 1559,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32858,6 +32858,21 @@
    "linhas_relogios": "208666-208675",
    "vermelho": false,
    "obs": "Midi 1 (só site oficial, protótipo), Mier-Parys 4 (site fora do ar; lido no Internet Archive e na newsletter), Milion 5 cores (catálogo fechado). Firecrawl esgotou os créditos no fim."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1559,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Militex",
+    "Minber"
+   ],
+   "relogios": 106,
+   "linhas_relogios": "208676-208781",
+   "vermelho": [
+    "Minber"
+   ],
+   "obs": "Militex 24 (21 atuais + 3 da campanha de 2020), Minber 82 (grande, vermelha, 2 passadas, 80 fontes; 2ª passada sem novidade). MODE adiada: sem site nem fonte. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32971,22 +32986,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T14:41:15Z",
- "ultimo_sinal": "2026-12-29T15:00:21Z",
- "em_andamento": {
-  "marcas": [
-   "Militex",
-   "Minber",
-   "MODE"
-  ],
-  "linha_marcas": 1598,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1,
-  "obs": "iniciando"
  }
 }

@@ -1,0 +1,412 @@
+{
+ "marca": "Minber",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "Parcial – as fichas em www.minberdesign.com/products pedem permissão na leitura automática (só 2 de 10 abriram); revisitar com navegador",
+ "vermelho": true,
+ "grande": true,
+ "complemento": false,
+ "observacoes": "Relógios: 82 linhas. Os nomes seguem o site oficial (Velos, Steel, Aether, Apex, Shield, Geometric, Angular); os códigos JC por cor e as fotos vêm da revendedora minber.co, que usa outros nomes comerciais (Heritage Open Heart, Skeleton-X, Nova, Cyber-Premium, AeroForge). Vermelho: o Velos Skeleton tem 16 cores no site oficial e só 2 têm foto ou código conhecidos; a página 2 da minber.co e a da hourtag.com.my não abriram; as cores dos modelos da minberwatches.com não têm código nem foto própria. Ficaram de fora a linha feita para outras marcas (OEM 9122G, JC9-148, JC9-105) e os relógios da Amazon sem código. Fotos não abertas uma a uma.",
+ "fontes": [
+  {
+   "url": "https://minberdesign.com/collections/watches",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/the-5-best-skeleton-watches-for-minber",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://minberwatches.com/",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://minberwatches.com/shop/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://minberwatches.com/shop/?paged=2",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://minberwatches.com/shop/?paged=3",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://www.minber.co/collections/all",
+   "passada": 1,
+   "novos": 49
+  },
+  {
+   "url": "https://www.thewatches.com.tw/categories/minber-%E5%90%8D%E9%89%91-1",
+   "passada": 1,
+   "novos": 4
+  },
+  {
+   "url": "https://hourtag.com.my/product/minber-obsidian-black-automatic/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://hourtag.com.my/brand/minber/",
+   "passada": 1,
+   "novos": 8
+  },
+  {
+   "url": "https://minberdesign.com/products/6001",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://minberdesign.com/collections/watches?page=2",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/all",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/mechanical",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/adventure",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/quartz",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/calibres",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minberdesign.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/products/9191",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/products/eventide-rust-mechanical-movement",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/mastering-the-art-of-watch-pairing",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/collections/oem-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/about-us/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/contact-us/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-5001/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-skeleton-automatic-watch-9018/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-9017/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-9006/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-9082/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-9027/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-5002/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-9164/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-9167/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/9027-5/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-9191/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-watch-8009/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/star-skeleton/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-8002/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/earth-age-copy/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-quartz-watch-9109/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-quartz-watch-9092/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-quartz-watch-9101/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-quartz-watch-9019/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-quartz-calendar-watch-9159/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-6004/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/9236-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-automatic-skeleton-watch-9045/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-skeleton-automatic-watch-8005/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/corduroy-baker-cap-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/steel-skeleton/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/steel-skeleton-2/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/velos-skeleton/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/velos-solar/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/aether-skeleton-43mm/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/apex-skeleton/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://autoshophk.com/en/products/minber-9236-2-skeleton-automatic-watch",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.watchcrunch.com/Hikill27/posts/minber-watches-501111",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/collections/mens-watches",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minberdesign.com/blogs/journal/chinese-watch-manufacturers",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product-category/quartz/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://royalattract.com/collections/minber",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-heritage-open-heart-jc9220g-2-01-silver-black-rubber-strap-autoamtic-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-prism-tourbillon-jc9217g-01-silver-white-silicone-strap-automatic-mens-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-velocity-x-jc5001g-01-green-silicone-strap-automatic-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-aeroforge-skeleton-jc9236g-2-04-gunmatelic-beige-silicon-strap-automatic-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-aether-jc9027g-5-01-white-rubber-strap-automatic-numerical-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/products/minber-cosmos-jc9052g-01-silver-mechenical-movement-black-silicon-strap",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/pages/oem-odm-services",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minber.co/collections/trmsportsseries",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/new-arrival-9027-5",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/minber-new-arrival-9236-2",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/movements/",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/best-square-watches",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberdesign.com/blogs/news/top-5-richard-mille-alternatives-that-won-t-break-the-bank",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatches.com.tw/categories/minber-%E5%90%8D%E9%89%91",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.thewatches.com.tw/categories/m",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minberdesign.com/blogs/journal/introducing-geometric-skeleton-watch",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://www.minberdesign.com/blogs/journal/introducing-velos-skeleton",
+   "passada": 2,
+   "novos": 0
+  },
+  {
+   "url": "https://minberwatches.com/product/minber-2807-automatic-tonneau-movement/",
+   "passada": 2,
+   "novos": 0
+  }
+ ]
+}

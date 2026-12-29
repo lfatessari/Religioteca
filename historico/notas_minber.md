@@ -6,3 +6,4 @@ Lojas com códigos por cor: www.minber.co/collections/all (50 itens, revendedor 
 about: fundada 1988 por Mr. Zou; fábrica quartz 2017, mecânica 2022; prêmios HK 2023 e 2024; >20 países. Ficha antiga da loja oficial redireciona para coleção.
 2ª passada (marca vermelha: 16 cores do Velos Skeleton sem código, minber.co pág. 2 e hourtag pág. 2 não abrem, linha OEM). hourtag.com.my/brand/minber: 9198-1/-3/-5/-6, 9204S, 9204R, 9190-7, 9190-15. thewatches.com.tw: JC9093G, JC6007G.01, JC9102G.01, JC9190G-13.
 MODE: sem site, sem fonte em 9 buscas -> ADIADAS.
+Gravada na v1559: 82 relógios, vermelha (2 passadas, 80 fontes).
