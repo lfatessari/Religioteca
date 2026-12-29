@@ -1,6 +1,6 @@
 {
  "proxima_linha_marcas": 1578,
- "ultima_versao": 1555,
+ "ultima_versao": 1556,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32824,6 +32824,17 @@
    ],
    "relogios": 1490,
    "obs": "Substitui a v1554 (teste; refeita a partir da v1553). 1.490 modelos do arquivo internacional da Alba, cada um com foto conferida (1.303 no site oficial); 36 linhas antigas ganharam foto. Alba: 2.803 linhas. 321 referências sem foto ficaram em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1556,
+   "tipo": "complemento",
+   "marcas": [
+    "Alba"
+   ],
+   "relogios": 1489,
+   "linhas_marca": 2802,
+   "obs": "Versão final do arquivo internacional da Alba (corrige a v1555: saiu AH7AX4X1, sem foto oficial). Cada uma com foto do site oficial internacional, do catálogo japonês da Seiko ou de loja; 22 fotos da Thong Sia são miniaturas de 102 px, que o site recusa. 8 linhas antigas seguem com link de página. 322 referências sem foto em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt. Itens 164-171 dos posts: todos aplicados (v1538 e v1550)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -32937,7 +32948,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T10:05:26Z",
- "ultimo_sinal": "2026-12-29T11:04:19Z"
+ }
 }

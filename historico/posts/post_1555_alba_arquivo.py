@@ -16,7 +16,7 @@ for i,r in enumerate(s0['Relógios'],1):
         w.cell(i,5).value=e; novos[f'C{i}']=u; prev|={('Relógios',i,'C'),('Relógios',i,'E')}
 assert len(novos)==len(F),(len(novos),len(F))
 la=[i for i,r in enumerate(s0['Marcas'],1) if r[0]=='Alba'][0]
-m.cell(la,13).value+=f" | Arquivo internacional em 29/12/2026 (aprovado pelo usuário): entraram {N} modelos antigos, achados no catálogo TheSeikoGuy (2.166 referências, com calibre) e nas listas das lojas e distribuidores oficiais (Filipinas, Malásia, Austrália e outras). Cada código foi conferido pela foto no site oficial albawatches.com ou, quando ela não existe mais, pela foto de uma loja. 'Linha internacional' = a fonte não diz a coleção. Outras 321 referências sem foto nenhuma não entraram; estão em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt. Também ganharam foto mais {len(F)} linhas que só tinham link de página; restam 7."
+m.cell(la,13).value+=f" | Arquivo internacional em 29/12/2026 (aprovado pelo usuário): entraram {N} modelos antigos, achados no catálogo TheSeikoGuy (2.166 referências, com calibre) e nas listas das lojas e distribuidores oficiais (Filipinas, Malásia, Austrália e outras). Cada código foi conferido pela foto no site oficial albawatches.com ou, quando ela não existe mais, pela foto de uma loja. 'Linha internacional' = a fonte não diz a coleção. Outras 322 referências sem foto nenhuma não entraram; estão em historico/alba_arquivo_2026-12-29/sem_foto_nao_gravados.txt. Também ganharam foto mais {len(F)} linhas que só tinham link de página; restam 8."
 prev.add(('Marcas',la,'M'))
 for ws in (m,w):
     for c in ws._cells.values():
