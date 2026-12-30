@@ -33467,7 +33467,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Relio"
+   "Relio",
+   "Restrepo",
+   "Reverius"
   ],
   "linha_marcas": 2021,
   "grande": false,
@@ -33483,6 +33485,8 @@
    "9"
   ],
   "passada": 1,
-  "obs": "Falta 1 fonte para o mínimo de 15; dados_Relio.txt e marca_Relio.json prontos em historico/. Dados da aba Marcas já gravados (v1592)."
- }
+  "obs": "Falta 1 fonte para o mínimo de 15; dados_Relio.txt e marca_Relio.json prontos em historico/. Dados da aba Marcas já gravados (v1592). Restrepo e Reverius: começando em 30/12/2026 (v1593), marcas independentes, notas em historico/notas_<marca>.md se houver."
+ },
+ "em_execucao": "2026-12-30T23:41:21Z",
+ "ultimo_sinal": "2026-12-30T23:41:21Z"
 }
