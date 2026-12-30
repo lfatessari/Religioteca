@@ -1,0 +1,4 @@
+# Notas (30/12/2026) — 65 chamadas de web usadas até aqui (teto 100)
+- Opto Watch Co.: Dubai, só vende PULSEIRAS (não relógios). ADIAR; dados B Emirados Árabes Unidos, C Dubai, G optowatchco.com, fundador Mubarak Ibrahim, logo cdn OPTO_WATCH_CO_logo-white-bacground_1.png
+- Optik Instruments: Horizon em 5 versões: Flagship (amarelo/cinza, polido), Billet (cinzas, escovado, pulseira couro), Technik (azul/vermelho, jateado), Navigator (preto DLC, azul), Solis (branco/cinza, ouro rosa). Henley on Thames, Reino Unido; fundadores da Marloe; KS 27/02-29/03/2018 £276.735, 1.042 apoiadores. Fontes: W&W, DigitalTrends, watchcomplications, watchpro, watches4trade, morningcoffee, stuff, imboldn, coolector, uncrate, kickstarter, explainer.
+- One Eleven (Fossil Group, 2016): SWII, Field, SW1, SW1 36mm; códigos CBOE2006,2007,2008,2019,2025,2026,2028,2030,2040,2053,2054,4000,4006,4007,5004, CMP0001,2,4.
