@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Q8 Horology": "não é marca de relógios: loja multimarca do Kuwait (q8-horology.com), só pulseiras com o próprio nome; dados B, C, D, G, I, K gravados (30/12/2026, v1587)",
     "Plumage Watch Company": "marca seguida pela @microbrand.spotter (Instagram @plumage_watch_company); 5 buscas sem site, loja nem imprensa (só a Peacock, homônima de modelo); Firecrawl sem créditos (30/12/2026, v1585)",
     "Paolo Gianotti": "é uma pessoa, sócio fundador da Aenigma Watches (La Vallée Notizie 2022; Microbrand Atlas), não uma marca; nenhum relógio com o nome dele (30/12/2026, v1580)",
     "Parkhurst": "parkhurstwatches.com recusa a leitura automática (robots) e 4 buscas não trouxeram loja nem imprensa; G gravado; Firecrawl sem créditos (30/12/2026, v1580)",

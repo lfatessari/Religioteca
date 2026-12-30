@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1969,
- "ultima_versao": 1586,
+ "proxima_linha_marcas": 1970,
+ "ultima_versao": 1587,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33250,6 +33250,18 @@
     "Pynchon": 17
    },
    "obs": "Pitot 8, Ponctuel 11, Pynchon 8. G da Pitot vazio de propósito (domínio leva a site adulto). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. ~98 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1587,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Q8 Horology"
+   ],
+   "relogios": 0,
+   "vermelho": false,
+   "fontes": 8,
+   "obs": "Q8 Horology é loja multimarca do Kuwait: dados gravados, modelos adiados. Q&Q SmileSolar em em_andamento (136 relógios, 54 fontes; falta a 3ª passada). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33364,23 +33376,24 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T17:41:31Z",
- "ultimo_sinal": "2026-12-30T17:52:50Z",
  "em_andamento": {
   "marcas": [
    "Q&Q SmileSolar"
   ],
   "linha_marcas": 1975,
   "grande": true,
+  "vermelho": true,
   "relogios": "historico/parcial_QQ_SmileSolar_relogios.txt",
   "fontes": "historico/parcial_QQ_SmileSolar_fontes.txt",
   "notas": "historico/notas_QQ_SmileSolar.md",
   "secoes_feitas": [
    "1",
    "2",
-   "3"
+   "2c",
+   "3",
+   "7"
   ],
-  "passada": 2,
-  "obs": "Q8 Horology é loja multimarca: adiar (dados B,C,D,G,I,K em historico/notas_Q8 Horology.md)"
+  "passada": 3,
+  "obs": "1ª e 2ª passadas prontas (54 fontes, 136 relógios em formato final). Falta a 3ª passada (10+ fontes novas), os dados da aba Marcas (fatos nas notas) e gravar. Lista do que abrir nas notas."
  }
 }
