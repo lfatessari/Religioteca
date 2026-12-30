@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1771,
- "ultima_versao": 1571,
+ "proxima_linha_marcas": 1780,
+ "ultima_versao": 1572,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33036,6 +33036,20 @@
    "vermelho": false,
    "fontes": 97,
    "obs": "Nostas 28, Nottaris 3. Adiada: Notu Watch Company (dados D, G, J gravados; site não abre). Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1572,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Nouveau Monde",
+    "Nullarbor"
+   ],
+   "relogios": 8,
+   "linhas_relogios": "209414-209421",
+   "vermelho": false,
+   "fontes": 27,
+   "obs": "Nouveau Monde 5 (só site oficial), Nullarbor 3. Adiada: NSB Watch (dados B, C, D, G, I, J gravados; site em JavaScript). Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33149,21 +33163,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "ultimo_sinal": "2026-12-30T03:45:34Z",
- "em_execucao": "2026-12-30T03:41:07Z",
- "em_andamento": {
-  "marcas": [
-   "Nouveau Monde",
-   "NSB Watch",
-   "Nullarbor"
-  ],
-  "linha_marcas": 1772,
-  "grande": false,
-  "relogios": "",
-  "fontes": "",
-  "notas": "",
-  "secoes_feitas": [],
-  "passada": 1
  }
 }

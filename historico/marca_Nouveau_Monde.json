@@ -1,0 +1,66 @@
+{
+ "marca": "Nouveau Monde",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados só com o site oficial (nvmwatch.com): a marca tem um único modelo, o Prelude, em cinco cores, sem código de referência. As buscas não trouxeram loja, imprensa nem anúncio, só a campanha da própria marca no Kickstarter.",
+ "so_site_oficial": {
+  "dominio": "nvmwatch.com",
+  "motivo": "Marca lançada em 2025. 5 buscas (nome da marca, NVM, Prelude, fundadores, site oficial) só trouxeram o site oficial e a campanha Kickstarter da própria marca (aberta; não mostra as versões); o Kicktraq não abriu; uma loja com o título \"Nouveau Monde\" vende um perfume; nenhuma loja, imprensa, anúncio ou banco de dados; Firecrawl sem créditos."
+ },
+ "fontes": [
+  {
+   "url": "https://nvmwatch.com/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/collections/all",
+   "passada": 1,
+   "novos": 5
+  },
+  {
+   "url": "https://nvmwatch.com/products/the-prelude-in-charcoal-black",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/products/the-prelude-in-forest-green",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/products/the-prelude-in-great-white-north",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/products/the-prelude-by-nouveau-monde-midnight-blue",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/products/the-prelude-in-smoke-pink",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/pages/about-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/collections/prototypes",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://nvmwatch.com/pages/contact",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
