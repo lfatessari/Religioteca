@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Notu Watch Company": "marca do Instagram @notuwatches; o site oficial notuwatches.com aparece nas buscas, mas não abre para leitura automática (robots.txt sem resposta), e X, Facebook e a loja Jennifer's Jewelers também não abriram; 8 buscas sem outra fonte; nomes vistos nos títulos em historico/notas_Notu_Watch_Company.md; Firecrawl sem créditos; dados D, G, J gravados (29/12/2026, v1571)",
     "Northan": "marca seguida pela @microbrand.spotter (Instagram @northanwatches); 3 buscas só trouxeram nomes parecidos (Northern Watches, Norqain, North Watch); sem site, loja nem imprensa; Firecrawl sem créditos (29/12/2026, v1569)",
     "Noroît": "só existe o site oficial noroit-watches.fr, de uma página só, com um modelo ainda não lançado (KAIRN, Kickstarter futuro); 6 buscas sem fonte de fora; dados B, D, G, I, J gravados (29/12/2026, v1569) — refazer quando o KAIRN sair",
     "Nordika": "marca seguida pela @microbrand.spotter (Instagram @nordikawatches); 6 buscas só trouxeram nomes parecidos (Nordic Marine Instruments, Nordgreen, Nordic Watches); sem site, loja nem imprensa; Firecrawl sem créditos (29/12/2026, v1569)",

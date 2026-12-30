@@ -5,3 +5,4 @@ Fontes vistas na busca: watchh.ae/brands/nostas ; richwatchhouse.com/en/nostas ;
 30/12 02h UTC: site nostasrome.com abre a partir de /products/white-leather-strap e links. Fundador Francesco Nostas, 2019, Roma. IG @nostasrome.
 Nottaris: site nottaris.zuerich (Zurique, Andrea Angelo Nottaris, 2018), abrir por resultados de busca. fuw.ch, weltwoche.ch, gewerbezeitung.ch, kreislauf345.ch.
 Notu: notuwatches.com (BigCommerce) ROBOTS_UNREACHABLE; nomes "20 Series" na busca.
+Feito na v1571: Nostas 28, Nottaris 3, Notu adiada. NOM03/NOM04 só por título; YouTube MePe7ltbLp0 ("Audace Special Edition", Natal) não abriu.
