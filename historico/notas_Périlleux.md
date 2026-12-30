@@ -8,3 +8,4 @@
 - F provável: 490 € (preço cheio) × 6,2257 = R$ 3.051 -> E = 2.
 - Fotos da matéria (9, sem legenda, versão não identificada): https://prointegrirovano.ru/content/images/2026/09/1788294699460_xqst5c.webp etc.
 - PRÓXIMO PASSO: testar o Firecrawl UMA vez (cota renova às 13:43 UTC): kicktraq, kickstarter /description, /rewards, /creator, /comments. Com créditos: catálogo fechado (oficial = Kickstarter com as 4 versões; confirmações prointegrirovano + outra de fora). SEM créditos: pôr em ADIADAS, gravar só os dados confirmados e seguir a fila; não deixar pausada de novo.
+- CONCLUÍDA na v1583: Firecrawl com créditos abriu o Kickstarter (4 versões, fotos por recompensa). Campanha não financiada; nada foi vendido.
