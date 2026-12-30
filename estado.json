@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1926,
- "ultima_versao": 1583,
+ "proxima_linha_marcas": 1932,
+ "ultima_versao": 1584,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33205,6 +33205,19 @@
    "vermelho": false,
    "fontes": 52,
    "obs": "Périlleux 4, Pharos 5, Pierre Dubé 11. Sites da Pharos e da Pierre Dubé fora do ar: lidos pelo Internet Archive via Firecrawl (com créditos nesta execução; 1 crédito por página). Itens 177 a 183 dos posts já estavam aplicados (v1578). ~91 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1584,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Pinet Montrivel"
+   ],
+   "relogios": 6,
+   "linhas_relogios": "209815-209820",
+   "vermelho": false,
+   "fontes": 12,
+   "obs": "Pinet Montrivel 6 (catálogo fechado; site fora do ar, lido no Internet Archive). Pinchbeck e Pitot pausadas em em_andamento, abaixo do mínimo de fontes (~97 chamadas de web, cerca de 30 delas recusadas porque o endereço só tinha vindo do Firecrawl, não da WebSearch). Firecrawl acabou os créditos no meio. Itens 177 a 183 dos posts já estavam aplicados (v1578)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33319,12 +33332,9 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T14:42:00Z",
- "ultimo_sinal": "2026-12-30T14:48:44Z",
  "em_andamento": {
   "marcas": [
    "Pinchbeck",
-   "Pinet Montrivel",
    "Pitot"
   ],
   "linha_marcas": 1931,
@@ -33332,13 +33342,7 @@
   "relogios": "historico/parcial_<marca>_relogios.txt",
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [
-   "2",
-   "2c",
-   "3",
-   "5",
-   "9"
-  ],
-  "passada": 1
+  "passada": 1,
+  "obs": "Pausada em 30/12/2026 (v1584), sem execução viva. Ler as notas antes. Endereços da lista de cada marca só abrem pela WebFetch se vierem de um resultado de WebSearch (endereço vindo só do Firecrawl dá PROVENANCE_REQUIRED). Pitot: não gravar pitotwatches.com em G (o domínio hoje leva a um site adulto)."
  }
 }
