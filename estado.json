@@ -33293,7 +33293,8 @@
  "em_andamento": {
   "marcas": [
    "Pathengers",
-   "Pekhor"
+   "Pekhor",
+   "Périlleux"
   ],
   "linha_marcas": 1888,
   "grande": false,
@@ -33301,6 +33302,8 @@
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_Pathengers_Pekhor.md",
   "passada": 1,
-  "obs": "Pausadas em 30/12/2026 (v1581), sem execução viva: retomar pelas notas. Pathengers precisa de mais 1 fonte ou mais; Pekhor, de 6."
- }
+  "obs": "Retomada em 30/12/2026 (v1582); Périlleux acrescentada."
+ },
+ "em_execucao": "2026-12-30T12:41:39Z",
+ "ultimo_sinal": "2026-12-30T12:41:39Z"
 }
