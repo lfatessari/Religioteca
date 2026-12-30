@@ -33347,7 +33347,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Pitot"
+   "Pitot",
+   "Ponctuel",
+   "Pynchon"
   ],
   "linha_marcas": 1937,
   "grande": false,
@@ -33355,8 +33357,8 @@
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
   "passada": 1,
-  "obs": "Pausada em 30/12/2026 (v1585), sem execução viva. Falta 1 fonte para o mínimo de 15: ler as notas. Pitot: não gravar pitotwatches.com em G (o domínio hoje leva a um site adulto)."
+  "obs": "Pitot com 16 fontes e Ponctuel prontas para gravar; Pynchon em pesquisa (ver notas_Ponctuel.md)."
  },
  "em_execucao": "2026-12-30T16:41:04Z",
- "ultimo_sinal": "2026-12-30T16:41:04Z"
+ "ultimo_sinal": "2026-12-30T16:46:09Z"
 }
