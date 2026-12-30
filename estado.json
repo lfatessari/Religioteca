@@ -33165,16 +33165,20 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-30T04:41:01Z",
- "ultimo_sinal": "2026-12-30T04:41:01Z",
+ "ultimo_sinal": "2026-12-30T04:47:15Z",
  "em_andamento": {
   "marcas": [
    "Oblik",
-   "Odd Hour Co.",
-   "ODE"
+   "ODE",
+   "Officine Maggi"
   ],
   "linha_marcas": 1788,
   "grande": false,
   "passada": 1,
-  "secoes_feitas": []
+  "notas": "historico/notas_Oblik_ODE_Maggi.md",
+  "secoes_feitas": [
+   "1",
+   "2"
+  ]
  }
 }
