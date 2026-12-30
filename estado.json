@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1780,
- "ultima_versao": 1572,
+ "proxima_linha_marcas": 1806,
+ "ultima_versao": 1573,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33050,6 +33050,21 @@
    "vermelho": false,
    "fontes": 27,
    "obs": "Nouveau Monde 5 (só site oficial), Nullarbor 3. Adiada: NSB Watch (dados B, C, D, G, I, J gravados; site em JavaScript). Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1573,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Oblik",
+    "ODE",
+    "Officine Maggi"
+   ],
+   "relogios": 87,
+   "linhas_relogios": "209422-209508",
+   "vermelho": false,
+   "fontes": 158,
+   "obs": "Oblik 59, ODE 11, Officine Maggi 17. Adiada: Odd Hour Co. (sem fontes). Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33163,22 +33178,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T04:41:01Z",
- "ultimo_sinal": "2026-12-30T04:54:56Z",
- "em_andamento": {
-  "marcas": [
-   "Oblik",
-   "ODE",
-   "Officine Maggi"
-  ],
-  "linha_marcas": 1788,
-  "grande": false,
-  "passada": 1,
-  "notas": "historico/notas_Oblik_ODE_Maggi.md",
-  "secoes_feitas": [
-   "1",
-   "2"
-  ]
  }
 }
