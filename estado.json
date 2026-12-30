@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1806,
- "ultima_versao": 1573,
+ "proxima_linha_marcas": 1816,
+ "ultima_versao": 1574,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33065,6 +33065,21 @@
    "vermelho": false,
    "fontes": 158,
    "obs": "Oblik 59, ODE 11, Officine Maggi 17. Adiada: Odd Hour Co. (sem fontes). Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1574,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Officine Sardini",
+    "Oileán (John McGonigle)",
+    "Oliver Green"
+   ],
+   "relogios": 88,
+   "linhas_relogios": "209509-209596",
+   "vermelho": false,
+   "fontes": 161,
+   "obs": "Officine Sardini 64 (61 da loja oficial, 3 de anúncios antigos), Oileán 2, Oliver Green 22. Nenhuma adiada. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33178,26 +33193,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T05:41:21Z",
- "ultimo_sinal": "2026-12-30T05:53:51Z",
- "em_andamento": {
-  "marcas": [
-   "Officine Sardini",
-   "Oileán (John McGonigle)",
-   "Oliver Green"
-  ],
-  "linha_marcas": 1807,
-  "grande": false,
-  "notas": "historico/notas_Sardini_Oilean_OliverGreen.md",
-  "secoes_feitas": [
-   "2",
-   "2c",
-   "3",
-   "5",
-   "6",
-   "7"
-  ],
-  "passada": 1
  }
 }
