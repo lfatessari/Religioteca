@@ -1,0 +1,56 @@
+{
+ "marca": "Raon",
+ "usa_codigos": false,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "observacoes": "Relógios gravados só com o site oficial (raonwatches.com): marca nova, com um único modelo em duas cores. As buscas não trouxeram loja, imprensa, anúncio nem banco de dados; fora do site só há fotos do GON no Threads (@professional_watch_reviews), que não abrem na leitura automática.",
+ "so_site_oficial": {
+  "dominio": "raonwatches.com",
+  "motivo": "Marca nova, um só modelo (GON37). 8 buscas em inglês e coreano ('Raon watches', '\"Raon Watches\" microbrand', 'raon_watches instagram', '라온 워치', 'Raon GON field watch', '\"GON37\"', 'GON37 현무 화강', 'GON37 Miyota 9039 review reddit') não trouxeram loja, imprensa, anúncio nem banco de dados; só fotos do fotógrafo @professional_watch_reviews no Threads (não abrem) e homônimos. Firecrawl sem créditos."
+ },
+ "fontes": [
+  {
+   "url": "https://raonwatches.com/",
+   "passada": 1,
+   "novos": 2
+  },
+  {
+   "url": "https://raonwatches.com/products/watches/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/vision/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/product/gon37-black-bracelet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/product/gon37-cream-bracelet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/support/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/product/gon37-bracelet/",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://raonwatches.com/policies/warranty/",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}
