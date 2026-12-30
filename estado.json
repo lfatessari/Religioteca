@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1846,
- "ultima_versao": 1576,
+ "proxima_linha_marcas": 1859,
+ "ultima_versao": 1577,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33110,6 +33110,20 @@
    ],
    "fontes": 70,
    "obs": "One Eleven 37 (vermelha, 3 passadas), OR3X 1 (catálogo fechado), Orlo 24. Adiadas: Orata (site recusa leitura) e Orizon (nada achado). Firecrawl sem créditos. ~97 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1577,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Ouro",
+    "Outsiders"
+   ],
+   "relogios": 33,
+   "linhas_relogios": "209664-209696",
+   "vermelho": false,
+   "fontes": 51,
+   "obs": "Ouro 3, Outsiders 30. Adiadas: Ortomatic, Orza e Ouroboros Timepieces. Teto de 100 chamadas de web atingido. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33223,20 +33237,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T08:41:08Z",
- "ultimo_sinal": "2026-12-30T08:45:21Z",
- "em_andamento": {
-  "marcas": [
-   "Ouro",
-   "Outsiders"
-  ],
-  "linha_marcas": 1855,
-  "grande": false,
-  "secoes_feitas": [],
-  "passada": 1,
-  "relogios": "historico/parcial_Outsiders_relogios.txt",
-  "fontes": "historico/parcial_Outsiders_fontes.txt",
-  "notas": "historico/notas_bateria_1577.md"
  }
 }
