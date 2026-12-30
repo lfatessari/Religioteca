@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1816,
- "ultima_versao": 1574,
+ "proxima_linha_marcas": 1831,
+ "ultima_versao": 1575,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33080,6 +33080,19 @@
    "vermelho": false,
    "fontes": 161,
    "obs": "Officine Sardini 64 (61 da loja oficial, 3 de anúncios antigos), Oileán 2, Oliver Green 22. Nenhuma adiada. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1575,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Optik Instruments"
+   ],
+   "relogios": 5,
+   "linhas_relogios": "209597-209601",
+   "vermelho": false,
+   "fontes": 15,
+   "obs": "Adiada: Opto Watch Co. (só vende pulseiras; dados gravados). One Eleven Watches em andamento (38 linhas parciais, 30 fontes); teto de 100 chamadas de web atingido. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33194,18 +33207,23 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T06:41:02Z",
- "ultimo_sinal": "2026-12-30T06:43:36Z",
  "em_andamento": {
   "marcas": [
-   "One Eleven Watches",
-   "Optik Instruments",
-   "Opto Watch Co."
+   "One Eleven Watches"
   ],
   "linha_marcas": 1825,
   "grande": false,
-  "passada": 1,
+  "relogios": "historico/parcial_OneEleven_relogios.txt",
+  "fontes": "historico/parcial_OneEleven_fontes.txt",
   "notas": "historico/notas_OneEleven_Optik_Opto.md",
-  "secoes_feitas": []
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3",
+   "7",
+   "9"
+  ],
+  "passada": 2,
+  "obs": "Marca a pintar de vermelho; faltam fontes novas na 2ª passada e resolver os itens 'a conferir'. Dados da aba Marcas também por gravar (ver notas). Depois dela, completar com as próximas do proxima_completa.py se houver cota."
  }
 }

@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Opto Watch Co.": "não faz relógios: o site oficial optowatchco.com (Dubai) vende só pulseiras e acessórios; dados B, C, D, G, I, K gravados (30/12/2026, v1575) — refazer se a marca lançar relógios",
     "Odd Hour Co.": "marca seguida pela @microbrand.spotter (Instagram @oddhourco); 6 buscas sem site, loja nem imprensa; oddhour.co.uk é homônima (liga @oddhourwatches, relógios digitais); Firecrawl sem créditos (30/12/2026, v1573)",
     "NSB Watch": "site oficial nsbwatch.com abre sem mostrar os produtos (JavaScript; 13 páginas tentadas); só 4 páginas de fora úteis (MrWatch93 e WatchCrunch), abaixo do mínimo; nomes e pistas em historico/notas_NSB_Watch.md; Firecrawl sem créditos; dados B, C, D, G, I, J gravados (30/12/2026, v1572)",
     "Notu Watch Company": "marca do Instagram @notuwatches; o site oficial notuwatches.com aparece nas buscas, mas não abre para leitura automática (robots.txt sem resposta), e X, Facebook e a loja Jennifer's Jewelers também não abriram; 8 buscas sem outra fonte; nomes vistos nos títulos em historico/notas_Notu_Watch_Company.md; Firecrawl sem créditos; dados D, G, J gravados (29/12/2026, v1571)",
