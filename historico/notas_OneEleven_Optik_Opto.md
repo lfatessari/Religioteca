@@ -2,7 +2,7 @@
 Teto desta execução: 100 chamadas de web (buscas + páginas), todas usadas.
 ## Opto Watch Co. – ADIADA: só vende pulseiras (Dubai). Dados gravados na v1575.
 ## Optik Instruments – FEITA na v1575 (5 relógios, 15 fontes).
-## One Eleven Watches – A RETOMAR (nada gravado ainda na planilha: nem dados, nem modelos)
+## One Eleven Watches – FEITA na v1576 (37 relógios)
 - parcial_OneEleven_relogios.txt: 38 linhas; as marcadas "a identificar"/"conferir" precisam ser resolvidas ou reescritas antes de gravar; nada de "só título" sem dizer isso em E.
 - parcial_OneEleven_fontes.txt: 21 fontes na 1ª passada e 9 na 2ª (o campo "novos" ficou vazio: distribuir pela origem dos relógios). A marca deve ficar VERMELHA (numeração CBOE2000–2055 com muitos buracos, linha encerrada); falta pelo menos 1 fonte nova na 2ª passada para a trava, e convém fazer 5 ou mais.
 - Próximos passos: ebay.com/p/21027281827, /p/15043214742, /p/27043204230?iid=402939258217, /p/19025621849, christ.de CBOE2024, amazon.ca B07WW1JDQ9, amazon.sg B07RQW9SDX, roomie.jp/2020/01/588861/, fossil.com LE1113 (Limited Edition Solar Watch Box Set: ver se é One Eleven), windupwatchshop.com/products/one-eleven-earth-day-watch-2021 (buscar antes). Buscar CMP0002, CMP0003, CBOE2002, 2004, 2005, 2010–2023, 2031–2052.

@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1831,
- "ultima_versao": 1575,
+ "proxima_linha_marcas": 1846,
+ "ultima_versao": 1576,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33093,6 +33093,23 @@
    "vermelho": false,
    "fontes": 15,
    "obs": "Adiada: Opto Watch Co. (só vende pulseiras; dados gravados). One Eleven Watches em andamento (38 linhas parciais, 30 fontes); teto de 100 chamadas de web atingido. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1576,
+   "tipo": "passada_unica",
+   "marcas": [
+    "One Eleven Watches",
+    "OR3X",
+    "Orlo"
+   ],
+   "relogios": 62,
+   "linhas_relogios": "209602-209663",
+   "vermelho": [
+    "One Eleven Watches"
+   ],
+   "fontes": 70,
+   "obs": "One Eleven 37 (vermelha, 3 passadas), OR3X 1 (catálogo fechado), Orlo 24. Adiadas: Orata (site recusa leitura) e Orizon (nada achado). Firecrawl sem créditos. ~97 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33206,26 +33223,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "One Eleven Watches"
-  ],
-  "linha_marcas": 1825,
-  "grande": false,
-  "relogios": "historico/parcial_OneEleven_relogios.txt",
-  "fontes": "historico/parcial_OneEleven_fontes.txt",
-  "notas": "historico/notas_OneEleven_Optik_Opto.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3",
-   "7",
-   "9"
-  ],
-  "passada": 2,
-  "obs": "Marca a pintar de vermelho; faltam fontes novas na 2ª passada e resolver os itens 'a conferir'. Dados da aba Marcas também por gravar (ver notas). Depois dela, completar com as próximas do proxima_completa.py se houver cota."
- },
- "em_execucao": "2026-12-30T07:41:00Z",
- "ultimo_sinal": "2026-12-30T07:47:07Z"
+ }
 }
