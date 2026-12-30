@@ -33110,7 +33110,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-30T00:41:06Z",
- "ultimo_sinal": "2026-12-30T00:41:06Z",
+ "ultimo_sinal": "2026-12-30T00:47:47Z",
  "em_andamento": {
   "marcas": [
    "Nordberg",
@@ -33121,8 +33121,12 @@
   "grande": false,
   "relogios": "",
   "fontes": "",
-  "notas": "",
-  "secoes_feitas": [],
+  "notas": "historico/notas_Nordberg.md",
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3"
+  ],
   "passada": 1
  }
 }
