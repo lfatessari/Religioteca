@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1871,
- "ultima_versao": 1579,
+ "proxima_linha_marcas": 1882,
+ "ultima_versao": 1580,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33149,6 +33149,20 @@
    "vermelho": false,
    "fontes": 34,
    "obs": "Paeros 1 (só site oficial), Pancerna 5 (catálogo fechado), Pancor 9. Nenhuma adiada. Firecrawl sem créditos. ~81 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1580,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Panom",
+    "Pantheum Roma"
+   ],
+   "relogios": 15,
+   "linhas_relogios": "209757-209771",
+   "vermelho": false,
+   "fontes": 35,
+   "obs": "Panom 5 (catálogo fechado), Pantheum Roma 10. Adiadas: Paolo Gianotti (pessoa, sócio da Aenigma) e Parkhurst (site recusa leitura). Firecrawl sem créditos. ~88 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33262,19 +33276,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T10:41:11Z",
- "ultimo_sinal": "2026-12-30T10:47:13Z",
- "em_andamento": {
-  "marcas": [
-   "Panom",
-   "Pantheum Roma",
-   "Paolo Gianotti"
-  ],
-  "linha_marcas": 1873,
-  "grande": false,
-  "passada": 1,
-  "secoes_feitas": [],
-  "notas": "historico/notas_Panom.md"
  }
 }

@@ -36,6 +36,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Paolo Gianotti": "é uma pessoa, sócio fundador da Aenigma Watches (La Vallée Notizie 2022; Microbrand Atlas), não uma marca; nenhum relógio com o nome dele (30/12/2026, v1580)",
+    "Parkhurst": "parkhurstwatches.com recusa a leitura automática (robots) e 4 buscas não trouxeram loja nem imprensa; G gravado; Firecrawl sem créditos (30/12/2026, v1580)",
     "Ortomatic": "ortomaticwatches.com (dado no Facebook da marca) não abre pela WebFetch (PROVENANCE), Facebook bloqueia robôs e nenhuma fonte traz modelos (30/12/2026, v1577)",
     "Orza": "marca não identificada em 6 buscas (só Orazza, Orsa, Orzu) (30/12/2026, v1577)",
     "Ouroboros Timepieces": "marca não identificada; só o relógio Ouroboros de Mikhail Goncharov (SJX 2021), sem ligação confirmada (30/12/2026, v1577)",
