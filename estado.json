@@ -33135,5 +33135,21 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
+ },
+ "em_execucao": "2026-12-30T02:41:09Z",
+ "ultimo_sinal": "2026-12-30T02:41:09Z",
+ "em_andamento": {
+  "marcas": [
+   "Nostas",
+   "Nottaris",
+   "Notu Watch Company"
+  ],
+  "linha_marcas": 1769,
+  "grande": false,
+  "relogios": "historico/parcial_Nostas_relogios.txt",
+  "fontes": "historico/parcial_Nostas_fontes.txt",
+  "notas": "historico/notas_Nostas.md",
+  "secoes_feitas": [],
+  "passada": 1
  }
 }
