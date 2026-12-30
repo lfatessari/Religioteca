@@ -33306,14 +33306,17 @@
  },
  "em_andamento": {
   "marcas": [
-   "Périlleux"
+   "Périlleux",
+   "Pharos",
+   "Pierre Dubé Watch Works"
   ],
   "linha_marcas": 1905,
   "grande": false,
-  "relogios": "historico/parcial_Périlleux_relogios.txt",
-  "fontes": "historico/parcial_Périlleux_fontes.txt",
-  "notas": "historico/notas_Périlleux.md",
-  "passada": 1,
-  "obs": "Pausada em 30/12/2026 (v1582), sem execução viva. Testar o Firecrawl uma vez; sem créditos, ir para ADIADAS com os dados confirmados (ver notas) e seguir a fila."
- }
+  "relogios": "historico/parcial_<marca>_relogios.txt",
+  "fontes": "historico/parcial_<marca>_fontes.txt",
+  "notas": "historico/notas_<marca>.md",
+  "passada": 1
+ },
+ "em_execucao": "2026-12-30T13:41:37Z",
+ "ultimo_sinal": "2026-12-30T13:41:37Z"
 }
