@@ -10,3 +10,5 @@
 ## Retomada 30/12/2026 (2ª execução)
 - Albion Blue 2.995 libras, 41 mm, 50 peças; Lambeth Dark 2.995, 270 peças; Cathedral 3.000, 39 mm, ETA 2824-2 com data, 2026; Sigma 1.995, 36 mm, azul-petróleo, indisponível; Infinity 2.695, 37 mm, ETA 2824-2.
 - Lincoln 50 peças, 42 mm, ETA 2824-2; Orpheus 42 mm, Unitas 6498, pré-venda; George 36 mm.
+
+GRAVADA na v1585: 40 relógios, vermelha (35 + 10 fontes). 3ª passada não feita (limite de 100 consultas).

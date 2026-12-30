@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1932,
- "ultima_versao": 1584,
+ "proxima_linha_marcas": 1931,
+ "ultima_versao": 1585,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33218,6 +33218,19 @@
    "vermelho": false,
    "fontes": 12,
    "obs": "Pinet Montrivel 6 (catálogo fechado; site fora do ar, lido no Internet Archive). Pinchbeck e Pitot pausadas em em_andamento, abaixo do mínimo de fontes (~97 chamadas de web, cerca de 30 delas recusadas porque o endereço só tinha vindo do Firecrawl, não da WebSearch). Firecrawl acabou os créditos no meio. Itens 177 a 183 dos posts já estavam aplicados (v1578)."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1585,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Pinchbeck"
+   ],
+   "relogios": 40,
+   "linhas_relogios": "209821-209860",
+   "vermelho": true,
+   "fontes": 45,
+   "obs": "Pinchbeck 40 (35 + 10 fontes; a 3ª passada não foi feita). Pitot continua em em_andamento (14 fontes, 8 relógios, falta 1 fonte). Plumage Watch Company adiada. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl com 1 crédito só. 100 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33334,18 +33347,14 @@
  },
  "em_andamento": {
   "marcas": [
-   "Pinchbeck",
-   "Pitot",
-   "Plumage Watch Company"
+   "Pitot"
   ],
-  "linha_marcas": 1931,
+  "linha_marcas": 1937,
   "grande": false,
   "relogios": "historico/parcial_<marca>_relogios.txt",
   "fontes": "historico/parcial_<marca>_fontes.txt",
   "notas": "historico/notas_<marca>.md",
   "passada": 1,
-  "obs": "Pausada em 30/12/2026 (v1584), sem execução viva. Ler as notas antes. Endereços da lista de cada marca só abrem pela WebFetch se vierem de um resultado de WebSearch (endereço vindo só do Firecrawl dá PROVENANCE_REQUIRED). Pitot: não gravar pitotwatches.com em G (o domínio hoje leva a um site adulto)."
- },
- "em_execucao": "2026-12-30T15:41:24Z",
- "ultimo_sinal": "2026-12-30T15:47:06Z"
+  "obs": "Pausada em 30/12/2026 (v1585), sem execução viva. Falta 1 fonte para o mínimo de 15: ler as notas. Pitot: não gravar pitotwatches.com em G (o domínio hoje leva a um site adulto)."
+ }
 }

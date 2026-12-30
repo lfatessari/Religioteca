@@ -5,3 +5,10 @@
 - O Jolly Rogers com pulseira de couro Horween é só opção de pulseira.
 - Falta: protótipo F-16 Fighting Falcon (crowdfundingpr.org, indiegogo "fighter-jet-inspired-mechanical-watch"); mais 8 fontes (mensaxis, watchdavid, crowdfundingpr, einnews, watchuseek.com/order-your-pitot…, indiegogo update 10: só vieram pelo Firecrawl, refazer pela WebSearch); se o F/A-18 foi entregue (novidade do Kickstarter de 26/08/2024).
 - Não abriram: linkedin (robots), einnews (limite), wristwatchreview.co.uk, museumofflightstore (404), ficha do Tribute no arquivo.
+
+## 2ª execução de 30/12/2026: 14 fontes, 8 linhas. FALTA SÓ 1 FONTE para o mínimo de 15
+- Primeiro tentar https://www.einnews.com/pr_news/527528547/pitot-watches-present-the-f-14-tomcat-inspired-aviator-watch-series (veio de WebSearch; deu só limite temporário). Depois Instagram/Picuki ou Firecrawl no Kickstarter de 2019 (/pitot-f14-watches-inspired-by-the-f14-tomcat-fighter-jet). Achada 1 fonte, gravar.
+- 5 desenhos do F-14 (YouTube): Tomcat, Jolly Rogers, Blue PVD, Red Blue Brushed (= "aço escovado"), Iceblue. A GadgetFlow (19/09/2019) mostra os mesmos 4 sem citar a marca.
+- F/A-18: cronógrafo, titânio de 44 mm, Ronda 5021.D; pré-venda de 302 euros. O primeiro relógio (protótipo) era inspirado no F-16, sem foto nem dados.
+- História: nome em homenagem a Henri Pitot, inventor do tubo de Pitot (wristwatchreview.co.uk).
+- Não abriram: manontime, x.com, indiegogo (só a página inicial).
