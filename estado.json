@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1712,
- "ultima_versao": 1567,
+ "proxima_linha_marcas": 1750,
+ "ultima_versao": 1568,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32980,6 +32980,21 @@
    "vermelho": false,
    "fontes": 167,
    "obs": "Neev 105 (90 do catálogo atual, 15 fora do catálogo; 5 sem foto). Próximas: Neue Timepieces e Névé. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1568,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Nine Studio",
+    "Nitron",
+    "Noema"
+   ],
+   "relogios": 99,
+   "linhas_relogios": "209251-209349",
+   "vermelho": false,
+   "fontes": 160,
+   "obs": "Nine Studio 5, Nitron 90, Noema 4 (só site oficial). Adiadas: Neue Timepieces, Névé, Noco. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33093,21 +33108,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-29T23:41:13Z",
- "ultimo_sinal": "2026-12-30T00:00:42Z",
- "em_andamento": {
-  "marcas": [
-   "Nine Studio",
-   "Nitron",
-   "Noema"
-  ],
-  "linha_marcas": 1736,
-  "grande": false,
-  "relogios": "",
-  "fontes": "",
-  "notas": "historico/notas_NineStudio_Nitron_Noema.md",
-  "secoes_feitas": [],
-  "passada": 1
  }
 }
