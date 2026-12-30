@@ -6,3 +6,7 @@
 - Não abriram: haroldpinchbeck.co.uk/lindum-parchment e /the-inigo, thewatchforum, watchfreeks; haroldpinchbeck.com não era da marca em 2018. /sold-out não lista modelos.
 - Peças únicas (Watchmaker's Special) não são publicadas: ver se fica vermelha (2ª passada de 10 fontes).
 - As fotos do Lindum Parchment e do George vêm de imagens do site oficial com esse nome no arquivo (a do Lindum chama-se só "Lindum": conferir).
+
+## Retomada 30/12/2026 (2ª execução)
+- Albion Blue 2.995 libras, 41 mm, 50 peças; Lambeth Dark 2.995, 270 peças; Cathedral 3.000, 39 mm, ETA 2824-2 com data, 2026; Sigma 1.995, 36 mm, azul-petróleo, indisponível; Infinity 2.695, 37 mm, ETA 2824-2.
+- Lincoln 50 peças, 42 mm, ETA 2824-2; Orpheus 42 mm, Unitas 6498, pré-venda; George 36 mm.
