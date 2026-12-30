@@ -31,3 +31,5 @@ I (fatos): Q&Q de 1976, em ~120 países, >10 milhões/ano; SmileSolar de 2013, c
 ## 3ª passada (30/12/2026, 2ª execução do dia): em curso, ~70 consultas usadas
 Fotos boas em store.ontime-move.watch/Contents/ProductImages/0/<REF>_LL.jpg (lista de 43; vista só a pág. 1 com 24). Fichas RP18-002/005/009/010 têm foto (cdn/shop/products/RP18J0xx_CutN_1024x.jpg).
 Novos a gravar: RP00J003Y (vermelho/preto; foto m.media-amazon.com/images/I/619ELyXtRlL._AC_SL3840_.jpg), RP00J009Y (flipkart), RP00J028Y (digitec), RP01J008Y, RP01-001, RP01-809 (Peanuts Snoopy e Woodstock preto), R02A-501VK/R03A-501VK (Papier Tigre Le Bleu M/S), R02A-502VK/R03A-500VK (Le Rose M/S), R01A-521VK (Star Wars), RP30-001 branco, RP30-002 preto, 20BAR 003 amarelo, RP10-007/009/010/011/012 (beforward, só título), 7 Red List 2015 (nomes no prnewswire), The Park Shop.
+
+## GRAVADA na v1588 (30/12/2026): 173 relógios, 107 fontes, 3 passadas.

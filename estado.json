@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1970,
- "ultima_versao": 1587,
+ "proxima_linha_marcas": 1975,
+ "ultima_versao": 1588,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33262,6 +33262,19 @@
    "vermelho": false,
    "fontes": 8,
    "obs": "Q8 Horology é loja multimarca do Kuwait: dados gravados, modelos adiados. Q&Q SmileSolar em em_andamento (136 relógios, 54 fontes; falta a 3ª passada). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1588,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Q&Q SmileSolar"
+   ],
+   "relogios": 173,
+   "linhas_relogios": "209888-210060",
+   "vermelho": true,
+   "fontes": 107,
+   "obs": "3 passadas (98+24+26 atribuídos às fontes; 37 novos na 3ª). 62 linhas com link de página no lugar da foto. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33375,27 +33388,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Q&Q SmileSolar"
-  ],
-  "linha_marcas": 1975,
-  "grande": true,
-  "vermelho": true,
-  "relogios": "historico/parcial_QQ_SmileSolar_relogios.txt",
-  "fontes": "historico/parcial_QQ_SmileSolar_fontes.txt",
-  "notas": "historico/notas_QQ_SmileSolar.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "7"
-  ],
-  "passada": 3,
-  "obs": "1ª e 2ª passadas prontas (54 fontes, 136 relógios em formato final). Falta a 3ª passada (10+ fontes novas), os dados da aba Marcas (fatos nas notas) e gravar. Lista do que abrir nas notas."
- },
- "em_execucao": "2026-12-30T18:41:47Z",
- "ultimo_sinal": "2026-12-30T18:49:12Z"
+ }
 }
