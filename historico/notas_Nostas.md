@@ -1,0 +1,4 @@
+# Nostas (linha 1769) — pistas, ainda NÃO pesquisada
+Marca de Roma; linhas Audace (NA01, NA02, NA04, NA05, NA5-01 Audace 500, GMT) e Monarchia (NOM08, NH35).
+Fontes vistas na busca: watchh.ae/brands/nostas ; richwatchhouse.com/en/nostas ; amazon.co.uk B0CNNG13MY ; auctionlab.news ; wornandwound.com/?p=136356 ; usa.watchpro.com/?p=93897 ; oracleoftime.com/nostas-audace-collection/ ; catawiki.com/en/l/99904224, 104307125, 102976771, 103920421, 99860647, 100316736, 105682478, 104308125, 105064733 ; preloved.co.uk 631151488 e 631152157 ; relojes-especiales.com
+# Nottaris (linha 1770): a busca "Nottaris Swiss watches" não trouxe nada; tentar outras.
