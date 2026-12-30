@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1882,
- "ultima_versao": 1580,
+ "proxima_linha_marcas": 1894,
+ "ultima_versao": 1581,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33163,6 +33163,19 @@
    "vermelho": false,
    "fontes": 35,
    "obs": "Panom 5 (catálogo fechado), Pantheum Roma 10. Adiadas: Paolo Gianotti (pessoa, sócio da Aenigma) e Parkhurst (site recusa leitura). Firecrawl sem créditos. ~88 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1581,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Pawl"
+   ],
+   "relogios": 16,
+   "linhas_relogios": "209772-209787",
+   "vermelho": false,
+   "fontes": 27,
+   "obs": "Pawl 16 (só site oficial). Pathengers e Pekhor pausadas em em_andamento, abaixo do mínimo de fontes (limite de web da execução ultrapassado, ~139 chamadas). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33277,17 +33290,17 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T11:40:59Z",
- "ultimo_sinal": "2026-12-30T11:45:07Z",
  "em_andamento": {
   "marcas": [
    "Pathengers",
-   "Pawl",
    "Pekhor"
   ],
   "linha_marcas": 1888,
   "grande": false,
-  "notas": "historico/notas_Pathengers_Pawl_Pekhor.md",
-  "obs": "ver notas"
+  "relogios": "historico/parcial_<marca>_relogios.txt",
+  "fontes": "historico/parcial_<marca>_fontes.txt",
+  "notas": "historico/notas_Pathengers_Pekhor.md",
+  "passada": 1,
+  "obs": "Pausadas em 30/12/2026 (v1581), sem execução viva: retomar pelas notas. Pathengers precisa de mais 1 fonte ou mais; Pekhor, de 6."
  }
 }

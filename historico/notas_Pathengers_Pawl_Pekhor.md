@@ -1,4 +1,0 @@
-# Pathengers: site bloqueado (robots). 2 modelos Triomphe (City) e Orcia (Wild), 42 mm, quartzo Miyota 2025, 255 €; Paris; 2021; Bellon, Ioli, Marmeys. Rio em pré-venda (Trustpilot 2024) a buscar.
-Fontes: numero.com (2), commeuncamion, mrwatch93, iscparis-alumni, luxurylifestylemag, trustpilot, promos.fr
-# Pawl = PAWL Studio (pawlstudio.com), Adelaide, Dan Pawlyk. 16 relógios: Core Origin Green/Black, Series One Evergreen/Greyscale/Oceanis, Atelier Verde/Noir/Azure/Skeleton, Nocturne, Aurel Pilbara/Noctis, Series A Blu/Peacock, Women's Edit Prism Bloom/Blush. Sem SKU. Confirmar @pawlwatches.
-# Pekhor: pekhor.ch bloqueado (robots inacessível). PK-01 (PK-01HFS) em 4 cores x60 (powerwatch.jp), 2.690 CHF, Sellita SW-300, 42 mm; Tsetén Dorje Gyaltsur; Rapperswil-Jona. Fontes gphg (en/fr), powerwatch.jp
