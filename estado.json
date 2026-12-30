@@ -33365,17 +33365,20 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-30T17:41:31Z",
- "ultimo_sinal": "2026-12-30T17:41:31Z",
+ "ultimo_sinal": "2026-12-30T17:44:50Z",
  "em_andamento": {
   "marcas": [
-   "Q8 Horology"
+   "Q&Q SmileSolar"
   ],
-  "linha_marcas": 1970,
-  "grande": false,
-  "relogios": "historico/parcial_Q8 Horology_relogios.txt",
-  "fontes": "historico/parcial_Q8 Horology_fontes.txt",
-  "notas": "historico/notas_Q8 Horology.md",
-  "secoes_feitas": [],
-  "passada": 1
+  "linha_marcas": 1975,
+  "grande": true,
+  "relogios": "historico/parcial_QQ_SmileSolar_relogios.txt",
+  "fontes": "historico/parcial_QQ_SmileSolar_fontes.txt",
+  "notas": "historico/notas_QQ_SmileSolar.md",
+  "secoes_feitas": [
+   "1"
+  ],
+  "passada": 1,
+  "obs": "Q8 Horology é loja multimarca: adiar (dados B,C,D,G,I,K em historico/notas_Q8 Horology.md)"
  }
 }
