@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2014,
- "ultima_versao": 1591,
+ "proxima_linha_marcas": 2027,
+ "ultima_versao": 1592,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33333,6 +33333,24 @@
     "Red 5 Watch Works": 17
    },
    "obs": "Reconvilier 24 (vermelha, 2 passadas), Red 5 3. RC Watch Co adiada. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 98 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1592,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Remora",
+    "Research Watch Lab"
+   ],
+   "relogios": 25,
+   "linhas_relogios": "210126-210150",
+   "vermelho": [],
+   "fontes": {
+    "Remora": 20,
+    "Research Watch Lab": 19,
+    "Relio": 14
+   },
+   "obs": "Remora 17, Research Watch Lab 8. Relio: dados gravados, 4 relógios prontos à espera de 1 fonte (em_andamento). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web (limite)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33447,20 +33465,24 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T22:41:25Z",
- "ultimo_sinal": "2026-12-30T22:48:49Z",
  "em_andamento": {
   "marcas": [
-   "Relio",
-   "Remora",
-   "Research Watch Lab"
+   "Relio"
   ],
   "linha_marcas": 2021,
   "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_Relio_Remora_Research.md",
-  "secoes_feitas": [],
-  "passada": 1
+  "relogios": "historico/parcial_Relio_relogios.txt",
+  "fontes": "historico/parcial_Relio_fontes.txt",
+  "notas": "historico/notas_Relio.md",
+  "secoes_feitas": [
+   "1",
+   "2",
+   "2c",
+   "3",
+   "7",
+   "9"
+  ],
+  "passada": 1,
+  "obs": "Falta 1 fonte para o mínimo de 15; dados_Relio.txt e marca_Relio.json prontos em historico/. Dados da aba Marcas já gravados (v1592)."
  }
 }
