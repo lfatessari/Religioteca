@@ -1,0 +1,6 @@
+# Norton Peak (linha 1768) — dimensionada em 29/12/2026 (v1569), ainda NÃO gravada
+Tratar como GRANDE (configurador: case, brancard, dial, hand, strap, buckle) → sozinha. Sion, Valais; fundador Lucas Cucinotta; nov/2025. O web-fetch limita o nº de páginas de nortonpeak.com por ajudante: dividir em vários.
+Refs (home, CHF a partir de): Skeleton 41 NP-SKT-41 5160; Skeleton 44 NP-SKT-44 5660; Lady 30 NP-LDY-30 4160; Lady 37 NP-LDY-37 4660; Chrono 43 NP-CHRONO-43 7160; Flying Tourbillon 44 NP-TBN-44 25000; FC Sion 41 NP-FCS-41 2400.
+Já lidas: nortonpeak.com/en ; /en/the-norton-peak-concept-3436 ; worldtempus 83765 (Lady, 3 fotos: branca, azul, preta) e 83395 (Skeleton, 5 combinações) ; valais-economy.ch.
+Vistas na busca, a abrir: /en/watches/ ; /en/products/norton-peak-flying-tourbillon-44-4847 ; .../norton-peak-chrono-43-700 ; .../norton-peak-fc-sion-41-5082 ; .../norton-peak-skeleton-41-5031 ; .../norton-peak-skeleton-44-5029?case=BLACK&... ; /en/news/norton-peak-unveils-the-skeleton-41-44-5258 ; /en/news/fc-sion-...-5102 ; /en/movements/sw400-skeleton-sellita/ ; PDFs press-release-norton-peak-lady-30-37-en.pdf e norton-peak-press-release-27-11-25-fr.pdf ; masculin.com/montre/906680 ; presseportal.ch/fr/pm/100103155/100936984
+# Nostas (linha 1769): há fontes: watchh.ae/brands/nostas, richwatchhouse.com/en/nostas, amazon.co.uk B0CNNG13MY, auctionlab.news

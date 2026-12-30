@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1750,
- "ultima_versao": 1568,
+ "proxima_linha_marcas": 1761,
+ "ultima_versao": 1569,
  "historico": [
   {
    "data": "2026-10-16",
@@ -32995,6 +32995,20 @@
    "vermelho": false,
    "fontes": 160,
    "obs": "Nine Studio 5, Nitron 90, Noema 4 (só site oficial). Adiadas: Neue Timepieces, Névé, Noco. Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-29",
+   "versao": 1569,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Nordberg",
+    "Nordvik"
+   ],
+   "relogios": 18,
+   "linhas_relogios": "209350-209367",
+   "vermelho": false,
+   "fontes": 37,
+   "obs": "Nordberg 3, Nordvik 15. Adiadas: Nordika, Northan, Noroît (dados gravados). Próxima: Norton Peak, grande (configurador), sozinha; pistas em historico/notas_Norton_Peak.md. Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33108,25 +33122,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T00:41:06Z",
- "ultimo_sinal": "2026-12-30T00:47:47Z",
- "em_andamento": {
-  "marcas": [
-   "Nordberg",
-   "Nordika",
-   "Nordvik"
-  ],
-  "linha_marcas": 1754,
-  "grande": false,
-  "relogios": "",
-  "fontes": "",
-  "notas": "historico/notas_Nordberg.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3"
-  ],
-  "passada": 1
  }
 }
