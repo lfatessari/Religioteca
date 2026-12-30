@@ -10,3 +10,6 @@ K https://fb93b89637.clvaw-cdnwnd.com/264f18de036794a5ca22747967faca52/200000021
 F: 12M 4.115 euros (Total Design Reviews, 2018) × 6,2257 = R$ 25.619 -> E = 5.
 História: Simo Ylitalo, nascido em 1967; formado em 1991 na escola finlandesa de relojoaria; Piaget 1992-95; Renaud et Papi 1995-98; professor em Tapiola (Espoo); 2006-07 na oficina de Kari Voutilainen (site oficial about-us, MasterHorologer, Kellokulta 2019). Oficina fundada em 2007 (oficial; registro em 18/10/2007 na Asiakastieto), no início consertos e restauração (Kellokulta). Primeiro relógio próprio em 2011 (oficial, Rannekello.fi). 18M apresentado na primavera de 2018 como conceito (Kellokulta).
 Fotos extras do 18M: http://www.kellokulta.fi/wp-content/uploads/2019/01/RajamäenKellotehdas_18M-1024x683.jpg ; 12M oficial: https://fb93b89637.clvaw-cdnwnd.com/264f18de036794a5ca22747967faca52/200000079-e127ae127d/kellot-14-1000.jpeg?ph=fb93b89637
+
+## Retomada 30/12/2026 (20h40 UTC)
+Achado o Mr Yellow (GPHG 2025, 5.300 CHF). 1ª passada encerrada com 16 fontes, 8 das 10 cores -> vermelha; 2ª passada em curso (2 de 10). NÃO ABREM: pinterest, linkedin, proff.fi, totaldesignreviews (URL longa).
