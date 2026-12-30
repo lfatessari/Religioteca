@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1859,
- "ultima_versao": 1578,
+ "proxima_linha_marcas": 1871,
+ "ultima_versao": 1579,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33134,6 +33134,21 @@
    ],
    "relogios": 45,
    "obs": "Itens 177 a 183 (D, E, F, I, M; 45 relógios novos, 157 no total; Challenger GMT renomeado). Script historico/posts/post_1578_albert_riele.py."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1579,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Paeros",
+    "Pancerna Watch Co.",
+    "Pancor Watch Co."
+   ],
+   "relogios": 15,
+   "linhas_relogios": "209742-209756",
+   "vermelho": false,
+   "fontes": 34,
+   "obs": "Paeros 1 (só site oficial), Pancerna 5 (catálogo fechado), Pancor 9. Nenhuma adiada. Firecrawl sem créditos. ~81 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33247,21 +33262,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T09:40:55Z",
- "ultimo_sinal": "2026-12-30T09:51:03Z",
- "em_andamento": {
-  "marcas": [
-   "Paeros",
-   "Pancerna Watch Co.",
-   "Pancor Watch Co."
-  ],
-  "linha_marcas": 1867,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_<marca>.md",
-  "secoes_feitas": [],
-  "passada": 1
  }
 }
