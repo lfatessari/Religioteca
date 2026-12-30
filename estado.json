@@ -33124,7 +33124,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-30T01:41:02Z",
- "ultimo_sinal": "2026-12-30T01:41:02Z",
+ "ultimo_sinal": "2026-12-30T01:44:16Z",
  "em_andamento": {
   "marcas": [
    "Norton Peak"
@@ -33134,7 +33134,12 @@
   "relogios": "historico/parcial_Norton_Peak_relogios.txt",
   "fontes": "historico/parcial_Norton_Peak_fontes.txt",
   "notas": "historico/notas_Norton_Peak.md",
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "2c",
+   "3"
+  ],
   "passada": 1
  }
 }
