@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1894,
- "ultima_versao": 1581,
+ "proxima_linha_marcas": 1899,
+ "ultima_versao": 1582,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33176,6 +33176,20 @@
    "vermelho": false,
    "fontes": 27,
    "obs": "Pawl 16 (só site oficial). Pathengers e Pekhor pausadas em em_andamento, abaixo do mínimo de fontes (limite de web da execução ultrapassado, ~139 chamadas). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1582,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Pathengers",
+    "Pekhor"
+   ],
+   "relogios": 7,
+   "linhas_relogios": "209788-209794",
+   "vermelho": false,
+   "fontes": 32,
+   "obs": "Pathengers 3, Pekhor 4. Périlleux pausada em em_andamento (11 fontes, 4 versões achadas; depende do Firecrawl). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. ~73 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33292,18 +33306,14 @@
  },
  "em_andamento": {
   "marcas": [
-   "Pathengers",
-   "Pekhor",
    "Périlleux"
   ],
-  "linha_marcas": 1888,
+  "linha_marcas": 1905,
   "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_Pathengers_Pekhor.md",
+  "relogios": "historico/parcial_Périlleux_relogios.txt",
+  "fontes": "historico/parcial_Périlleux_fontes.txt",
+  "notas": "historico/notas_Périlleux.md",
   "passada": 1,
-  "obs": "Retomada em 30/12/2026 (v1582); Périlleux acrescentada."
- },
- "em_execucao": "2026-12-30T12:41:39Z",
- "ultimo_sinal": "2026-12-30T12:45:17Z"
+  "obs": "Pausada em 30/12/2026 (v1582), sem execução viva. Testar o Firecrawl uma vez; sem créditos, ir para ADIADAS com os dados confirmados (ver notas) e seguir a fila."
+ }
 }

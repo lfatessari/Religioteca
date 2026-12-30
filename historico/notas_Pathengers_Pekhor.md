@@ -1,4 +1,4 @@
-# Pathengers e Pekhor — pesquisa de 30/12/2026, falta pouco (não recomeçar do zero)
+# Pathengers e Pekhor — concluídas na v1582 (30/12/2026)
 Motivo da pausa: a execução passou do limite de 100 chamadas de web antes do mínimo de 15 fontes.
 
 ## Pathengers (14 fontes; faltam pelo menos 1 e o critério das 3 sem novidade)
