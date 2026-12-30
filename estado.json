@@ -33225,16 +33225,18 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-30T08:41:08Z",
- "ultimo_sinal": "2026-12-30T08:41:08Z",
+ "ultimo_sinal": "2026-12-30T08:45:21Z",
  "em_andamento": {
   "marcas": [
-   "Ortomatic",
-   "Orza",
-   "Ouro"
+   "Ouro",
+   "Outsiders"
   ],
-  "linha_marcas": 1850,
+  "linha_marcas": 1855,
   "grande": false,
   "secoes_feitas": [],
-  "passada": 1
+  "passada": 1,
+  "relogios": "historico/parcial_Outsiders_relogios.txt",
+  "fontes": "historico/parcial_Outsiders_fontes.txt",
+  "notas": "historico/notas_bateria_1577.md"
  }
 }

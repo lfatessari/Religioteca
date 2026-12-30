@@ -1,0 +1,1 @@
+Bateria v1577: Ortomatic e Orza sem fontes (adiar); Ouro pronta; Ouroboros Timepieces nao identificada (adiar); Outsiders: faltam nobile-blue*, nobile-gray, lucina-white, resenhas. Outsiders site novo: outsiders.com
