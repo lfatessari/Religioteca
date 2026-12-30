@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "RC Watch Co": "marca seguida pela @microbrand.spotter (Instagram @rcwatchco); 5 buscas sem site, loja nem imprensa; rcoemwatches.com (OEM chinesa) e RC Watches Ltd (Londres) são homônimas sem ligação confirmada; Firecrawl sem créditos (30/12/2026, v1591)",
     "RAS": "marca seguida pela @microbrand.spotter (Instagram @raswatches.rs); 8 buscas só trouxeram um anúncio de usado (RAS IK-3, polovnisatovi.io, Belgrado); raswatches.rs não abre; Firecrawl sem créditos (30/12/2026, v1590)",
     "Q8 Horology": "não é marca de relógios: loja multimarca do Kuwait (q8-horology.com), só pulseiras com o próprio nome; dados B, C, D, G, I, K gravados (30/12/2026, v1587)",
     "Plumage Watch Company": "marca seguida pela @microbrand.spotter (Instagram @plumage_watch_company); 5 buscas sem site, loja nem imprensa (só a Peacock, homônima de modelo); Firecrawl sem créditos (30/12/2026, v1585)",

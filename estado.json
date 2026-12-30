@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1999,
- "ultima_versao": 1590,
+ "proxima_linha_marcas": 2014,
+ "ultima_versao": 1591,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33314,6 +33314,25 @@
     "Rataj": 9
    },
    "obs": "Rajamäen 9 (vermelha, 2 passadas), Raon 2 (só site oficial), Rataj 1 (catálogo fechado). RAS adiada. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 93 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1591,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Reconvilier",
+    "Red 5 Watch Works"
+   ],
+   "relogios": 27,
+   "linhas_relogios": "210099-210125",
+   "vermelho": [
+    "Reconvilier"
+   ],
+   "fontes": {
+    "Reconvilier": 48,
+    "Red 5 Watch Works": 17
+   },
+   "obs": "Reconvilier 24 (vermelha, 2 passadas), Red 5 3. RC Watch Co adiada. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 98 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33427,19 +33446,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-30T21:41:11Z",
- "ultimo_sinal": "2026-12-30T21:46:58Z",
- "em_andamento": {
-  "marcas": [
-   "RC Watch Co",
-   "Reconvilier",
-   "Red 5 Watch Works"
-  ],
-  "linha_marcas": 2006,
-  "grande": false,
-  "notas": "historico/notas_RC_Reconvilier_Red5.md",
-  "secoes_feitas": [],
-  "passada": 1
  }
 }
