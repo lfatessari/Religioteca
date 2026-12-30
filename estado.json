@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 1975,
- "ultima_versao": 1588,
+ "proxima_linha_marcas": 1983,
+ "ultima_versao": 1589,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33275,6 +33275,23 @@
    "vermelho": true,
    "fontes": 107,
    "obs": "3 passadas (98+24+26 atribuídos às fontes; 37 novos na 3ª). 62 linhas com link de página no lugar da foto. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1589,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Raconteur",
+    "Radial"
+   ],
+   "relogios": 26,
+   "linhas_relogios": "210061-210086",
+   "vermelho": false,
+   "fontes": {
+    "Raconteur": 19,
+    "Radial": 19
+   },
+   "obs": "Raconteur 14, Radial 12. Rajamäen Kellotehdas em em_andamento (8 relógios, 12 fontes; faltam 3 cores do 12M). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33389,18 +33406,20 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-30T19:41:43Z",
- "ultimo_sinal": "2026-12-30T19:46:12Z",
  "em_andamento": {
   "marcas": [
-   "Raconteur",
-   "Radial",
    "Rajamäen Kellotehdas (Simo Ylitalo)"
   ],
-  "linha_marcas": 1980,
+  "linha_marcas": 1990,
   "grande": false,
-  "secoes_feitas": [],
-  "passada": 1,
-  "notas": "historico/notas_Raconteur_Radial_Rajamaen.md"
+  "relogios": "historico/parcial_Rajamaen_relogios.txt",
+  "fontes": "historico/parcial_Rajamaen_fontes.txt",
+  "notas": "historico/notas_Rajamaen.md",
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3"
+  ],
+  "passada": 1
  }
 }
