@@ -13,3 +13,9 @@ Teto desta execução: 100 chamadas de web (buscas + páginas), todas usadas.
 - Lançada em 2016 (nota à imprensa, SNEWS, 06/11/2018; Gear Patrol 2018). Nasceu na incubadora interna da Fossil; o estudo diz que depois foi absorvida pela linha sustentável da Fossil. Parceira 1% for the Planet.
 - Nome: os 111 km entre linhas de latitude; logo = seta do norte (site oficial). G: 111watches.com. K: não achado.
 - Preços: SWII US$ 75 (2020) e 125 (2018); Field US$ 125; Roaming Lost 195; VSSL 225; Slowtide 155; Earth Day 75; Everest 75.
+
+## Execução de 30/12/2026 04:40 (seguinte)
+- One Eleven: 11 fontes novas abertas (martyworld, theoutbound, watchcrunch, gearpatrol a526935, ebay /b, /sch, /p/6043777806, /p/24015327994, hubpages CMP0002, couponmom CBOE2008, watches.com new). Pronta para gravar. CBOE2040 = Earth Day LE (título Walmart). CBOE2034SET = Field No 1 marrom (título).
+- OR3X: catálogo fechado, 1 relógio (Seria R3START, 10 peças; or3x.ro/shop/or3x-001).
+- Orata: oratawatches.com recusa; nenhuma outra fonte -> ADIADA. Orizon: 3 buscas sem nada -> ADIADA.
+- Orlo: 22 modelos em orlowatches.com/collections/all-watches + Ticonite (Monochrome 2018).
