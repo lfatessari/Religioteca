@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2055,
- "ultima_versao": 1595,
+ "proxima_linha_marcas": 2077,
+ "ultima_versao": 1596,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33400,6 +33400,23 @@
     "Rivelta": 13
    },
    "obs": "Revolo 6, Rivelta 4 (catálogo fechado). Rimalti (dados D, E, F, J) e Rimite adiadas. RLG Watch Company em em_andamento: 13 fontes, 10 relógios. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 98 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1596,
+   "tipo": "passada_unica",
+   "marcas": [
+    "RLG Watch Company",
+    "Roschenbold"
+   ],
+   "relogios": 25,
+   "linhas_relogios": "210232-210256",
+   "vermelho": [],
+   "fontes": {
+    "RLG Watch Company": 20,
+    "Roschenbold": 21
+   },
+   "obs": "RLG 12, Roschenbold 13. Romago é grande: em em_andamento, sozinha. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33516,20 +33533,18 @@
  },
  "em_andamento": {
   "marcas": [
-   "RLG Watch Company"
+   "Romago"
   ],
-  "linha_marcas": 2057,
-  "grande": false,
-  "relogios": "historico/parcial_RLG_Watch_Company_relogios.txt",
-  "fontes": "historico/parcial_RLG_Watch_Company_fontes.txt",
-  "notas": "historico/notas_RLG_Watch_Company.md",
+  "linha_marcas": 2073,
+  "grande": true,
+  "relogios": "historico/parcial_Romago_relogios.txt",
+  "fontes": "historico/parcial_Romago_fontes.txt",
+  "notas": "historico/notas_Romago.md",
   "secoes_feitas": [
    "1",
    "3"
   ],
   "passada": 1,
-  "obs": "Pausada pelo limite de 100 chamadas de web; dados da aba Marcas também por gravar."
- },
- "em_execucao": "2026-12-31T02:40:49Z",
- "ultimo_sinal": "2026-12-31T02:40:49Z"
+  "obs": "Pausada pelo limite de 100 chamadas de web (96 usadas). 28 fontes; fazer sozinha; falta shop página 5, fotos e 2ª passada."
+ }
 }
