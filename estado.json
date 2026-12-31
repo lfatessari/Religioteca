@@ -33805,7 +33805,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Soohu"
+   "Soohu",
+   "Struc",
+   "Strumento Marino"
   ],
   "obs": "Testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixar a Soohu como está (mantê-la aqui) e fazer as próximas do proxima_completa.py, pulando a Soohu.",
   "Soohu": {
@@ -33823,6 +33825,17 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
+  },
+  "Strumento Marino": {
+   "linha_marcas": 2256,
+   "grande": true,
+   "relogios": "historico/parcial_Strumento_Marino_relogios.txt",
+   "fontes": "historico/parcial_Strumento_Marino_fontes.txt",
+   "notas": "historico/notas_Strumento_Marino.md",
+   "secoes_feitas": [],
+   "passada": 1
   }
- }
+ },
+ "em_execucao": "2026-12-31T19:41:48Z",
+ "ultimo_sinal": "2026-12-31T19:41:48Z"
 }
