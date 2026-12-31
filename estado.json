@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2180,
- "ultima_versao": 1606,
+ "proxima_linha_marcas": 2194,
+ "ultima_versao": 1607,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33588,6 +33588,22 @@
     "Sifi Beauvois": 6
    },
    "obs": "Sidus Austris adiada (relógio em desenvolvimento). Sifi Beauvois pela exceção só site oficial. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 84 chamadas de web. Próxima: Sigma Valmon (linha 2181), pistas em historico/notas_Sigma_Valmon.md."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1607,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Sintorz",
+    "Sleek Timepieces"
+   ],
+   "relogios": 5,
+   "linhas_relogios": "210794-210798",
+   "vermelho": [],
+   "fontes": {
+    "Sintorz": 17
+   },
+   "obs": "Sintorz pela exceção só site oficial. Sleek Timepieces adiada (site não abre). Sigma Valmon em em_andamento (34 fontes, 28 modelos, 3ª passada pela metade). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33702,6 +33718,24 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-31T13:40:51Z",
- "ultimo_sinal": "2026-12-31T13:46:56Z"
+ "em_andamento": {
+  "marcas": [
+   "Sigma Valmon"
+  ],
+  "linha_marcas": 2181,
+  "grande": false,
+  "relogios": "historico/parcial_Sigma_Valmon_relogios.txt",
+  "fontes": "historico/parcial_Sigma_Valmon_fontes.txt",
+  "notas": "historico/notas_Sigma_Valmon.md",
+  "lote_dados": "historico/parcial_Sigma_Valmon_lote.json",
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3",
+   "7",
+   "8"
+  ],
+  "passada": 3,
+  "obs": "VERMELHA. Faltam 5+ fontes novas na 3ª passada e gravar; dados da aba Marcas prontos no lote parcial. Depois seguir com o lote normal (Solis: soliswatches.com aparece em busca)."
+ }
 }
