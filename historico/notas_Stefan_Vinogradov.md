@@ -1,0 +1,2 @@
+# Stefan Vinogradov — adiada (31/12/2026)
+Só 3 fontes úteis: SJX (10/08/2016), aBlogtoWatch (16/03/2017, publicidade paga pelo próprio relojoeiro) e eddie-sng.blogspot.com (15/11/2024, um Dragon). 5 buscas. ticktockforever.blogspot.com tem 3 artigos (set/2015, out/2015, abr/2016 'Double Dragon'), mas o site redireciona e não abre pela leitura automática: tentar com o Firecrawl, junto com o Instagram. Nomes na lista parcial são descritivos, não oficiais. Peças únicas = mínimo de 25 fontes.

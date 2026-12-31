@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2229,
- "ultima_versao": 1610,
+ "proxima_linha_marcas": 2236,
+ "ultima_versao": 1611,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33654,6 +33654,22 @@
     "Staudt Chronometrie": 44
    },
    "obs": "Soohu continua parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados (v1578). Cerca de 98 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1611,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Stefan Vinogradov",
+    "Stella Watch Company, New York"
+   ],
+   "relogios": 19,
+   "linhas_relogios": "210979-210997",
+   "vermelho": [],
+   "fontes": {
+    "Stella Watch Company, New York": 33
+   },
+   "obs": "Stefan Vinogradov adiada (3 fontes úteis); dados gravados. Stollenwurm em andamento (10 fontes). Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33770,11 +33786,10 @@
  },
  "em_andamento": {
   "marcas": [
-   "Stefan Vinogradov",
-   "Stella Watch Company, New York",
+   "Stollenwurm",
    "Soohu"
   ],
-  "obs": "Testar o Firecrawl uma vez. COM créditos: terminar a Soohu. SEM créditos: deixar a Soohu como está (mantê-la aqui) e escolher lote novo pelo proxima_completa.py, pulando a Soohu.",
+  "obs": "1) Terminar a Stollenwurm (faltam 5+ fontes; ler as notas). 2) Testar o Firecrawl uma vez: COM créditos, terminar também a Soohu; SEM créditos, deixar a Soohu como está (mantê-la aqui) e completar a execução com as próximas do proxima_completa.py, pulando a Soohu (a Strela, linha 2252, parece grande: poljot24.de).",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33790,8 +33805,20 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
+  },
+  "Stollenwurm": {
+   "linha_marcas": 2243,
+   "grande": false,
+   "relogios": "historico/parcial_Stollenwurm_relogios.txt",
+   "fontes": "historico/parcial_Stollenwurm_fontes.txt",
+   "notas": "historico/notas_Stollenwurm.md",
+   "lote_dados": "historico/parcial_Stollenwurm_lote.json",
+   "secoes_feitas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "passada": 1
   }
- },
- "em_execucao": "2026-12-31T17:40:56Z",
- "ultimo_sinal": "2026-12-31T17:40:56Z"
+ }
 }

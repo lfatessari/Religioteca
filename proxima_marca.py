@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Stefan Vinogradov": "relojoeiro russo de peças únicas (mínimo 25 fontes); só 3 fontes úteis em 5 buscas; 7 peças em historico/parcial_Stefan_Vinogradov_relogios.txt; dados B, C, D, E, F, I, J gravados; Firecrawl sem créditos (31/12/2026, v1611)",
     "Spear": "marca seguida pela @microbrand.spotter (Instagram @spearwatches); 5 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (31/12/2026, v1609)",
     "Sleek Timepieces": "marca seguida pela @microbrand.spotter (Instagram @sleek.timepieces); sleektimepieces.com não abre na leitura automática (robots.txt inacessível) e 5 buscas sem loja, imprensa nem anúncio; nada gravado; Firecrawl sem créditos (31/12/2026, v1607)",
     "Sidus Austris": "o único relógio, o Outrider, ainda está em desenvolvimento, só com renders (sidusaustris.com); dados B, C, D, G, I, J, K gravados (31/12/2026, v1606) — refazer depois do lançamento, previsto para o 2º tri de 2027",
