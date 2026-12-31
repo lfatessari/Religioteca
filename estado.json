@@ -33836,7 +33836,10 @@
  },
  "em_andamento": {
   "marcas": [
-   "Soohu"
+   "Soohu",
+   "Stunt",
+   "Swiss Delta",
+   "T&A Carbon"
   ],
   "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui e seguir com o lote normal do proxima_completa.py.",
   "Soohu": {
@@ -33854,8 +33857,9 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  }
+  },
+  "lote_atual": "historico/notas_lote_Stunt_SwissDelta_TA.md"
  },
  "em_execucao": "2026-12-31T22:40:52Z",
- "ultimo_sinal": "2026-12-31T22:40:52Z"
+ "ultimo_sinal": "2026-12-31T22:46:08Z"
 }
