@@ -36,6 +36,9 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Scorpion": "Scorpion Watches BV (Holanda); loja oficial fechada com senha, scorpionwatches.com, Instagram, Pinterest e manontime não abrem; 5 buscas sem nenhuma lista de modelos; dados B, D, G, J, K gravados; Firecrawl sem créditos (31/12/2026, v1601)",
+    "S. Byon": "só 2 fontes em 6 buscas (mínimo 15); 2 versões prontas em historico/parcial_S_Byon_relogios.txt; dados B, C, D, G, I, J gravados; Firecrawl sem créditos (31/12/2026, v1601)",
+    "Sato": "o único relógio, SATO UNO, ainda está em desenvolvimento e sem foto (satowatches.com); dados B, D, G, I, J, K gravados (31/12/2026, v1601) — refazer quando ele sair",
     "Saint Automatic": "marca seguida pela @microbrand.spotter; saintautomaticwatches.com não abre na leitura automática (robots.txt inacessível em 8 páginas) e 5 buscas sem fonte de fora; G e J gravados; modelos vistos nos títulos: The Fifty-Five, Fifty-Five Steel, The Sixty-Six, The Pilot, Acero; Firecrawl sem créditos (31/12/2026, v1600)",
     "Sabre": "só 3 fontes úteis em 5 buscas (mínimo 15); sabrewatches.com, Instagram e uhrforum.de não abrem; 5 modelos prontos em historico/parcial_Sabre_relogios.txt; dados B, D, E, F, G, I, J gravados; Firecrawl sem créditos (31/12/2026, v1600)",
     "Ruperto Timepiece": "marca seguida pela @microbrand.spotter (Instagram @rupertotimepiece); 5 buscas sem site, loja nem imprensa; Firecrawl sem créditos (31/12/2026, v1598)",

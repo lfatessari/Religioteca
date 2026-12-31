@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2111,
- "ultima_versao": 1600,
+ "proxima_linha_marcas": 2135,
+ "ultima_versao": 1601,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33483,6 +33483,21 @@
     "Saner": 21
    },
    "obs": "Sabre e Saint Automatic adiadas (dados gravados). Sanctum pela exceção só site oficial. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 96 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1601,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Scotland Watch Company"
+   ],
+   "relogios": 3,
+   "linhas_relogios": "210648-210650",
+   "vermelho": [],
+   "fontes": {
+    "Scotland Watch Company": 18
+   },
+   "obs": "Sato, S. Byon e Scorpion adiadas (dados gravados). Selectron em em_andamento (14 fontes, 15 modelos). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33597,22 +33612,20 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-31T07:41:25Z",
- "ultimo_sinal": "2026-12-31T07:52:20Z",
  "em_andamento": {
   "marcas": [
-   "Scotland Watch Company",
-   "Selectron",
-   "Selhor"
+   "Selectron"
   ],
-  "linha_marcas": 2135,
+  "linha_marcas": 2148,
   "grande": false,
+  "relogios": "historico/parcial_Selectron_relogios.txt",
+  "fontes": "historico/parcial_Selectron_fontes.txt",
+  "notas": "historico/notas_Selectron.md",
   "secoes_feitas": [
    "1",
    "2"
   ],
   "passada": 1,
-  "notas": "historico/notas_passada_1601.md",
-  "obs": "Sato, S. Byon e Scorpion: adiadas para modelos, dados em notas_passada_1601.md (gravar no lote)."
+  "obs": "Depois dela: Selhor e Semicolon (links em historico/notas_passada_1601.md)."
  }
 }
