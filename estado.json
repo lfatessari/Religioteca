@@ -33648,7 +33648,7 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-31T10:41:29Z",
- "ultimo_sinal": "2026-12-31T10:41:29Z",
+ "ultimo_sinal": "2026-12-31T10:47:35Z",
  "em_andamento": {
   "marcas": [
    "Serin",
@@ -33657,8 +33657,13 @@
   ],
   "linha_marcas": 2156,
   "grande": false,
-  "secoes_feitas": [],
+  "secoes_feitas": [
+   "1",
+   "2",
+   "3"
+  ],
   "passada": 1,
-  "obs": "início"
+  "notas": "historico/notas_Seven-24.md e notas_Sher.md",
+  "obs": "Serin sem fontes (vai para ADIADAS)"
  }
 }

@@ -1,0 +1,1 @@
+Sher (v1604) – oficial sherwatch.com. Catálogo: Kids Watch (Neutral Grey, Blue, Pink), Sher X TWP Dive (300), Obtuse Pure, Obtuse Numeric; conceito Parallax. ~20 fontes abertas. Darren Sher, Londres, empresa 16206698 (Sher Watch Company Limited). IG @sherwatches.
