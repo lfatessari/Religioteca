@@ -15,3 +15,5 @@ stylewatch.com, ltddir.com, cosmo-century.com (RM100, RM077-0523ST, RM034-0300 v
 ## Execução de 31/12/2026 03:40 UTC
 - As páginas https://romago.ch/collections/... abriram todas (busca com allowed_domains romago.ch traz os endereços): 27+42+14+40+23 clássicos com foto e código. Padrão da foto: wp-content/uploads/AAAA/MM/<código>.png. Reabrir as 5 clássicas (rm090, rm059, rm048, rm076, rm038) se esta execução cair antes de gravar.
 - 2ª passada (Japão, HKTDC) feita; falta 3ª passada e gravar.
+
+GRAVADA na v1597 (287 relógios, vermelha). Se um dia for complementar: Kakaku (itemlist pdf_ma=4680) tem 125 itens, só 40 lidos; newproduct/2017/20170502 e 2015/20150527 não abrem. O limite de 100 chamadas de web acabou com a 3ª passada em 8 fontes.

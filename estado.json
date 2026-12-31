@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2077,
- "ultima_versao": 1596,
+ "proxima_linha_marcas": 2073,
+ "ultima_versao": 1597,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33417,6 +33417,23 @@
     "Roschenbold": 21
    },
    "obs": "RLG 12, Roschenbold 13. Romago é grande: em em_andamento, sozinha. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1597,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Romago"
+   ],
+   "relogios": 287,
+   "linhas_relogios": "210257-210543",
+   "vermelho": [
+    "Romago"
+   ],
+   "fontes": {
+    "Romago": 83
+   },
+   "obs": "Marca grande, sozinha; 3 passadas (a 3ª com 8 fontes: acabou o limite de 100 chamadas de web). Dados B-G e I-K preenchidos. Itens 177 a 183 dos posts já estavam aplicados (v1578)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33530,23 +33547,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Romago"
-  ],
-  "linha_marcas": 2073,
-  "grande": true,
-  "relogios": "historico/parcial_Romago_relogios.txt",
-  "fontes": "historico/parcial_Romago_fontes.txt",
-  "notas": "historico/notas_Romago.md",
-  "secoes_feitas": [
-   "1",
-   "3"
-  ],
-  "passada": 3,
-  "obs": "Pausada pelo limite de 100 chamadas de web (96 usadas). 28 fontes; fazer sozinha; falta shop página 5, fotos e 2ª passada."
- },
- "em_execucao": "2026-12-31T03:40:45Z",
- "ultimo_sinal": "2026-12-31T03:52:13Z"
+ }
 }
