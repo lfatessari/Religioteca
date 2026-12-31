@@ -1,3 +1,7 @@
-# Shinichi (Shinichi Hidaka, Arakawa, Tóquio) — em andamento 31/12/2026
-Loja: shinichi-watch.myshopify.com/en (6 produtos, sem códigos). usa_codigos false. Fontes abertas: loja (home, collections/all, japanese-lucky-charm), watchtime.com made-in-japan, independentwatchmaking.com, masterhorologer.com 2022, shop.com Mikawashima.
-Não abrem: watchuseek, carousell, threads, ebay 185073391115, pinterest, shop.com/m.
+# Shinichi (Shinichi Hidaka 日高進一, Arakawa, Tóquio) — em andamento 31/12/2026: 12 fontes, 18 modelos
+usa_codigos: false; não é grande; provavelmente VERMELHA (relojoeiro de uma pessoa só, muitos protótipos no blog) → precisa de 15 fontes na 1ª passada + 10 na 2ª.
+DICA: usar WebSearch mode "extended" (o "standard" não acha nada destas marcas).
+FALTA abrir (vieram de busca): note.com/zzaa2368/n/ n6830841ab0ad, n2062f5cc6fc3 (relógios うんち e あら〇〇), n5d89699086ce, ne16dde971921, n37e8e40cd454 (primeiro protótipo), n11ec1ea730b6; note.com/zzaa2368/m/mb393d83f8777/hashtag/789803; shinichi-watch.myshopify.com/en/products/01; shop.app/m/e30bn41tm5; linkedin.com/posts/shinichi-hidaka-807861a4_...; fichas shop.com 7766870032600, 9427498959064, 9416494711000.
+Títulos do blog a investigar: 手巻きニッポリ (Nippori), 歌舞伎町 (Kabukicho), オグ2 (Ogu 2), うんちウォッチセカンド, 抹茶腕時計 (matcha), イザナギ Patek 23-300, セクターダイヤル新作ブルー. Relógio com emoji de cocô nos índices (WatchTime) ainda sem linha. Arakawa H1 e WARABI 蕨 (nota de 21/02/2023) eram projetos sem desenho final: só entram se achar pronto.
+Não abrem: watchuseek, carousell, threads, ebay 185073391115, pinterest, shop.com/m/e30bn41tm5, /products/issen-36mm.
+DADOS (faltam B C D E F G I J K): Japão; Tóquio; site shinichi-watch.myshopify.com; preços da loja US$ 2.100 (2.300), 1.800, 2.200, 1.930, 1.800; logo: cabeçalho em texto (K vazio). História: autodidata, começou em 2019 (Link and Tag), torno CNC em 2022, apresenta-se como comediante (WatchTime, Grenon's), oficina em Arakawa-ku, influências Dufour, Kikuno e Asaoka; única representante nos EUA: Grenon's of Newport.

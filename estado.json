@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2167,
- "ultima_versao": 1604,
+ "proxima_linha_marcas": 2169,
+ "ultima_versao": 1605,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33549,6 +33549,25 @@
     "Sher": 27
    },
    "obs": "Serin adiada (sem fontes). Seven-24 em em_andamento: 1ª passada encerrada (16 fontes, 17 modelos), vermelha, falta a 2ª. Itens 177 a 183 dos posts já estavam aplicados. Firecrawl sem créditos. 96 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1605,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Seven-24",
+    "Sherwood"
+   ],
+   "relogios": 24,
+   "linhas_relogios": "210747-210770",
+   "vermelho": [
+    "Seven-24"
+   ],
+   "fontes": {
+    "Seven-24": 26,
+    "Sherwood": 15
+   },
+   "obs": "Shinichi em em_andamento (12 fontes, 18 modelos). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 97 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33665,32 +33684,19 @@
  },
  "em_andamento": {
   "marcas": [
-   "Seven-24",
-   "Sherwood",
    "Shinichi"
   ],
-  "linha_marcas": 2159,
+  "linha_marcas": 2171,
   "grande": false,
-  "relogios": "historico/parcial_Seven_24_relogios.txt",
-  "fontes": "historico/parcial_Seven_24_fontes.txt",
-  "notas": "historico/notas_Seven_24.md",
-  "lote_rascunho": "historico/lote_rascunho_Seven_24.json",
+  "relogios": "historico/parcial_Shinichi_relogios.txt",
+  "fontes": "historico/parcial_Shinichi_fontes.txt",
+  "notas": "historico/notas_Shinichi.md",
   "secoes_feitas": [
    "1",
    "2",
-   "2c",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10"
+   "3"
   ],
-  "passada": 2,
-  "obs": "Seven-24: 2ª passada em curso. Sherwood e Shinichi: ver historico/notas_Sherwood.md e notas_Shinichi.md"
- },
- "em_execucao": "2026-12-31T11:40:55Z",
- "ultimo_sinal": "2026-12-31T11:45:27Z"
+  "passada": 1,
+  "obs": "1ª passada em curso; provável vermelha"
+ }
 }
