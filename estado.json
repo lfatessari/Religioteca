@@ -33787,6 +33787,7 @@
  "em_andamento": {
   "marcas": [
    "Stollenwurm",
+   "Strela",
    "Soohu"
   ],
   "obs": "1) Terminar a Stollenwurm (faltam 5+ fontes; ler as notas). 2) Testar o Firecrawl uma vez: COM créditos, terminar também a Soohu; SEM créditos, deixar a Soohu como está (mantê-la aqui) e completar a execução com as próximas do proxima_completa.py, pulando a Soohu (a Strela, linha 2252, parece grande: poljot24.de).",
@@ -33819,8 +33820,18 @@
     "3"
    ],
    "passada": 1
+  },
+  "Strela": {
+   "linha_marcas": 2252,
+   "grande": true,
+   "notas": "historico/notas_Strela.md",
+   "secoes_feitas": [
+    "1",
+    "2"
+   ],
+   "passada": 1
   }
  },
  "em_execucao": "2026-12-31T18:41:20Z",
- "ultimo_sinal": "2026-12-31T18:41:20Z"
+ "ultimo_sinal": "2026-12-31T18:49:19Z"
 }
