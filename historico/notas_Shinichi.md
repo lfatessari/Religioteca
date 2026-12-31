@@ -5,3 +5,7 @@ FALTA abrir (vieram de busca): note.com/zzaa2368/n/ n6830841ab0ad, n2062f5cc6fc3
 Títulos do blog a investigar: 手巻きニッポリ (Nippori), 歌舞伎町 (Kabukicho), オグ2 (Ogu 2), うんちウォッチセカンド, 抹茶腕時計 (matcha), イザナギ Patek 23-300, セクターダイヤル新作ブルー. Relógio com emoji de cocô nos índices (WatchTime) ainda sem linha. Arakawa H1 e WARABI 蕨 (nota de 21/02/2023) eram projetos sem desenho final: só entram se achar pronto.
 Não abrem: watchuseek, carousell, threads, ebay 185073391115, pinterest, shop.com/m/e30bn41tm5, /products/issen-36mm.
 DADOS (faltam B C D E F G I J K): Japão; Tóquio; site shinichi-watch.myshopify.com; preços da loja US$ 2.100 (2.300), 1.800, 2.200, 1.930, 1.800; logo: cabeçalho em texto (K vazio). História: autodidata, começou em 2019 (Link and Tag), torno CNC em 2022, apresenta-se como comediante (WatchTime, Grenon's), oficina em Arakawa-ku, influências Dufour, Kikuno e Asaoka; única representante nos EUA: Grenon's of Newport.
+
+Execução 31/12 12:40: 1ª passada encerrada (17 fontes, 20 modelos); 2ª em curso. Endereços só abrem se vierem de busca DESTA conversa. Fatos: nasc. 1987 Ibusuki (Kagoshima), mora em Arakawa (READYFOR); marca de 2022 (HMS); preços HMS ¥275.000/330.000; Night City ¥198.000. Projetos sem peça pronta (H1, HG1, H1Z, regulador, Vaucher, Tsurinobuse): não entram.
+Sidus Austris: só o Outrider (6 mostradores), em desenvolvimento, lançamento 2º tri 2027, só renders → ADIADA; dados do site oficial.
+Sifi Beauvois: Great White Launch Edition ref. 2401A, 50 peças, US$ 4.873; Pontarlier; SAS criada em 07/01/2026.
