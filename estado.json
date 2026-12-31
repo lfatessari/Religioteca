@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2220,
- "ultima_versao": 1609,
+ "proxima_linha_marcas": 2229,
+ "ultima_versao": 1610,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33639,6 +33639,21 @@
     "Sphaera Watch Co.": 26
    },
    "obs": "Spear adiada (nada achado). Soohu continua parada por falta de créditos no Firecrawl. Staudt Chronometrie (grande) adiantada: 119 modelos e 23 fontes em historico/parcial_Staudt_*. Itens 177 a 183 dos posts já estavam aplicados. 91 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1610,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Staudt Chronometrie"
+   ],
+   "relogios": 124,
+   "linhas_relogios": "210855-210978",
+   "vermelho": [],
+   "fontes": {
+    "Staudt Chronometrie": 44
+   },
+   "obs": "Soohu continua parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados (v1578). Cerca de 98 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33755,10 +33770,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Soohu",
-   "Staudt Chronometrie"
+   "Soohu"
   ],
-  "obs": "1) Testar o Firecrawl uma vez. COM créditos: terminar a Soohu primeiro. SEM créditos: deixar a Soohu como está e fazer a Staudt SOZINHA (é grande), retomando os arquivos parciais dela. Ao gravar uma, manter a outra aqui.",
+  "obs": "Testar o Firecrawl uma vez. COM créditos: terminar a Soohu. SEM créditos: deixar a Soohu como está (mantê-la aqui) e escolher lote novo pelo proxima_completa.py, pulando a Soohu.",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33774,20 +33788,6 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  },
-  "Staudt Chronometrie": {
-   "linha_marcas": 2229,
-   "grande": true,
-   "relogios": "historico/parcial_Staudt_relogios.txt",
-   "fontes": "historico/parcial_Staudt_fontes.txt",
-   "notas": "historico/notas_Staudt.md",
-   "secoes_feitas": [
-    "1",
-    "2"
-   ],
-   "passada": 1
   }
- },
- "em_execucao": "2026-12-31T16:40:42Z",
- "ultimo_sinal": "2026-12-31T16:43:57Z"
+ }
 }

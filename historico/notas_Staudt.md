@@ -9,3 +9,5 @@ Marca GRANDE (mais de 80 versões contando o arquivo): fazer SOZINHA. usa_codigo
 - Endereços antigos (staudt-twenthe.com, staudtwatches.com) redirecionam e não abrem; o PDF da brochura não abre; a ficha P41.223-A01 pediu permissão.
 - Dados: B Holanda; C Ootmarsum (Kapelstraat 4); G staudtchronometrie.com; K https://www.staudtchronometrie.com/images/crest-logo-black-grey.svg ; Instagram confere.
 - História: Yvo Staudt, de Hengelo, acordeonista; primeiro relógio em 2013, durante o conservatório em Pescara; marca fundada em 2014 (site oficial); Praeludium em outubro de 2014; cronógrafo no BoekeloWorld 2018; Black Edition 2019; Guilloché 2021 (guilhochê de Jochen Benzinger); Prelude Chronograph 2022; German Design Award Special 2023; assumiu a Fromanteel, falida em 2025 (1Twente, 30/12/2026).
+
+## GRAVADA na v1610 (31/12/2026): 124 relógios, 44 fontes, não vermelha.
