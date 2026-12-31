@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2169,
- "ultima_versao": 1605,
+ "proxima_linha_marcas": 2180,
+ "ultima_versao": 1606,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33568,6 +33568,26 @@
     "Sherwood": 15
    },
    "obs": "Shinichi em em_andamento (12 fontes, 18 modelos). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 97 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1606,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Shinichi",
+    "Sifi Beauvois",
+    "Sidus Austris"
+   ],
+   "relogios": 23,
+   "linhas_relogios": "210771-210793",
+   "vermelho": [
+    "Shinichi"
+   ],
+   "fontes": {
+    "Shinichi": 34,
+    "Sifi Beauvois": 6
+   },
+   "obs": "Sidus Austris adiada (relógio em desenvolvimento). Sifi Beauvois pela exceção só site oficial. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 84 chamadas de web. Próxima: Sigma Valmon (linha 2181), pistas em historico/notas_Sigma_Valmon.md."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33681,24 +33701,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Shinichi"
-  ],
-  "linha_marcas": 2171,
-  "grande": false,
-  "relogios": "historico/parcial_Shinichi_relogios.txt",
-  "fontes": "historico/parcial_Shinichi_fontes.txt",
-  "notas": "historico/notas_Shinichi.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "3"
-  ],
-  "passada": 2,
-  "obs": "1ª passada em curso; provável vermelha"
- },
- "em_execucao": "2026-12-31T12:40:59Z",
- "ultimo_sinal": "2026-12-31T12:50:47Z"
+ }
 }

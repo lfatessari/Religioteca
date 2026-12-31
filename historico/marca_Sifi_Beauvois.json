@@ -1,0 +1,46 @@
+{
+ "marca": "Sifi Beauvois",
+ "usa_codigos": true,
+ "logo": "",
+ "site_bloqueado": "",
+ "vermelho": false,
+ "grande": false,
+ "complemento": false,
+ "so_site_oficial": {
+  "dominio": "sifibeauvois.com",
+  "motivo": "3 buscas não trouxeram loja, imprensa, anúncio nem banco de dados sobre o relógio; só o site oficial e registros de empresa"
+ },
+ "observacoes": "Relógio gravado só com o site oficial (31/12/2026, v1606): a coleção Great White lista um único modelo, o Launch Edition ref. 2401A, e 3 buscas não acharam nenhuma fonte de fora que mostre o relógio (só registros da empresa).",
+ "fontes": [
+  {
+   "url": "https://sifibeauvois.com/en-us/products/great-white-launch-edition",
+   "passada": 1,
+   "novos": 1
+  },
+  {
+   "url": "https://sifibeauvois.com/en-us",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sifibeauvois.com/en-us/collections/great-white",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sifibeauvois.com/en-us/pages/maison",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sifibeauvois.com/en-us/policies/legal-notice",
+   "passada": 1,
+   "novos": 0
+  },
+  {
+   "url": "https://sifibeauvois.com/en-us/pages/contact",
+   "passada": 1,
+   "novos": 0
+  }
+ ]
+}

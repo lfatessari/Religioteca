@@ -1,4 +1,4 @@
-# Shinichi (Shinichi Hidaka 日高進一, Arakawa, Tóquio) — em andamento 31/12/2026: 12 fontes, 18 modelos
+# Shinichi (Shinichi Hidaka 日高進一, Arakawa, Tóquio) — CONCLUÍDA na v1606 (34 fontes, 22 modelos, vermelha)
 usa_codigos: false; não é grande; provavelmente VERMELHA (relojoeiro de uma pessoa só, muitos protótipos no blog) → precisa de 15 fontes na 1ª passada + 10 na 2ª.
 DICA: usar WebSearch mode "extended" (o "standard" não acha nada destas marcas).
 FALTA abrir (vieram de busca): note.com/zzaa2368/n/ n6830841ab0ad, n2062f5cc6fc3 (relógios うんち e あら〇〇), n5d89699086ce, ne16dde971921, n37e8e40cd454 (primeiro protótipo), n11ec1ea730b6; note.com/zzaa2368/m/mb393d83f8777/hashtag/789803; shinichi-watch.myshopify.com/en/products/01; shop.app/m/e30bn41tm5; linkedin.com/posts/shinichi-hidaka-807861a4_...; fichas shop.com 7766870032600, 9427498959064, 9416494711000.
