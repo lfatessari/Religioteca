@@ -1,4 +1,5 @@
 # Stunt — notas (31/12/2026, parada pelo limite de 100 chamadas de web; 1ª passada quase completa)
+**GRAVADA na v1616 (27 relógios, vermelha). O que segue é histórico.**
 usa_codigos: true. Site oficial stuntprojects.com (loja Wix; ficha em /product-page/...). Instagram @stunt_watch. Logo: https://static.wixstatic.com/media/f10c75_2caf5b614b8e4744866351234d7936dd~mv2.png
 27 relógios em parcial_Stunt_relogios.txt (com foto oficial, da Timepiece ou link da página).
 FALTA:
