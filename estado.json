@@ -33848,14 +33848,19 @@
    "secoes_feitas": [
     "1",
     "2",
+    "2c",
     "3",
-    "4"
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "2ª passada"
    ],
-   "passada": 1,
+   "passada": 3,
    "lote_dados": "historico/parcial_Strumento_Marino_lote.json",
-   "obs": "20 fontes úteis e 197 relógios anotados. Faltam 5 fontes da 1ª passada, a 2ª passada (10+ novas, VERMELHA), I, J, K e gravar. Ver notas."
+   "obs": "69 fontes e 250 relógios anotados. 1ª e 2ª passadas prontas; 3ª em andamento: falta abrir as fichas da loja Bergstrom Studio listadas no fim das notas (dão código e foto), depois gravar (VERMELHA, grande). I e J já rascunhados no lote."
   }
- },
- "em_execucao": "2026-12-31T20:41:03Z",
- "ultimo_sinal": "2026-12-31T20:46:23Z"
+ }
 }
