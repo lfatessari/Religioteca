@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2151,
- "ultima_versao": 1602,
+ "proxima_linha_marcas": 2149,
+ "ultima_versao": 1603,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33513,6 +33513,26 @@
     "Semicolon": 8
    },
    "obs": "Semicolon por catálogo fechado. Selectron (21 fontes, 20 modelos, 1ª passada encerrada) e Selhor (17+5 fontes, 57 modelos) em em_andamento: vermelhas, falta a 2ª passada. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1603,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Selectron",
+    "Selhor"
+   ],
+   "relogios": 88,
+   "linhas_relogios": "210653-210740",
+   "vermelho": [
+    "Selectron",
+    "Selhor"
+   ],
+   "fontes": {
+    "Selectron": 33,
+    "Selhor": 38
+   },
+   "obs": "Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 97 chamadas de web. Próxima: Serin (linha 2156)."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33626,30 +33646,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_andamento": {
-  "marcas": [
-   "Selhor",
-   "Selectron"
-  ],
-  "linha_marcas": 2149,
-  "grande": false,
-  "relogios": "historico/parcial_Selhor_relogios.txt",
-  "fontes": "historico/parcial_Selhor_fontes.txt",
-  "notas": "historico/notas_Selhor.md",
-  "secoes_feitas": [
-   "1",
-   "2",
-   "2c",
-   "3",
-   "5",
-   "7",
-   "8",
-   "9"
-  ],
-  "passada": 2,
-  "obs": "Selhor primeiro (faltam 5+ fontes da 2ª passada; dados em historico/lote_rascunho_Selhor.json); depois Selectron (linha 2148; historico/parcial_Selectron_*.txt e notas_Selectron.md; vermelha, falta a 2ª passada inteira). Usar WebSearch no modo extended."
- },
- "em_execucao": "2026-12-31T09:40:43Z",
- "ultimo_sinal": "2026-12-31T09:40:43Z"
+ }
 }

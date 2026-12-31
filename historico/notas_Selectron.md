@@ -12,3 +12,6 @@ CERTEZA de que faltam modelos: a Watch Gang (clube de assinatura) publicou em 01
 Marca VERMELHA -> falta a 2ª passada com 10+ fontes novas. 1ª passada encerrada com 21 fontes.
 Faltam: SGMT-03, 05, 06; SCUB-02 a 07 e 09; SMAV-03 a 05; SCUD-01 a 03. Existe também Maverick azul-marinho (ebay.com/itm/388600233011, não abriu).
 Ligação com a Selhor: a loja da Selhor (hospedada em montrichard.odoo.com) lista SCUB-01 "94122_14_A", código da Selectron, com foto https://www.selhorwatches.com/web/image/product.product/76438/image_512/%5BSCUB-01%5D%2094122_14_A?unique=98c44f3 -> as duas parecem ser do Montrichard Group (a confirmar).
+
+## Concluída na v1603 (31/12/2026): 22 relógios, 2 passadas (21 e 12 fontes)
+Existem no site selectronwatches.com/products/oyster-cubic-scub-05, /black-cubic-scub-06 e /pages/cubic-specifications, que não abrem na leitura automática. Com Firecrawl, tentar essas páginas.

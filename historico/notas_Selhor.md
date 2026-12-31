@@ -6,3 +6,6 @@ Podem ser tentadas: henryhistorical.com/produit/selhor-72-annee-1970/ (erro pass
 O site www.selhorwatches.com (Odoo) abre direto, inclusive as fichas. Fotos: padrão do site com image_512; usei image_1024, tamanho confirmado na ficha da S15041.
 Códigos que não aparecem na loja: S15009, S15011, S15015, S15017. S15008 aparece só como "92015_11_WG_A" (posta em Diver 05 pela posição e preço: a confirmar). S15018: anúncio do eBay.de traz também S15031 no campo de referência (erro do anúncio).
 SCUB-01 na loja da Selhor é código da Selectron: não é Selhor.
+
+## Concluída na v1603 (31/12/2026): 66 relógios, 3 passadas (17, 11 e 10 fontes)
+Sete modelos antigos entraram só pelo título do anúncio.
