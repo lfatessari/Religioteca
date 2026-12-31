@@ -6,3 +6,5 @@ Fazer busca que traga: fratellowatches.com/revolo-chronograph/ e /revolo-customi
 Recusados: LinkedIn (robots), backerclub (redireciona).
 ## Rimalti / RMALTI (4 fontes, 20 modelos)
 Marca do AliExpress ('RMALTI Global Store', 171 itens com pulseiras e peças), homenagens a Grand Seiko/Seiko. Sem site oficial, país, fundador ou ano em nenhuma fonte. A loja dswatchclub.com tem 2ª página da coleção (não abriu) e uma ficha por modelo com cores. AliExpress vem vazio, eBay.de dá erro, luxurygoodsavenue/luxurygoodsonee recusam. Se não chegar a 15 fontes: ADIADAS.
+
+# v1595: Revolo gravada (17 fontes). Rimalti ADIADA (5 fontes úteis: as 4 acima + libreddit r/ChineseWatches 1d10291, RM88109). Rimite ADIADA (5 buscas sem nada).

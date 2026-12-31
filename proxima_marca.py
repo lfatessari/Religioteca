@@ -36,6 +36,8 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Rimite": "marca seguida pela @microbrand.spotter (Instagram @rimite_official); 5 buscas sem site, loja nem imprensa (só Rimalti e Rimini); Firecrawl sem créditos (30/12/2026, v1595)",
+    "Rimalti": "marca do AliExpress (RMALTI Global Store), homenagens a Grand Seiko/Seiko; só 5 fontes úteis em 9 buscas (mínimo 15) e nenhum site oficial; 20 modelos prontos em historico/parcial_Rimalti_relogios.txt; Firecrawl sem créditos; dados D, E, F, J gravados (30/12/2026, v1595)",
     "Reverius": "marca seguida pela @microbrand.spotter; reverius.com não abre na leitura automática (robots.txt inacessível) e 6 buscas só trouxeram TrendHunter e Trendsity; D, G, I, J gravados; modelos vistos: Mindfulness Watch Inspired Dawn e Symphony Azure; Firecrawl sem créditos (30/12/2026, v1593)",
     "RC Watch Co": "marca seguida pela @microbrand.spotter (Instagram @rcwatchco); 5 buscas sem site, loja nem imprensa; rcoemwatches.com (OEM chinesa) e RC Watches Ltd (Londres) são homônimas sem ligação confirmada; Firecrawl sem créditos (30/12/2026, v1591)",
     "RAS": "marca seguida pela @microbrand.spotter (Instagram @raswatches.rs); 8 buscas só trouxeram um anúncio de usado (RAS IK-3, polovnisatovi.io, Belgrado); raswatches.rs não abre; Firecrawl sem créditos (30/12/2026, v1590)",
