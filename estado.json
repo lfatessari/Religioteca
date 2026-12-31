@@ -33854,7 +33854,8 @@
  "em_andamento": {
   "marcas": [
    "Soohu",
-   "Stunt"
+   "Stunt",
+   "Tactico"
   ],
   "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui e seguir com o lote normal do proxima_completa.py. STUNT: terminar PRIMEIRO (não depende do Firecrawl), pelas notas; depois seguir o lote normal (Tactico já tem notas em historico/notas_Tactico.md). PENDÊNCIAS PEQUENAS da v1615, fazer junto da próxima gravação: (1) T&A Carbon, E e F vazias: 120 KWD × cotação do dinar kuwaitiano em dólar × 5,5146 (falta só a cotação, 1 busca + 1 página); (2) Swiss Delta: 4 fotos diretas (og:image de swissdelta.com/a-series/a-05-br-bp-1, a-05-w-bp-1c, a-22-wp-bp-2lc, a-36-w-bp-1l), hoje com o link da página.",
   "Soohu": {
@@ -33885,8 +33886,16 @@
     "3"
    ],
    "passada": 1
+  },
+  "Tactico": {
+   "linha_marcas": 2283,
+   "grande": false,
+   "relogios": "historico/notas_Tactico.md",
+   "fontes": "historico/parcial_Tactico_fontes.txt",
+   "notas": "historico/notas_Tactico.md",
+   "passada": 1
   }
  },
  "em_execucao": "2026-12-31T23:40:43Z",
- "ultimo_sinal": "2026-12-31T23:40:43Z"
+ "ultimo_sinal": "2026-12-31T23:47:04Z"
 }
