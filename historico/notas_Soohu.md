@@ -8,3 +8,6 @@ sc:eyJ2ZXJzaW9uIjoxLCJoYW5kbGUiOiJzb29odV93YXRjaCIsInVzZXJJZCI6IjU5MTkxMDU5OTQyI
 - Post DQGtxiVESTe (out/2025) mostra só um mostrador lunar para G-SHOCK, não é outro modelo.
 - Fotos dos modelos antigos: por enquanto, link do post. O CDN do Instagram vence, não usar.
 - Dica: o firecrawl_scrape lê uma foto pelo endereço da imagem e descreve o que há nela (1 crédito). Serve para conferir logo e foto.
+
+## Execução de 31/12/2026, tarde (v1609): sem avanço
+Firecrawl sem créditos (o cursor do Instagram não pôde ser usado). 5 buscas em chinês e inglês: nenhuma loja, imprensa ou fórum. Achado: há um 2º perfil, @soohu_watches ("SOOHŪ倏忽計時手工腕錶"), talvez o mais antigo da marca; ler pelo Firecrawl junto com o @soohu_watch. Instagram e Threads recusam a leitura normal. Só vale retomar quando o Firecrawl tiver créditos.
