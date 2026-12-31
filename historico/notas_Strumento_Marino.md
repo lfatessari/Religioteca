@@ -1,0 +1,3 @@
+# Strumento Marino (linha 2256) — GRANDE, códigos SMxxx + pulseira (S silicone, L couro, MB aço, N nylon)/caixa/mostrador/...
+Dona: GPA S.R.L., Via Roberto da Bari 120/bis, Bari (ICE, Italia Living). Fundador Paolo Alfredo Giovine. Nascida em 2013 (ICE PDF, Blusub, Bensontrade); lançada na Baselworld 2014 (ICE, Italia Living). Site strumentomarino.com (ICE); PROVENANCE_REQUIRED.
+ebay.ca e ebay.com/sch abrem só navegação (não contam). forzieri, shopvancouvermall, traveltrek, caprikronos, ilblogdegliorologi, amazon.it: não abriram.
