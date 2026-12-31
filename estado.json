@@ -33598,16 +33598,21 @@
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
  "em_execucao": "2026-12-31T07:41:25Z",
- "ultimo_sinal": "2026-12-31T07:41:25Z",
+ "ultimo_sinal": "2026-12-31T07:45:54Z",
  "em_andamento": {
   "marcas": [
-   "Sato",
-   "S. Byon",
-   "Scorpion"
+   "Scotland Watch Company",
+   "Selectron",
+   "Selhor"
   ],
-  "linha_marcas": 2120,
+  "linha_marcas": 2135,
   "grande": false,
-  "secoes_feitas": [],
-  "passada": 1
+  "secoes_feitas": [
+   "1",
+   "2"
+  ],
+  "passada": 1,
+  "notas": "historico/notas_passada_1601.md",
+  "obs": "Sato, S. Byon e Scorpion: adiadas para modelos, dados em notas_passada_1601.md (gravar no lote)."
  }
 }
