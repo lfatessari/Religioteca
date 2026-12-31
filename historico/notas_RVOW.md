@@ -6,3 +6,5 @@
 - Preços: Phoenix 1350 (6x), Atalante 1500, Rubicon 1550; Gyres 1550 (9x); Solar-tech 790 (3x) CHF. A página inicial mostra 690 (Solar-tech Verte) e 1350 (Gyres Azurite): divergência, usar os das coleções.
 - História: Michel Teweles, ex-velejador tático (America's Cup); em fev/1995, perto da ilha Rottnest (Austrália), navegou no meio de lixo; primeiras peças com alumínio de latas; marca lançada em 2024 (Nature & Découvertes; Europa Star 05/2025 "last year"); Rvow = "Revitalize our world"; primeiros 200 relógios vendidos; 7 latas por peça bruta; redes de pesca da Bretanha (Seaqual). Site: feitos e montados nas montanhas do Jura.
 - B Suíça (site: "manufactured in Switzerland"). C: a confirmar (Moneyhouse aponta Teweles em Genebra: https://www.moneyhouse.ch/en/list/person/teweles-michel ; https://business-monitor.ch/en/p/michel-teweles-5785823 — não abertos). Termos do site: recusados. Facebook e Seaqual: robots.
+
+- 31/12 (2ª sessão): as 7 fotos que faltavam foram achadas (e 3 melhoradas). Só faltam cidade e história.
