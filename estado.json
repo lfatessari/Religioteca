@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2038,
- "ultima_versao": 1593,
+ "proxima_linha_marcas": 2048,
+ "ultima_versao": 1594,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33368,6 +33368,21 @@
     "Restrepo": 21
    },
    "obs": "Relio 4, Restrepo 13. Reverius adiada (só dados D, G, I, J). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 91 chamadas de web."
+  },
+  {
+   "data": "2026-12-30",
+   "versao": 1594,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Richurus"
+   ],
+   "relogios": 54,
+   "linhas_relogios": "210168-210221",
+   "vermelho": [],
+   "fontes": {
+    "Richurus": 36
+   },
+   "obs": "Revolo (9 fontes, 6 versões) e Rimalti (4 fontes, 20 modelos) em em_andamento, abaixo do mínimo de fontes. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33482,17 +33497,20 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-31T00:41:29Z",
- "ultimo_sinal": "2026-12-31T00:48:26Z",
  "em_andamento": {
   "marcas": [
    "Revolo",
-   "Richurus",
    "Rimalti"
   ],
   "linha_marcas": 2039,
   "grande": false,
-  "secoes_feitas": [],
-  "passada": 1
+  "relogios": "historico/parcial_<marca>_relogios.txt",
+  "fontes": "historico/parcial_<marca>_fontes.txt",
+  "notas": "historico/notas_Revolo_Rimalti.md",
+  "secoes_feitas": [
+   "1"
+  ],
+  "passada": 1,
+  "obs": "Pausadas pelo limite de 100 chamadas de web; dados da aba Marcas também por gravar."
  }
 }
