@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2073,
- "ultima_versao": 1597,
+ "proxima_linha_marcas": 2094,
+ "ultima_versao": 1598,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33434,6 +33434,21 @@
     "Romago": 83
    },
    "obs": "Marca grande, sozinha; 3 passadas (a 3ª com 8 fontes: acabou o limite de 100 chamadas de web). Dados B-G e I-K preenchidos. Itens 177 a 183 dos posts já estavam aplicados (v1578)."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1598,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Routine"
+   ],
+   "relogios": 19,
+   "linhas_relogios": "210544-210562",
+   "vermelho": [],
+   "fontes": {
+    "Routine": 21
+   },
+   "obs": "RUF (dados B-F, I, J gravados) e Ruperto Timepiece adiadas. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33547,21 +33562,5 @@
   "AEON Brasil": "ainda não vende (25/12/2026)",
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
- },
- "em_execucao": "2026-12-31T04:41:16Z",
- "ultimo_sinal": "2026-12-31T04:51:01Z",
- "em_andamento": {
-  "marcas": [
-   "Routine",
-   "RUF",
-   "Ruperto Timepiece"
-  ],
-  "linha_marcas": 2087,
-  "grande": false,
-  "relogios": "historico/parcial_<marca>_relogios.txt",
-  "fontes": "historico/parcial_<marca>_fontes.txt",
-  "notas": "historico/notas_passada_2087.md",
-  "secoes_feitas": [],
-  "passada": 1
  }
 }
