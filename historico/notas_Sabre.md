@@ -3,3 +3,4 @@
 - Fundador e relojoeiro Matt (sem sobrenome), de Middlesbrough, nordeste da Inglaterra (Mainspring). Montagem no nordeste da Inglaterra.
 - Homônimas: Mercer Sabre, Elevon Sabre, SABR (sabrwatch.com), Sabre Automatic do Kickstarter de 2019 (Gadget Flow).
 - Falta: chegar ao mínimo de fontes (buscar resenhas, YouTube, fóruns, Reddit) ou adiar; confirmar que @sabre.watches é esta marca.
+- 31/12 (2ª sessão): adiada. WatchCrunch sem modelo nomeado; Instagram (robots) e uhrforum.de não abrem; 3 buscas novas sem nada além disso.
