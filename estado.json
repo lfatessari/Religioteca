@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2194,
- "ultima_versao": 1607,
+ "proxima_linha_marcas": 2205,
+ "ultima_versao": 1608,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33604,6 +33604,25 @@
     "Sintorz": 17
    },
    "obs": "Sintorz pela exceção só site oficial. Sleek Timepieces adiada (site não abre). Sigma Valmon em em_andamento (34 fontes, 28 modelos, 3ª passada pela metade). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1608,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Sigma Valmon",
+    "Solis"
+   ],
+   "relogios": 48,
+   "linhas_relogios": "210799-210846",
+   "vermelho": [
+    "Sigma Valmon"
+   ],
+   "fontes": {
+    "Sigma Valmon": 49,
+    "Solis": 16
+   },
+   "obs": "Soohu em em_andamento (42 relógios, 20 fontes). Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl com créditos. Cerca de 98 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33720,24 +33739,21 @@
  },
  "em_andamento": {
   "marcas": [
-   "Sigma Valmon"
+   "Soohu"
   ],
-  "linha_marcas": 2181,
+  "linha_marcas": 2208,
   "grande": false,
-  "relogios": "historico/parcial_Sigma_Valmon_relogios.txt",
-  "fontes": "historico/parcial_Sigma_Valmon_fontes.txt",
-  "notas": "historico/notas_Sigma_Valmon.md",
-  "lote_dados": "historico/parcial_Sigma_Valmon_lote.json",
+  "relogios": "historico/parcial_Soohu_relogios.txt",
+  "fontes": "historico/parcial_Soohu_fontes.txt",
+  "notas": "historico/notas_Soohu.md",
+  "lote_dados": "historico/parcial_Soohu_lote.json",
   "secoes_feitas": [
    "1",
    "2",
-   "3",
-   "7",
-   "8"
+   "2c",
+   "3"
   ],
-  "passada": 3,
-  "obs": "VERMELHA. Faltam 5+ fontes novas na 3ª passada e gravar; dados da aba Marcas prontos no lote parcial. Depois seguir com o lote normal (Solis: soliswatches.com aparece em busca)."
- },
- "em_execucao": "2026-12-31T14:40:54Z",
- "ultimo_sinal": "2026-12-31T14:45:01Z"
+  "passada": 1,
+  "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
+ }
 }

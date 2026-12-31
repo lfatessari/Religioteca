@@ -8,3 +8,6 @@ Fora da lista: "Valmon 1195" (omegaforums, Felsa 692, só assinado Valmon); Valm
 Outros anúncios do eBay (só título): 206696304938 (automático ETA 2452), 297547563356 (automático anos 60), 198891664943 (automático aço 35 mm), 123964740451 (masculino), 287632708660 (18k masculino), 287350884234 (mergulho Felsa 4007N, 37 mm, c. 1962), 155583558638 (ETA 2452, 34 mm), 161869458484 (Peseux 330).
 Não abrem (não repetir): fichas do eBay, Catawiki, invaluable, ragoarts, leboncoin, carousell, picclick, kleinvintagewatch, artadvisors.it, everywatch (pede login), fichas da Chrono24 (caem no índice), sigmavalmon.com/our-legacy.
 Pistas ainda não abertas: hn.ebay.com/b/Sigma-Wristwatches/31387/bn_87996615; cezamewatches.com/en/products/sigma-valmon-or-18k (aparece em busca); in-vendita.it/orologio-geneve-valmon; stefanobernath.it/fashion-mania.html; antiquewatchuk.co.uk (Sigma anos 40); sigmavalmon.com/warranty e /certificate-verification; lacasadellorologio.it (etiqueta sigma-valmon).
+
+## Fechada em 31/12/2026 (v1608): 44 relógios, 49 fontes, 3 passadas (18, 11 e 20 fontes)
+A 3ª passada terminou com 4 fontes seguidas sem novidade. O anúncio 387403387726 ficou fora (não dá para saber se repete o 1195, 1197 ou 1198). O endereço picclickimg.com/<código>/ é o mesmo código de i.ebayimg.com/images/g/<código>/s-l1200.webp (conferido).
