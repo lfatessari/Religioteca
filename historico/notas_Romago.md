@@ -11,3 +11,7 @@ stylewatch.com, ltddir.com, cosmo-century.com (RM100, RM077-0523ST, RM034-0300 v
 - G romago.ch. K https://romago.ch/wp-content/themes/swap/img/logo.svg. Instagram do site: @romago.swiss (a planilha tem @romagohk, que já está preenchida: só anotar em M).
 - História: "established in Switzerland"; estreia na Ásia e no mercado mundial em 2006 (about oficial). Cofundador Jean-Claude Racine, relojoeiro desde os anos 1960 (LPK, Portfolio). Virada para o estilo pós-moderno em 2004 e primeira caixa toda de safira em 2017 (LPK). Romago Design Limited, Hong Kong (HKTDC, desde 07/2009). País/cidade: a decidir (Suíça declarada x empresa de Hong Kong).
 - Preços da LPK (SGD): RM085 4.850 a 8.050; RM112-REB 5.500; RM111 7.450 a 8.850; RM109 1.800 a 4.000; RM105 3.600; RM107 3.600; RM097 4.850; RM110 13.900; RM095 65.000. GPHG: RM085-RG-B 2.739 CHF. Câmbio do SGD: buscar.
+
+## Execução de 31/12/2026 03:40 UTC
+- As páginas https://romago.ch/collections/... abriram todas (busca com allowed_domains romago.ch traz os endereços): 27+42+14+40+23 clássicos com foto e código. Padrão da foto: wp-content/uploads/AAAA/MM/<código>.png. Reabrir as 5 clássicas (rm090, rm059, rm048, rm076, rm038) se esta execução cair antes de gravar.
+- 2ª passada (Japão, HKTDC) feita; falta 3ª passada e gravar.
