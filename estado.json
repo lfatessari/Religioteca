@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2149,
- "ultima_versao": 1603,
+ "proxima_linha_marcas": 2167,
+ "ultima_versao": 1604,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33533,6 +33533,22 @@
     "Selhor": 38
    },
    "obs": "Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 97 chamadas de web. Próxima: Serin (linha 2156)."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1604,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Sher",
+    "Serin"
+   ],
+   "relogios": 6,
+   "linhas_relogios": "210741-210746",
+   "vermelho": [],
+   "fontes": {
+    "Sher": 27
+   },
+   "obs": "Serin adiada (sem fontes). Seven-24 em em_andamento: 1ª passada encerrada (16 fontes, 17 modelos), vermelha, falta a 2ª. Itens 177 a 183 dos posts já estavam aplicados. Firecrawl sem créditos. 96 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33647,8 +33663,6 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-31T10:41:29Z",
- "ultimo_sinal": "2026-12-31T10:51:22Z",
  "em_andamento": {
   "marcas": [
    "Seven-24"
