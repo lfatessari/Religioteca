@@ -24,3 +24,5 @@ CAMINHO QUE FUNCIONA: o ajudante web-fetch abriu sem recusa as fichas bergstrom-
  watchuniverseusa.com: as coleções não abrem; os produtos aparecem em busca "site:watchuniverseusa.com/products strumento marino" com o código no título (foto não aparece na leitura).
 Depois disso: conferir SM108S/BK/NR/RS × SM108S/BK/NR/RS/RS (pode ser o mesmo relógio), gravar com vermelho=true, grande=true, passadas 1, 2 e 3. História (I) e principais relógios (J) já rascunhados no lote.
 Não abrem: ebay.de, justia, nuevosrelojes, fad4it, aimentfr, forzieri, touchofmodern, modesens, strumentomarino.com.
+
+CONCLUÍDA em 31/12/2026 (v1614): 259 relógios, 106 fontes. Fichas da Bergstrom que vêm vazias: abisso -2/-3/-4, missouri (sem número)/-3/-5, hurricane chronograph -7/-8, tachymeter -3, cheyenne (sem número)/-3/-6/-7, freedom (sem número)/-2/-3/-7/-9/-16/-18, summertime -2/-3, regatta -2, speedboat -2, admiral -4.

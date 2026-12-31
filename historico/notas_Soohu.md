@@ -11,3 +11,6 @@ sc:eyJ2ZXJzaW9uIjoxLCJoYW5kbGUiOiJzb29odV93YXRjaCIsInVzZXJJZCI6IjU5MTkxMDU5OTQyI
 
 ## Execução de 31/12/2026, tarde (v1609): sem avanço
 Firecrawl sem créditos (o cursor do Instagram não pôde ser usado). 5 buscas em chinês e inglês: nenhuma loja, imprensa ou fórum. Achado: há um 2º perfil, @soohu_watches ("SOOHŪ倏忽計時手工腕錶"), talvez o mais antigo da marca; ler pelo Firecrawl junto com o @soohu_watch. Instagram e Threads recusam a leitura normal. Só vale retomar quando o Firecrawl tiver créditos.
+
+## Execução de 31/12/2026, 21:40 UTC (v1614): sem avanço
+Firecrawl sem créditos (renova em 01/01/2027 às 13:43 UTC).

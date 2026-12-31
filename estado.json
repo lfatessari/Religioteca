@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2255,
- "ultima_versao": 1613,
+ "proxima_linha_marcas": 2256,
+ "ultima_versao": 1614,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33703,6 +33703,23 @@
     "Struc": 9
    },
    "obs": "Struc adiada (9 fontes); dados gravados. Strumento Marino (grande) em andamento: 20 fontes, 197 relógios. Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 93 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1614,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Strumento Marino"
+   ],
+   "relogios": 259,
+   "linhas_relogios": "211061-211319",
+   "vermelho": [
+    "Strumento Marino"
+   ],
+   "fontes": {
+    "Strumento Marino": 106
+   },
+   "obs": "Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33819,10 +33836,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Strumento Marino",
    "Soohu"
   ],
-  "obs": "PRIMEIRO terminar a Strumento Marino (grande, sozinha), que não depende do Firecrawl. Soohu: testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui e seguir.",
+  "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui e seguir com o lote normal do proxima_completa.py.",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33838,31 +33854,6 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  },
-  "Strumento Marino": {
-   "linha_marcas": 2256,
-   "grande": true,
-   "relogios": "historico/parcial_Strumento_Marino_relogios.txt",
-   "fontes": "historico/parcial_Strumento_Marino_fontes.txt",
-   "notas": "historico/notas_Strumento_Marino.md",
-   "secoes_feitas": [
-    "1",
-    "2",
-    "2c",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "9",
-    "2ª passada"
-   ],
-   "passada": 3,
-   "lote_dados": "historico/parcial_Strumento_Marino_lote.json",
-   "obs": "69 fontes e 250 relógios anotados. 1ª e 2ª passadas prontas; 3ª em andamento: falta abrir as fichas da loja Bergstrom Studio listadas no fim das notas (dão código e foto), depois gravar (VERMELHA, grande). I e J já rascunhados no lote."
   }
- },
- "em_execucao": "2026-12-31T21:40:49Z",
- "ultimo_sinal": "2026-12-31T21:43:29Z"
+ }
 }
