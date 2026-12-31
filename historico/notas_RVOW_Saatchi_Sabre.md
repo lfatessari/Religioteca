@@ -1,3 +1,0 @@
-RVOW (rvow-watch.com): 20 modelos no site: Phoenix (Can's, Outremer, Black, Lagoon, Atalante, Rubicon, Azurite, Sherwood), Gyres (Outremer, Camel, Nude, Sherwood, Black, Azurite, Lagoon, Rubicon, Can's), Solar-tech (Verte, Azurra, Eclipse); + The Drake (Kickstarter 05/2025, 500 peças, europastar). Fundador Michel Teweles; 2024. Fotos: abrir fichas /product/<slug>/. 11 fontes abertas.
-Saatchi (saatchiwatches.com; início recusado, /about/ abre): loja luxury-signature.ae/collections/saatchi 39 produtos (p.1 com 32); códigos WBJ0153-xxx no site oficial /product/. Links: /collection/ /shop/ /contact/.
-Sabre (sabrewatches.com recusado): TW4, CV35, DL9, TS17 (£219), PO1 Bronze 20 peças £285; mainspring.watch e wristfinds.com; fundador Matt, Middlesbrough.

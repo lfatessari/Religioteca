@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2094,
- "ultima_versao": 1598,
+ "proxima_linha_marcas": 2100,
+ "ultima_versao": 1599,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33449,6 +33449,21 @@
     "Routine": 21
    },
    "obs": "RUF (dados B-F, I, J gravados) e Ruperto Timepiece adiadas. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 100 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1599,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Saatchi"
+   ],
+   "relogios": 51,
+   "linhas_relogios": "210563-210613",
+   "vermelho": [],
+   "fontes": {
+    "Saatchi": 17
+   },
+   "obs": "RVOW (20 modelos, faltam 7 fotos) e Sabre (5 modelos, 2 fontes) em em_andamento. Itens 177 a 183 dos posts já estavam aplicados (v1578). Firecrawl sem créditos. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33563,16 +33578,22 @@
   "Agapever Watches": "ainda não vende (25/12/2026)",
   "A and A Watches": "decisão do usuário (25/12/2026)"
  },
- "em_execucao": "2026-12-31T05:41:17Z",
- "ultimo_sinal": "2026-12-31T05:45:46Z",
  "em_andamento": {
   "marcas": [
    "RVOW",
-   "Saatchi",
    "Sabre"
   ],
   "linha_marcas": 2097,
   "grande": false,
-  "obs": "início"
+  "relogios": "historico/parcial_RVOW_relogios.txt",
+  "fontes": "historico/parcial_RVOW_fontes.txt",
+  "notas": "historico/notas_RVOW.md",
+  "sabre": {
+   "relogios": "historico/parcial_Sabre_relogios.txt",
+   "fontes": "historico/parcial_Sabre_fontes.txt",
+   "notas": "historico/notas_Sabre.md"
+  },
+  "passada": 1,
+  "obs": "RVOW: 20 modelos e 21 fontes; faltam 7 fotos, cidade e história. Sabre: 5 modelos e 2 fontes."
  }
 }
