@@ -7,3 +7,4 @@ Não grande. 10 fontes úteis; faltam pelo menos 5 para o mínimo de 15 (o catá
 - Tiragem da Series 2: 5 por carta (Oracle Time e aBlogtoWatch); a Europa Star diz 12.
 - Conferir o Instagram: @stollenwurmhq (planilha e watcharc); watch-atlas dá @stollenwurm e traz uma linha do tempo errada (Martin Pauli, Basileia): não usar.
 - Rascunho dos dados da aba Marcas: parcial_Stollenwurm_lote.json.
+CONCLUÍDA na v1612: 4 relógios, 16 fontes. A pesquisa das outras cartas da Series 2 depende do site oficial (JavaScript).

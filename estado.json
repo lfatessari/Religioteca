@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2236,
- "ultima_versao": 1611,
+ "proxima_linha_marcas": 2252,
+ "ultima_versao": 1612,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33670,6 +33670,25 @@
     "Stella Watch Company, New York": 33
    },
    "obs": "Stefan Vinogradov adiada (3 fontes úteis); dados gravados. Stollenwurm em andamento (10 fontes). Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1612,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Stollenwurm",
+    "Strela"
+   ],
+   "relogios": 63,
+   "linhas_relogios": "210998-211060",
+   "vermelho": [
+    "Strela"
+   ],
+   "fontes": {
+    "Stollenwurm": 16,
+    "Strela": 56
+   },
+   "obs": "Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33786,11 +33805,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Stollenwurm",
-   "Strela",
    "Soohu"
   ],
-  "obs": "1) Terminar a Stollenwurm (faltam 5+ fontes; ler as notas). 2) Testar o Firecrawl uma vez: COM créditos, terminar também a Soohu; SEM créditos, deixar a Soohu como está (mantê-la aqui) e completar a execução com as próximas do proxima_completa.py, pulando a Soohu (a Strela, linha 2252, parece grande: poljot24.de).",
+  "obs": "Testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixar a Soohu como está (mantê-la aqui) e fazer as próximas do proxima_completa.py, pulando a Soohu.",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33806,32 +33823,6 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  },
-  "Stollenwurm": {
-   "linha_marcas": 2243,
-   "grande": false,
-   "relogios": "historico/parcial_Stollenwurm_relogios.txt",
-   "fontes": "historico/parcial_Stollenwurm_fontes.txt",
-   "notas": "historico/notas_Stollenwurm.md",
-   "lote_dados": "historico/parcial_Stollenwurm_lote.json",
-   "secoes_feitas": [
-    "1",
-    "2",
-    "3"
-   ],
-   "passada": 1
-  },
-  "Strela": {
-   "linha_marcas": 2252,
-   "grande": true,
-   "notas": "historico/notas_Strela.md",
-   "secoes_feitas": [
-    "1",
-    "2"
-   ],
-   "passada": 1
   }
- },
- "em_execucao": "2026-12-31T18:41:20Z",
- "ultimo_sinal": "2026-12-31T18:49:19Z"
+ }
 }
