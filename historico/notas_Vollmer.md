@@ -8,3 +8,7 @@
 - Não abrem: ernst-vollmer.de (robots inacessível; coluna L), aristo-uhrenvertrieb.de, uhrforum.de, watchuseek.com (manda para tollbit), ebay.com/c/.
 - Próximas buscas: "Vollmer V1", "V8", "V9" watch; "Vollmer V10 90 years"; Vollmer Day-Date/chronograph 7750; facebook.com/VollmerManufacture; "VOLLMER-99-W/-S" na erbprinz-uhrenshop.
 - História (Chrononautix, mar/2024): Ernst Vollmer, joalheiro, e Friedrich Adam fundaram a Adam & Vollmer em 1922 em Birkenfeld; Pforzheim desde 1949; Hansjörg Vollmer comprou a marca Aristo em 1998; Aristo Vollmer GmbH em outubro de 2005 (Europa Star). O D atual ("microbrand de design contemporâneo") e a I estão genéricos.
+
+## v1640 (01/01/2027): GRAVADA, 36 relógios, vermelha (2 passadas: 16 + 14 fontes)
+- Falta a 3ª passada, como complemento (10+ fontes novas): fotos e dados dos 18 modelos vistos só na tabela orientcrown.com.sg/pages/vollmer (W219, W220, W267?, W268, W269, W270, W271, W280, W285, W286, W467, W468, W521, W522, W536, W550, W584, Flieger Chronograph, IPD-2) e do W584B/W585B. Ideias: timetechtalk.com/forum4/24981.html (V-2), mion163.blogspot.com, "Vollmer W271 Maritime", "Vollmer Nacht Schwimmer W522", "Vollmer Jaeger Special Mission".
+- Não abrem: longislandwatch.com/vollmer-1/?page=2 (robots), fichas antigas www.longislandwatch.com/..._p/w585b.htm e v1.htm, mywatchmart.com, watchinformer.com, ebay.com/itm/287301470187.
