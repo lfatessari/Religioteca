@@ -34,3 +34,5 @@ https://www.twbwatches.com/product/sportalia-sportalia-blanco-chronograph/
 https://www.twbwatches.com/product/sportalia-sportalia-azure-chronograph/
 https://www.twbwatches.com/product/sportalia-mi-edition/
 Dica: no mesmo ajudante, abrir antes uma página do site vinda da WebSearch (ex.: product-category/watches/westalia-collection/); os links das fichas dentro dela abrem sem pedir permissão.
+
+GRAVADA na v1624 (34 relógios). Feita; não refazer.
