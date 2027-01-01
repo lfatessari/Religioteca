@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2458,
-  "ultima_versao": 1627,
+  "proxima_linha_marcas": 2466,
+  "ultima_versao": 1628,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33955,6 +33955,23 @@
         "Valusis": 38
       },
       "obs": "Valusis (grande, sozinha) concluída; 26 códigos da The Watch Scanner. 7 relógios com link da página no lugar da foto. Itens 177 a 183 conferidos: já aplicados. 79 chamadas de web. Firecrawl sem créditos."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1628,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Van Adel",
+        "Van den Bossche"
+      ],
+      "relogios": 18,
+      "linhas_relogios": "211707-211724",
+      "vermelho": [],
+      "fontes": {
+        "Van Adel": 10,
+        "Van den Bossche": 19
+      },
+      "obs": "Van Adel pela exceção só site oficial. Van der Gang: parcial com 32 relógios e 49 fontes. Itens 177 a 183 conferidos: já aplicados. 98 chamadas de web. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34071,6 +34088,7 @@
   },
   "em_andamento": {
     "marcas": [
+      "Van der Gang",
       "TFP (Time for Planet)",
       "Soohu",
       "Tidlös",
@@ -34082,7 +34100,7 @@
       "Urho",
       "Valosa"
     ],
-    "obs": "Atualizado na v1627 (Valusis concluída). Itens 177 a 183 dos posts já aplicados. PRIMEIRO as que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Van Adel (linha 2459). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
+    "obs": "Atualizado na v1628. EM PRIMEIRO LUGAR, com ou sem Firecrawl: terminar a VAN DER GANG (notas_Van_der_Gang.md; 44 fichas oficiais + 4 referências de fora; cabe numa execução, sozinha). Itens 177 a 183 dos posts já aplicados. DEPOIS as que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Vecteur (linha 2479). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34223,8 +34241,21 @@
       ],
       "passada": 1,
       "obs": "Só com Firecrawl; se nada vier, ADIADAS."
+    },
+    "Van der Gang": {
+      "linha_marcas": 2467,
+      "grande": false,
+      "relogios": "historico/parcial_Van_der_Gang_relogios.txt",
+      "fontes": "historico/parcial_Van_der_Gang_fontes.txt",
+      "notas": "historico/notas_Van_der_Gang.md",
+      "lote_dados": "historico/parcial_Van_der_Gang_lote.json",
+      "secoes_feitas": [
+        "1",
+        "2 (coleções)",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "32 relógios prontos; faltam 44 fichas oficiais, 4 referências de fora, preço médio, logo e gravar."
     }
-  },
-  "em_execucao": "2027-01-01T11:41:03Z",
-  "ultimo_sinal": "2027-01-01T11:47:14Z"
+  }
 }
