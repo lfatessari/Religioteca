@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2437,
-  "ultima_versao": 1625,
+  "proxima_linha_marcas": 2454,
+  "ultima_versao": 1626,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33919,6 +33919,27 @@
         "TTM": 9
       },
       "obs": "Unison e TTM com catálogo fechado. Uglich: achado o site oficial colibrica-design.ru (14 coleções); falta a 3ª passada. Itens 177 a 183 já estavam aplicados. 98 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1626,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Valóre Wearables",
+        "Valérarch",
+        "Valusis",
+        "Uglich"
+      ],
+      "relogios": 6,
+      "linhas_relogios": "211586-211591",
+      "vermelho": [],
+      "fontes": {
+        "Valóre Wearables": 18,
+        "Valérarch": 5,
+        "Valusis": 16,
+        "Uglich (3ª passada)": 11
+      },
+      "obs": "Valóre Wearables feita. Valérarch e Valusis só dados (Valusis com 107 relógios no parcial). Uglich: 3ª passada sem novidade, encerrada. Urho e Valosa sem fonte que abra. Urban Jürgensen já estava feita desde a v1422. Itens 177 a 183 já aplicados. 99 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34041,9 +34062,13 @@
       "Tisell",
       "Torque",
       "Treystone",
-      "Trikona London"
+      "Trikona London",
+      "Valusis",
+      "Valérarch",
+      "Urho",
+      "Valosa"
     ],
-    "obs": "Unison, Uglich e TTM FEITAS na v1625. Itens 177 a 183 dos posts já aplicados. TODAS as marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC). SEM créditos: não tentar estas; fazer primeiro a 3ª passada da Uglich como complemento (notas_Uglich.md; não depende do Firecrawl) e seguir a partir de Urban Jürgensen (linha 2440, provável grande, sozinha), depois Urho, Valérarch, Valóre Wearables. DICAS: (a) para marca muito pequena usar WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução (ou link dentro de página já aberta): fazer antes uma busca com allowed_domains = site da marca. As seguintes dependem do Firecrawl (testar UMA vez). COM créditos, 2º) Treystone: 1 ou 2 páginas bastam (notas_Treystone.md; 5 relógios prontos); e Trikona London (notas_Trikona_London.md). (A cota diária renova em 01/01/2027 às 13:43 UTC). Depois, nesta ordem: TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo as que dependem do Firecrawl; deixá-las aqui e, seguir a partir de Urban Jürgensen (linha 2440). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
+    "obs": "Atualizado na v1626. Itens 177 a 183 dos posts já aplicados. PRIMEIRO: Valusis (grande, sozinha; não depende do Firecrawl; notas_Valusis.md). Depois as que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Van Adel (linha 2459). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34149,8 +34174,54 @@
       ],
       "passada": 1,
       "obs": "Dados gravados na v1623, falta K. 2 de 6 relógios."
+    },
+    "Valusis": {
+      "linha_marcas": 2458,
+      "grande": true,
+      "notas": "historico/notas_Valusis.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "NÃO depende do Firecrawl para fechar: 107 relógios e 16 fontes no parcial; faltam 9+ fontes (lista nas notas). Dados gravados na v1626. GRANDE, sozinha.",
+      "relogios": "historico/parcial_Valusis_relogios.txt",
+      "fontes": "historico/parcial_Valusis_fontes.txt"
+    },
+    "Valérarch": {
+      "linha_marcas": 2450,
+      "grande": false,
+      "notas": "historico/notas_Valerarch.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "1 relógio pronto; faltam a lista oficial (Firecrawl) e 3+ fontes. Dados gravados na v1626, falta K.",
+      "relogios": "historico/parcial_Valerarch_relogios.txt",
+      "fontes": "historico/parcial_Valerarch_fontes.txt"
+    },
+    "Urho": {
+      "linha_marcas": 2441,
+      "grande": false,
+      "notas": "historico/notas_Urho_Valosa.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "Só com Firecrawl; se nada vier, ADIADAS."
+    },
+    "Valosa": {
+      "linha_marcas": 2455,
+      "grande": false,
+      "notas": "historico/notas_Urho_Valosa.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "Só com Firecrawl; se nada vier, ADIADAS."
     }
-  },
-  "em_execucao": "2027-01-01T09:41:25Z",
-  "ultimo_sinal": "2027-01-01T09:45:31Z"
+  }
 }
