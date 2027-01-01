@@ -34,3 +34,6 @@ Não abrem: Touch of Modern, página 1 da Watchonista; visconti.it leva para a l
 - Anúncios de "Milano vintage", "Lady Manual Winding" e "Visconte" anos 70 podem ser de outra Visconti: não incluir sem prova. Giorgio Visconti é joalheria, outra marca.
 ## 01/01/2027 à noite (v1635): buscas feitas
 KW21 (Roma 60s), KW23 (Opera GMT), KW30 (Majorca), KW35 (2Squared Chrono), KW51 (Full Dive), W110 (Grand Cruise). Lidas: timepiece, watchesandcrystals, sutorhouse, catawiki 100215360, lot-art, taucher.de, isaacjewelers, jura KW51-01 e KW23-12, finn.no, eBay.ca, gemnation KW21-01.
+## GRAVADA na v1635 (70 relógios, linhas 212050-212119, vermelha)
+Passadas 1 (49 fontes) e 2 (12 fontes, 12 relógios novos). FALTA a 3ª passada, como complemento, de preferência com o Firecrawl: fichas de Touch of Modern, WatchPilot, Gemnation, Catawiki e Watches&Crystals (não abrem pelo web-fetch); fotos dos 32 modelos que têm link de página na coluna C; referências dos Lava Evolution, Grand Cruise Bronze-Steel/Steel-Bronze e Urban Camo Forrest/Navy; KW21-05; W103/W104.
+visconti.it/uk/watch-collection/*.asp aparece nas buscas, mas redireciona para http://www.visconti.it/it/... e o web-fetch não aceita; talvez o Internet Archive (Firecrawl) tenha a coleção.

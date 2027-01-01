@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2518,
-  "ultima_versao": 1634,
+  "proxima_linha_marcas": 2519,
+  "ultima_versao": 1635,
   "historico": [
     {
       "data": "2026-10-16",
@@ -34099,6 +34099,24 @@
         "Virata": 15
       },
       "obs": "Firecrawl sem créditos. Visconti (grande) começada: 33 fontes, 21 relógios no parcial, para a execução seguinte, sozinha. Itens 177 a 183: já aplicados. 85 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1635,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Visconti"
+      ],
+      "so_dados": [],
+      "relogios": 70,
+      "linhas_relogios": "212050-212119",
+      "vermelho": [
+        "Visconti"
+      ],
+      "fontes": {
+        "Visconti": 61
+      },
+      "obs": "Firecrawl sem créditos. Falta a 3ª passada da Visconti (complemento). Itens 177 a 183: já aplicados. 100 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34215,7 +34233,6 @@
   },
   "em_andamento": {
     "marcas": [
-      "Visconti",
       "Torque",
       "Soohu",
       "Vesora",
@@ -34227,7 +34244,7 @@
       "Vintro",
       "Viqueria"
     ],
-    "obs": "Atualizado na v1634. PRIMEIRO: VISCONTI (2519), grande, sozinha, em parcial com 33 fontes e 21 relógios; ler notas_Visconti.md; não depende do Firecrawl. Depois dela: Visitor 2520 (The Time Bum, Worn & Wound, Fratello, WristWatchReview aparecem em busca), Visser 2521 (visserwatch.com/collections/ e fichas aparecem em busca) e Vitreum 2522. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
+    "obs": "Atualizado na v1635. VISCONTI gravada (70); falta a 3ª passada, como complemento, só COM Firecrawl (notas_Visconti.md). PRIMEIRO, sem depender do Firecrawl: Visitor 2520 (The Time Bum, Worn & Wound, Fratello, WristWatchReview aparecem em busca), Visser 2521 (visserwatch.com/collections/ e fichas aparecem em busca) e Vitreum 2522. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34354,22 +34371,6 @@
       ],
       "passada": 1,
       "obs": "Só com Firecrawl."
-    },
-    "Visconti": {
-      "linha_marcas": 2519,
-      "grande": true,
-      "relogios": "historico/parcial_Visconti_relogios.txt",
-      "fontes": "historico/parcial_Visconti_fontes.txt",
-      "notas": "historico/notas_Visconti.md",
-      "secoes_feitas": [
-        "1",
-        "3",
-        "5"
-      ],
-      "passada": 1,
-      "obs": "Retomar PRIMEIRO, sozinha; não depende do Firecrawl. Incluir os modelos listados nas notas e seguir."
     }
-  },
-  "em_execucao": "2027-01-01T18:41:03Z",
-  "ultimo_sinal": "2027-01-01T18:45:29Z"
+  }
 }
