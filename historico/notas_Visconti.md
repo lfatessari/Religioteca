@@ -32,3 +32,5 @@ Não abrem: Touch of Modern, página 1 da Watchonista; visconti.it leva para a l
 - Gressive 150622 diz "47 mm" e "100 ATM", 150625 diz "1000 m" para o Full-Dive 500M: parecem erros de digitação; fora das características.
 - Primeiros relógios: 2013 (WatchTime) ou 2014/2015 (aBlogtoWatch). Responsável técnico: Antonio Ambuchi, ex-Anonimo (WatchTime).
 - Anúncios de "Milano vintage", "Lady Manual Winding" e "Visconte" anos 70 podem ser de outra Visconti: não incluir sem prova. Giorgio Visconti é joalheria, outra marca.
+## 01/01/2027 à noite (v1635): buscas feitas
+KW21 (Roma 60s), KW23 (Opera GMT), KW30 (Majorca), KW35 (2Squared Chrono), KW51 (Full Dive), W110 (Grand Cruise). Lidas: timepiece, watchesandcrystals, sutorhouse, catawiki 100215360, lot-art, taucher.de, isaacjewelers, jura KW51-01 e KW23-12, finn.no, eBay.ca, gemnation KW21-01.
