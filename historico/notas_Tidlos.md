@@ -9,3 +9,6 @@ usa_codigos: true (Marin 8.461...). Não abrem na leitura normal: tidloswatches.
 FIRECRAWL (valem como fontes novas): tidloswatches.com/shop/ , /product-category/quartz/ , /product-category/automatic/ , /about-us/ , /company-info/ ; montredo.com/nl-nl/brand/tidlos/ ; montredo.com/de-de/uhren/tidloes/marin/8-461-122-59-04/31683/ ; guruwatches.co.uk/collections/tidlos-marin ; klockia.se/en/tidlos-marin-white-blue-on-steel ; psauction.se/item/view/887828 , /888167 , /754643 ; eqotime.com/blogs/nyheter/nytt-svenskt-klockmarke-med-rotterna-i-kiruna-tidlos ; klocksnack.se/threads/tidlös-watches-vad-är-unikt.155344/ (11 páginas); watchuseek in-the-flesh-tidlos-marin-black-carbon-fiber.5449706 ; affarerinorr.se (2020 e 2022).
 NÃO é a marca: dagenshandel 1093860 (Triwa), news55 (Odd Molly), Danish Design Tidløs, Svalbard Tidløs CA16.
 Trocar os links de página da coluna C por fotos; conferir se Green on Steel da Oracle é mesmo a de aço.
+
+
+GRAVADA na v1630 (01/01/2027). Lista final em dados_Tidlos.txt e fontes em marca_Tidlos.json.

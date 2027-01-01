@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 2467,
-  "ultima_versao": 1629,
+  "ultima_versao": 1630,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33987,6 +33987,32 @@
         "Van der Gang": 109
       },
       "obs": "Van der Gang concluída (sozinha). Itens 177 a 183 conferidos: já aplicados. 86 chamadas de web. Firecrawl sem créditos."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1630,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Treystone",
+        "Valérarch",
+        "TFP (Time for Planet)",
+        "Tisell",
+        "Tidlös"
+      ],
+      "relogios": 144,
+      "linhas_relogios": "211805-211948",
+      "vermelho": [
+        "TFP (Time for Planet)",
+        "Tisell"
+      ],
+      "fontes": {
+        "Treystone": 9,
+        "Valérarch": 15,
+        "TFP (Time for Planet)": 32,
+        "Tisell": 54,
+        "Tidlös": 32
+      },
+      "obs": "Firecrawl com créditos (renovou às 13:43 UTC). Treystone com catálogo fechado. Tidlös pela loja antiga no Internet Archive. Itens 177 a 183 conferidos: já aplicados. Cerca de 99 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34103,18 +34129,13 @@
   },
   "em_andamento": {
     "marcas": [
-      "TFP (Time for Planet)",
-      "Soohu",
-      "Tidlös",
-      "Tisell",
-      "Torque",
-      "Treystone",
       "Trikona London",
-      "Valérarch",
+      "Torque",
+      "Soohu",
       "Urho",
       "Valosa"
     ],
-    "obs": "Atualizado na v1629. Van der Gang concluída. Itens 177 a 183 dos posts já aplicados. As que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Vecteur (linha 2479). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
+    "obs": "Atualizado na v1630. Gravadas: Treystone, Valérarch, TFP, Tisell e Tidlös. Itens 177 a 183 dos posts já aplicados. As que restam dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC; na v1630 ainda havia créditos no fim), COM créditos, nesta ordem: Trikona London, Torque, Soohu, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Vecteur (linha 2479). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto.",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34131,53 +34152,6 @@
       "passada": 1,
       "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
     },
-    "TFP (Time for Planet)": {
-      "linha_marcas": 2323,
-      "grande": false,
-      "relogios": "historico/parcial_TFP_relogios.txt",
-      "fontes": "historico/parcial_TFP_fontes.txt",
-      "notas": "historico/notas_TFP.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "2c",
-        "3",
-        "9"
-      ],
-      "passada": 2,
-      "obs": "Deve ficar VERMELHA; 2ª passada com 7 fontes, faltam 3; só retomar com Firecrawl."
-    },
-    "Tidlös": {
-      "linha_marcas": 2344,
-      "grande": false,
-      "relogios": "historico/parcial_Tidlos_relogios.txt",
-      "fontes": "historico/parcial_Tidlos_fontes.txt",
-      "notas": "historico/notas_Tidlos.md",
-      "secoes_feitas": [
-        "1",
-        "2c",
-        "3",
-        "8",
-        "9"
-      ],
-      "passada": 1,
-      "obs": "Dados gravados na v1621, falta K (logo). 23 relógios no parcial. Provável VERMELHA; só retomar com Firecrawl."
-    },
-    "Tisell": {
-      "linha_marcas": 2355,
-      "grande": false,
-      "relogios": "historico/parcial_Tisell_relogios.txt",
-      "fontes": "historico/parcial_Tisell_fontes.txt",
-      "notas": "historico/notas_Tisell.md",
-      "secoes_feitas": [
-        "1",
-        "3",
-        "8",
-        "9"
-      ],
-      "passada": 1,
-      "obs": "Deve ficar VERMELHA. 23 fontes e 23 relógios no parcial; faltam páginas 2 e 3 da loja coreana, fichas sem nome e a 2ª passada com 10+ fontes novas. Dados gravados na v1622. Só retomar com Firecrawl."
-    },
     "Torque": {
       "linha_marcas": 2378,
       "grande": false,
@@ -34192,21 +34166,6 @@
       "passada": 1,
       "obs": "Deve ficar VERMELHA; peças únicas: mínimo 25 fontes. 11 fontes e 9 relógios no parcial. Dados B, C, D, G, I, J gravados na v1622. Só retomar com Firecrawl."
     },
-    "Treystone": {
-      "linha_marcas": 2390,
-      "grande": false,
-      "relogios": "historico/parcial_Treystone_relogios.txt",
-      "fontes": "historico/parcial_Treystone_fontes.txt",
-      "notas": "historico/notas_Treystone.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "3",
-        "9"
-      ],
-      "passada": 1,
-      "obs": "Dados gravados na v1623, falta C. 5 relógios prontos."
-    },
     "Trikona London": {
       "linha_marcas": 2393,
       "grande": false,
@@ -34220,19 +34179,6 @@
       ],
       "passada": 1,
       "obs": "Dados gravados na v1623, falta K. 2 de 6 relógios."
-    },
-    "Valérarch": {
-      "linha_marcas": 2450,
-      "grande": false,
-      "notas": "historico/notas_Valerarch.md",
-      "secoes_feitas": [
-        "1",
-        "3"
-      ],
-      "passada": 1,
-      "obs": "1 relógio pronto; faltam a lista oficial (Firecrawl) e 3+ fontes. Dados gravados na v1626, falta K.",
-      "relogios": "historico/parcial_Valerarch_relogios.txt",
-      "fontes": "historico/parcial_Valerarch_fontes.txt"
     },
     "Urho": {
       "linha_marcas": 2441,
@@ -34256,7 +34202,5 @@
       "passada": 1,
       "obs": "Só com Firecrawl; se nada vier, ADIADAS."
     }
-  },
-  "em_execucao": "2027-01-01T13:41:39Z",
-  "ultimo_sinal": "2027-01-01T13:45:55Z"
+  }
 }

@@ -10,3 +10,6 @@ DUPLICATA a conferir antes de gravar: "38 mm – Miyota 9015" (tisell.kr 40) pod
 FIRECRAWL (alvos): tisell.kr/category/tisell/4/?page=2 e ?page=3; fichas tisell.kr/product/detail.html?product_no=N dos sem nome, mais 26, 36, 60; tisellkr.com/product/detail.html?product_no=28,29,35,36,38,42,43,47,48,49; tisellwatch.com/tisell/ , /brand/tisell/ , /diving-watches/ , /classic-watch/; watchuseek 1825810 (20+ páginas) e 1068453; watchpatrol .../tisell/explorer/, pilot/, submersible/, bauhaus/; thewiki.kr/w/티셀.
 Não abrem na leitura normal: tisell.kr (home), m.tisell.kr, watchuseek (redireciona), thewiki.kr (robots), tisellwatch.com (robots).
 Dados gravados na v1622: B, C, D, E, F, G, I, J, K (completo).
+
+
+GRAVADA na v1630 (01/01/2027). Lista final em dados_Tisell.txt e fontes em marca_Tisell.json.

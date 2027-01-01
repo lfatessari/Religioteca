@@ -11,3 +11,6 @@ TETÉ (Tete Watches, Pohang, Coreia; Jason Gong): L'Étranger (2021), Vide (2023
 RESUMO em 31/12/2026 (v1619): 2ª passada com 7 fontes novas de verdade (faltam 3) e 17 relógios no parcial (a linha genérica Countdown virou Ceramic Black e Ceramic Grey). thetimebum.com/2020/12 é o mesmo artigo de ?p=20 e não conta. As 4 fichas da 1stDibs (e /buy/tfp-watch) abrem outros relógios: só os códigos do título da busca valem. tfpwatch.com e tfpwatch.it dão erro na leitura normal (ao menos 12 endereços): SÓ RETOMAR COM FIRECRAWL.
 Endereços para o Firecrawl: tfpwatch.com/en/collections/all (e ?page=2); tfpwatch.com/products/countdown-ceramic-grey; www.tfpwatch.it/negozio/?v=0b3b97fa6688; www.tfpwatch.it/en/prodotto/countdown-ceramic-black/?v=0b3b97fa6688; www.tfpwatch.it/ocean-diver/?v=0b3b97fa6688; passionepaneraiwatch.forumfree.it/?t=80427905; kicktraq e tiempodinamico (http); threads.com/@tfpwatch.
 Fatos novos: campanha de 7/7 a 8/8/2020, meta 8.888 euros, 9.062 arrecadados, 37 apoiadores (Kickstarter); equipe vinda de Panerai, Anonimo, U-Boat e Locman (segnatempo.it, 1 fonte); caixa também de bronze como opção (thetimebum); preços de 2020: 1.170 a 1.610 dólares.
+
+
+GRAVADA na v1630 (01/01/2027). Lista final em dados_TFP.txt e fontes em marca_TFP.json.

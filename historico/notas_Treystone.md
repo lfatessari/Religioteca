@@ -4,3 +4,6 @@ FIRECRAWL (1 ou 2 páginas bastam): https://treystonewatches.com/collections/exp
 Na leitura normal não abrem: home, collections/experience, products/experience-palomino-white, products/experience-arrow-frog-blue, pages/flow, charity-options, warranty, collections/straps-bracelets; 99designs; LinkedIn.
 Flow: em desenvolvimento, sem foto nem preço (não entra).
 Dúvidas: preço US$ 1.399 (Time Bum, Time+Tide, Mainspring) × US$ 1.199 (WristReview, patrocinado).
+
+
+GRAVADA na v1630 (01/01/2027). Lista final em dados_Treystone.txt e fontes em marca_Treystone.json.
