@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2260,
- "ultima_versao": 1616,
+ "proxima_linha_marcas": 2290,
+ "ultima_versao": 1617,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33754,6 +33754,25 @@
     "Stunt": 47
    },
    "obs": "T&A Carbon: E e F preenchidas; Swiss Delta: 3 fotos diretas. Tactico em andamento (23 fontes, 14 relógios). Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. ~98 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1617,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Tactico",
+    "Tangens"
+   ],
+   "relogios": 41,
+   "linhas_relogios": "211369-211409",
+   "vermelho": [
+    "Tactico"
+   ],
+   "fontes": {
+    "Tactico": 57,
+    "Tangens": 16
+   },
+   "obs": "Talus Watch Co. adiada (sem fontes). Tactico: falta a 3ª passada. Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33870,10 +33889,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Soohu",
-   "Tactico"
+   "Soohu"
   ],
-  "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova por volta de 13:45 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui. TACTICO: terminar PRIMEIRO, pelas notas (tentar o site oficial uma vez). Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; o link não vem em busca, precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução, inclusive os do site oficial: buscar antes com allowed_domains.",
+  "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova em 01/01/2027 às 13:43 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33889,20 +33907,6 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  },
-  "Tactico": {
-   "linha_marcas": 2283,
-   "grande": false,
-   "relogios": "historico/parcial_Tactico_relogios.txt",
-   "fontes": "historico/parcial_Tactico_fontes.txt",
-   "notas": "historico/notas_Tactico.md",
-   "passada": 1,
-   "secoes_feitas": [
-    "1",
-    "3"
-   ]
   }
- },
- "em_execucao": "2027-01-01T00:41:11Z",
- "ultimo_sinal": "2027-01-01T00:47:35Z"
+ }
 }

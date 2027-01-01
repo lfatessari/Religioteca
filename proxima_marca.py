@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Talus Watch Co.": "marca seguida pela @microbrand.spotter (Instagram @taluswatchco); 5 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (31/12/2026, v1617)",
     "Struc": "marca de Hong Kong com 2 modelos (Time Shuttle e JH-01); só 9 fontes úteis (mínimo 15) e as páginas da loja oficial com as cores não abriram; 2 relógios em historico/parcial_Struc_relogios.txt; dados B, C, D, E, F, G, I, J, K gravados; Firecrawl sem créditos (31/12/2026, v1613)",
     "Stefan Vinogradov": "relojoeiro russo de peças únicas (mínimo 25 fontes); só 3 fontes úteis em 5 buscas; 7 peças em historico/parcial_Stefan_Vinogradov_relogios.txt; dados B, C, D, E, F, I, J gravados; Firecrawl sem créditos (31/12/2026, v1611)",
     "Spear": "marca seguida pela @microbrand.spotter (Instagram @spearwatches); 5 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (31/12/2026, v1609)",
