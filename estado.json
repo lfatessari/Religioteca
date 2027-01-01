@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2337,
- "ultima_versao": 1620,
+ "proxima_linha_marcas": 2344,
+ "ultima_versao": 1621,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33826,6 +33826,20 @@
     "Thierry Ducret": 16
    },
    "obs": "The Louis William Watch Company adiada (sem fontes). TFP e Soohu seguem paradas: Firecrawl sem créditos até 13:43 UTC de 01/01/2027. Itens 177 a 183 dos posts já estavam aplicados. ~96 chamadas de web. Dica: a WebSearch no modo extended acha os sites que o modo standard não acha."
+  },
+  {
+   "data": "2027-01-01",
+   "versao": 1621,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Tidlös"
+   ],
+   "relogios": 0,
+   "vermelho": [],
+   "fontes": {
+    "Tidlös": 23
+   },
+   "obs": "Só os dados da Tidlös (B, C, D, E, F, G, I, J); 23 relógios no parcial, à espera do Firecrawl (site e lojas não abrem na leitura normal). TFP e Soohu seguem paradas. Itens 177 a 183 dos posts já estavam aplicados. 88 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33943,9 +33957,10 @@
  "em_andamento": {
   "marcas": [
    "TFP (Time for Planet)",
-   "Soohu"
+   "Soohu",
+   "Tidlös"
   ],
-  "obs": "TFP e Soohu: testar o Firecrawl UMA vez (a cota diária renova em 01/01/2027 às 13:43 UTC). COM créditos: 1º) TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Soohu. SEM créditos: NÃO tentar de novo nenhuma das duas; deixá-las aqui e seguir o lote normal, a partir de Tidlös (The Louis William Watch Company foi adiada na v1620). TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
+  "obs": "TFP, Soohu e Tidlös: testar o Firecrawl UMA vez (a cota diária renova em 01/01/2027 às 13:43 UTC). COM créditos: 1º) TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Soohu, 3º) Tidlös (endereços no fim de historico/notas_Tidlos.md). SEM créditos: NÃO tentar de novo nenhuma das três; deixá-las aqui e seguir o lote normal a partir de Tiffany & Co. (linha 2345, marca GRANDE: fazer sozinha) e depois Tisell. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33977,8 +33992,22 @@
    ],
    "passada": 2,
    "obs": "Deve ficar VERMELHA; 2ª passada com 7 fontes, faltam 3; só retomar com Firecrawl."
+  },
+  "Tidlös": {
+   "linha_marcas": 2344,
+   "grande": false,
+   "relogios": "historico/parcial_Tidlos_relogios.txt",
+   "fontes": "historico/parcial_Tidlos_fontes.txt",
+   "notas": "historico/notas_Tidlos.md",
+   "secoes_feitas": [
+    "1",
+    "2c",
+    "3",
+    "8",
+    "9"
+   ],
+   "passada": 1,
+   "obs": "Dados gravados na v1621, falta K (logo). 23 relógios no parcial. Provável VERMELHA; só retomar com Firecrawl."
   }
- },
- "em_execucao": "2027-01-01T04:41:28Z",
- "ultimo_sinal": "2027-01-01T04:45:14Z"
+ }
 }
