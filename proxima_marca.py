@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Vigoria Miletto": "marca suíça de 2009 (mergulho com ETA 2824 e cronógrafos Ronda); só 2 páginas abriram (watchprojects, montre24) e nenhuma traz nome de modelo; watchfreeks, WatchUSeek, Pinterest e OceanicTime não abrem; B gravado; Firecrawl sem créditos (01/01/2027, v1632)",
     "Trinine": "marca seguida pela @microbrand.spotter (Instagram @trininecompany); 4 buscas sem site, loja nem imprensa (só empresas homônimas); Firecrawl sem créditos (01/01/2027, v1623)",
     "Tolem": "marca de Paris com um só relógio, o TLM-01, em 3 versões, prontas em historico/parcial_Tolem_relogios.txt; as 7 páginas achadas são todas da própria marca (site de uma página, Kickstarter, posts do fundador), sem fonte de fora em 4 buscas; dados B a K gravados; Firecrawl sem créditos (01/01/2027, v1622)",
     "The Louis William Watch Company": "marca seguida pela @microbrand.spotter (Instagram @louiswilliamwatches); 4 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (01/01/2027, v1620)",
