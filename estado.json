@@ -33889,8 +33889,9 @@
  },
  "em_andamento": {
   "marcas": [
-   "Tektōra",
    "Temporal Works",
+   "Tertium Quid",
+   "TFP (Time for Planet)",
    "Soohu"
   ],
   "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova em 01/01/2027 às 13:43 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
@@ -33909,8 +33910,9 @@
    ],
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
-  }
+  },
+  "notas_v1618": "historico/notas_TemporalWorks_TertiumQuid_TFP.md"
  },
  "em_execucao": "2027-01-01T01:41:21Z",
- "ultimo_sinal": "2027-01-01T01:41:21Z"
+ "ultimo_sinal": "2027-01-01T01:46:51Z"
 }
