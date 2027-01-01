@@ -34430,8 +34430,13 @@
       ],
       "passada": 1,
       "obs": "Só com Firecrawl."
+    },
+    "Volan": {
+      "linha_marcas": 2527,
+      "relogios": "historico/parcial_Volan_relogios.txt",
+      "obs": "pesquisa completa, falta gravar (marca_Volan.json em historico)"
     }
   },
   "em_execucao": "2027-01-01T22:40:56Z",
-  "ultimo_sinal": "2027-01-01T22:40:56Z"
+  "ultimo_sinal": "2027-01-01T22:47:32Z"
 }
