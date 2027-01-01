@@ -36,6 +36,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Tolem": "marca de Paris com um só relógio, o TLM-01, em 3 versões, prontas em historico/parcial_Tolem_relogios.txt; as 7 páginas achadas são todas da própria marca (site de uma página, Kickstarter, posts do fundador), sem fonte de fora em 4 buscas; dados B a K gravados; Firecrawl sem créditos (01/01/2027, v1622)",
     "The Louis William Watch Company": "marca seguida pela @microbrand.spotter (Instagram @louiswilliamwatches); 4 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (01/01/2027, v1620)",
     "Tektōra": "marca seguida pela @microbrand.spotter (Instagram @tektora_watches); 5 buscas sem site, loja nem imprensa; Firecrawl sem créditos (31/12/2026, v1618)",
     "Talus Watch Co.": "marca seguida pela @microbrand.spotter (Instagram @taluswatchco); 5 buscas sem site, loja nem imprensa (só homônimos); Firecrawl sem créditos (31/12/2026, v1617)",

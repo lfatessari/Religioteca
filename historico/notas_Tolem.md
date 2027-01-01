@@ -1,0 +1,3 @@
+# Tolem — notas (01/01/2027, v1622)
+ADIADA. Só 3 relógios (TLM-01N, TLM-01G e TLM-01J; Founders Series de 300 peças numeradas no total), completos em parcial_Tolem_relogios.txt. Catálogo pequeno e claro, mas todas as 7 páginas achadas são da própria marca: tolemwatch.com (uma página só), Kickstarter (2) e posts do fundador na WatchCrunch (4). Não passa nem no catálogo fechado (sem confirmação independente) nem na exceção de só site oficial (o site tem uma página só, o mínimo é 3).
+4 buscas sem imprensa nem loja. Kicktraq redireciona em círculo; LinkedIn recusa. Se o usuário autorizar, é só gravar.

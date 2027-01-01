@@ -33958,9 +33958,11 @@
     "marcas": [
       "TFP (Time for Planet)",
       "Soohu",
-      "Tidlös"
+      "Tidlös",
+      "Tisell",
+      "Torque"
     ],
-    "obs": "TFP, Soohu e Tidlös: testar o Firecrawl UMA vez (a cota diária renova em 01/01/2027 às 13:43 UTC). COM créditos: 1º) TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Soohu, 3º) Tidlös (endereços no fim de historico/notas_Tidlos.md). SEM créditos: NÃO tentar de novo nenhuma das três; deixá-las aqui e seguir o lote normal a partir de Tiffany & Co. (linha 2345, marca GRANDE: fazer sozinha) e depois Tisell. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
+    "obs": "Testar o Firecrawl UMA vez (a cota diária renova em 01/01/2027 às 13:43 UTC). COM créditos, nesta ordem: 1º) TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo nenhuma das cinco; deixá-las aqui e seguir a partir de Treystone (linha 2390), Trikona London (2393), Trinine (2395). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34008,8 +34010,37 @@
       ],
       "passada": 1,
       "obs": "Dados gravados na v1621, falta K (logo). 23 relógios no parcial. Provável VERMELHA; só retomar com Firecrawl."
+    },
+    "Tisell": {
+      "linha_marcas": 2355,
+      "grande": false,
+      "relogios": "historico/parcial_Tisell_relogios.txt",
+      "fontes": "historico/parcial_Tisell_fontes.txt",
+      "notas": "historico/notas_Tisell.md",
+      "secoes_feitas": [
+        "1",
+        "3",
+        "8",
+        "9"
+      ],
+      "passada": 1,
+      "obs": "Deve ficar VERMELHA. 23 fontes e 23 relógios no parcial; faltam páginas 2 e 3 da loja coreana, fichas sem nome e a 2ª passada com 10+ fontes novas. Dados gravados na v1622. Só retomar com Firecrawl."
+    },
+    "Torque": {
+      "linha_marcas": 2378,
+      "grande": false,
+      "relogios": "historico/parcial_Torque_relogios.txt",
+      "fontes": "historico/parcial_Torque_fontes.txt",
+      "notas": "historico/notas_Torque.md",
+      "secoes_feitas": [
+        "1",
+        "2",
+        "2c"
+      ],
+      "passada": 1,
+      "obs": "Deve ficar VERMELHA; peças únicas: mínimo 25 fontes. 11 fontes e 9 relógios no parcial. Dados B, C, D, G, I, J gravados na v1622. Só retomar com Firecrawl."
     }
   },
   "em_execucao": "2027-01-01T05:41:12Z",
-  "ultimo_sinal": "2027-01-01T05:41:12Z"
+  "ultimo_sinal": "2027-01-01T05:53:35Z"
 }
