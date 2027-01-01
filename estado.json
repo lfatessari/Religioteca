@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2466,
-  "ultima_versao": 1628,
+  "proxima_linha_marcas": 2467,
+  "ultima_versao": 1629,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33972,6 +33972,21 @@
         "Van den Bossche": 19
       },
       "obs": "Van Adel pela exceção só site oficial. Van der Gang: parcial com 32 relógios e 49 fontes. Itens 177 a 183 conferidos: já aplicados. 98 chamadas de web. Firecrawl sem créditos."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1629,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Van der Gang"
+      ],
+      "relogios": 80,
+      "linhas_relogios": "211725-211804",
+      "vermelho": [],
+      "fontes": {
+        "Van der Gang": 109
+      },
+      "obs": "Van der Gang concluída (sozinha). Itens 177 a 183 conferidos: já aplicados. 86 chamadas de web. Firecrawl sem créditos."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34088,7 +34103,6 @@
   },
   "em_andamento": {
     "marcas": [
-      "Van der Gang",
       "TFP (Time for Planet)",
       "Soohu",
       "Tidlös",
@@ -34100,7 +34114,7 @@
       "Urho",
       "Valosa"
     ],
-    "obs": "Atualizado na v1628. EM PRIMEIRO LUGAR, com ou sem Firecrawl: terminar a VAN DER GANG (notas_Van_der_Gang.md; 44 fichas oficiais + 4 referências de fora; cabe numa execução, sozinha). Itens 177 a 183 dos posts já aplicados. DEPOIS as que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Vecteur (linha 2479). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
+    "obs": "Atualizado na v1629. Van der Gang concluída. Itens 177 a 183 dos posts já aplicados. As que dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC), COM créditos, nesta ordem: Treystone (1 ou 2 páginas bastam), Valérarch, Trikona London, TFP (faltam 3 fontes da 2ª passada), Tisell, Soohu, Tidlös, Torque, Urho, Valosa. SEM créditos: não tentar estas; seguir com as novas do proxima_marca.py a partir de Vecteur (linha 2479). URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta: fazer antes uma busca com allowed_domains = site da marca; páginas do YouTube dão limite. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34257,7 +34271,5 @@
       "passada": 1,
       "obs": "32 relógios prontos; faltam 44 fichas oficiais, 4 referências de fora, preço médio, logo e gravar."
     }
-  },
-  "em_execucao": "2027-01-01T12:41:08Z",
-  "ultimo_sinal": "2027-01-01T12:45:17Z"
+  }
 }
