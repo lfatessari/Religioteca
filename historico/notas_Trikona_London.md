@@ -4,3 +4,5 @@ FIRECRAWL (alvos): https://www.trikonalondon.com (loja; /products.json), campanh
 Divergência: Signature com ETA F06.105 (WatchPro mar/2020, Robbie) × Ronda 715 (Gadget Flow); R3SOLUTE com Ronda 515.
 
 Execução v1630: trikonalondon.com não existe mais (DNS). Tentar pelo Firecrawl o arquivo: https://web.archive.org/web/2021/https://www.trikonalondon.com/ (funcionou com a Tidlös). Kicktraq está fora do ar.
+
+Concluída na v1631: a loja oficial está guardada no Internet Archive (jan/2022), com os 6 relógios.
