@@ -12,6 +12,8 @@ import sys, re, unicodedata, collections, openpyxl
 
 # nome na aba Marcas -> nome usado na aba Relógios
 APELIDOS = {
+    "Vintage VDB": "VDB",  # mesma marca (Vintage VDB, Erfurt, vintage-vdb.com); 617 relógios já gravados sob "VDB"; 01/01/2027 (v1633)
+    "Vincent Calabrese": "Nouvelle Horlogerie Calabrese (NHC)",  # mesmo relojoeiro e mesmo site; 58 relógios já gravados sob NHC; 01/01/2027 (v1633)
     "Interstellar": "Col & McArthur",  # mesma marca: Interstellar é a linha espacial da Col&McArthur (MasterHorologer 17/10/2023; My Modern Met liga @interstellar_watches); LUNAR1,622 e RED3,721 já estão sob "Col & McArthur"; 27/12/2026 (v1510)
     "Uniq": "Tsikolia",  # mesma marca: UNIQ é o nome antigo da Tsikolia (2011–2015; Wikipedia, cbw.ge); os 5 modelos UNIQ já estão sob "Tsikolia"; 22/12/2026 (v1421)
     "Nuun Official": "Nuncier",  # mesma marca: Nuun é o nome antigo da Nuncier (aBlogtoWatch 15/10/2026); gravar os modelos só sob "Nuncier"; 05/12/2026 (v1108)
@@ -36,6 +38,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Viot": "nenhum sinal da microbrand nem do perfil @viotwatches; só aparece o relojoeiro Jean-Baptiste Viot (@jb_viot), que não bate com a linha; decidir com o usuário (01/01/2027, v1633)",
     "Vigoria Miletto": "marca suíça de 2009 (mergulho com ETA 2824 e cronógrafos Ronda); só 2 páginas abriram (watchprojects, montre24) e nenhuma traz nome de modelo; watchfreeks, WatchUSeek, Pinterest e OceanicTime não abrem; B gravado; Firecrawl sem créditos (01/01/2027, v1632)",
     "Trinine": "marca seguida pela @microbrand.spotter (Instagram @trininecompany); 4 buscas sem site, loja nem imprensa (só empresas homônimas); Firecrawl sem créditos (01/01/2027, v1623)",
     "Tolem": "marca de Paris com um só relógio, o TLM-01, em 3 versões, prontas em historico/parcial_Tolem_relogios.txt; as 7 páginas achadas são todas da própria marca (site de uma página, Kickstarter, posts do fundador), sem fonte de fora em 4 buscas; dados B a K gravados; Firecrawl sem créditos (01/01/2027, v1622)",

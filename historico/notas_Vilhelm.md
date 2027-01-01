@@ -6,3 +6,5 @@ Não abrem: vilhelmwatches.com (PROVENANCE), keepthetime.com/brand/vilhelm, ebay
 B Singapura, C Singapura (Watch Report, SJX, The Peak, Time Bum). G vilhelmwatches.com (citado por W&W, Watch Report, SJX). Fundada em 2015 (só The Peak, 03/11/2020), por Nop Srinara (design) e Elshan Tang, dono da Zelos (The Peak; Watch Report; Microbrand Watch World). A Delray cita Jörn Werdelin e Leon Leong: ERRADO, não usar. 1º modelo Elemental, Kickstarter abr/2016. Talos 2018. Prism ago/2020, inspirado no Royal Oak e no Bvlgari Octo Finissimo (The Peak).
 Preços: Elemental US$ 749; Talos € 1.199; Prism US$ 999 / € 999; Prism Skeleton € 1.199; Bicompax US$ 2.000 (Thompson).
 K: logo não achado (capacete de guerreiro rachado).
+
+## CONCLUÍDA na v1633 (34 fontes, 14 relógios).

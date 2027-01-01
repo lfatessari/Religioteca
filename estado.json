@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2507,
-  "ultima_versao": 1632,
+  "proxima_linha_marcas": 2518,
+  "ultima_versao": 1633,
   "historico": [
     {
       "data": "2026-10-16",
@@ -34058,6 +34058,31 @@
         "Vigoria Miletto"
       ],
       "obs": "Firecrawl sem créditos. Site oficial atual da Vieren é vieren.co. Vilhelm em parcial (30 fontes, 14 relógios). Itens 177 a 183 conferidos: já aplicados. 100 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1633,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Vilhelm",
+        "Viribus Unitis"
+      ],
+      "so_dados": [
+        "Vintage VDB",
+        "Vincent Calabrese",
+        "Viot"
+      ],
+      "relogios": 61,
+      "linhas_relogios": "211981-212041",
+      "vermelho": [],
+      "fontes": {
+        "Vilhelm": 34,
+        "Viribus Unitis": 26
+      },
+      "adiadas": [
+        "Viot"
+      ],
+      "obs": "Vintage VDB = VDB e Vincent Calabrese = NHC (apelidos no proxima_marca.py). Firecrawl sem créditos. Itens 177 a 183: já aplicados. 98 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34174,16 +34199,18 @@
   },
   "em_andamento": {
     "marcas": [
-      "Vilhelm",
       "Torque",
       "Soohu",
       "Vesora",
       "Verbin",
       "Vecteur",
       "Urho",
-      "Valosa"
+      "Valosa",
+      "VincenTerra",
+      "Vintro",
+      "Viqueria"
     ],
-    "obs": "Atualizado na v1632. COMEÇAR PELA VILHELM (não depende do Firecrawl; falta pouco, ver notas). Itens 177 a 183 dos posts já aplicados. As que restam dependem do Firecrawl, que ACABOU nesta execução (testar UMA vez; a cota diária renova perto das 13:43 UTC), COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa. SEM créditos: não tentar estas; depois da Vilhelm, seguir com Vintro (2514; site oficial vintro-watches.de) e Viot (2515; talvez seja Jean-Baptiste Viot, conferir). ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
+    "obs": "Atualizado na v1633. Itens 177 a 183 dos posts já aplicados. Todas as marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas; seguir com Virata (2517: aBlogtoWatch, WristWatchReview, WatchUSeek e Touch of Modern aparecem em busca 'viratawatches.com VIRATA VRT1.6') e as seguintes da ordem (Visconti 2519 parece grande, conferir; Visitor 2520; Visser 2521; Vitreum 2522). Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34278,23 +34305,38 @@
       "passada": 1,
       "obs": "Dados gravados na v1631. Só retomar com Firecrawl."
     },
-    "Vilhelm": {
-      "linha_marcas": 2509,
+    "VincenTerra": {
+      "linha_marcas": 2512,
       "grande": false,
-      "relogios": "historico/parcial_Vilhelm_relogios.txt",
-      "fontes": "historico/parcial_Vilhelm_fontes.txt",
-      "notas": "historico/notas_Vilhelm.md",
+      "notas": "historico/notas_Vicenterra.md",
       "secoes_feitas": [
         "1",
-        "2",
-        "3",
-        "7",
-        "9"
+        "3"
       ],
       "passada": 1,
-      "obs": "Não depende do Firecrawl. Faltam os outros mostradores do Bicompax, a foto do Blue Skipper, história e demais dados (fontes nas notas), e gravar."
+      "obs": "Só com Firecrawl."
+    },
+    "Vintro": {
+      "linha_marcas": 2514,
+      "grande": false,
+      "notas": "historico/notas_Vintro.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "Só com Firecrawl."
+    },
+    "Viqueria": {
+      "linha_marcas": 2516,
+      "grande": false,
+      "notas": "historico/notas_Viqueria.md",
+      "secoes_feitas": [
+        "1",
+        "3"
+      ],
+      "passada": 1,
+      "obs": "Só com Firecrawl."
     }
-  },
-  "em_execucao": "2027-01-01T16:40:48Z",
-  "ultimo_sinal": "2027-01-01T16:46:31Z"
+  }
 }
