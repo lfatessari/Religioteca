@@ -1,0 +1,12 @@
+# Uglich / Colibrica Design (Rússia) — notas (01/01/2027)
+Colibrica Design = ateliê de 3 pessoas em Uglich, de Sergey Volkov (e a esposa Ksenia), fundado em 2004 (GPHG). "Uglich-mechanica" é tratada como marca pela GPHG; "Indicator" foi o primeiro modelo (2015). A conta @uglichwatch cita a Indicator: provável mesma casa, mas CONFIRMAR antes de gravar (nenhuma página lida mostra o Instagram).
+usa_codigos: só a M24.39 tem referência.
+Fontes já lidas (4, não reabrir): watchesbysjx.com/2018/12/colibrica-design-uglich-watch.html; gphg.org/en/watches/uglich-mechanica-24; gphg.org/en/watches/indicator-38-4 (só metadados); wristwatchreview.co.uk/indicator-watch.
+A ABRIR (vieram da WebSearch extended '"Uglich" Colibrica Design watch Uglich Mechanica'): watchcrunch.com/colibrica/posts/uglich-bauhaus-9372; facebook.com/p/Colibrica-design-100054327289973/; watchisthis.com/russia-love-indicator-colibrica-design/; site http://www.indicatorwatch.ru/ (citado no wristwatchreview).
+Cuidado: a Fábrica de Relógios de Uglich (UChZ/Chaika, slava.su, luxpodarki.ru) é OUTRA marca.
+Relógios até agora:
+- Uglich automatic (2018), edição de 25: titânio 39 mm x 12,5 mm, Raketa 2615, 30 m; caixa escovada US$ 1.239 ou escovada e polida US$ 1.370; 2 cores não nomeadas. Foto https://watchesbysjx.com/wp-content/uploads/2018/12/Colibrica-Design-Uglich-automatic-watch-10.jpg
+- Uglich-mechanica 24 - M24.39 (11/2019): titânio VT-6s 39 mm x 10,6 mm, automático 24 h, 30 m, CHF 1.550. Foto https://cms.gphg.org/uploads/Tr_XQMO_8y8_O1ht_W1_Pp_GBD_09f2b102f8.jpg
+- Indicator 38/4 (GPHG 2021). Foto https://cms.gphg.org/uploads/photothumbnail_gphg2021_colibrica_indicator_38_4_v2_001_7c56d6f8f5.jpg
+- Indicator 44 mm e 38 mm (2015), edição de 50, titânio, um ponteiro, Poljot 3105, 50 m, US$ 2.500; mostradores branco laqueado, prata com pátina, prata "pérola".
+- Uglich Bauhaus (a abrir, watchcrunch).
