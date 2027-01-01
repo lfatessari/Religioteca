@@ -10,3 +10,8 @@ Relógios até agora:
 - Indicator 38/4 (GPHG 2021). Foto https://cms.gphg.org/uploads/photothumbnail_gphg2021_colibrica_indicator_38_4_v2_001_7c56d6f8f5.jpg
 - Indicator 44 mm e 38 mm (2015), edição de 50, titânio, um ponteiro, Poljot 3105, 50 m, US$ 2.500; mostradores branco laqueado, prata com pátina, prata "pérola".
 - Uglich Bauhaus (a abrir, watchcrunch).
+## Execução de 01/01/2027, 08:41 UTC (v1625)
+Identidade: @uglichwatch = Colibrica (o dono do perfil cita a Indicator; o site dado na entrevista em vídeo é uglich.watch). @ouglichwatch (com O) é da fábrica UChZ: NÃO confundir.
+1ª passada, lidas: watchcrunch.com/colibrica + 4 posts; www2.gphg uglich-mechanica-24; timekeepers.club 2025; fifthwrist brands/colibrica-design; kingowatch 91793, 106963, 100839, 113512, 110355; chronoscope.ru 2015/07. 2ª passada: chasogolik.ru/chasovaja-specoperacija; style.rbc.ru 629521d7; rutube 875a03f2.
+Não abrem: indicatorwatch.ru, watchuseek, forum.watch.ru, cronotempvscollectors (404), Instagram, tags do LiveJournal, gphg indicator-384, uglich.watch.
+Versões: Uglich automático 39 (2 ponteiros, fundo fechado; 5+15), 39 com segundos centrais e fundo aberto (10), 42 mm (3); Tiffany/Geneva Blue (12); Z v2 42 mm; Z v1 e V (chasogolik); Bauhaus (4 cores sem nome); Zima/Снежинка; Mechanica 24; Indicator 44, 38, 38/4, Colibrica 25 mm feminino, tipo 2 (YouTube SebGKHVElYw). Deve ficar VERMELHA.
