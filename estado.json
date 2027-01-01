@@ -1,6 +1,6 @@
 {
   "proxima_linha_marcas": 2437,
-  "ultima_versao": 1624,
+  "ultima_versao": 1625,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33898,6 +33898,27 @@
         "Uglich": 4
       },
       "obs": "TWB feita (34 relógios; 3 escondidos achados por busca no próprio site). Unison só dados, 2 relógios prontos à espera de 1 confirmação. Uglich e TTM localizadas, em andamento. Itens 177 a 183 já estavam aplicados. 100 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1625,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Unison",
+        "Uglich",
+        "TTM"
+      ],
+      "relogios": 88,
+      "linhas_relogios": "211498-211585",
+      "vermelho": [
+        "Uglich"
+      ],
+      "fontes": {
+        "Unison": 12,
+        "Uglich": 42,
+        "TTM": 9
+      },
+      "obs": "Unison e TTM com catálogo fechado. Uglich: achado o site oficial colibrica-design.ru (14 coleções); falta a 3ª passada. Itens 177 a 183 já estavam aplicados. 98 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34014,9 +34035,6 @@
   },
   "em_andamento": {
     "marcas": [
-      "Unison",
-      "Uglich",
-      "TTM",
       "TFP (Time for Planet)",
       "Soohu",
       "Tidlös",
@@ -34025,7 +34043,7 @@
       "Treystone",
       "Trikona London"
     ],
-    "obs": "TWB FEITA na v1624. Itens 177 a 183 dos posts já aplicados. 1º, COM OU SEM créditos no Firecrawl, nesta ordem: Unison (linha 2437; 2 relógios prontos, falta 1 confirmação de fora; notas_Unison.md); Uglich (2423; 4 fontes lidas; notas_Uglich.md); TTM (2408; marca espanhola; notas_TTM.md). DICAS: (a) para marca muito pequena usar WebSearch com mode 'extended': foi o único jeito de achar as três; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução (ou link dentro de página já aberta): fazer antes uma busca com allowed_domains = site da marca, senão gasta chamadas à toa; essa mesma busca revela relógios escondidos. As seguintes dependem do Firecrawl (testar UMA vez). COM créditos, 2º) Treystone: 1 ou 2 páginas bastam (notas_Treystone.md; 5 relógios prontos); e Trikona London (notas_Trikona_London.md). (A cota diária renova em 01/01/2027 às 13:43 UTC). Depois, nesta ordem: TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo as que dependem do Firecrawl; deixá-las aqui e, depois das três acima, seguir a partir de Urban Jürgensen (linha 2440). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
+    "obs": "Unison, Uglich e TTM FEITAS na v1625. Itens 177 a 183 dos posts já aplicados. TODAS as marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova às 13:43 UTC). SEM créditos: não tentar estas; fazer primeiro a 3ª passada da Uglich como complemento (notas_Uglich.md; não depende do Firecrawl) e seguir a partir de Urban Jürgensen (linha 2440, provável grande, sozinha), depois Urho, Valérarch, Valóre Wearables. DICAS: (a) para marca muito pequena usar WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução (ou link dentro de página já aberta): fazer antes uma busca com allowed_domains = site da marca. As seguintes dependem do Firecrawl (testar UMA vez). COM créditos, 2º) Treystone: 1 ou 2 páginas bastam (notas_Treystone.md; 5 relógios prontos); e Trikona London (notas_Trikona_London.md). (A cota diária renova em 01/01/2027 às 13:43 UTC). Depois, nesta ordem: TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo as que dependem do Firecrawl; deixá-las aqui e, seguir a partir de Urban Jürgensen (linha 2440). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34131,44 +34149,6 @@
       ],
       "passada": 1,
       "obs": "Dados gravados na v1623, falta K. 2 de 6 relógios."
-    },
-    "Unison": {
-      "linha_marcas": 2437,
-      "grande": false,
-      "notas": "historico/notas_Unison.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "3",
-        "9"
-      ],
-      "passada": 1,
-      "obs": "Dados gravados na v1624 (K não existe). 2 relógios prontos, 8 fontes; falta 1 confirmação de fora.",
-      "relogios": "historico/parcial_Unison_relogios.txt",
-      "fontes": "historico/parcial_Unison_fontes.txt"
-    },
-    "Uglich": {
-      "linha_marcas": 2423,
-      "grande": false,
-      "notas": "historico/notas_Uglich.md",
-      "secoes_feitas": [
-        "1",
-        "3"
-      ],
-      "passada": 1,
-      "obs": "Dados e modelos por gravar; 4 fontes lidas, todas nas notas."
-    },
-    "TTM": {
-      "linha_marcas": 2408,
-      "grande": false,
-      "notas": "historico/notas_TTM.md",
-      "secoes_feitas": [
-        "1"
-      ],
-      "passada": 1,
-      "obs": "Dados e modelos por gravar; nenhuma página aberta ainda."
     }
-  },
-  "em_execucao": "2027-01-01T08:41:36Z",
-  "ultimo_sinal": "2027-01-01T08:48:44Z"
+  }
 }

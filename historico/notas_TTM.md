@@ -4,3 +4,5 @@ A ABRIR (vieram da busca extended 'instagram.com ttmwatches TTM Watches brand Ki
 NÃO confundir com ttmwatch.com (loja russo-japonesa de Seiko/Casio).
 ## Execução de 01/01/2027, 08:41 UTC (v1625)
 Um só relógio, Pilgrim Camino Francés, com pulseira branca ou azul. Lidas: ttmwatches.es/en, /en/know-us; que.es 09/03 e 10/03/2022; murcia.com; andaluciabuenasnoticias; premiojovenempresario; novedadesmotor; javiergutierrezchamorro. As outras páginas de ttmwatches.es não abrem (robots inacessível).
+
+GRAVADA na v1625 (2 relógios). Feita; não refazer.
