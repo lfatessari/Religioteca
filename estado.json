@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2378,
-  "ultima_versao": 1622,
+  "proxima_linha_marcas": 2402,
+  "ultima_versao": 1623,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33858,6 +33858,28 @@
         "Torque": 11
       },
       "obs": "Só dados (Tisell e Tolem completos; Torque sem E, F, K). Tisell (23 relógios no parcial) e Torque (9) à espera do Firecrawl; Tolem adiada (3 prontos, só fontes da própria marca). Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1623,
+      "tipo": "passada_unica",
+      "marcas": [
+        "TR-X Swiss",
+        "Treystone",
+        "Trikona London",
+        "TWB",
+        "Trinine"
+      ],
+      "relogios": 4,
+      "linhas_relogios": "211460-211463",
+      "vermelho": [],
+      "fontes": {
+        "TR-X Swiss": 12,
+        "Treystone": 7,
+        "Trikona London": 7,
+        "TWB": 15
+      },
+      "obs": "TR-X Swiss feita (catálogo fechado). Treystone, Trikona London e TWB só dados. Trinine adiada. Itens 177 a 183 já estavam aplicados. 99 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -33974,16 +33996,16 @@
   },
   "em_andamento": {
     "marcas": [
+      "TWB",
       "TFP (Time for Planet)",
       "Soohu",
       "Tidlös",
       "Tisell",
       "Torque",
       "Treystone",
-      "Trikona London",
-      "Trinine"
+      "Trikona London"
     ],
-    "obs": "Testar o Firecrawl UMA vez (a cota diária renova em 01/01/2027 às 13:43 UTC). COM créditos, nesta ordem: 1º) TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo nenhuma das cinco; deixá-las aqui e seguir a partir de Treystone (linha 2390), Trikona London (2393), Trinine (2395). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
+    "obs": "1º, COM OU SEM créditos no Firecrawl: TWB (linha 2414) — o site abre na leitura normal; só falta abrir as 29 fichas listadas em historico/notas_TWB.md para pegar SKU, tiragem e características, e gravar (31 relógios no parcial, 15 fontes). As seguintes dependem do Firecrawl (testar UMA vez). COM créditos, 2º) Treystone: 1 ou 2 páginas bastam (notas_Treystone.md; 5 relógios prontos); e Trikona London (notas_Trikona_London.md). (A cota diária renova em 01/01/2027 às 13:43 UTC). Depois, nesta ordem: TFP (faltam 3 fontes da 2ª passada; endereços no fim de historico/notas_TFP.md), 2º) Tisell (notas_Tisell.md), 3º) Soohu, 4º) Tidlös (notas_Tidlos.md), 5º) Torque (notas_Torque.md). SEM créditos: NÃO tentar de novo nenhuma delas (fora a TWB); deixá-las aqui e seguir a partir de TTM (linha 2408), Uglich (2423), Unison (2437). O proxima_completa.py lista primeiro as que estão aqui: para ver as seguintes, usar proxima_marca.py. Tiffany & Co. JÁ ESTÁ FEITA (149 relógios, v1382), não refazer. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem). TTM: 1 busca feita; só apareceu a loja russo-japonesa ttmwatch.com, que revende Seiko/Casio/Citizen e NÃO liga o Instagram @ttmwatches: provável homônima, não usar sem confirmar. TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34067,8 +34089,14 @@
       "relogios": "historico/parcial_Treystone_relogios.txt",
       "fontes": "historico/parcial_Treystone_fontes.txt",
       "notas": "historico/notas_Treystone.md",
-      "secoes_feitas": [],
-      "passada": 1
+      "secoes_feitas": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ],
+      "passada": 1,
+      "obs": "Dados gravados na v1623, falta C. 5 relógios prontos."
     },
     "Trikona London": {
       "linha_marcas": 2393,
@@ -34076,19 +34104,29 @@
       "relogios": "historico/parcial_Trikona_London_relogios.txt",
       "fontes": "historico/parcial_Trikona_London_fontes.txt",
       "notas": "historico/notas_Trikona_London.md",
-      "secoes_feitas": [],
-      "passada": 1
+      "secoes_feitas": [
+        "1",
+        "3",
+        "9"
+      ],
+      "passada": 1,
+      "obs": "Dados gravados na v1623, falta K. 2 de 6 relógios."
     },
-    "Trinine": {
-      "linha_marcas": 2395,
+    "TWB": {
+      "linha_marcas": 2414,
       "grande": false,
-      "relogios": "historico/parcial_Trinine_relogios.txt",
-      "fontes": "historico/parcial_Trinine_fontes.txt",
-      "notas": "historico/notas_Trinine.md",
-      "secoes_feitas": [],
-      "passada": 1
+      "relogios": "historico/parcial_TWB_relogios.txt",
+      "fontes": "historico/parcial_TWB_fontes.txt",
+      "notas": "historico/notas_TWB.md",
+      "secoes_feitas": [
+        "1",
+        "2",
+        "2c",
+        "3",
+        "7"
+      ],
+      "passada": 1,
+      "obs": "Dados gravados na v1623. Não precisa do Firecrawl."
     }
-  },
-  "em_execucao": "2027-01-01T06:41:48Z",
-  "ultimo_sinal": "2027-01-01T06:49:23Z"
+  }
 }
