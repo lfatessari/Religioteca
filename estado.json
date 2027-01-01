@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2344,
-  "ultima_versao": 1621,
+  "proxima_linha_marcas": 2378,
+  "ultima_versao": 1622,
   "historico": [
     {
       "data": "2026-10-16",
@@ -33840,6 +33840,24 @@
         "Tidlös": 23
       },
       "obs": "Só os dados da Tidlös (B, C, D, E, F, G, I, J); 23 relógios no parcial, à espera do Firecrawl (site e lojas não abrem na leitura normal). TFP e Soohu seguem paradas. Itens 177 a 183 dos posts já estavam aplicados. 88 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1622,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Tisell",
+        "Tolem",
+        "Torque"
+      ],
+      "relogios": 0,
+      "vermelho": [],
+      "fontes": {
+        "Tisell": 23,
+        "Tolem": 7,
+        "Torque": 11
+      },
+      "obs": "Só dados (Tisell e Tolem completos; Torque sem E, F, K). Tisell (23 relógios no parcial) e Torque (9) à espera do Firecrawl; Tolem adiada (3 prontos, só fontes da própria marca). Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34040,7 +34058,5 @@
       "passada": 1,
       "obs": "Deve ficar VERMELHA; peças únicas: mínimo 25 fontes. 11 fontes e 9 relógios no parcial. Dados B, C, D, G, I, J gravados na v1622. Só retomar com Firecrawl."
     }
-  },
-  "em_execucao": "2027-01-01T05:41:12Z",
-  "ultimo_sinal": "2027-01-01T05:53:35Z"
+  }
 }
