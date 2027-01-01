@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2290,
- "ultima_versao": 1617,
+ "proxima_linha_marcas": 2319,
+ "ultima_versao": 1618,
  "historico": [
   {
    "data": "2026-10-16",
@@ -33773,6 +33773,23 @@
     "Tangens": 16
    },
    "obs": "Talus Watch Co. adiada (sem fontes). Tactico: falta a 3ª passada. Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 97 chamadas de web."
+  },
+  {
+   "data": "2026-12-31",
+   "versao": 1618,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Temporal Works",
+    "Tertium Quid"
+   ],
+   "relogios": 7,
+   "linhas_relogios": "211410-211416",
+   "vermelho": [],
+   "fontes": {
+    "Temporal Works": 24,
+    "Tertium Quid": 10
+   },
+   "obs": "Tertium Quid com catálogo fechado. Tektōra adiada. TFP (Time for Planet): 1ª passada pronta (21 fontes, 16 relógios), falta a 2ª. Soohu parada por falta de créditos no Firecrawl. Itens 177 a 183 dos posts já estavam aplicados. 98 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -33889,12 +33906,10 @@
  },
  "em_andamento": {
   "marcas": [
-   "Temporal Works",
-   "Tertium Quid",
    "TFP (Time for Planet)",
    "Soohu"
   ],
-  "obs": "Soohu: testar o Firecrawl uma vez (a cota diária renova em 01/01/2027 às 13:43 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
+  "obs": "1º) TFP: fazer a 2ª passada (10+ fontes novas, alvos em historico/notas_TFP.md), montar I, J e os demais dados e gravar. 2º) Soohu: testar o Firecrawl uma vez (a cota diária renova em 01/01/2027 às 13:43 UTC): COM créditos, terminar a Soohu; SEM créditos, deixá-la aqui. TACTICO (já gravada na v1617): falta a 3ª passada, como complemento, pelos alvos de historico/notas_Tactico.md; fazer de preferência com o Firecrawl. Depois seguir o lote normal do proxima_completa.py. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l; precisa do Firecrawl). ATENÇÃO: o ajudante web-fetch só abre links que vieram de WebSearch NESTA execução (imagens não abrem).",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -33911,8 +33926,21 @@
    "passada": 1,
    "obs": "Deve ficar VERMELHA. Faltam o Instagram de antes de agosto/2024 (cursor nas notas), a 2ª passada com 10+ fontes novas, história e principais relógios (I e J), e gravar."
   },
-  "notas_v1618": "historico/notas_TemporalWorks_TertiumQuid_TFP.md"
- },
- "em_execucao": "2027-01-01T01:41:21Z",
- "ultimo_sinal": "2027-01-01T01:46:51Z"
+  "TFP (Time for Planet)": {
+   "linha_marcas": 2323,
+   "grande": false,
+   "relogios": "historico/parcial_TFP_relogios.txt",
+   "fontes": "historico/parcial_TFP_fontes.txt",
+   "notas": "historico/notas_TFP.md",
+   "secoes_feitas": [
+    "1",
+    "2",
+    "2c",
+    "3",
+    "9"
+   ],
+   "passada": 1,
+   "obs": "Deve ficar VERMELHA; 1ª passada encerrada."
+  }
+ }
 }
