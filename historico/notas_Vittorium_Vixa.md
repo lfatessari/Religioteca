@@ -9,3 +9,4 @@
 - 1ª passada 14 fontes, 2ª 16. FALTA A 3ª PASSADA (complemento, 10 fontes novas): watchuseek.com/archive/site/vixa_shop.htm (loja oficial arquivada; 'client_error' no ajudante, tentar com Firecrawl), fichas /watch/NNNNN/ dentro das coleções montre24.com/Vixa/<coleção>/, paxman-wasting.blogspot.com (Nettuno Sea Power), mywatchmart (Seemann R.E.I.), picclick (Nettuno Automatic Chronograph; Beobachtung 44 mm).
 - Fotos da Montre24 são miniaturas de 143 px; trocar se aparecerem maiores.
 ## Vogard (linha 2525): JÁ TEM 7 relógios (linhas 643-649 da aba Relógios): pular.
+- Vittorium GRAVADA na v1638 (25), vermelha. watchfreeks e watchuseek redirecionam para tollbit (não abrem); eBay robots.
