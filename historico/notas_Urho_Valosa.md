@@ -1,4 +1,4 @@
-# Urho (@urhowatches) — 01/01/2027
-2 buscas: só um tópico do fórum (https://www.watchuseek.com/threads/urho-watches.5583934/, não abre no ajudante) e o Instagram (robots). NÃO confundir com a coleção Urho da Leijona (Finlândia, com Voutilainen). Com o Firecrawl: abrir o tópico do WatchUSeek e o Instagram; se nada vier, ADIADAS.
-# Valosa (@valosawatches) — 01/01/2027
-2 buscas: só um vídeo (https://www.youtube.com/watch?v=7-o2yUV656A, "The valosa tourbillon pearl silver"), que deu limite de leitura. Com o Firecrawl: abrir o vídeo (canal e site na descrição) e o Instagram; se nada vier, ADIADAS.
+# Urho (@urhowatches) — atualizado 02/01/2027 (v1654, com Firecrawl)
+Instagram lido inteiro (36 posts). Loja Etsy UrhoWatches (Pirkanmaa, Finlândia, desde 2024, sem anúncios hoje; logo https://i.etsystatic.com/50691806/r/isla/dab5ab/70302875/isla_500x500.70302875_8vfc4cbe.jpg). hopp.bio/urho ("Établisseur of mechanical watches. Mekaaniset käsin kootut kellot"). WatchUSeek 5583934: cliente pagou 180 euros (set/2024), dá para encomendar. NÃO confundir com a coleção Urho da Leijona.
+# Valosa (@valosawatches) — atualizado 02/01/2027 (com Firecrawl)
+Site https://valosawatches.com/ (em holandês, só inscrição para a pré-venda; logo https://valosawatches.com/img/logo.png). Bio: 300 peças no total, 100 por cor, a primeira é a prateada raiada. Um modelo só: Valosa Tourbillon, 42 mm, alças 22 mm, fecho deployante; cores: pearl silver, verde raiado, azul-claro, 'mar Mediterrâneo' (C6n4LBlLFUa, mai/2024; pode ser o mesmo azul). O dono é o @watchmando. 24 dos 31 posts lidos. Falta: gravar pela exceção 'só site oficial' ou adiar; vídeo https://www.youtube.com/watch?v=7-o2yUV656A.
