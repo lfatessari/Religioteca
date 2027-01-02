@@ -34523,6 +34523,7 @@
  },
  "em_andamento": {
   "marcas": [
+   "Waltham",
    "Torque",
    "Soohu",
    "Vesora",
@@ -34661,6 +34662,17 @@
    ],
    "passada": 1,
    "obs": "Só com Firecrawl."
+  },
+  "Waltham": {
+   "linha_marcas": 2550,
+   "grande": true,
+   "relogios": "historico/parcial_Waltham_relogios.txt",
+   "fontes": "historico/parcial_Waltham_fontes.txt",
+   "notas": "historico/notas_Waltham.md",
+   "secoes_feitas": [],
+   "passada": 1
   }
- }
+ },
+ "em_execucao": "2027-01-02T10:41:30Z",
+ "ultimo_sinal": "2027-01-02T10:41:30Z"
 }
