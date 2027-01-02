@@ -8,3 +8,5 @@ Conjuntos (Silver Set, Pavé Set) são relógio + pulseira: não entram.
 Especificações vistas: Chrono 39 Sardinia 39 mm, Seiko VK64, safira, 100 m; Avant 42 Cap Mala 42 mm, Seiko VD32, mineral, 100 m; Chrono 36 Sardinia 36 mm, Seiko VD31, safira, 100 m; Eternal 22 Bellagio Pavé 22 x 26 mm, Seiko VJ21, safira, 30 m. Cores completas na lista.
 Os nomes do parcial precisam de revisão antes de gravar (padrão "Modelo – cor").
 COM Firecrawl: waldorandco.com/products.json?limit=250 resolve tudo com 1 crédito.
+## 02/01/2027 (execução da v1650)
+Fichas achadas por busca e abertas (fotos de frente obtidas de quase todas). Descontinuados novos: Eternal 22 Bellagio bordô, Delight 32 Mayfair preto, Conceptual 37 Antibes preto, Eternal 22 Varenna prata, Chrono 39 Porto Cervo salmão (edição limitada), Novel 40 Cap d'Ail, Conceptual 37 Cap Ferrat.
