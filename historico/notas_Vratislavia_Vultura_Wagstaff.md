@@ -1,4 +1,5 @@
-# Vratislavia Conceptum, Vultura e Wagstaff — em pesquisa (02/01/2027)
-- Vratislavia: a lista sai de vratislavia-watches.com/archiwalne/ (80) + /category/projekty-zakonczone/ (42) + /kategoria-produktu/zegarki/ (8). 24 fontes abertas; falta VIS1935.X (versões).
-- Vultura: 5 relógios (Onyx, Aureate, Sanguine, Apyrit, Halcyon), nepto.net/etiquette-produit/vultura/; catálogo fechado (microbrandatlas + faire).
-- Wagstaff: 20 relógios em wagstaffwatches.com/collections/all; faltam 10 fotos (abrir /collections/all/products/<handle>).
+# Vratislavia Conceptum, Vultura e Wagstaff — encerradas na v1646 (02/01/2027)
+Vratislavia 103 (26 fontes), Vultura 5 (13, catálogo fechado), Wagstaff 22 (34). Nenhuma vermelha.
+Pendências pequenas:
+- Vratislavia: 1ª série do Heritage Chrono não achada. 5 fotos com endereço deduzido da miniatura (S.13 seat1PP.jpg, WZ.1, q5.jpg, Pro-Militari, Chronohistoria CZ): abrir para conferir. Não lidas: trybun.org.pl (VIS1935.0, 2016), página 2 de zegarkizpolski.pl, outlet e projekty-nadchodzace do site oficial.
+- Wagstaff: foto do GMT branco e do WAFM Devonshire; SW2, SW3, SW7 e Yorkshire MkII não aparecem em lugar nenhum.
