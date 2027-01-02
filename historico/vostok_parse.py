@@ -20,6 +20,6 @@ for u,x in p.items():
     elif 'meranom' in u:
         for n,l in re.findall(r'\n\[([^\]!]*\d{2,}[^\]]*)\]\((\S+?\.html)\)',x): items.append((n.strip(),'',l,u))
     elif 'watches24' in u:
-        for n,l in re.findall(r'\[([^\]!]*\(\w+\))\]\((\S+?)\)',x): items.append((n.strip(),'',l,u))
+        for n,l in re.findall(r'\n\[([^\]!\n]*\d{5,6}\w*[^\]\n]*)\]\((\S+?)\)',x): items.append((n.strip(),'',l,u))
     print(len(items)-n0,len(x),u)
 json.dump(items,open('items.json','w'),ensure_ascii=False)

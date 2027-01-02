@@ -9,3 +9,9 @@ Catálogo enorme: vostok-amfibia.ru lista 765 atuais e 582 descontinuados. FALTA
 - mroatman.wixsite.com/watches-of-the-ussr: a página stainless-steel foi lida; há páginas de outras caixas, com foto.
 - shop-vostok.com e watch-vostok.ru não abrem. Modificações da loja buyvostok (MOD) ficaram de fora.
 - 202 linhas têm link da página no lugar da foto (132 da Sovietaly, página única).
+
+## 3ª passada (02/01/2027, v1644): +214 relógios (total 935), 16 fotos trocadas, 72 páginas novas. ENCERRADA.
+- Feito: buyvostok 11, 16, 10, 67, 420, 90, 79, 47, 48, 68, 72, 81; online.vostokinc Amphibia 06 a 910, novinki (pág. 1), Komandirskie 21, 43, 53, 68, 81; vostok-amfibia coleção 2 (60 a 170, 710, 720, 740, 960) e coleção 1 (211, 216); vostok-watches24 /shop/category/ K-02, 03, 18, 34, 35, 39, 65, 92, 95; mroatman /vostok, /komandirskie, /serjantskie, /generalskie.
+- Deram PROVENANCE_REQUIRED (não repetir): vostok-amfibia archive?page=2 e 3; collection/1/case/431, 436, 437; collection/57/case/20, 3/251, 54/51.
+- Ainda por ver, se um dia houver Firecrawl (1 crédito por página): vostok-amfibia.ru/catalog/archive?page=2 a 49 (582 descontinuados, 12 por página) e /catalog?page=N (64 páginas); páginas 2 e 3 das listas da loja oficial; K-30, K-46 e K-72 da watches24.
+- Anúncios do mroatman com número incompleto (381xxx, 091xxx…) ficaram de fora, salvo os comemorativos.
