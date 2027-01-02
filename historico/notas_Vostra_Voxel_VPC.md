@@ -1,0 +1,1 @@
+Voxel: Meridion VX01-E em 3 cores (Silver 60, Charcoal Black 120, Electric Blue 120); H @voxel.watches; logo logo-light.png. VPC: Type 37HW (Delft Blue, Dove Grey, Forest Green), 37MOD (20), 39VM (Graphite, Frost). Falta: fotos por cor da VPC, sede da Voxel. Voutilainen = Kari Voutilainen (APELIDOS).
