@@ -12,6 +12,7 @@ import sys, re, unicodedata, collections, openpyxl
 
 # nome na aba Marcas -> nome usado na aba Relógios
 APELIDOS = {
+    "Voutilainen": "Kari Voutilainen",  # mesma marca (mesmo site voutilainen.ch e @voutilainenwatches); 109 relógios já gravados sob "Kari Voutilainen"; 02/01/2027 (v1645)
     "Vintage VDB": "VDB",  # mesma marca (Vintage VDB, Erfurt, vintage-vdb.com); 617 relógios já gravados sob "VDB"; 01/01/2027 (v1633)
     "Vincent Calabrese": "Nouvelle Horlogerie Calabrese (NHC)",  # mesmo relojoeiro e mesmo site; 58 relógios já gravados sob NHC; 01/01/2027 (v1633)
     "Interstellar": "Col & McArthur",  # mesma marca: Interstellar é a linha espacial da Col&McArthur (MasterHorologer 17/10/2023; My Modern Met liga @interstellar_watches); LUNAR1,622 e RED3,721 já estão sob "Col & McArthur"; 27/12/2026 (v1510)
