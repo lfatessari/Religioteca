@@ -38,6 +38,7 @@ PESQUISAR_MESMO_ASSIM = {"Tiffany & Co.", "Urban Jürgensen", "Wyler", "ZRC 1904
 # marcas adiadas: sem fontes suficientes para a trava (pular até o usuário decidir ou a marca lançar).
 # Adiadas em 15/11/2026 (v622); notas em historico/notas_<marca>.md. Para voltar a pesquisar, tirar daqui.
 ADIADAS = {
+    "Von Wangenheim": "marca alemã real, de 2009; só 4 páginas abriram (openpr, firmenpresse x2, horizont) e trazem um relógio, o La Carrera Panamericana, e a série Saluki, só citada; o site von-wangenheim.com não abre; dados D, G, I e J gravados; Firecrawl sem créditos (01/01/2027, v1641)",
     "Viot": "nenhum sinal da microbrand nem do perfil @viotwatches; só aparece o relojoeiro Jean-Baptiste Viot (@jb_viot), que não bate com a linha; decidir com o usuário (01/01/2027, v1633)",
     "Vigoria Miletto": "marca suíça de 2009 (mergulho com ETA 2824 e cronógrafos Ronda); só 2 páginas abriram (watchprojects, montre24) e nenhuma traz nome de modelo; watchfreeks, WatchUSeek, Pinterest e OceanicTime não abrem; B gravado; Firecrawl sem créditos (01/01/2027, v1632)",
     "Trinine": "marca seguida pela @microbrand.spotter (Instagram @trininecompany); 4 buscas sem site, loja nem imprensa (só empresas homônimas); Firecrawl sem créditos (01/01/2027, v1623)",

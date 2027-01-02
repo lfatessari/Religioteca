@@ -1,6 +1,6 @@
 {
-  "proxima_linha_marcas": 2528,
-  "ultima_versao": 1640,
+  "proxima_linha_marcas": 2533,
+  "ultima_versao": 1641,
   "historico": [
     {
       "data": "2026-10-16",
@@ -34214,6 +34214,31 @@
         "Vollmer": 30
       },
       "obs": "Firecrawl sem créditos. Von Doren quase pronta (67 relógios no parcial, falta 1 fonte); Von Vogel começada. Falta a 3ª passada da Vollmer. Itens 177 a 183: já aplicados. 100 chamadas de web."
+    },
+    {
+      "data": "2027-01-01",
+      "versao": 1641,
+      "tipo": "passada_unica",
+      "marcas": [
+        "Von Doren",
+        "Von Vogel",
+        "Vortichron"
+      ],
+      "so_dados": [],
+      "adiadas": [
+        "Von Wangenheim"
+      ],
+      "relogios": 85,
+      "linhas_relogios": "212412-212496",
+      "vermelho": [
+        "Von Vogel"
+      ],
+      "fontes": {
+        "Von Doren": 32,
+        "Von Vogel": 25,
+        "Vortichron": 19
+      },
+      "obs": "Firecrawl sem créditos. Itens 177 a 183: já aplicados. 92 chamadas de web."
     }
   ],
   "marcas_ja_feitas_fora_da_ordem": {
@@ -34330,8 +34355,6 @@
   },
   "em_andamento": {
     "marcas": [
-      "Von Doren",
-      "Von Vogel",
       "Torque",
       "Soohu",
       "Vesora",
@@ -34343,7 +34366,7 @@
       "Vintro",
       "Viqueria"
     ],
-    "obs": "Atualizado na v1640. VOLAN gravada (3, completa). VOLNA gravada (26, vermelha); falta a 3ª passada, como complemento (notas_Volan_Volna.md). VITTORIUM gravada (25). VOID WATCHES gravada (139, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Void_Watches.md). VISCONTI gravada (70); falta a 3ª passada, como complemento, só COM Firecrawl (notas_Visconti.md). VIXA gravada (16, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Vittorium_Vixa.md). VOGARD já tinha 7 relógios: pular. VOLLMER gravada (36, vermelha); falta a 3ª passada, como complemento (notas_Vollmer.md). PRIMEIRO, sem depender do Firecrawl: Von Doren 2530 (quase pronta: só 1 fonte e gravar, notas_Von_Doren.md), depois Von Vogel 2531 (13 fontes abertas, deve ficar vermelha, notas_Von_Vogel.md), Von Wangenheim 2532 e seguintes. DICA NOVA (v1636): WebSearch com mode 'extended' + allowed_domains ['<domínio da coluna G>'] trouxe as páginas do site oficial nas 3 marcas, e os links abriram no web-fetch; vale tentar assim UMA vez nas marcas abaixo que têm site, mesmo sem Firecrawl. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
+    "obs": "Atualizado na v1641. VON DOREN (66), VON VOGEL (9, vermelha, 2 passadas feitas) e VORTICHRON (10) gravadas; VON WANGENHEIM adiada. VOLAN gravada (3, completa). VOLNA gravada (26, vermelha); falta a 3ª passada, como complemento (notas_Volan_Volna.md). VITTORIUM gravada (25). VOID WATCHES gravada (139, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Void_Watches.md). VISCONTI gravada (70); falta a 3ª passada, como complemento, só COM Firecrawl (notas_Visconti.md). VIXA gravada (16, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Vittorium_Vixa.md). VOGARD já tinha 7 relógios: pular. VOLLMER gravada (36, vermelha); falta a 3ª passada, como complemento (notas_Vollmer.md). PRIMEIRO, sem depender do Firecrawl: seguir a ordem a partir de Vortic Watch Company 2534 (peças únicas: tratar como GRANDE, sozinha), Vostok 2535 (grande), Vostra 2536 e seguintes. DICA (v1641): marca dada como inexistente (Von Wangenheim) apareceu com WebSearch 'extended' no idioma do país; tentar sempre antes de adiar. DICA NOVA (v1636): WebSearch com mode 'extended' + allowed_domains ['<domínio da coluna G>'] trouxe as páginas do site oficial nas 3 marcas, e os links abriram no web-fetch; vale tentar assim UMA vez nas marcas abaixo que têm site, mesmo sem Firecrawl. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter).",
     "Soohu": {
       "linha_marcas": 2208,
       "grande": false,
@@ -34470,39 +34493,6 @@
       ],
       "passada": 1,
       "obs": "Só com Firecrawl."
-    },
-    "Von Vogel": {
-      "linha_marcas": 2531,
-      "grande": false,
-      "notas": "historico/notas_Von_Vogel.md",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "3"
-      ],
-      "passada": 1,
-      "obs": "Não depende do Firecrawl. Falta a 2ª passada e gravar."
-    },
-    "Von Doren": {
-      "linha_marcas": 2530,
-      "grande": false,
-      "relogios": "historico/parcial_Von_Doren_relogios.txt",
-      "fontes": "historico/parcial_Von_Doren_fontes.txt",
-      "notas": "historico/notas_Von_Doren.md",
-      "marca_json": "historico/parcial_Von_Doren_marca.json",
-      "secoes_feitas": [
-        "1",
-        "2",
-        "2c",
-        "3",
-        "7",
-        "9",
-        "10"
-      ],
-      "passada": 1,
-      "obs": "Não depende do Firecrawl. Falta abrir 1 fonte nova (ver notas) e gravar."
     }
-  },
-  "em_execucao": "2027-01-02T00:41:03Z",
-  "ultimo_sinal": "2027-01-02T00:46:52Z"
+  }
 }
