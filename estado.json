@@ -34355,6 +34355,7 @@
  },
  "em_andamento": {
   "marcas": [
+   "Vortic Watch Company",
    "Torque",
    "Soohu",
    "Vesora",
@@ -34493,8 +34494,15 @@
    ],
    "passada": 1,
    "obs": "Só com Firecrawl."
+  },
+  "Vortic Watch Company": {
+   "linha_marcas": 2534,
+   "grande": true,
+   "relogios": "historico/parcial_Vortic_relogios.txt",
+   "notas": "historico/notas_Vortic.md",
+   "passada": 1
   }
  },
  "em_execucao": "2027-01-02T01:40:56Z",
- "ultimo_sinal": "2027-01-02T01:40:56Z"
+ "ultimo_sinal": "2027-01-02T01:46:10Z"
 }
