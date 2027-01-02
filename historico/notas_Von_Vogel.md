@@ -4,3 +4,6 @@
 - Fontes abertas (13 úteis, 1ª passada): vonvogel-design.com/ , /brand.html, /design.html, /designLab.html, /gallery-page.html, /israel.html, /instruction.html; totaldesignreviews.com/2018/08/31/von-vogel-custom-timepieces/; newlabelsonly.com/2023/05/01/a-moment-with-von-vogel-design-founder/ e /2023/05/29/von-vogel-custom-made-watch/; hypeandstyle.fr/en/von-vogel/; microbrandatlas.com/brand/von-vogel; zegarkiclub.pl topic 156369. Fratello (concurso 2021) abriu só o menu.
 - História: fundador Christian Vogel confirmado por Total Design Reviews, New Labels Only (entrevista) e Atlas; empresa já existia em dez/2017 (fórum polonês), então "2019" do Atlas não bate.
 - Falta: 2 fontes da 1ª passada + 10 da 2ª (odczasudoczasu.pl, contact.html, facebook.com/VONVOGELDESIGN, revendedores de Israel, horologyhub PDF, Trustpilot, eBay).
+## 01/01/2027, 2ª execução (v1641 em preparo)
+- Abertas: contact.html, zegarkiipasja.pl/artykul/16852, odczasudoczasu.pl/2017/12 e /2018/04 (famílias antigas Clean, Classic, Sport, Retro; fotos odczasudoczasu.pl/wp-content/uploads/014_von_vogel_clean.jpg, 012_von_vogel_classic.jpg, 011_von_vogel_sport.jpg, 011_von_vogel_retro.jpg).
+- Não abrem: guld-ure.dk, fangels.dk, ugeavisen.dk, watchuseek.
