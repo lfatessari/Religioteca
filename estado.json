@@ -34516,13 +34516,13 @@
   "Vostok": {
    "linha_marcas": 2535,
    "grande": true,
-   "relogios": "historico/parcial_Vostok_relogios.txt",
    "fontes": "historico/parcial_Vostok_fontes.txt",
    "notas": "historico/notas_Vostok.md",
    "secoes_feitas": [],
-   "passada": 1
+   "passada": 1,
+   "itens": "historico/parcial_Vostok_itens.json"
   }
  },
  "em_execucao": "2027-01-02T02:40:59Z",
- "ultimo_sinal": "2027-01-02T02:40:59Z"
+ "ultimo_sinal": "2027-01-02T02:45:14Z"
 }
