@@ -1,4 +1,7 @@
-# Waktu, Waldan, Waldhoff (02/01/2027)
-Waktu: catálogo oficial (collections/all) = Klasik Hitam, Kalbu M.O.P. Gelap, Puteh, Mawar. klasik-hitam dá erro. 11 fontes abertas.
-Waldan: fichas de waldanwatches.com abrem VAZIAS no web-fetch (página em JavaScript); usar lojas e imprensa; referências nos títulos da busca.
-Waldhoff: GRANDE (all-watches: 6 páginas × 18). Fazer sozinha.
+# Waktu Horology (4) e Waldan Watches (47, vermelha) — gravadas na v1647 (02/01/2027)
+Waldan: 2 passadas (19 + 14 fontes; a 2ª trouxe 5 novos). FALTA a 3ª passada, como complemento, com 10+ fontes novas, de preferência COM Firecrawl:
+- as fichas de waldanwatches.com abrem VAZIAS no web-fetch (JavaScript). Com Firecrawl: waldanwatches.com/products.json, /collections/classics, /collections/vintage, /collections/heritage; trocar por foto as linhas 0195A/B/D/P/RG/XR, 0196SC, 0950A/B, 3986S-1/S-2, 3986R; conferir a foto do 0192 (a atual é de uma peça de 36 mm cuja loja não cita a referência) e achar o logo (K).
+- não abriram: rewindwatches.com, ebay 157452803744, smallsecondswatchreviews.com, abouttimemagazine (virou outro site), goldsmithwatchworks (só o título).
+# Waldhoff (linha 2547) — PRÓXIMA, GRANDE, fazer sozinha
+Site que abre no web-fetch: manufaktur-waldhoff.de. /collections/all-watches e /collections/watches têm 6 páginas de 18 (?page=2 e 3 de all-watches e ?page=4 de watches vieram da busca e abriram; trazem nome, foto 745x745@2x e preço). Sem referência nas listas. Nomes repetidos com fichas diferentes: Atlas GMT Arctic/North Sea/Vanuatu (versão de US$ 459 e de US$ 548), Navigator Arctic Blue (US$ 1.199 e 1.259).
+Coleções no menu (/pages/...): quasar-collection, multimatic-skeleton-collection, waldhoff-ultramatic-collection, waldhoff-ultramatic-ii-collection, waldhoff-navigator-collection, private-page-seawolf-ii, waldhoff-quantum-collection, waldhoff-multimatic-collection, waldhoff-multimatic-ii-collection, waldhoff-metropolis-collection, waldhoff-continental-collection, waldhoff-continental-s-collection, waldhoff-pioneer-collection, waldhoff-republic-ii-collection.

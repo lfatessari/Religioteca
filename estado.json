@@ -1,6 +1,6 @@
 {
- "proxima_linha_marcas": 2543,
- "ultima_versao": 1646,
+ "proxima_linha_marcas": 2546,
+ "ultima_versao": 1647,
  "historico": [
   {
    "data": "2026-10-16",
@@ -34335,6 +34335,26 @@
     "Wagstaff": 34
    },
    "obs": "Firecrawl sem créditos. Itens 177 a 183: já aplicados. 100 chamadas de web."
+  },
+  {
+   "data": "2027-01-02",
+   "versao": 1647,
+   "tipo": "passada_unica",
+   "marcas": [
+    "Waktu Horology",
+    "Waldan Watches"
+   ],
+   "so_dados": [],
+   "relogios": 51,
+   "linhas_relogios": "214267-214317",
+   "vermelho": [
+    "Waldan Watches"
+   ],
+   "fontes": {
+    "Waktu Horology": 16,
+    "Waldan Watches": 33
+   },
+   "obs": "Firecrawl sem créditos. Itens 177 a 183: já aplicados. Waldhoff é grande: fica sozinha para a próxima. 99 chamadas de web."
   }
  ],
  "marcas_ja_feitas_fora_da_ordem": {
@@ -34462,7 +34482,7 @@
    "Vintro",
    "Viqueria"
   ],
-  "obs": "Atualizado na v1646. VRATISLAVIA CONCEPTUM (103), VULTURA (5) e WAGSTAFF (22) gravadas. VOSTRA (13), VOXEL (3) e VPC WATCH (6) gravadas; VOUTILAINEN é a Kari Voutilainen (APELIDOS). PRÓXIMA, sem Firecrawl: WAKTU HOROLOGY (2545), WALDAN WATCHES (2546) e seguintes. VOSTOK encerrada (935, vermelha, 3 passadas); Arquivo de descontinuados da Vostok (582) só COM Firecrawl (notas_Vostok.md). VORTIC gravada (683, vermelha, 3 passadas); falta completar as listas e trocar fichas por fotos, como complemento, só COM Firecrawl (products.json, 1 crédito por página; notas_Vortic.md). VON DOREN (66), VON VOGEL (9, vermelha, 2 passadas feitas) e VORTICHRON (10) gravadas; VON WANGENHEIM adiada. VOLAN gravada (3, completa). VOLNA gravada (26, vermelha); falta a 3ª passada, como complemento (notas_Volan_Volna.md). VITTORIUM gravada (25). VOID WATCHES gravada (139, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Void_Watches.md). VISCONTI gravada (70); falta a 3ª passada, como complemento, só COM Firecrawl (notas_Visconti.md). VIXA gravada (16, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Vittorium_Vixa.md). VOGARD já tinha 7 relógios: pular. VOLLMER gravada (36, vermelha); falta a 3ª passada, como complemento (notas_Vollmer.md). PRIMEIRO, sem depender do Firecrawl: seguir a ordem a partir de Waktu Horology 2545 e seguintes. DICA (v1641): marca dada como inexistente (Von Wangenheim) apareceu com WebSearch 'extended' no idioma do país; tentar sempre antes de adiar. DICA NOVA (v1636): WebSearch com mode 'extended' + allowed_domains ['<domínio da coluna G>'] trouxe as páginas do site oficial nas 3 marcas, e os links abriram no web-fetch; vale tentar assim UMA vez nas marcas abaixo que têm site, mesmo sem Firecrawl. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter). DICA (v1642): página N de coleção Shopify aparece na busca extended com allowed_domains + \"collections all page N\" + nomes de produtos dela. (v1645) Fratello: o texto do artigo começa perto do caractere 139000; pedir a leitura a partir dali.",
+  "obs": "Atualizado na v1647. WAKTU (4) e WALDAN (47, vermelha) gravadas; falta a 3ª passada da Waldan, como complemento, de preferência COM Firecrawl (notas_Waktu_Waldan_Waldhoff.md). VRATISLAVIA CONCEPTUM (103), VULTURA (5) e WAGSTAFF (22) gravadas. VOSTRA (13), VOXEL (3) e VPC WATCH (6) gravadas; VOUTILAINEN é a Kari Voutilainen (APELIDOS). PRÓXIMA, sem Firecrawl: WALDHOFF (2547), GRANDE, sozinha (notas_Waktu_Waldan_Waldhoff.md); depois WALDOR & CO. (2548) e seguintes. VOSTOK encerrada (935, vermelha, 3 passadas); Arquivo de descontinuados da Vostok (582) só COM Firecrawl (notas_Vostok.md). VORTIC gravada (683, vermelha, 3 passadas); falta completar as listas e trocar fichas por fotos, como complemento, só COM Firecrawl (products.json, 1 crédito por página; notas_Vortic.md). VON DOREN (66), VON VOGEL (9, vermelha, 2 passadas feitas) e VORTICHRON (10) gravadas; VON WANGENHEIM adiada. VOLAN gravada (3, completa). VOLNA gravada (26, vermelha); falta a 3ª passada, como complemento (notas_Volan_Volna.md). VITTORIUM gravada (25). VOID WATCHES gravada (139, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Void_Watches.md). VISCONTI gravada (70); falta a 3ª passada, como complemento, só COM Firecrawl (notas_Visconti.md). VIXA gravada (16, vermelha); falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Vittorium_Vixa.md). VOGARD já tinha 7 relógios: pular. VOLLMER gravada (36, vermelha); falta a 3ª passada, como complemento (notas_Vollmer.md). PRIMEIRO, sem depender do Firecrawl: seguir a ordem a partir de Waldhoff 2547 e seguintes. DICA (v1641): marca dada como inexistente (Von Wangenheim) apareceu com WebSearch 'extended' no idioma do país; tentar sempre antes de adiar. DICA NOVA (v1636): WebSearch com mode 'extended' + allowed_domains ['<domínio da coluna G>'] trouxe as páginas do site oficial nas 3 marcas, e os links abriram no web-fetch; vale tentar assim UMA vez nas marcas abaixo que têm site, mesmo sem Firecrawl. Itens 177 a 183 dos posts já aplicados. Todas as OUTRAS marcas desta lista dependem do Firecrawl (testar UMA vez; a cota diária renova perto das 13:43 UTC). COM créditos, nesta ordem: Torque, Soohu, Vesora, Verbin, Vecteur, Urho, Valosa, VincenTerra, Vintro, Viqueria (notas_Vicenterra/Vintro/Viqueria.md). SEM créditos: NÃO tentar estas. Site oficial: fazer antes uma busca que traga o endereço exato; digitado direto deu PROVENANCE_REQUIRED em todas nesta execução. ECONOMIA: no Internet Archive, endereço não guardado (products.json, collections/all) devolve página enorme; ir pelos links da página inicial. URBAN JÜRGENSEN JÁ ESTÁ FEITA (63 relógios, v1422) e TIFFANY & CO. também (149, v1382): o proxima_marca.py ainda as lista, não refazer. Uglich encerrada (3 passadas). TACTICO (v1617): falta a 3ª passada, como complemento, de preferência com o Firecrawl (notas_Tactico.md). DICAS: (a) marca muito pequena: WebSearch com mode 'extended'; (b) o ajudante web-fetch só abre endereço que veio de WebSearch NESTA execução ou link dentro de página aberta (link de firecrawl_search NÃO serve); páginas do YouTube dão limite; (c) site que SAIU DO AR (domínio não existe): o Firecrawl abre a cópia em https://web.archive.org/web/2022/<endereço>; as fotos quase nunca estão guardadas, testar uma antes; (d) loja Shopify: <site>/products.json?limit=250 pelo Firecrawl custa 1 crédito e traz tudo; (e) loja cafe24 com itens 'sold out' sem nome: a ficha (includeTags ['#prdDetail']) mostra o nome. PENDÊNCIA PEQUENA: Swiss Delta A-36.W.BP sem foto direta (og:image de swissdelta.com/a-series/a-36-w-bp-1l). TR-X Swiss: conferir as fotos (notas_TR-X_Swiss.md). Tidlös: 45 relógios com link da página arquivada no lugar da foto. Veville: falta a foto e as cores do Metier GMT (Kickstarter). DICA (v1642): página N de coleção Shopify aparece na busca extended com allowed_domains + \"collections all page N\" + nomes de produtos dela. (v1645) Fratello: o texto do artigo começa perto do caractere 139000; pedir a leitura a partir dali.",
   "Soohu": {
    "linha_marcas": 2208,
    "grande": false,
@@ -34589,18 +34609,6 @@
    ],
    "passada": 1,
    "obs": "Só com Firecrawl."
-  },
-  "bateria_atual": {
-   "marcas": [
-    "Waktu Horology",
-    "Waldan Watches",
-    "Waldhoff"
-   ],
-   "linha_marcas": 2545,
-   "notas": "historico/notas_Waktu_Waldan_Waldhoff.md",
-   "obs": "Waktu: 4 relógios, 11 fontes; Waldan: site oficial abre vazio, seguir por imprensa e lojas; Waldhoff é GRANDE (6 páginas de 18), fica sozinha para a próxima"
   }
- },
- "em_execucao": "2027-01-02T06:41:45Z",
- "ultimo_sinal": "2027-01-02T06:43:52Z"
+ }
 }
