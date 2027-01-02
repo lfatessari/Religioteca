@@ -34373,6 +34373,7 @@
  },
  "em_andamento": {
   "marcas": [
+   "Vostok",
    "Torque",
    "Soohu",
    "Vesora",
@@ -34511,6 +34512,17 @@
    ],
    "passada": 1,
    "obs": "Só com Firecrawl."
+  },
+  "Vostok": {
+   "linha_marcas": 2535,
+   "grande": true,
+   "relogios": "historico/parcial_Vostok_relogios.txt",
+   "fontes": "historico/parcial_Vostok_fontes.txt",
+   "notas": "historico/notas_Vostok.md",
+   "secoes_feitas": [],
+   "passada": 1
   }
- }
+ },
+ "em_execucao": "2027-01-02T02:40:59Z",
+ "ultimo_sinal": "2027-01-02T02:40:59Z"
 }
